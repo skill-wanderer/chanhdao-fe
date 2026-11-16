@@ -31,7 +31,7 @@ export interface Module {
 export interface QuizQuestion {
   question: string
   options: Record<string, string>
-  answer: string
+  answer: string | string[]
   explanation?: Record<string, string>
 }
 
