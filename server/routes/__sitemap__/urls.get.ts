@@ -1,5 +1,6 @@
 import { defineSitemapEventHandler, asSitemapUrl } from '#imports'
 import allCourses from '~/data/courses'
+import { libraryBooks } from '~/data/library'
 import { getCoursePath, getLessonPath } from '~/utils/course-paths'
 
 /**
@@ -19,10 +20,26 @@ export default defineSitemapEventHandler(() => {
     { loc: '/phap-quyen', changefreq: 'weekly' as const, priority: 0.9 },
     { loc: '/phap-lo', changefreq: 'weekly' as const, priority: 0.8 },
     { loc: '/thien-thu', changefreq: 'weekly' as const, priority: 0.7 },
+    { loc: '/thu-vien', changefreq: 'weekly' as const, priority: 0.8 },
   ]
 
   for (const page of staticPages) {
     urls.push(asSitemapUrl(page))
+  }
+
+  // Library book pages. Chapter pages are left out: their canonical URL is the
+  // course lesson with the same text, which is listed below.
+  for (const book of libraryBooks) {
+    const course = allCourses.find(item => item.slug === book.course)
+    if (!course) continue
+    urls.push(
+      asSitemapUrl({
+        loc: `/thu-vien/${book.course}`,
+        lastmod: course.updatedAt || course.createdAt,
+        changefreq: 'monthly',
+        priority: 0.7,
+      }),
+    )
   }
 
   // Course listing page + individual course pages + all lesson pages

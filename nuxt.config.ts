@@ -52,6 +52,8 @@ export default defineNuxtConfig({
     '@nuxt/scripts',
     '@vueuse/nuxt',
     'nuxt-schema-org',
+    // Thư viện reader: builds per-chapter data from the course data (see build/library).
+    './build/library/module',
   ],
 
   // SSR enabled for SEO
@@ -93,7 +95,10 @@ export default defineNuxtConfig({
 
   sitemap: {
     sources: ['/__sitemap__/urls'],
-    exclude: ['/auth/**', '/search', '/admin/**'],
+    // Library chapter pages (/thu-vien/<book>/<chapter>) are left out: their
+    // canonical URL is the course lesson with the same text. A RegExp because
+    // a '/thu-vien/*/*' pattern also matches the book pages.
+    exclude: ['/auth/**', '/search', '/admin/**', /^\/thu-vien\/[^/]+\/[^/]+\/?$/],
     defaults: {
       changefreq: 'weekly',
       priority: 0.5,

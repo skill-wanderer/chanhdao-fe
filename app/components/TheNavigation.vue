@@ -19,6 +19,7 @@ watch(() => route.path, () => {
 
 const navLinks = [
   { label: 'Pháp tập', to: '/phap-quyen' },
+  { label: 'Thư viện', to: '/thu-vien' },
   { label: 'Pháp Lộ', to: '/phap-lo' },
   { label: 'Thiện Thư', to: '/thien-thu' },
   { label: 'Giới thiệu', to: '/gioi-thieu' },

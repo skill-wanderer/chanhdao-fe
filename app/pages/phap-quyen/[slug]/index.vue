@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { Module } from '~/types/course'
 import { getAllLessons, isPublishedLesson, isStandaloneSectionHeaderLesson } from '~/types/course'
+import { isLibraryCourse } from '~/data/library'
+import { libraryBookPath } from '~/types/library'
 
 const route = useRoute()
 // Courses with a custom path (e.g. /ban-do-tu-phat) pass their slug via route meta.
@@ -122,13 +124,21 @@ useSchemaOrg([{
             </span>
           </div>
 
-          <NuxtLink
-            v-if="availableLessons.length"
-            :to="getLessonPath(course.slug, availableLessons[0]!.slug)"
-            class="btn btn-primary mt-6"
-          >
-            <Icon name="mdi:play" /> Bắt đầu học
-          </NuxtLink>
+          <div v-if="availableLessons.length" class="mt-6 flex flex-wrap items-center gap-3">
+            <NuxtLink
+              :to="getLessonPath(course.slug, availableLessons[0]!.slug)"
+              class="btn btn-primary"
+            >
+              <Icon name="mdi:play" /> Bắt đầu học
+            </NuxtLink>
+            <NuxtLink
+              v-if="isLibraryCourse(course.slug)"
+              :to="libraryBookPath(course.slug)"
+              class="btn btn-outline btn-sm"
+            >
+              <Icon name="mdi:book-open-page-variant" /> Đọc dạng sách
+            </NuxtLink>
+          </div>
 
           <div v-else class="mt-6 rounded-xl border border-dashed border-brand-primary/20 bg-brand-primary/5 py-3 px-4 text-sm text-text-secondary">
             Nội dung bài học đang được cập nhật. Cấu trúc pháp tập đã sẵn sàng và bài học sẽ mở dần.

@@ -1,0 +1,56 @@
+/**
+ * Books shown in the Thư viện (library) reader at /thu-vien.
+ *
+ * A book is a reading view over an existing course: the course's modules become
+ * the book's parts and its lessons become chapters, so the text lives in one
+ * place only (app/data/courses). Add a course here once all of its lesson text
+ * is in. At build time, lessons without text are skipped with a warning.
+ *
+ * The order of this list is the order of the library shelf.
+ *
+ * Kept free of `~` imports so the build module (build/library) can load it.
+ */
+export interface LibraryBookConfig {
+  /** Slug of the course whose lessons make up the book. Also the book's URL slug. */
+  course: string
+  /** Title shown in the library. Defaults to the course title. */
+  title?: string
+  /** Series the book belongs to, e.g. "Phật học phổ thông". */
+  series?: string
+  /** Short label printed on the cover, e.g. "Quyển 1". */
+  volume?: string
+  /** Author line. Defaults to the course author or instructor. */
+  author?: string
+  /** Short description for the shelf and the book page. Defaults to the course excerpt. */
+  description?: string
+  /** Cover image path or URL. Defaults to the course thumbnail. */
+  cover?: string
+}
+
+export const libraryBooks: LibraryBookConfig[] = [
+  {
+    course: 'phat-hoc-pho-thong-quyen-1',
+    title: 'Phật học phổ thông – Quyển 1',
+    series: 'Phật học phổ thông',
+    volume: 'Quyển 1',
+    description: 'Khóa thứ nhất đến khóa thứ tư: Nhơn thừa, Thiên thừa, Thinh văn thừa, Duyên giác thừa và Bồ tát thừa Phật giáo.',
+  },
+  {
+    course: 'phat-hoc-pho-thong-quyen-2',
+    title: 'Phật học phổ thông – Quyển 2',
+    series: 'Phật học phổ thông',
+    volume: 'Quyển 2',
+    description: 'Khóa thứ năm đến khóa thứ tám: lịch sử truyền bá Phật giáo, mười tông phái và vũ trụ nhân sanh, đại cương Kinh Lăng Nghiêm và toàn bộ Kinh Viên Giác.',
+  },
+  {
+    course: 'phat-hoc-pho-thong-quyen-3',
+    title: 'Phật học phổ thông – Quyển 3',
+    series: 'Phật học phổ thông',
+    volume: 'Quyển 3',
+    description: 'Khóa thứ chín đến khóa thứ mười hai: Luận Đại thừa Trăm pháp, Duy thức và Nhơn minh luận, Luận Đại thừa Khởi tín, Kinh Kim Cang và Tâm Kinh.',
+  },
+]
+
+export function isLibraryCourse(courseSlug: string): boolean {
+  return libraryBooks.some(book => book.course === courseSlug)
+}
