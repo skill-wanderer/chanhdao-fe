@@ -12,7 +12,7 @@ const props = defineProps<{
 
 const passThreshold = computed(() => props.passPercentage ?? 70)
 
-const { isAuthenticated, accessToken } = useKeycloak()
+const { isAuthenticated, getAccessToken, waitForSignIn } = useKeycloak()
 const config = useRuntimeConfig()
 const apiBaseUrl = (config.public.apiBaseUrl as string).replace(/\/+$/, '')
 const showLoginModal = ref(false)
@@ -32,17 +32,24 @@ function buildScoreUrl() {
   return `${apiBaseUrl}/api/courses/${props.courseSlug}/lessons/${props.lessonSlug}/quiz/score`
 }
 
-function buildAuthHeaders(): Record<string, string> {
-  return accessToken.value ? { Authorization: `Bearer ${accessToken.value}` } : {}
+/** The sign-in to send, renewed first if it ran out. */
+async function buildAuthHeaders(): Promise<Record<string, string>> {
+  const token = await getAccessToken()
+  return token ? { Authorization: `Bearer ${token}` } : {}
 }
 
 /** Fetch existing quiz score from backend */
 async function fetchExistingScore() {
+  // A sign-in from an earlier visit may still be being renewed.
+  await waitForSignIn()
   if (!isAuthenticated.value || !apiBaseUrl) return
   isFetchingScore.value = true
   try {
+    const headers = await buildAuthHeaders()
+    // The sign-in just ended, or cannot be renewed right now: nothing to show.
+    if (!headers.Authorization) return
     const data = await $fetch<{ score: number | null; totalQuestions: number | null; scorePercentage: number | null; passed: boolean | null; submittedAt: string | null; answers?: Record<string, string> }>(buildScoreUrl(), {
-      headers: buildAuthHeaders(),
+      headers,
     })
     if (data.score !== null && data.totalQuestions !== null && data.scorePercentage !== null && data.submittedAt !== null) {
       const parsedAnswers: Record<number, string> = {}
@@ -146,9 +153,16 @@ async function submitScore() {
   submitError.value = ''
 
   try {
+    const headers = await buildAuthHeaders()
+    // Keycloak ended the sign-in on renewing it: sign in again.
+    if (!isAuthenticated.value) {
+      saveQuizState()
+      showLoginModal.value = true
+      return
+    }
     await $fetch(buildScoreUrl(), {
       method: 'POST',
-      headers: buildAuthHeaders(),
+      headers,
       body: {
         score: score.value,
         totalQuestions: props.questions.length,

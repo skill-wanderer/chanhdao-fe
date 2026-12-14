@@ -85,7 +85,7 @@ function closeSidebarOnMobile() {
   }
 }
 
-const { isAuthEnabled, isAuthenticated, accessToken } = useKeycloak()
+const { isAuthEnabled, isAuthenticated, getAccessToken, waitForSignIn } = useKeycloak()
 const config = useRuntimeConfig()
 const apiBaseUrl = (config.public.apiBaseUrl as string).replace(/\/+$/, '')
 
@@ -122,21 +122,26 @@ function buildCompletionUrl() {
   return `${apiBaseUrl}/api/courses/${courseSlug}/lessons/${lessonSlug}/complete`
 }
 
-function buildAuthHeaders(): Record<string, string> {
+/** The sign-in to send, renewed first if it ran out. */
+async function buildAuthHeaders(): Promise<Record<string, string>> {
   const headers: Record<string, string> = {}
-  if (accessToken.value) {
-    headers.Authorization = `Bearer ${accessToken.value}`
+  const token = await getAccessToken()
+  if (token) {
+    headers.Authorization = `Bearer ${token}`
   }
   return headers
 }
 
 // Fetch completion status on mount if user is authenticated
 onMounted(async () => {
+  // A sign-in from an earlier visit may still be being renewed.
+  await waitForSignIn()
   if (!apiBaseUrl || !isAuthenticated.value) return
+  const headers = await buildAuthHeaders()
+  // The sign-in just ended, or cannot be renewed right now: nothing to show.
+  if (!headers.Authorization) return
   try {
-    const data = await $fetch<{ completed: boolean }>(buildCompletionUrl(), {
-      headers: buildAuthHeaders(),
-    })
+    const data = await $fetch<{ completed: boolean }>(buildCompletionUrl(), { headers })
     isCompleted.value = data.completed
   }
   catch {
@@ -155,11 +160,17 @@ async function toggleComplete() {
   isLoading.value = true
 
   try {
+    const headers = await buildAuthHeaders()
+    // Keycloak ended the sign-in on renewing it: sign in again.
+    if (isAuthEnabled.value && !isAuthenticated.value) {
+      showLoginModal.value = true
+      return
+    }
     if (newState) {
-      await $fetch(buildCompletionUrl(), { method: 'POST', headers: buildAuthHeaders() })
+      await $fetch(buildCompletionUrl(), { method: 'POST', headers })
     }
     else {
-      await $fetch(buildCompletionUrl(), { method: 'DELETE', headers: buildAuthHeaders() })
+      await $fetch(buildCompletionUrl(), { method: 'DELETE', headers })
     }
     isCompleted.value = newState
   }

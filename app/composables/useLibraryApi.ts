@@ -75,13 +75,17 @@ type Method = 'GET' | 'PUT' | 'DELETE'
 export function useLibraryApi() {
   const config = useRuntimeConfig()
   const apiBaseUrl = ((config.public.apiBaseUrl as string) || '').replace(/\/+$/, '')
-  const { isAuthenticated, accessToken, refreshAccessToken } = useKeycloak()
+  const { isAuthenticated, getAccessToken, refreshAccessToken } = useKeycloak()
 
+  /** There is an API to sync with. */
+  const isConfigured = Boolean(apiBaseUrl)
   /** Sync needs both a configured API and a signed-in reader. */
-  const isAvailable = computed(() => Boolean(apiBaseUrl) && isAuthenticated.value)
+  const isAvailable = computed(() => isConfigured && isAuthenticated.value)
 
   async function request<T>(path: string, method: Method = 'GET', body?: object, retry = true): Promise<T> {
-    if (!apiBaseUrl || !accessToken.value) {
+    // Renewed first if it ran out, e.g. when the reader comes back after a while.
+    const token = isConfigured ? await getAccessToken() : null
+    if (!token) {
       throw new Error('Library sync is not available')
     }
 
@@ -90,7 +94,7 @@ export function useLibraryApi() {
       return await $fetch<T>(`${apiBaseUrl}/api/library${path}`, {
         method,
         body,
-        headers: { Authorization: `Bearer ${accessToken.value}` },
+        headers: { Authorization: `Bearer ${token}` },
       }) as T
     }
     catch (error) {
@@ -103,6 +107,7 @@ export function useLibraryApi() {
   }
 
   return {
+    isConfigured,
     isAvailable,
     listProgress: () => request<RemoteReadingProgress[]>('/progress'),
     saveProgress: (bookSlug: string, body: SaveProgressBody) =>

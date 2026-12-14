@@ -5,17 +5,69 @@
  * are set, Login / Register buttons appear in the navigation and redirect the
  * user to the Keycloak hosted pages.  When they are absent, the LMS works as a
  * fully anonymous, open-access platform — no auth UI is shown.
+ *
+ * Staying signed in: the sign-in is kept in cookies for 30 days after it was
+ * last renewed. The access token itself only lives minutes, so it is renewed
+ * with the refresh token: before it runs out while the site is open, and as
+ * soon as someone comes back (plugins/token-refresh.client.ts). A sign-in ends
+ * when the reader signs out, or when Keycloak no longer accepts the refresh
+ * token; the realm's session settings decide how long that can be.
  */
-interface KeycloakUser {
+import type { Ref } from 'vue'
+
+export interface KeycloakUser {
+  /** Keycloak's id for the account. Missing in cookies kept before it was. */
+  sub?: string
   name: string
   email: string
   preferred_username: string
 }
 
+/** What Keycloak's token endpoint answers. */
+export interface KeycloakTokens {
+  access_token: string
+  refresh_token?: string
+  expires_in: number
+}
+
 interface KeycloakTokenPayload {
+  sub?: string
+  exp?: number
+  name?: string
+  email?: string
+  preferred_username?: string
   realm_access?: { roles?: string[] }
   resource_access?: Record<string, { roles?: string[] }>
   roles?: string[]
+}
+
+/** How long the sign-in cookies are kept after the sign-in was last renewed. */
+const SESSION_MAX_AGE = 60 * 60 * 24 * 30
+/** The access token is renewed when it has less than this left. */
+const RENEW_BEFORE_MS = 60_000
+/** A token with less than this left is not sent any more. */
+const USABLE_FOR_MS = 15_000
+/** How long to wait for Keycloak before trying again later. */
+const KEYCLOAK_TIMEOUT_MS = 15_000
+/** Tabs of the site take turns renewing, so one refresh token is never used twice. */
+const RENEWAL_LOCK = 'chanhdao-keycloak-renewal'
+
+const COOKIES = {
+  user: 'kc_user',
+  accessToken: 'kc_access_token',
+  refreshToken: 'kc_refresh_token',
+  expiresAt: 'kc_token_expires_at',
+} as const
+
+interface KeycloakSession {
+  user: Ref<KeycloakUser | null>
+  accessToken: Ref<string | null>
+  refreshToken: Ref<string | null>
+  /** When the access token runs out (ms since epoch, by this device's clock). */
+  tokenExpiresAt: Ref<number | null>
+  /** True while the sign-in is being renewed. */
+  renewing: Ref<boolean>
+  renewal: Promise<boolean> | null
 }
 
 function decodeBase64Url(value: string): string {
@@ -23,13 +75,14 @@ function decodeBase64Url(value: string): string {
   const padded = base64.padEnd(Math.ceil(base64.length / 4) * 4, '=')
 
   if (typeof atob === 'function') {
-    return atob(padded)
+    // Names in the token are UTF-8 (Vietnamese).
+    return new TextDecoder().decode(Uint8Array.from(atob(padded), char => char.charCodeAt(0)))
   }
 
   return Buffer.from(padded, 'base64').toString('utf8')
 }
 
-function decodeTokenPayload(token: string | null): KeycloakTokenPayload | null {
+function decodeTokenPayload(token: string | null | undefined): KeycloakTokenPayload | null {
   if (!token) return null
 
   try {
@@ -43,8 +96,75 @@ function decodeTokenPayload(token: string | null): KeycloakTokenPayload | null {
   }
 }
 
+/** The account a token was issued to. Keycloak's refresh tokens say it too. */
+function tokenSubject(token: string | null | undefined): string | null {
+  const sub = decodeTokenPayload(token)?.sub
+  return typeof sub === 'string' && sub ? sub : null
+}
+
 function uniqueRoles(roles: Array<string | undefined>): string[] {
   return Array.from(new Set(roles.filter((role): role is string => Boolean(role))))
+}
+
+/** The reader's name and email as a new token gives them, keeping what it leaves out. */
+function userFromToken(token: string, previous: KeycloakUser | null): KeycloakUser | null {
+  const claims = decodeTokenPayload(token)
+  const sub = claims?.sub ?? previous?.sub
+  // Never mix two accounts.
+  const before = previous && (!previous.sub || !sub || previous.sub === sub) ? previous : null
+  const username = claims?.preferred_username ?? before?.preferred_username
+  if (!username && !claims?.name && !before) return null
+
+  return {
+    ...(sub ? { sub } : {}),
+    name: claims?.name || before?.name || username || '',
+    email: claims?.email ?? before?.email ?? '',
+    preferred_username: username ?? '',
+  }
+}
+
+function readDocumentCookie(name: string): string | null {
+  for (const part of document.cookie.split(';')) {
+    const separator = part.indexOf('=')
+    if (separator === -1 || part.slice(0, separator).trim() !== name) continue
+    try {
+      return decodeURIComponent(part.slice(separator + 1).trim())
+    }
+    catch {
+      return null
+    }
+  }
+  return null
+}
+
+function createSession(): KeycloakSession {
+  const cookie = { maxAge: SESSION_MAX_AGE, sameSite: 'lax' } as const
+  return {
+    user: useCookie<KeycloakUser | null>(COOKIES.user, { ...cookie, default: () => null }),
+    accessToken: useCookie<string | null>(COOKIES.accessToken, { ...cookie, default: () => null }),
+    refreshToken: useCookie<string | null>(COOKIES.refreshToken, { ...cookie, default: () => null }),
+    tokenExpiresAt: useCookie<number | null>(COOKIES.expiresAt, { ...cookie, default: () => null }),
+    renewing: ref(false),
+    renewal: null,
+  }
+}
+
+const sessions = new WeakMap<object, KeycloakSession>()
+
+/**
+ * One set of sign-in cookies for the whole app (or, on the server, for the
+ * request), so that a renewed token is seen everywhere at once.
+ */
+function useSession(): KeycloakSession {
+  const nuxtApp = useNuxtApp()
+  let session = sessions.get(nuxtApp)
+  if (!session) {
+    // In the browser they live in a scope of their own: a component that goes
+    // away must not take the cookie writers with it.
+    session = import.meta.client ? effectScope(true).run(createSession)! : createSession()
+    sessions.set(nuxtApp, session)
+  }
+  return session
 }
 
 export function useKeycloak() {
@@ -58,31 +178,26 @@ export function useKeycloak() {
     () => Boolean(keycloakUrl && keycloakRealm && keycloakClientId),
   )
 
-  /** Currently authenticated user (persisted via cookie so SSR can read it) */
-  const user = useCookie<KeycloakUser | null>(
-    'kc_user',
-    { default: () => null, maxAge: 60 * 60 * 8, sameSite: 'lax' },
-  )
-
-  /** Access-token stored in a cookie (short-lived, httpOnly would be better in prod) */
-  const accessToken = useCookie<string | null>(
-    'kc_access_token',
-    { default: () => null, maxAge: 60 * 60, sameSite: 'lax' },
-  )
-
-  /** Refresh-token stored in a cookie (longer-lived, used to obtain fresh access tokens) */
-  const refreshToken = useCookie<string | null>(
-    'kc_refresh_token',
-    { default: () => null, maxAge: 60 * 60 * 24 * 30, sameSite: 'lax' },
-  )
-
-  /** Timestamp (ms) when the current access token expires */
-  const tokenExpiresAt = useCookie<number | null>(
-    'kc_token_expires_at',
-    { default: () => null, maxAge: 60 * 60, sameSite: 'lax' },
-  )
+  const session = useSession()
+  const { user, accessToken, refreshToken, tokenExpiresAt } = session
 
   const isAuthenticated = computed(() => Boolean(accessToken.value && user.value))
+  /** True while the sign-in is being renewed. */
+  const isRenewing = computed(() => session.renewing.value)
+
+  /**
+   * The account signed in on this device. Known before an access token that
+   * ran out is renewed, and while offline. Null when nobody is signed in.
+   */
+  const accountId = computed(() => {
+    if (!isAuthEnabled.value || (!accessToken.value && !refreshToken.value)) return null
+    return user.value?.sub
+      || tokenSubject(accessToken.value)
+      || tokenSubject(refreshToken.value)
+      || (accessToken.value ? user.value?.preferred_username : '')
+      || null
+  })
+
   const tokenPayload = computed(() => decodeTokenPayload(accessToken.value))
   const tokenRoles = computed(() => {
     const payload = tokenPayload.value
@@ -158,60 +273,184 @@ export function useKeycloak() {
     return `${baseAuthUrl.value}/logout?${params.toString()}`
   }
 
-  function logout() {
-    const url = logoutUrl()
+  // ---- Keeping the sign-in ---------------------------------------------------
+
+  function clearSignIn() {
     user.value = null
     accessToken.value = null
     refreshToken.value = null
     tokenExpiresAt.value = null
+  }
+
+  function keepTokens(tokens: KeycloakTokens, profile?: KeycloakUser) {
+    accessToken.value = tokens.access_token
+    if (tokens.refresh_token) refreshToken.value = tokens.refresh_token
+    tokenExpiresAt.value = Date.now() + tokens.expires_in * 1000
+    const next = profile ?? userFromToken(tokens.access_token, user.value)
+    if (next) user.value = next
+  }
+
+  /** Keeps a new sign-in, after Keycloak sent the reader back with a code. */
+  function completeSignIn(tokens: KeycloakTokens, profile: KeycloakUser) {
+    keepTokens(tokens, { ...profile, sub: profile.sub ?? tokenSubject(tokens.access_token) ?? undefined })
+  }
+
+  function logout() {
+    const url = logoutUrl()
+    clearSignIn()
     if (url) navigateTo(url, { external: true })
   }
 
+  /** When the access token runs out (ms since epoch), if that is known. */
+  function accessTokenExpiresAt(): number | null {
+    const stored = Number(tokenExpiresAt.value)
+    if (stored > 0) return stored
+    const exp = tokenPayload.value?.exp
+    return typeof exp === 'number' ? exp * 1000 : null
+  }
+
+  function expiresWithin(ms: number): boolean {
+    if (!accessToken.value) return true
+    const expiresAt = accessTokenExpiresAt()
+    return expiresAt !== null && expiresAt - Date.now() < ms
+  }
+
+  /** True when the sign-in should be renewed now: its token is missing or about to run out. */
+  function needsRenewal(): boolean {
+    return isAuthEnabled.value && Boolean(refreshToken.value) && (!user.value || expiresWithin(RENEW_BEFORE_MS))
+  }
+
+  /** Takes over a sign-in that another tab renewed, or ended, meanwhile. */
+  function followOtherTabs() {
+    const refresh = readDocumentCookie(COOKIES.refreshToken)
+    if (refresh === refreshToken.value) return
+    refreshToken.value = refresh
+    accessToken.value = readDocumentCookie(COOKIES.accessToken)
+    const expiresAt = Number(readDocumentCookie(COOKIES.expiresAt))
+    tokenExpiresAt.value = expiresAt > 0 ? expiresAt : null
+    try {
+      user.value = JSON.parse(readDocumentCookie(COOKIES.user) ?? 'null') as KeycloakUser | null
+    }
+    catch {
+      user.value = null
+    }
+  }
+
   /**
-   * Silently refresh the access token using the stored refresh token.
-   * Returns true on success, false on failure (user should re-login).
+   * Swaps the refresh token for a new access token. `replacing` is the token an
+   * API turned down: it is replaced even if it looks fresh. Without it, the
+   * sign-in is only renewed if it needs to be.
    */
-  async function refreshAccessToken(): Promise<boolean> {
-    if (!refreshToken.value || !isAuthEnabled.value) return false
+  async function exchange(replacing?: string | null): Promise<boolean> {
+    // Cookie writes still queued here go out first, then see what other tabs did.
+    await nextTick()
+    followOtherTabs()
+    const refresh = refreshToken.value
+    if (!refresh) return false
+    const current = accessToken.value
+    if (current && user.value && (replacing === undefined || current !== replacing) && !expiresWithin(RENEW_BEFORE_MS)) return true
 
     try {
-      const tokenUrl = `${keycloakUrl}/realms/${keycloakRealm}/protocol/openid-connect/token`
-      const body = new URLSearchParams({
-        grant_type: 'refresh_token',
-        client_id: keycloakClientId as string,
-        refresh_token: refreshToken.value,
-      })
-
-      const tokenRes = await $fetch<{
-        access_token: string
-        refresh_token: string
-        expires_in: number
-      }>(tokenUrl, {
+      const tokens = await $fetch<KeycloakTokens>(`${baseAuthUrl.value}/token`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: body.toString(),
+        body: new URLSearchParams({
+          grant_type: 'refresh_token',
+          client_id: keycloakClientId as string,
+          refresh_token: refresh,
+        }).toString(),
+        timeout: KEYCLOAK_TIMEOUT_MS,
+        retry: 0,
       })
-
-      accessToken.value = tokenRes.access_token
-      refreshToken.value = tokenRes.refresh_token
-      tokenExpiresAt.value = Date.now() + tokenRes.expires_in * 1000
-
+      keepTokens(tokens)
+      if (!user.value) {
+        const info = await $fetch<{ sub?: string, name?: string, email?: string, preferred_username: string }>(`${baseAuthUrl.value}/userinfo`, {
+          headers: { Authorization: `Bearer ${tokens.access_token}` },
+          timeout: KEYCLOAK_TIMEOUT_MS,
+        }).catch(() => null)
+        if (info) {
+          user.value = {
+            sub: info.sub ?? tokenSubject(tokens.access_token) ?? undefined,
+            name: info.name || info.preferred_username,
+            email: info.email ?? '',
+            preferred_username: info.preferred_username,
+          }
+        }
+      }
+      // Other tabs read the cookies once this tab lets go of the lock.
+      await nextTick()
       return true
     }
-    catch (e) {
-      console.warn('Token refresh failed — session expired', e)
-      // Clear stale tokens so the user can re-login
-      user.value = null
-      accessToken.value = null
-      refreshToken.value = null
-      tokenExpiresAt.value = null
+    catch (error) {
+      const status = (error as { response?: { status?: number } })?.response?.status
+      if (status === 400 || status === 401) {
+        // Keycloak no longer accepts it: the session is over.
+        console.warn('Sign-in ended by Keycloak', error)
+        clearSignIn()
+        await nextTick()
+        return false
+      }
+      // No connection, or Keycloak is having trouble: keep the sign-in and try again later.
+      console.warn('Could not renew the sign-in, will try again later', error)
       return false
     }
+  }
+
+  /** One renewal at a time: callers that come while it runs wait for it. */
+  function renew(replacing?: string | null): Promise<boolean> {
+    if (import.meta.server || !isAuthEnabled.value || !refreshToken.value) return Promise.resolve(false)
+    if (!session.renewal) {
+      session.renewing.value = true
+      const run = () => exchange(replacing)
+      const locks = typeof navigator !== 'undefined' ? navigator.locks : undefined
+      session.renewal = (locks ? locks.request(RENEWAL_LOCK, run) as Promise<boolean> : run())
+        .catch(() => false)
+        .finally(() => {
+          session.renewal = null
+          session.renewing.value = false
+        })
+    }
+    return session.renewal
+  }
+
+  /** Renews the sign-in if it needs it. False if it could not be renewed now. */
+  function renewIfNeeded(): Promise<boolean> {
+    return needsRenewal() ? renew() : Promise.resolve(true)
+  }
+
+  /**
+   * Renews the access token now, e.g. after an API turned it down.
+   * Returns true when there is a new one.
+   */
+  async function refreshAccessToken(): Promise<boolean> {
+    const turnedDown = accessToken.value
+    if (session.renewal) await session.renewal
+    if (accessToken.value && accessToken.value !== turnedDown) return true
+    return renew(turnedDown)
+  }
+
+  /** Waits for a renewal under way, so that `isAuthenticated` can be trusted. */
+  async function waitForSignIn(): Promise<void> {
+    if (session.renewal) await session.renewal
+  }
+
+  /**
+   * An access token to send, renewed first if it ran out or is about to. Null
+   * when nobody is signed in, or the sign-in cannot be renewed right now.
+   */
+  async function getAccessToken(): Promise<string | null> {
+    if (!isAuthEnabled.value) return null
+    if (session.renewal) await session.renewal
+    if (accessToken.value && !expiresWithin(USABLE_FOR_MS)) return accessToken.value
+    if (!refreshToken.value) return accessToken.value
+    return await renew() ? accessToken.value : null
   }
 
   return {
     isAuthEnabled,
     isAuthenticated,
+    isRenewing,
+    accountId,
     user,
     accessToken,
     refreshToken,
@@ -223,6 +462,12 @@ export function useKeycloak() {
     accountUrl,
     logoutUrl,
     logout,
+    completeSignIn,
+    accessTokenExpiresAt,
+    needsRenewal,
+    renewIfNeeded,
     refreshAccessToken,
+    waitForSignIn,
+    getAccessToken,
   }
 }

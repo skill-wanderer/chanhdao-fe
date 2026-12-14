@@ -40,6 +40,7 @@ const {
   isAuthenticated,
   accessToken,
   loginUrl,
+  getAccessToken,
   refreshAccessToken,
   hasRole,
 } = useKeycloak()
@@ -104,12 +105,14 @@ function isFeedbackLikeSubmission(submission: SubmissionRecord): boolean {
 }
 
 async function requestSubmissions(type: SubmissionType): Promise<SubmissionRecord[]> {
-  if (!accessToken.value) {
+  // Renewed first if it ran out.
+  const token = await getAccessToken()
+  if (!token) {
     throw new Error('Missing access token')
   }
 
   try {
-    return await fetchSubmissionsByType(type, accessToken.value)
+    return await fetchSubmissionsByType(type, token)
   }
   catch (error) {
     if (isUnauthorizedError(error) && await refreshAccessToken() && accessToken.value) {

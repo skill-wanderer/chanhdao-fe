@@ -835,6 +835,28 @@ onMounted(() => {
   reading.ensureLoaded()
   lastWidth = window.innerWidth
 
+  if (reading.loaded.value) openBook()
+  else {
+    // An old sign-in is being renewed, and whose saved place this is will be
+    // known in a moment: wait for it, so the book opens at the right page.
+    const start = () => {
+      stop()
+      clearTimeout(timeout)
+      if (!gone && !ready.value) openBook()
+    }
+    const stop = watch(reading.loaded, (loaded) => {
+      if (loaded) start()
+    })
+    const timeout = setTimeout(start, 3000)
+  }
+
+  // Web fonts change where the pages break.
+  document.fonts?.ready.then(relayout)
+  document.fonts?.addEventListener('loadingdone', relayout)
+})
+
+/** Shows the chapter where the reader asked for, or where they left it. */
+function openBook() {
   const asked = typeof route.query.pos === 'string' ? Number(route.query.pos) : Number.NaN
   const saved = reading.progressFor(bookSlug)
   const resuming = !Number.isFinite(asked) && saved?.chapterSlug === chapter.value.slug && saved.position > 0
@@ -846,11 +868,7 @@ onMounted(() => {
 
   if (resuming) showToast('Đã mở lại chỗ bạn đọc dở', { label: 'Về đầu chương', run: () => openHeading(0) })
   if (Number.isFinite(asked)) router.replace({ query: {} })
-
-  // Web fonts change where the pages break.
-  document.fonts?.ready.then(relayout)
-  document.fonts?.addEventListener('loadingdone', relayout)
-})
+}
 
 onBeforeUnmount(() => {
   gone = true

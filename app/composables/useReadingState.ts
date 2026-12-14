@@ -170,18 +170,6 @@ async function sendQueued(key: string, request: () => Promise<unknown>): Promise
   }
 }
 
-function tokenSubject(token: string | null | undefined): string | null {
-  if (!token) return null
-  try {
-    const part = token.split('.')[1] ?? ''
-    const json = atob(part.replace(/-/g, '+').replace(/_/g, '/').padEnd(Math.ceil(part.length / 4) * 4, '='))
-    return (JSON.parse(json) as { sub?: string }).sub ?? null
-  }
-  catch {
-    return null
-  }
-}
-
 function fromRemoteProgress(remote: RemoteReadingProgress): ReadingProgress {
   return {
     bookSlug: remote.bookSlug,
@@ -261,13 +249,18 @@ export function useReadingState(): ReadingStateApi {
 
 function createReadingState() {
   const api = useLibraryApi()
-  const { accessToken, user, isAuthEnabled, loginUrl } = useKeycloak()
+  const { accountId, isRenewing, isAuthEnabled, loginUrl } = useKeycloak()
 
-  function ownerKey(): string {
-    if (!api.isAvailable.value) return GUEST_OWNER
-    const subject = tokenSubject(accessToken.value) ?? user.value?.preferred_username
-    return subject ? `user:${subject}` : GUEST_OWNER
-  }
+  /**
+   * Whose reading to show: the signed-in reader's, or the guest's on this
+   * device. Null while a sign-in whose account is not known yet is being
+   * renewed: guessing "guest" would hand what they do next to the guest.
+   */
+  const owner = computed<string | null>(() => {
+    if (!api.isConfigured) return GUEST_OWNER
+    if (accountId.value) return `user:${accountId.value}`
+    return isRenewing.value ? null : GUEST_OWNER
+  })
 
   const isSignedIn = computed(() => state.owner.startsWith('user:'))
 
@@ -333,22 +326,32 @@ function createReadingState() {
     })
   }
 
+  let wanted = false
+
   /** Loads the data of whoever is reading (guest or signed-in reader). Client only. */
   function ensureLoaded(): void {
     if (!import.meta.client) return
-    const owner = ownerKey()
-    if (state.owner === owner) return
+    wanted = true
+    const next = owner.value
+    if (next === null || state.owner === next) return
 
-    state.owner = owner
-    state.data = readData(owner)
+    state.owner = next
+    state.data = readData(next)
     lastPulledAt = 0
-    state.status = owner === GUEST_OWNER ? 'local' : 'idle'
+    state.status = next === GUEST_OWNER ? 'local' : 'idle'
     setupListeners()
 
-    if (owner !== GUEST_OWNER) {
+    if (next !== GUEST_OWNER) {
       adoptGuestData()
       void syncNow()
     }
+  }
+
+  // Signed in or out (here or in another tab), or Keycloak ended the session.
+  if (import.meta.client) {
+    watch(owner, () => {
+      if (wanted) ensureLoaded()
+    })
   }
 
   function scheduleSync(delay = SYNC_DELAY_MS): void {
@@ -461,7 +464,7 @@ function createReadingState() {
   /** Sends queued changes and, at most once a minute, pulls the server copy. */
   async function syncNow(): Promise<void> {
     ensureLoaded()
-    if (!isSignedIn.value || !api.isAvailable.value) return
+    if (!isSignedIn.value || !api.isConfigured) return
     if (!navigator.onLine) {
       state.status = 'offline'
       return

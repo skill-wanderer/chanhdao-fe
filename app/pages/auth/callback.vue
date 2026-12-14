@@ -19,7 +19,7 @@ useSeo({
 const config = useRuntimeConfig()
 const { keycloakRealm, keycloakClientId } = config.public
 const keycloakUrl = (config.public.keycloakUrl as string || '').replace(/\/+$/, '')
-const { user, accessToken, refreshToken, tokenExpiresAt } = useKeycloak()
+const { completeSignIn } = useKeycloak()
 
 const error = ref<string | null>(null)
 const loading = ref(true)
@@ -55,13 +55,10 @@ onMounted(async () => {
       body: body.toString(),
     })
 
-    accessToken.value = tokenRes.access_token
-    refreshToken.value = tokenRes.refresh_token
-    tokenExpiresAt.value = Date.now() + tokenRes.expires_in * 1000
-
     // Fetch user info
     const userInfoUrl = `${keycloakUrl}/realms/${keycloakRealm}/protocol/openid-connect/userinfo`
     const userInfo = await $fetch<{
+      sub?: string
       name: string
       email: string
       preferred_username: string
@@ -69,11 +66,13 @@ onMounted(async () => {
       headers: { Authorization: `Bearer ${tokenRes.access_token}` },
     })
 
-    user.value = {
+    // Kept for 30 days from the last renewal (see useKeycloak).
+    completeSignIn(tokenRes, {
+      sub: userInfo.sub,
       name: userInfo.name || userInfo.preferred_username,
       email: userInfo.email,
       preferred_username: userInfo.preferred_username,
-    }
+    })
 
     // Redirect to the page the user was on before login, or home
     const returnTo = (route.query.state as string) || '/'
