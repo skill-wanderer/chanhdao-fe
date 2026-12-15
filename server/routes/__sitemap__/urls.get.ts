@@ -1,6 +1,7 @@
 import { defineSitemapEventHandler, asSitemapUrl } from '#imports'
 import allCourses from '~/data/courses'
 import { libraryBooks } from '~/data/library'
+import { isVisibleCourse } from '~/types/course'
 import { getCoursePath, getLessonPath } from '~/utils/course-paths'
 
 /**
@@ -43,7 +44,7 @@ export default defineSitemapEventHandler(() => {
   }
 
   // Course listing page + individual course pages + all lesson pages
-  for (const course of allCourses) {
+  for (const course of allCourses.filter(isVisibleCourse)) {
     urls.push(
       asSitemapUrl({
         loc: getCoursePath(course.slug),

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import allPaths from '~/data/paths'
 import allCourses from '~/data/courses'
-import { isPublishedCourse } from '~/types/course'
+import { isVisibleCourse } from '~/types/course'
 
 const config = useRuntimeConfig()
 const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').replace(/\/+$/, '')
@@ -89,7 +89,7 @@ const features = [
   },
 ]
 
-const publishedCourseCount = allCourses.filter(isPublishedCourse).length
+const publishedCourseCount = allCourses.filter(isVisibleCourse).length
 </script>
 
 <template>

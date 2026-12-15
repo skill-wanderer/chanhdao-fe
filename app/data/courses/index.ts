@@ -22,6 +22,7 @@ import phapMonTinhDo from './phap-mon-tinh-do'
 import luocGiaiKinhADiDa from './luoc-giai-kinh-a-di-da'
 import kinhVoLuongTho from './kinh-vo-luong-tho'
 import anQuangDaiSuGiaNgonLuc from './an-quang-dai-su-gia-ngon-luc'
+import kinhADiDaYeuGiai from './kinh-a-di-da-yeu-giai'
 
 const allCourses: Course[] = [
   phatHocPhoThongQuyen1,
@@ -32,6 +33,7 @@ const allCourses: Course[] = [
   luocGiaiKinhADiDa,
   kinhVoLuongTho,
   anQuangDaiSuGiaNgonLuc,
+  kinhADiDaYeuGiai,
 ].map(normalizeCourseDurationMetadata)
 
 export default allCourses

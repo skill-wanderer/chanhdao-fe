@@ -108,7 +108,7 @@ useSeo({
               <Icon name="mdi:book-open-page-variant" aria-hidden="true" />
               {{ progress ? 'Đọc tiếp' : 'Bắt đầu đọc' }}
             </NuxtLink>
-            <NuxtLink :to="book.coursePath" :prefetch="false" class="btn btn-outline btn-sm">
+            <NuxtLink v-if="book.coursePath" :to="book.coursePath" :prefetch="false" class="btn btn-outline btn-sm">
               Học theo pháp tập: video, audio, câu hỏi
               <Icon name="mdi:arrow-right" aria-hidden="true" />
             </NuxtLink>

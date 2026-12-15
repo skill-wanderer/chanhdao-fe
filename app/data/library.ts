@@ -5,6 +5,8 @@
  * the book's parts and its lessons become chapters, so the text lives in one
  * place only (app/data/courses). Add a course here once all of its lesson text
  * is in. At build time, lessons without text are skipped with a warning.
+ * Reading-only courses (no video, audio, slide, infographic, or quiz) are
+ * automatically hidden from Pháp tập (/phap-quyen) and shown in Thư viện only.
  *
  * The order of this list is the order of the library shelf.
  *
@@ -48,6 +50,18 @@ export const libraryBooks: LibraryBookConfig[] = [
     series: 'Phật học phổ thông',
     volume: 'Quyển 3',
     description: 'Khóa thứ chín đến khóa thứ mười hai: Luận Đại thừa Trăm pháp, Duy thức và Nhơn minh luận, Luận Đại thừa Khởi tín, Kinh Kim Cang và Tâm Kinh.',
+  },
+  {
+    course: 'kinh-vo-luong-tho',
+    title: 'Kinh Đại Thừa Vô Lượng Thọ',
+    author: 'Hội tập: Hạ Liên Cư · Việt dịch: Thích Minh Cảnh',
+    description: 'Kinh Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác, gồm lời cẩn bạch, nghi thức trì tụng, chánh kinh, Kinh Tinh Yếu và chú thích.',
+  },
+  {
+    course: 'kinh-a-di-da-yeu-giai',
+    title: 'Kinh A Di Đà Yếu Giải',
+    author: 'Ngẫu Ích Đại Sư · Việt dịch: Thích Tuệ Nhuận',
+    description: 'Kinh A Di Đà bản dịch Sư cụ Thích Tuệ Nhuận kèm khóa lễ Tịnh độ và phần Yếu Giải của Ngẫu Ích Đại Sư.',
   },
 ]
 

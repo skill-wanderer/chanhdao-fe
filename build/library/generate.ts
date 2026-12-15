@@ -13,6 +13,7 @@ import { mkdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { createJiti } from 'jiti'
 import type { Course, Lesson } from '../../app/types/course'
+import { isVisibleCourse } from '../../app/types/course'
 import type { LibraryBookConfig } from '../../app/data/library'
 import type {
   LibraryBook,
@@ -142,6 +143,8 @@ function buildBook(config: LibraryBookConfig, course: Course, logger?: Logger) {
     .sort()
     .at(-1) ?? ''
 
+  const hasCoursePage = isVisibleCourse(course)
+
   const summary: LibraryBookSummary = {
     slug: course.slug,
     title: config.title ?? course.title,
@@ -155,7 +158,7 @@ function buildBook(config: LibraryBookConfig, course: Course, logger?: Logger) {
     minutes: minutesFor(words),
     firstChapter: drafts[0]?.ref.slug ?? '',
     updatedAt,
-    coursePath: getCoursePath(course.slug),
+    ...(hasCoursePage ? { coursePath: getCoursePath(course.slug) } : {}),
   }
 
   const book: LibraryBook = { ...summary, parts, chapters: drafts.map(draft => draft.ref) }
@@ -184,7 +187,7 @@ function buildBook(config: LibraryBookConfig, course: Course, logger?: Logger) {
       prev: prev ? { slug: prev.ref.slug, title: prev.ref.title } : null,
       next: next ? { slug: next.ref.slug, title: next.ref.title } : null,
       materials: materialsOf(draft.lesson),
-      lessonPath: getLessonPath(course.slug, draft.lesson.slug),
+      ...(hasCoursePage ? { lessonPath: getLessonPath(course.slug, draft.lesson.slug) } : {}),
       updatedAt: draft.lesson.updatedAt || course.updatedAt || course.createdAt,
     }
   })

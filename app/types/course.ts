@@ -125,6 +125,42 @@ export function isPublishedLesson(lesson: Lesson): boolean {
   return lesson.status !== 'draft'
 }
 
+export function hasNonReadingStudyMaterials(lesson: Lesson): boolean {
+  const hasMediaMethod = (lesson.learningMethods ?? []).some(method =>
+    Boolean(
+      method.videoUrl
+      || method.audioEmbedUrl
+      || method.slideUrl
+      || method.infographicUrl,
+    ),
+  )
+
+  return Boolean(
+    lesson.videoUrl
+    || hasMediaMethod
+    || lesson.quiz?.questions?.length,
+  )
+}
+
+/**
+ * True when a course's published lessons contain only reading text (no video,
+ * audio, slide, infographic, or quiz). Reading-only courses stay in Thư viện
+ * (/thu-vien) and are hidden from Pháp tập (/phap-quyen) until study materials
+ * are added.
+ */
+export function isReadingOnlyCourse(course: Course): boolean {
+  const publishedLessons = (course.modules ?? [])
+    .filter(module => module.status !== 'draft')
+    .flatMap(module => module.lessons ?? [])
+    .filter(lesson => !isStandaloneSectionHeaderLesson(lesson) && isPublishedLesson(lesson))
+
+  return publishedLessons.length > 0 && !publishedLessons.some(hasNonReadingStudyMaterials)
+}
+
+export function isVisibleCourse(course: Course): boolean {
+  return isPublishedCourse(course) && !isReadingOnlyCourse(course)
+}
+
 export interface LearningPath {
   id: string
   slug: string

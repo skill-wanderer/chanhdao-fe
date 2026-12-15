@@ -888,6 +888,7 @@ onBeforeUnmount(() => {
 
 const materials = computed(() => {
   const { materials: found, lessonPath } = chapter.value
+  if (!lessonPath) return []
   const items: { label: string, icon: string, to: { path: string, query?: Record<string, string> } }[] = []
   if (found.video) items.push({ label: 'Xem video', icon: 'mdi:play-circle-outline', to: { path: lessonPath, query: { tab: 'video' } } })
   if (found.audio) items.push({ label: 'Nghe audio', icon: 'mdi:headphones', to: { path: lessonPath, query: { tab: 'audio' } } })
@@ -903,7 +904,7 @@ const materials = computed(() => {
 useSeo({
   title: () => `${chapter.value.title} – ${chapter.value.bookTitle} | Thư viện Chánh Đạo`,
   description: () => chapter.value.excerpt,
-  url: () => chapter.value.lessonPath,
+  url: () => chapter.value.lessonPath ?? libraryChapterPath(bookSlug, chapter.value.slug),
   pageType: 'Article',
   section: () => chapter.value.part,
   dateModified: () => chapter.value.updatedAt,

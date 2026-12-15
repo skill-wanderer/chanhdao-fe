@@ -43,8 +43,8 @@ export interface LibraryBookSummary {
   minutes: number
   firstChapter: string
   updatedAt: string
-  /** Course page for the same text, with video, audio, slides and quizzes. */
-  coursePath: string
+  /** Course page for the same text, with video, audio, slides and quizzes. Omitted for reading-only books hidden from Pháp tập. */
+  coursePath?: string
 }
 
 export interface LibraryBook extends LibraryBookSummary {
@@ -78,8 +78,8 @@ export interface LibraryChapter {
   prev: LibraryChapterLink | null
   next: LibraryChapterLink | null
   materials: LibraryMaterials
-  /** The course lesson this chapter comes from. */
-  lessonPath: string
+  /** The course lesson this chapter comes from. Omitted for reading-only books hidden from Pháp tập. */
+  lessonPath?: string
   updatedAt: string
 }
 

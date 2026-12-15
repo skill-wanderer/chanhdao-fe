@@ -25,6 +25,36 @@ function isDraftLesson(filePath: string): boolean {
   return /status:\s*['"]draft['"]/.test(readFileSync(filePath, 'utf8'))
 }
 
+function collectLessonFiles(dirPath: string): string[] {
+  const files: string[] = []
+  const entries = readdirSync(dirPath, { withFileTypes: true })
+
+  for (const entry of entries) {
+    const fullPath = join(dirPath, entry.name)
+    if (entry.isDirectory()) {
+      files.push(...collectLessonFiles(fullPath))
+      continue
+    }
+
+    if (entry.isFile() && entry.name.endsWith('.ts') && entry.name !== 'index.ts' && entry.name !== 'material.ts') {
+      files.push(fullPath)
+    }
+  }
+
+  return files
+}
+
+function hasNonReadingMaterials(filePath: string): boolean {
+  const content = readFileSync(filePath, 'utf8')
+  return /\b(?:videoUrl|audioEmbedUrl|slideUrl|infographicUrl)\s*:/.test(content)
+    || /\bquiz\s*:\s*\{/.test(content)
+}
+
+function isReadingOnlyCourseDir(courseRoot: string): boolean {
+  const publishedLessonFiles = collectLessonFiles(courseRoot).filter(filePath => !isDraftLesson(filePath))
+  return publishedLessonFiles.length > 0 && !publishedLessonFiles.some(hasNonReadingMaterials)
+}
+
 function getCourseLessonRouteGroups(): { publishedRoutes: string[]; draftRoutes: string[] } {
   const publishedRoutes: string[] = []
   const draftRoutes: string[] = []
@@ -34,9 +64,17 @@ function getCourseLessonRouteGroups(): { publishedRoutes: string[]; draftRoutes:
 
   for (const courseDir of courseDirs) {
     const courseSlug = courseDir.name
-    publishedRoutes.push(getCoursePath(courseSlug))
-
+    const courseRoute = getCoursePath(courseSlug)
     const moduleRoot = join(coursesRoot, courseSlug)
+    const readingOnly = isReadingOnlyCourseDir(moduleRoot)
+
+    if (readingOnly) {
+      draftRoutes.push(courseRoute)
+    }
+    else {
+      publishedRoutes.push(courseRoute)
+    }
+
     const moduleDirs = readdirSync(moduleRoot, { withFileTypes: true })
       .filter((entry: Dirent) => entry.isDirectory())
 
@@ -50,7 +88,7 @@ function getCourseLessonRouteGroups(): { publishedRoutes: string[]; draftRoutes:
         const lessonSlug = lessonFile.name.replace(/\.ts$/, '')
         const lessonRoute = getLessonPath(courseSlug, lessonSlug)
 
-        if (isDraftLesson(lessonFilePath)) {
+        if (readingOnly || isDraftLesson(lessonFilePath)) {
           draftRoutes.push(lessonRoute)
           continue
         }
