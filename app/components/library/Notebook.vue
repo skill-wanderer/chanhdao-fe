@@ -356,6 +356,12 @@ async function copyAll() {
   resize: vertical;
 }
 
+.lib-notes__form textarea:focus-visible {
+  border-color: var(--r-accent, #8A6309);
+  outline: 2px solid var(--r-accent-soft, rgba(212, 175, 55, 0.25));
+  outline-offset: 0;
+}
+
 .lib-notes__form div {
   display: flex;
   gap: 1rem;

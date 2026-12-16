@@ -52,6 +52,13 @@ export const libraryBooks: LibraryBookConfig[] = [
     description: 'Khóa thứ chín đến khóa thứ mười hai: Luận Đại thừa Trăm pháp, Duy thức và Nhơn minh luận, Luận Đại thừa Khởi tín, Kinh Kim Cang và Tâm Kinh.',
   },
   {
+    course: 'phat-hoc-pho-thong-quyen-4',
+    title: 'Bản đồ tu Phật',
+    series: 'Phật học phổ thông',
+    volume: 'Quyển 4',
+    description: 'Mười tập Bản đồ tu Phật: giải thích nghĩa chữ tu, lối tu thông thường của quần chúng và Phật tử, pháp tu chuyên môn của mười tông phái, con đường Đại thừa Bồ tát và Năm thừa.',
+  },
+  {
     course: 'kinh-vo-luong-tho',
     title: 'Kinh Đại Thừa Vô Lượng Thọ',
     author: 'Hội tập: Hạ Liên Cư · Việt dịch: Thích Minh Cảnh',

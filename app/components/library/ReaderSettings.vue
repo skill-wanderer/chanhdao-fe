@@ -218,6 +218,7 @@ const alignOptions: { value: ReaderAlign, label: string, icon: string }[] = [
 }
 
 .lib-settings__options--3 { grid-template-columns: repeat(3, 1fr); }
+.lib-settings__options--3 .lib-settings__option { padding: 0 0.45rem; font-size: 0.84rem; }
 .lib-settings__options--4 { grid-template-columns: repeat(4, 1fr); }
 
 .lib-settings__option {

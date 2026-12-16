@@ -6,6 +6,8 @@ const props = defineProps<{
   book: LibraryBookSummary
   /** Reading progress on this book, 0–100, if the reader has started it. */
   percent?: number
+  /** Whether this book has been downloaded for offline reading on this device. */
+  downloaded?: boolean
   /** Load the cover right away (first row of the shelf). */
   eager?: boolean
 }>()
@@ -16,6 +18,7 @@ const to = computed(() => libraryBookPath(props.book.slug))
 <template>
   <NuxtLink
     :to="to"
+    prefetch-on="interaction"
     class="group flex gap-4 rounded-card border border-brand-primary/15 bg-white p-4 text-text-primary no-underline shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-primary/35 hover:shadow-brand hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent sm:flex-col sm:gap-0 sm:p-5"
   >
     <div class="w-28 shrink-0 sm:mx-auto sm:mb-5 sm:w-40">
@@ -45,6 +48,10 @@ const to = computed(() => libraryBookPath(props.book.slug))
           <span class="inline-flex items-center gap-1">
             <Icon name="mdi:clock-outline" aria-hidden="true" />
             Khoảng {{ formatReadingTime(book.minutes) }} đọc
+          </span>
+          <span v-if="downloaded" class="inline-flex items-center gap-1 font-semibold text-semantic-success">
+            <Icon name="mdi:check-circle" aria-hidden="true" />
+            Đã tải offline
           </span>
         </p>
         <div v-if="percent !== undefined" class="mt-3">

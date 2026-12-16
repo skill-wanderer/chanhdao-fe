@@ -10,7 +10,7 @@ const route = useRoute()
     </main>
     <TheFooter />
     <ClientOnly>
-      <AnLacVienChat />
+      <AnLacVienChat v-if="!route.path.startsWith('/thu-vien')" />
     </ClientOnly>
   </div>
 </template>

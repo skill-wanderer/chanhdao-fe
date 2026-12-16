@@ -37,52 +37,56 @@ defineExpose({ focusSearch: () => search.value?.focus() })
 
 <template>
   <div>
-    <div class="reader-tabs" role="tablist" aria-label="Mục lục, sổ tay, tìm trong sách">
-      <button
-        v-for="item in tabs"
-        :key="item.value"
-        type="button"
-        role="tab"
-        :aria-selected="tab === item.value"
-        @click="emit('update:tab', item.value)"
-      >
-        {{ item.label }}
-      </button>
+    <div class="reader-tabs-wrap">
+      <div class="reader-tabs" role="tablist" aria-label="Mục lục, sổ tay, tìm trong sách">
+        <button
+          v-for="item in tabs"
+          :key="item.value"
+          type="button"
+          role="tab"
+          :aria-selected="tab === item.value"
+          @click="emit('update:tab', item.value)"
+        >
+          {{ item.label }}
+        </button>
+      </div>
     </div>
 
-    <div v-if="tab === 'toc'" role="tabpanel" aria-label="Mục lục">
-      <p class="reader-book-progress">
-        Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Đã đọc {{ percent }}% sách
-      </p>
-      <LibraryToc
-        v-if="book"
-        :book="book"
-        :current="chapter.slug"
-        :headings="headings"
-        :current-heading="currentHeading"
-        in-reader
-        @open="emit('chapter', $event)"
-        @heading="emit('heading', $event)"
-      />
-      <p v-else class="reader-book-progress">
-        Đang tải mục lục…
-      </p>
-    </div>
+    <div class="reader-panel__body">
+      <div v-if="tab === 'toc'" role="tabpanel" aria-label="Mục lục">
+        <p class="reader-book-progress">
+          Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Đã đọc {{ percent }}% sách
+        </p>
+        <LibraryToc
+          v-if="book"
+          :book="book"
+          :current="chapter.slug"
+          :headings="headings"
+          :current-heading="currentHeading"
+          in-reader
+          @open="emit('chapter', $event)"
+          @heading="emit('heading', $event)"
+        />
+        <p v-else class="reader-book-progress">
+          Đang tải mục lục…
+        </p>
+      </div>
 
-    <div v-else-if="tab === 'notes'" role="tabpanel" aria-label="Sổ tay">
-      <LibraryNotebook :book-slug="chapter.book" :book="book" in-reader @open="emit('item', $event)" />
-      <LibrarySyncNote compact class="mt-6" />
-    </div>
+      <div v-else-if="tab === 'notes'" role="tabpanel" aria-label="Sổ tay">
+        <LibraryNotebook :book-slug="chapter.book" :book="book" in-reader @open="emit('item', $event)" />
+        <LibrarySyncNote compact class="mt-6" />
+      </div>
 
-    <div v-else role="tabpanel" aria-label="Tìm trong sách">
-      <LibraryReaderSearch
-        ref="search"
-        :book-slug="chapter.book"
-        :query="query"
-        :current="chapter.slug"
-        @update:query="emit('update:query', $event)"
-        @open="(result, words) => emit('result', result, words)"
-      />
+      <div v-else role="tabpanel" aria-label="Tìm trong sách">
+        <LibraryReaderSearch
+          ref="search"
+          :book-slug="chapter.book"
+          :query="query"
+          :current="chapter.slug"
+          @update:query="emit('update:query', $event)"
+          @open="(result, words) => emit('result', result, words)"
+        />
+      </div>
     </div>
   </div>
 </template>

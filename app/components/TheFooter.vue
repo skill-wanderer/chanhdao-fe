@@ -4,6 +4,7 @@ const currentYear = new Date().getFullYear()
 const footerLinks = {
   learn: [
     { label: 'Tất cả pháp tập', to: '/phap-quyen' },
+    { label: 'Thư viện', to: '/thu-vien' },
     { label: 'Pháp Lộ', to: '/phap-lo' },
     { label: 'Tìm kiếm', to: '/search' },
   ],

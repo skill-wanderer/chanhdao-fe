@@ -157,11 +157,13 @@ function transformNode(node: HtmlNode): HtmlNode[] {
 
   const sourceName = (node.name ?? '').toLowerCase()
   if (DROP_ELEMENTS.has(sourceName)) return []
+  const source = node.attributes ?? {}
+  // Course-only study banners and badges do not belong in the book reader.
+  if (/\b(?:format-notice|badge)\b/.test(source.class ?? '')) return []
 
   const children = transformNodes(node.children)
   if (!KEEP_ELEMENTS.has(sourceName)) return children
 
-  const source = node.attributes ?? {}
   const text = children.map(textOf).join('').replace(/\s+/g, ' ').trim()
   const { classes, callout } = readerClasses(sourceName, source.class ?? '', source.style ?? '', text.length)
   const attributes = keepAttributes(sourceName, source)

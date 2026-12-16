@@ -1011,7 +1011,7 @@ useSeo({
     </aside>
 
     <main class="reader-main" @wheel="onWheel">
-      <button type="button" class="reader-turn" aria-label="Trang trước" tabindex="-1" :disabled="ready && page === 0 && !chapter.prev" @click="turn(-1)">
+      <button type="button" class="reader-turn" aria-label="Trang trước" tabindex="-1" :disabled="ready && page === 0 && !chapter.prev" @click="($event.currentTarget as HTMLElement)?.blur(); turn(-1)">
         <Icon name="mdi:chevron-left" aria-hidden="true" />
       </button>
 
@@ -1066,10 +1066,10 @@ useSeo({
             </nav>
           </footer>
         </article>
-        <span v-if="currentBookmark" class="reader-ribbon" aria-hidden="true" />
+        <span v-if="currentBookmark && !settingsOpen" class="reader-ribbon" aria-hidden="true" />
       </div>
 
-      <button type="button" class="reader-turn" aria-label="Trang sau" tabindex="-1" :disabled="ready && page >= pageCount - 1 && !chapter.next" @click="turn(1)">
+      <button type="button" class="reader-turn" aria-label="Trang sau" tabindex="-1" :disabled="ready && page >= pageCount - 1 && !chapter.next" @click="($event.currentTarget as HTMLElement)?.blur(); turn(1)">
         <Icon name="mdi:chevron-right" aria-hidden="true" />
       </button>
     </main>

@@ -10,6 +10,7 @@ useLibraryApp()
 
 const books = computed(() => library.value?.books ?? [])
 const reading = useReadingState()
+const offline = useLibraryOffline()
 const bookTitles = computed(() => Object.fromEntries(books.value.map(book => [book.slug, book.title])))
 const recentBookmarks = computed(() => reading.recentBookmarks.value
   .filter(bookmark => bookTitles.value[bookmark.bookSlug])
@@ -17,6 +18,10 @@ const recentBookmarks = computed(() => reading.recentBookmarks.value
 
 function percentFor(bookSlug: string): number | undefined {
   return reading.loaded.value ? reading.progressFor(bookSlug)?.percent : undefined
+}
+
+function isDownloaded(bookSlug: string): boolean {
+  return offline.supported.value ? offline.isDownloaded(bookSlug) : false
 }
 
 const config = useRuntimeConfig()
@@ -53,21 +58,31 @@ useSeo({
     </div>
 
     <section class="section !pt-6 md:!pt-8">
-      <header class="mb-12 grid gap-6 md:grid-cols-[1fr_auto] md:items-end">
-        <div>
-          <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-brand-accent">
-            Thư viện
-          </p>
-          <h1 class="gradient-text font-serif text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight">
-            Đọc kinh sách trên mọi thiết bị
-          </h1>
-          <p class="mt-4 max-w-2xl text-[1.05rem] leading-[1.8] text-text-secondary">
-            Đọc trọn văn bản trên điện thoại, máy tính bảng hay máy tính. Chỉnh cỡ chữ và màu nền cho dễ đọc,
-            đánh dấu trang, tải sách về để đọc khi không có mạng, và mở lại đúng chỗ đang đọc dở.
-          </p>
-        </div>
-        <LibraryInstallPrompt />
+      <header class="mb-8">
+        <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-brand-accent">
+          Thư viện
+        </p>
+        <h1 class="gradient-text font-serif text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight">
+          Đọc kinh sách trên mọi thiết bị
+        </h1>
+        <p class="mt-4 max-w-2xl text-[1.05rem] leading-[1.8] text-text-secondary">
+          Đọc trọn văn bản trên điện thoại, máy tính bảng hay máy tính. Chỉnh cỡ chữ và màu nền cho dễ đọc,
+          đánh dấu trang, tải sách về để đọc khi không có mạng, và mở lại đúng chỗ đang đọc dở.
+        </p>
       </header>
+
+      <ClientOnly>
+        <p
+          v-if="!offline.isOnline.value"
+          role="status"
+          class="mb-6 flex items-center gap-2.5 rounded-xl border border-brand-primary/30 bg-[#FFF8E6] px-4 py-3 text-sm text-text-primary"
+        >
+          <Icon name="mdi:cloud-off-outline" class="shrink-0 text-lg text-brand-accent" aria-hidden="true" />
+          <span>Bạn đang ngoại tuyến — vẫn có thể mở đọc các sách đã tải về bên dưới.</span>
+        </p>
+      </ClientOnly>
+
+      <LibraryInstallPrompt class="mb-10" />
 
       <ClientOnly>
         <LibraryContinueShelf :books="books" />
@@ -79,12 +94,18 @@ useSeo({
         </h2>
         <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <li v-for="(book, index) in books" :key="book.slug" class="flex">
-            <LibraryBookCard :book="book" :percent="percentFor(book.slug)" :eager="index < 3" class="w-full" />
+            <LibraryBookCard
+              :book="book"
+              :percent="percentFor(book.slug)"
+              :downloaded="isDownloaded(book.slug)"
+              :eager="index < 3"
+              class="w-full"
+            />
           </li>
         </ul>
       </section>
 
-      <div class="mt-12 grid gap-8 lg:grid-cols-2">
+      <div class="mt-12 grid gap-8" :class="recentBookmarks.length ? 'lg:grid-cols-2' : 'max-w-2xl'">
         <ClientOnly>
           <section v-if="recentBookmarks.length" aria-labelledby="dau-trang">
             <h2 id="dau-trang" class="mb-3 font-serif text-2xl font-bold text-text-primary">
@@ -96,7 +117,7 @@ useSeo({
           </section>
         </ClientOnly>
         <ClientOnly>
-          <div class="lg:col-start-2">
+          <div>
             <LibrarySyncNote />
           </div>
         </ClientOnly>

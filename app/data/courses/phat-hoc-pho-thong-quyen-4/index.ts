@@ -26,10 +26,7 @@ const modules = [
 ]
 
 /**
- * Mục lục của "Bản đồ tu Phật" đã dựng sẵn theo 10 tập của bản in gốc.
- * Trừ Lời tựa, các bài còn lại đang ở trạng thái 'draft' — chúng hiện trong
- * mục lục dưới dạng "sắp mở" và chưa có trang riêng. Mỗi bài được biên soạn
- * độc lập: điền nội dung vào file bài tương ứng rồi đổi sang 'published'.
+ * Bộ "Bản đồ tu Phật" gồm 10 tập theo bản in gốc của Hòa thượng Thích Thiện Hoa.
  */
 const course: Course = {
   id: 'course-phat-hoc-pho-thong-quyen-4',
@@ -45,7 +42,7 @@ const course: Course = {
   instructor: 'Hòa thượng Thích Thiện Hoa',
   author: phatHocPhoThongAuthor,
   createdAt: '2026-09-12',
-  updatedAt: '2026-09-12',
+  updatedAt: '2026-12-16',
 }
 
 export default course

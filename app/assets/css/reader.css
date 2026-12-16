@@ -243,8 +243,9 @@ html[data-reader-waiting] .reader-article {
 }
 
 .reader-dock__body {
+  --r-panel-bg: var(--r-panel);
   height: 100%;
-  padding: 0.9rem 1rem 1.5rem;
+  padding: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
 }
@@ -340,8 +341,7 @@ html[data-reader-layout='paged'] .reader-turn:focus-visible {
 }
 
 html[data-reader-layout='paged'] .reader-turn:focus-visible {
-  outline: 2px solid var(--r-accent);
-  outline-offset: -6px;
+  outline: none;
 }
 
 html[data-reader-layout='paged'] .reader-turn:disabled {
@@ -567,6 +567,7 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
 .reader-end {
   margin-top: 3rem;
   break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .reader-materials {
@@ -575,6 +576,8 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
   border: 1px solid var(--r-border);
   border-radius: 12px;
   background: var(--r-callout);
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .reader-materials__title {
@@ -623,6 +626,8 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
 .reader-pager {
   display: grid;
   gap: 0.75rem;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .reader-pager__link {
@@ -636,6 +641,8 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
   background: var(--r-surface);
   color: var(--r-text);
   text-decoration: none;
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .reader-pager__link:hover,
@@ -663,6 +670,17 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
 
 /* Turning back already goes to the previous chapter. */
 html[data-reader-layout='paged'] .reader-pager__link--prev { display: none; }
+
+/* Avoid Chromium multi-column grid fragmentation slicing the end card across pages. */
+html[data-reader-layout='paged'] .reader-end {
+  display: flow-root;
+  width: 100%;
+  margin-top: 2rem;
+}
+
+html[data-reader-layout='paged'] .reader-pager {
+  display: block;
+}
 
 /* ---- Footer: place in the book ---- */
 .reader-foot {
@@ -804,11 +822,23 @@ html[data-reader-layout='paged'] .is-bars-hidden :is(.reader-bar, .reader-foot) 
 html[data-reader-layout='paged'] .is-bars-hidden .reader-bar { border-color: transparent; }
 
 /* ---- Panel contents ---- */
+.reader-tabs-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  padding: 0.9rem 1rem 0.65rem;
+  border-bottom: 1px solid var(--r-border);
+  background: var(--r-panel-bg, var(--r-panel));
+}
+
+.reader-panel__body {
+  padding: 0.9rem 1rem 1.5rem;
+}
+
 .reader-tabs {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.25rem;
-  margin-bottom: 1rem;
   padding: 0.25rem;
   border-radius: 10px;
   background: var(--r-accent-soft);
@@ -936,6 +966,12 @@ html[data-reader-layout='paged'] .is-bars-hidden .reader-bar { border-color: tra
   font-size: 1rem;
   line-height: 1.5;
   resize: vertical;
+}
+
+.reader-menu__form textarea:focus-visible {
+  border-color: var(--r-accent);
+  outline: 2px solid var(--r-accent-soft);
+  outline-offset: 0;
 }
 
 .reader-menu__form div {

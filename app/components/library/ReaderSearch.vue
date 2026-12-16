@@ -88,7 +88,12 @@ defineExpose({ focus })
 
 <style scoped>
 .lib-search__form {
-  position: relative;
+  position: sticky;
+  top: 4.35rem;
+  z-index: 3;
+  margin: -0.9rem 0 0;
+  padding: 0.9rem 0 0.5rem;
+  background: var(--r-panel-bg, var(--r-surface, #fff));
 }
 
 .lib-search__icon {

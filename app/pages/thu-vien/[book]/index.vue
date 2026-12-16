@@ -114,8 +114,9 @@ useSeo({
             </NuxtLink>
           </div>
 
-          <div class="mt-4">
+          <div class="mt-4 flex flex-col gap-3">
             <LibraryOfflineButton :book="book" />
+            <LibraryInstallPrompt compact />
           </div>
         </div>
       </div>

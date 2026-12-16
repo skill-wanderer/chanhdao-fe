@@ -45,8 +45,10 @@ export function useReaderLayout(
   const start = ref(0)
   const end = ref(0)
   const length = computed(() => map.value?.length ?? 0)
-  /** The last words of the chapter are on screen. */
-  const finished = computed(() => length.value > 0 && end.value >= length.value)
+  /** The last words of the chapter are on screen (or on the final page in paged mode). */
+  const finished = computed(() => paged.value
+    ? page.value >= pageCount.value - 1
+    : (length.value > 0 && end.value >= length.value))
 
   /**
    * The place to hold on to when the layout changes. Only the reader's own
@@ -116,7 +118,7 @@ export function useReaderLayout(
   function show(place: ReaderPlace, options: { animate?: -1 | 0 | 1, move?: boolean } = {}) {
     const { animate = 0, move = true } = options
     if (paged.value) {
-      if (window.scrollY) window.scrollTo(0, 0)
+      if (window.scrollY) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
       const found = typeof place === 'number' && map.value ? drawnCharacter(map.value, place) : null
       if (place === 'start' || place === 0) page.value = 0
       else page.value = Math.min(pageCount.value - 1, found ? pageOf(found.rect) : pageCount.value - 1)
@@ -142,7 +144,7 @@ export function useReaderLayout(
     page.value = target
     shift(direction)
     readVisible()
-    anchor.value = finished.value && start.value >= length.value ? 'end' : start.value
+    anchor.value = page.value >= pageCount.value - 1 && start.value >= length.value ? 'end' : start.value
     return true
   }
 

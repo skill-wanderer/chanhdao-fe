@@ -8,102 +8,128 @@ const readingContent = `
     <span class="format-notice-icon">📌</span>
     <div>
       <strong>Lưu ý:</strong>
-      <p>Mật Tông (Chơn ngôn tông) thờ đức Đại Nhật Như Lai làm giáo chủ bí mật. Bài học giới thiệu tôn chỉ Lục đại, Bốn Mạn-đà-la và phương pháp tu hành Tam mật mầu nhiệm (tức thân thành Phật).</p>
+      <p>Mật Tông (Chơn ngôn tông) thờ đức Đại Nhật Như Lai làm giáo chủ bí mật. Bài học trình bày trọn vẹn phần Mật Tông trong Tập VI – Bản Đồ Tu Phật của Hòa thượng Thích Thiện Hoa.</p>
     </div>
   </div>
 
-  <h2>MẬT TÔNG</h2>
-  <p><strong>Con Đường Tu Thứ Năm Trong Mười Tông</strong></p>
+  <h2>TẬP VI: MẬT TÔNG VÀ THIÊN THAI TÔNG</h2>
+  <h3>MẬT TÔNG — CON ĐƯỜNG TU THỨ NĂM TRONG MƯỜI TÔNG</h3>
 
   <hr>
 
   <h2 id="duyen-khoi">I. Duyên Khởi Lập Tông</h2>
-  <p>Tông này thờ đức Đại Nhật Như Lai (Tỳ Lô Giá Na) làm giáo chủ bí mật. Ngài Kim Cang Bồ tát đích thân chịu chức vị quán đảnh, kế thừa pháp mầu nhiệm của đức Đại Nhật Như Lai, vì thế cho nên Tông này gọi Mật tông hay Chơn ngôn tông (lời dạy chân thật mầu nhiệm, bí mật).</p>
+  <p>Tôn này thờ đức Đại Nhật Như Lai (Tỳ Lô Giá Na) làm giáo chủ bí mật. Ngài Kim Cang Bồ tát đích thân chịu chức vị quán đảnh, kế thừa pháp mầu nhiệm của đức Đại Nhật Như Lai, vì thế cho nên Tông này gọi Mật tông hay Chơn ngôn tông (lời dạy chân thật mầu nhiệm, bí mật).</p>
 
-  <p>Ngài Kim Cang Bồ tát truyền lại cho ngài Long Thọ; ngài Long Thọ truyền lại cho ngài Long Trí; ngài Long Trí truyền lại cho ngài Thiện Vô Úy Tam tạng và ngài Kim Cang Trí Tam tạng.</p>
+  <p>Ngài Kim Cang Bồ tát truyền cho ngài Long Thọ; ngài Long Thọ truyền lại cho ngài Long Trí; ngài Long Trí truyền lại cho ngài Thiện Vô Úy Tam tạng và ngài Kim Cang Trí Tam tạng.</p>
 
-  <p>Vào đầu đời Đường, hai ngài Vô Úy và Kim Cang sang Trung Hoa, rộng truyền bí pháp của Mật tông. Về sau ngài Không Hải (người Nhật) thọ giáo và trở thành vị Tổ Mật tông ở Nhật Bản.</p>
+  <p>Vào đầu đời Đường, hai ngài Vô Úy và Kim Cang sang Trung Hoa, rộng truyền bí pháp của Mật tông.</p>
 
-  <p>Mật tông có nhiều phái:</p>
+  <p>Ngài Vô Úy truyền cho ngài Nhất Hạnh Thiền sư. Ngài Nhất Hạnh Thiền sư sớ thích kinh Đại Nhật, làm cho giáo nghĩa của Mật tông được rõ rệt ở Trung Hoa.</p>
+
+  <p>Còn ngài Kim Cang Trí thì truyền giáo pháp cho ngài Bất Không Tam tạng. Ngài sau này truyền cho ngài Huệ Quả Hòa thượng. Ngài Huệ Quả truyền cho ngài Không Hải là một Đại sư người Nhật. Ngài Không Hải về sau trở thành vị Tổ Mật tông ở Nhật.</p>
+
+  <p>Mật tông có nhiều phái: a) Mật tông ở Trung Hoa; b) Mật tông ở Nhật, thường gọi là Đông mật; c) Mật tông ở Tây Tạng tức là Lạt-ma giáo, hay là Tạng mật.</p>
+
+  <p><strong>Kinh điển của Mật tông:</strong> Tông này nương vào hai bộ kinh lớn làm cội gốc là bộ: Kinh Đại Nhật và kinh Kim Cang Đảnh. Nếu kể thêm ba bộ kinh: Tô Tất Địa, Du Ký và Yếu lược niệm tụng, thì thành ra năm bộ kinh về Mật tông.</p>
+
+  <h3>Đức Đại Nhật Như Lai (hay Tỳ Lô Giá Na) là thế nào?</h3>
+  <p>Như chúng ta đã thấy ở đoạn đầu, Tông này thờ đức Đại Nhật Như Lai (hay Tỳ Lô Giá Na) làm giáo chủ bí mật, và ngài Kim Cang Bồ tát (tức ngài Kim Cang Tát Đỏa) bằng phương pháp quán đảnh, đã nhận lãnh pháp mầu nhiệm của đức Đại Nhật Như Lai để truyền thừa Tông này.</p>
+
+  <p>Nhưng Đại Nhật Như Lai, hay Tỳ Lô Giá Na là thế nào? Như chúng ta thường nghe nói Phật có ba thân là: Pháp thân, Báo thân và Ứng thân.</p>
+  <ol>
+    <li><strong>Pháp thân, hay Tự tánh thân:</strong> là pháp giới chơn tịnh của đức Như Lai, làm sở y bình đẳng cho Báo thân và Ứng thân; Pháp thân cũng tức là thể tánh thanh tịnh có đầy đủ công đức, thật tánh bình đẳng của hết thảy các pháp.</li>
+    <li><strong>Báo thân, hay Thọ dụng thân:</strong> là thân các Như Lai do thành tựu công đức tu hành trải qua ba đại kiếp mà được.</li>
+    <li><strong>Ứng thân, hay Biến hóa thân:</strong> là thân chư Phật do trí thành sở tác mà biến hóa ra thành vô lượng thân, ứng theo căn cơ của chúng sanh mà hóa độ.</li>
+  </ol>
+  <p>Như đức Phật Thích Ca là Ứng thân của Phật trong cõi Ta-bà này. Vậy Đại Nhật Như Lai hay Tỳ Lô Giá Na, không phải là đức Phật Thích Ca như một số người lầm tưởng, mà chính là <strong>Pháp thân Phật</strong>.</p>
+
+  <p>Theo các tôn phái khác thì Pháp thân không có hình tướng, không thuyết pháp, chỉ Báo thân và Ứng thân, như đức Phật Thích Ca mới có hình tướng và nói Pháp.</p>
+
+  <p>Theo Mật tông thì có chia ra làm hai loại giáo pháp: Hiển giáo và Mật giáo.</p>
   <ul>
-    <li>a) Mật tông ở Trung Hoa</li>
-    <li>b) Mật tông ở Nhật, thường gọi là Đông mật</li>
-    <li>c) Mật tông ở Tây Tạng tức là Lạt-ma giáo, hay là Tạng mật.</li>
+    <li>Những lời dạy bảo của Ứng thân Phật, như đức Phật Thích Ca, thì tùy theo căn cơ của mỗi chúng sanh mà chỉ dạy, tức là những pháp môn quyền thiệt hay là <strong>Hiển giáo</strong>.</li>
+    <li>Còn <strong>Mật giáo</strong> là những pháp môn mầu nhiệm, bí mật mà chỉ những vị Đại Bồ tát, nhờ trí tuệ sáng suốt, mới cảm thông, thọ lãnh được của Pháp thân Phật, như ngài Bồ tát Kim Cang Tát Đỏa, nhờ quán đảnh mà thừa tiếp pháp mầu nhiệm của đức Đại Nhật Như Lai hay Tỳ Lô Giá Na.</li>
   </ul>
 
-  <p><strong>Kinh điển của Mật tông:</strong> Tông này nương vào hai bộ kinh lớn làm cội gốc là bộ: Kinh Đại Nhật và kinh Kim Cang Đảnh. (Thêm Tô Tất Địa, Du Ký và Yếu lược niệm tụng thành năm bộ).</p>
-
-  <h3>Đại Nhật Như Lai là ai?</h3>
-  <p>Phật có ba thân: Pháp thân, Báo thân và Ứng thân. Đại Nhật Như Lai hay Tỳ Lô Giá Na, không phải là đức Phật Thích Ca (Ứng thân) như một số người lầm tưởng, mà chính là <strong>Pháp thân Phật</strong> (thể tánh thanh tịnh bình đẳng của hết thảy các pháp).</p>
-  <p>Theo Mật tông có hai loại giáo pháp:</p>
-  <ul>
-    <li><strong>Hiển giáo:</strong> Những lời dạy của Ứng thân Phật (Thích Ca) tùy căn cơ chúng sanh mà chỉ dạy.</li>
-    <li><strong>Mật giáo:</strong> Những pháp môn mầu nhiệm, bí mật mà chỉ những vị Đại Bồ tát nhờ trí tuệ sáng suốt mới thọ lãnh được của Pháp thân Phật.</li>
-  </ul>
-  <p>Tóm lại, Mật tông thuộc về Mật giáo. Giáo chủ là Đại Nhật Như Lai (Pháp thân). Sơ tổ là ngài Bồ tát Kim Cang Tát Đỏa.</p>
+  <p>Tóm lại, Mật tông thuộc về Mật giáo. Vị giáo chủ bí mật là Đại Nhật Như Lai hay Pháp thân Phật. Còn vị Sơ tổ của Tông này chính là ngài Bồ tát Kim Cang Tát Đỏa, là vị Bồ tát đã chép lại kinh Đại Nhật và kinh Kim Cang Đảnh.</p>
 
   <hr>
 
   <h2 id="ton-chi">II. Tôn Chỉ Và Giáo Lý Căn Bản</h2>
 
   <h3>1. Lục đại</h3>
-  <p>Mật tông chủ trương Lục đại là chơn thật thể của vũ trụ, bản nguyên của các tánh năng sinh, năng lưu. Lục đại gồm: địa đại, thủy đại, hỏa đại, phong đại, không đại (thuộc về vật) và thức đại (thuộc về tâm).</p>
-  <p>Sáu đại này dung thông, thâu nhiếp lẫn nhau, làm nhân duyên sanh ra các pháp.</p>
-  <p>Lục đại bao gồm ba phương diện (không thể tách rời nhau):</p>
+  <p>Mật tông chủ trương Lục đại là chơn thật thể của vũ trụ. Lục đại là: địa đại, thủy đại, hỏa đại, phong đại, không đại và thức đại. Lục đại là bản nguyên của các tánh năng sinh (sinh ra), năng lưu (lưu xuất ra). Trong lục đại thì năm đại trước thuộc về vật, đại cuối cùng (thức đại) thuộc về tâm. Sáu đại này mỗi mỗi đều dung thông, không ngăn ngại, thâu nhiếp lẫn nhau, làm nhân làm duyên cho nhau mà sinh ra các pháp.</p>
+
+  <p>Lục đại bao gồm ba phương diện:</p>
   <ul>
-    <li><strong>Thể đại:</strong> bản thể chung cùng của vũ trụ.</li>
-    <li><strong>Tướng đại:</strong> hình tướng của sự vật và chúng sanh.</li>
-    <li><strong>Dụng đại:</strong> ngôn ngữ, động tác, công dụng của mỗi sự vật.</li>
+    <li><strong>Thể đại:</strong> tức là bản thể chung cùng của vũ trụ;</li>
+    <li><strong>Tướng đại:</strong> tức là hình tướng của sự vật và chúng sanh;</li>
+    <li><strong>Dụng đại:</strong> tức là ngôn ngữ, động tác, công dụng của mỗi mỗi sự vật.</li>
   </ul>
-  <p>Lý tánh của vũ trụ vạn hữu cũng tức là Phật tánh. Phật tánh sẵn có trong mọi chúng sanh.</p>
+  <p>Vũ trụ vạn hữu không có gì ra ngoài thể đại, tướng đại và dụng đại.</p>
+
+  <p>Thể, tướng, dụng là chúng ta dùng trí lực chia chẻ ra như thế để dễ quán sát; chứ thực ra, ba phương diện ấy không thể rời nhau, không thể tồn tại riêng rẽ được. Ngoài thể đại, thì tướng đại và dụng đại không thể có được; ngoài tướng đại thì thể đại và dụng đại cũng không thể có được. Vì vậy, xét một phương diện thì rõ được cả ba.</p>
+
+  <p>Như chúng ta đã thấy ở đoạn trên: Sáu đại dung thông, thâu nhiếp lẫn nhau, và ba phương diện: thể, tướng, dụng cũng không thể rời nhau, nên vũ trụ vạn hữu, mặc dù muôn hình vạn trạng, rộng lớn vô biên, vẫn có cái lý dung thông vô ngại, châu biến khắp tất cả. Cái đó gọi là lý tánh hay chơn như. Lý tánh hay chơn như là nòng cốt của sự tướng, nhưng nếu không có sự tướng, thì chơn như hay lý tánh cũng không thể biểu dương được. Lý tánh và sự tướng là hai khía cạnh tịnh và động của nhất như. Nói tóm lại, có lý tức có sự, có sự tức có lý.</p>
+
+  <p>Lý tánh của vũ trụ vạn hữu cũng tức là Phật tánh. Như vậy, Phật tánh đều sẵn có trong mọi chúng sanh, trong mọi hình thức.</p>
+  <p>Muốn chứng ngộ Phật tánh, muốn thể nhập chơn như, trước tiên phải quán sát sự tướng. Sự tướng có thể gồm trong bốn loại sau đây, tức là bốn Mạn-đà-la.</p>
 
   <h3>2. Bốn Mạn-đà-la</h3>
-  <p>Mạn-đà-la nghĩa là tròn trịa đầy đủ. Bốn pháp Mạn-đà-la (Tứ mạn tướng đại) là bốn tướng rộng lớn do sáu đại biến hiện:</p>
+  <p>Mạn-đà-la (Mạn trà la) nghĩa là tròn trịa đầy đủ, rộng lớn không lường. Bốn pháp Mạn-đà-la, hay gọi tứ Mạn tướng đại, là bốn tướng rộng lớn, đầy đủ của bản thể do sáu đại mà biến hiện ra. Bốn pháp Mạn-đà-la là:</p>
   <ol>
-    <li><strong>Đại Mạn-đà-la:</strong> Nghĩa hẹp chỉ cái sắc tướng trang nghiêm của Phật, Bồ tát thể hiện trong các pho tượng tô vẽ.</li>
-    <li><strong>Tam muội gia Mạn-đà-la:</strong> Nghĩa hẹp chỉ những vật mà Phật và Bồ tát thường cầm (hoa sen, ngọc báu...) tiêu biểu cho lời thệ nguyện.</li>
-    <li><strong>Pháp Mạn-đà-la:</strong> Nghĩa hẹp chỉ cho những chủng tử hay chơn ngôn (như chữ Ā, chữ Hūṃ, Mật chú, danh hiệu Phật).</li>
-    <li><strong>Yết ma Mạn-đà-la:</strong> Yết ma nghĩa là cử động. Nghĩa hẹp chỉ cho hết thảy oai nghi động tác của chư Phật, Bồ tát làm sự nghiệp độ sanh.</li>
+    <li><strong>Đại Mạn-đà-la:</strong> Nghĩa rộng là thân của các loài hữu tình trong mười pháp giới, là sắc tướng của muôn pháp trong vũ trụ, y theo lục đại mà hiện. Nghĩa hẹp là chỉ cái sắc tướng trang nghiêm của Phật, Bồ tát được thể hiện trong các pho tượng chạm trổ, tô vẽ v.v…</li>
+    <li><strong>Tam muội gia Mạn-đà-la:</strong> Nghĩa rộng là hết thảy các cơ khí trong vũ trụ, những vật dụng thường ngày của chúng sanh, hay rộng hơn nữa là cái đặc tánh riêng biệt của mỗi pháp, núi, sông, cây cỏ v.v… Nghĩa hẹp là chỉ những vật mà Phật và Bồ tát thường cầm như hoa sen, ngọc bửu châu, cành dương liễu v.v… để tiêu biểu cho lời thệ nguyện hay cái đặc tánh thù thắng riêng của quý Ngài trong việc cứu độ chúng sanh.</li>
+    <li><strong>Pháp Mạn-đà-la:</strong> Nghĩa rộng là hết thảy âm thanh, lời nói, hình ảnh, tên gọi, ký hiệu trong vũ trụ. Nghĩa hẹp là chỉ cho những chủng tử hay chơn ngôn của các đức Phật hay Bồ tát. Chủng tử ở đây tức là chữ Cái, tiêu biểu cho bản thể của Phật và Bồ tát, như chủng tử của đức Đại Nhật Như Lai là chữ Ā (đọc là A), chủng tử của ngài Kim Cang Tát Đỏa là chữ Hūṃ (đọc là Hùm). Còn chơn ngôn tức là Mật chú, và danh hiệu của Phật, Bồ tát cùng tất cả văn nghĩa trong các kinh điển.</li>
+    <li><strong>Yết ma Mạn-đà-la:</strong> Yết ma nghĩa là cử động làm các sự nghiệp. Vậy nghĩa rộng của Yết ma Mạn-đà-la là chỉ cho hết thảy động tác của chúng sanh và muôn vật. Nghĩa hẹp là chỉ cho hết thảy oai nghi động tác của chư Phật và Bồ tát để làm các sự nghiệp độ sanh.</li>
   </ol>
-  <p>Bốn Mạn-đà-la này đồng thời tồn tại, Phật và chúng sanh đều có, không lìa nhau.</p>
+  <p>Bốn Mạn-đà-la này đồng thời tồn tại, đã có một Mạn-đà-la, tức phải có ba Mạn-đà-la kia. Bốn mạn này Phật, Bồ tát và chúng sanh đều có. Bốn mạn của Phật không lìa bốn mạn của chúng sanh; bốn mạn của chúng sanh không lìa bốn mạn của Phật. Vì thế kinh thường gọi là bốn mạn không lìa nhau.</p>
 
   <hr>
 
   <h2 id="phuong-phap">III. Phương Pháp Tu Hành</h2>
-  <p>Sự tu hành của Mật tông gồm Giáo tướng và Sự tướng:</p>
+  <p>Cũng như các tôn phái khác trong Phật giáo, sự tu hành của Mật tông gồm có hai phương diện: Sự và Lý, hay nói theo danh từ của Mật tông là <strong>Giáo tướng</strong> và <strong>Sự tướng</strong>.</p>
   <ul>
-    <li><strong>Sự tướng:</strong> Tất cả những thực hành như tụng chú, kết ấn, cúng dường, lập đàn... phải theo khuôn phép (phải có bậc A-xà-lê truyền thọ).</li>
-    <li><strong>Giáo tướng:</strong> Những nghĩa lý sâu xa mầu nhiệm rút ra từ sự tướng để chỉ dạy.</li>
+    <li><strong>“Sự tướng”</strong> là tất cả những thực hành như tụng chú, kết ấn, cúng dường, lập đàn v.v… Tất cả những thực hành ấy phải theo đúng khuôn phép nhất định, chứ không thể dùng ý riêng mà làm càn được.</li>
+    <li><strong>“Giáo tướng”</strong> là tất cả những nghĩa lý sâu xa mầu nhiệm mà chư Phật và Bồ tát đã rút ra trong sự tướng để chỉ dạy chúng ta.</li>
   </ul>
+  <p>Người tu hành phải học tập và thực hành cả hai phương diện ấy, không được thiên bỏ bên nào. Không học Giáo tướng thời không lãnh hội được ý nghĩa của sự tướng để làm cho đúng. Không học Sự tướng thì hết thảy đều là nói suông. Giáo tướng thì có thể nương theo kinh điển mà học hỏi; còn Sự tướng thì phải có các bậc A-xà-lê, tức các vị truyền đạo của Mật tông, truyền cho mới biết được.</p>
 
   <h3>Phương pháp Tam mật</h3>
-  <p>Tam mật là phương pháp mầu nhiệm dựa trên thân, ngữ, ý. Chúng sanh muốn được như Phật phải tu Tam mật: <strong>Tay bắt ấn (thân mật), miệng niệm chơn ngôn (ngữ mật), tâm chuyên vào tam-ma-địa (ý mật).</strong></p>
-  <p>Sự tu hành Tam mật chia làm hai giai đoạn:</p>
+  <p>Ngoài sự tu hành thường ngày, phương pháp tu hành trọng yếu của Mật tông là Tam mật.</p>
+  <p>Tam mật là phương pháp tu hành mầu nhiệm dựa lên thân, ngữ, ý. Tam mật gồm có: <strong>Thân mật, Ngữ mật (khẩu mật) và Ý mật</strong>.</p>
+  <p>Như trên đã nói, chúng sanh và đức Như Lai đều do sáu đại làm thể, bốn pháp Mạn-đà-la làm tướng, không sai khác. Vậy Như Lai và chúng sanh đều có thể tướng mật. Như đức Đại Nhật Như Lai có Tam pháp giới là thân mật, hết thảy tiếng tăm là ngữ mật, cái thức lớn bao khắp tất cả là ý mật. Còn chúng sanh, thì tay bắt ấn là thân mật, miệng niệm chơn ngôn là ngữ mật, tâm chuyên vào tam-ma-địa (thiền định) là ý mật.</p>
+  <p>Nhưng Phật và chúng sanh khác nhau ở tịnh và nhiễm, ngộ và mê, giải thoát và ràng buộc. Vậy chúng sanh muốn được như Phật, phải tu hành phép Tam mật. Nhờ tay bắt ấn mà tịnh được thân nghiệp, miệng niệm chơn ngôn mà tịnh được khẩu nghiệp, trí quán tưởng đức Đại Nhật Như Lai mà dẹp được vọng tưởng, ý nghiệp được thanh tịnh. Sự tu hành Tam mật có thể chia làm hai giai đoạn lớn:</p>
   <ol>
-    <li><strong>Tam mật gia trì:</strong> Hành giả làm chủ thân, ngữ, ý; tâm thủy được ánh sáng mầu nhiệm của Đại Nhật Như Lai chói rọi vào (Gia), hành giả thọ nhận (Trì).</li>
-    <li><strong>Tam mật du-gà:</strong> Ánh sáng của Phật và ánh sáng tâm thủy của hành giả ăn hiệp nhau (du-gà) không sai khác. Lúc này hữu tướng Tam mật đã thành tựu.</li>
+    <li><strong>Giai đoạn đầu gọi là Tam mật gia trì:</strong> Trong giai đoạn này, sau khi hành giả đã làm chủ được thân, ngữ, ý rồi thì tâm thủy (tâm vắng lặng như nước đứng yên) của mình được ánh sáng mầu nhiệm của Đại Nhật Như Lai chói rọi vào, tức là “Gia”, một bên thì “Trì”, hai bên thừa tiếp nhau nên gọi là Tam mật gia trì.</li>
+    <li><strong>Giai đoạn thứ hai gọi là Tam mật du-gà:</strong> Khi giai đoạn Tam mật gia trì đã thuần thục, thì ánh sáng của đức Đại Nhật Như Lai và ánh sáng trong tâm thủy của hành giả ăn hiệp nhau (du-gà) không sai không khác, thì gọi là “Tam mật du-gà”. Đến đây tức là công phu tu hành hữu tướng Tam mật đã thành tựu.</li>
   </ol>
 
   <hr>
 
   <h2 id="qua-vi">IV. Quả Vị Tu Chứng</h2>
-  <p>Khi thành tựu Tam mật hữu tướng và thông suốt bốn Mạn-đà-la, hành giả nhất cử nhất động đều đúng oai nghi Phật, làm lợi lạc chúng sanh tự nhiên. Đó là <strong>Vô tướng Tam mật</strong>.</p>
+  <p>Hành giả sau khi đã thành tựu Tam mật hữu tướng, thông suốt được ý nghĩa mầu nhiệm của bốn Mạn-đà-la, thì nhất cử, nhất động đều khuôn rập đúng theo oai nghi của Phật, làm lợi lạc cho chúng sanh một cách tự nhiên, có làm tất cả mọi việc lợi ích mà như không làm. Đó tức là <strong>vô tướng Tam mật</strong>.</p>
+  <p>Đến độ vô tướng Tam mật thì mọi hành vi cử động đều toàn là ấn cả, hết thảy lời nói đều là chú và chơn ngôn, hết thảy ý nghĩ đều là diệu quán cả. Do đó mà trong kinh có câu nói sau đây để hình dung hạng người đã chứng được vô tướng Tam mật:</p>
   <blockquote>
-    <p>"Mở miệng ra tiếng, chơn ngôn diệt tội; giơ tay động chân, đều thành Phật ấn; theo việc khởi niệm, diệu quán tự thành".</p>
+    <p>“Mở miệng ra tiếng, chơn ngôn diệt tội; giơ tay động chân, đều thành Phật ấn; theo việc khởi niệm, diệu quán tự thành”.</p>
   </blockquote>
-  <p>Đó tức là ý nghĩa của bốn chữ <strong>"tức thân thành Phật"</strong> (hiện đời thành Phật).</p>
+  <p>Đó cũng tức là ý nghĩa của bốn chữ <strong>“tức thân thành Phật”</strong>; nghĩa là hiện đời thành Phật.</p>
 
   <hr>
 
   <h2 id="ket-luan">V. Kết Luận</h2>
-  <p>Sự lợi ích tu về Mật tông chung quy là <strong>Ba nghiệp thanh tịnh</strong> (Thân không làm ác, miệng không nói lỗi, tâm không nghĩ bậy). Kinh chép: <em>"Tam nghiệp hằng thanh tịnh, đồng Phật vãng Tây phương"</em>.</p>
+  <p>Sự lợi ích tu về Mật tông, đến khi kết quả cùng tột cũng đồng một mục đích như các pháp môn khác; nghĩa là <strong>ba nghiệp thanh tịnh</strong>. Thân ngồi trì chú, tay bắt ấn, nên thân không làm các điều ác, vì thế mà thân nghiệp được thanh tịnh (thân mật). Miệng đọc thần chú, nên miệng không nói những điều tội lỗi, vì thế mà khẩu nghiệp được thanh tịnh (ngữ mật). Tâm tưởng chú hoặc quán tưởng những chữ thần chú, nên tâm không nghĩ tưởng các điều tội lỗi, vì thế nên ý nghiệp được thanh tịnh (ý mật). Kinh chép: <em>“Tam nghiệp hằng thanh tịnh, đồng Phật vãng Tây phương”</em>. Nghĩa là: Nếu ai ba nghiệp thường thanh tịnh thì được về Tây phương đồng ở với Phật.</p>
+
   <p>Trì chú có rất nhiều lợi ích:</p>
   <ul>
-    <li><strong>Chú Vãng sanh:</strong> Nhổ sạch gốc rễ nghiệp chướng, sanh về Tịnh độ.</li>
-    <li><strong>Chú Lăng nghiêm:</strong> Tiêu trừ oan gia nghiệp chướng và tình ái dục nặng nề (như A-nan và Ma-đăng-già).</li>
-    <li><strong>Chú Phổ âm:</strong> Tiêu trừ phục thi cốt khí, yêu tinh quỷ quái.</li>
-    <li><strong>Ngũ bộ chú / Đại bi:</strong> Phước huệ tăng long, cầu sao được vậy.</li>
+    <li>Trì <strong>chú Vãng sanh</strong> sẽ được nhổ sạch hết gốc rễ của nghiệp chướng và được sanh về Tịnh độ (Bạt nhất thế nghiệp chướng căn bản, đắc sanh Tịnh độ đà-la-ni);</li>
+    <li>Trì <strong>chú Lăng nghiêm</strong> sẽ được tiêu trừ các oan gia nghiệp chướng và tình ái dục nặng nề từ nhiều kiếp về trước, như ông A-nan và bà Ma-đăng-già (xin quý vị xem quyển Đại cương Lăng nghiêm);</li>
+    <li>Trì <strong>chú Phổ âm</strong> sẽ tiêu trừ được phục thi cốt khí, các yêu tinh quỷ quái trong gia trạch;</li>
+    <li>Trì <strong>Ngũ bộ chú hay Đại bi Thập chú</strong> sẽ được phước huệ tăng long, tùy tâm hành giả cầu như thế nào, sẽ được mãn nguyện như thế ấy.</li>
   </ul>
+
+  <p>Thưa quý độc giả! Quý vị gắng đọc kỹ loạt bài “Bản đồ tu Phật”, quý vị sẽ thấy một vườn hoa đạo, có không biết bao nhiêu kỳ hoa dị thảo, mà Mật tông này là một trong nhiều thứ hoa màu tốt đẹp. Rồi quý vị hãy tùy ý mình lựa đi, ưa thích loại nào sẽ chọn hái loại ấy.</p>
+  <p>Muốn cho hành giả biết được một vài thần chú để hạ thủ công phu, nên sau bài Mật tông, chúng tôi in phụ thêm “Nghi thức trì Ngũ bộ chú”.</p>
 </div>
 `
 
@@ -278,7 +304,7 @@ const lesson: Lesson = {
   status: 'published',
   order: 1,
   createdAt: '2026-09-12',
-  updatedAt: '2026-09-12',
+  updatedAt: '2026-12-16',
   learningMethods: [
     {
       type: 'reading',

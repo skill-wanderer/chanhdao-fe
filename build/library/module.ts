@@ -16,13 +16,19 @@ import { generateLibrary } from './generate'
 const WATCHED = /(?:^|[\\/])data[\\/](?:courses[\\/]|library\.ts$)/
 
 /**
- * Icons used by the library pages and components. Icons that only appear after
- * the page loads (sync status, download state, bookmarks…) are otherwise
- * fetched from the server on demand, which fails offline.
+ * Icons used across the library pages, shared navigation/footer layouts, and
+ * reader components. Icons that only appear after the page loads (sync status,
+ * download state, bookmarks, or another layout during offline SPA navigation)
+ * are otherwise fetched from the server on demand, which fails offline.
  */
 async function libraryIcons(srcDir: string): Promise<Set<string>> {
   const icons = new Set<string>()
-  for (const dir of [join(srcDir, 'components', 'library'), join(srcDir, 'pages', 'thu-vien')]) {
+  const targets = [
+    join(srcDir, 'components'),
+    join(srcDir, 'layouts'),
+    join(srcDir, 'pages', 'thu-vien'),
+  ]
+  for (const dir of targets) {
     const files = await readdir(dir, { recursive: true }).catch(() => [] as string[])
     for (const file of files) {
       if (!String(file).endsWith('.vue')) continue

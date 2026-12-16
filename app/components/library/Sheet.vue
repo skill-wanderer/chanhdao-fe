@@ -137,7 +137,7 @@ onBeforeUnmount(() => {
 .lib-sheet--popover {
   top: calc(3.5rem + 0.5rem);
   right: 0.75rem;
-  width: 29rem;
+  width: min(31.5rem, calc(100vw - 1.5rem));
   max-height: calc(100dvh - 5rem);
   border: 1px solid var(--r-border, rgba(184, 134, 11, 0.18));
   border-radius: 14px;
@@ -189,10 +189,15 @@ onBeforeUnmount(() => {
 }
 
 .lib-sheet__body {
+  --r-panel-bg: var(--r-surface, #fff);
   flex: 1;
   overflow-y: auto;
   overscroll-behavior: contain;
   padding: 1rem 1.25rem 1.5rem;
+}
+
+.lib-sheet__body:has(.reader-tabs-wrap) {
+  padding: 0;
 }
 
 .lib-sheet-fade-enter-active,
