@@ -70,6 +70,12 @@ export const libraryBooks: LibraryBookConfig[] = [
     author: 'Ngẫu Ích Đại Sư · Việt dịch: Thích Tuệ Nhuận',
     description: 'Kinh A Di Đà bản dịch Sư cụ Thích Tuệ Nhuận kèm khóa lễ Tịnh độ và phần Yếu Giải của Ngẫu Ích Đại Sư.',
   },
+  {
+    course: 'kinh-thu-lang-nghiem-luoc-giang',
+    title: 'Kinh Thủ Lăng Nghiêm Lược Giảng',
+    author: 'Biên dịch: Tâm Minh Lê Đình Thám',
+    description: 'Kinh Đại Phật Đỉnh Thủ Lăng Nghiêm trọn bộ 10 quyển kèm phần lược giảng của cư sĩ Tâm Minh Lê Đình Thám, gồm tiểu sử dịch giả, lời nói đầu, chánh kinh, Thần chú Lăng Nghiêm và lời sau cùng.',
+  },
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {
