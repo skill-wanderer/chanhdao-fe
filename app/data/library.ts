@@ -76,6 +76,12 @@ export const libraryBooks: LibraryBookConfig[] = [
     author: 'Biên dịch: Tâm Minh Lê Đình Thám',
     description: 'Kinh Đại Phật Đỉnh Thủ Lăng Nghiêm trọn bộ 10 quyển kèm phần lược giảng của cư sĩ Tâm Minh Lê Đình Thám, gồm tiểu sử dịch giả, lời nói đầu, chánh kinh, Thần chú Lăng Nghiêm và lời sau cùng.',
   },
+  {
+    course: 'an-quang-dai-su-gia-ngon-luc',
+    title: 'Ấn Quang Đại Sư Gia Ngôn Lục',
+    author: 'Ấn Quang Đại Sư · Kết tập: Lý Viên Tịnh · Việt dịch: Như Hòa',
+    description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
+  },
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {

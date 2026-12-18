@@ -95,14 +95,14 @@ function readerClasses(name: string, cls: string, style: string, textLength: num
     classes.push('r-callout')
     if (/\b(?:border|bg)-secondary/.test(cls)) classes.push('r-callout--alt')
   }
-  else if (isBox && /\bborder-l-\d\b/.test(cls)) {
+  else if ((isBox || name === 'p') && /\bborder-l-\d\b/.test(cls)) {
     classes.push('r-quote')
   }
 
   if (/\btext-center\b/.test(cls) || /text-align\s*:\s*center/i.test(style)) classes.push('r-center')
   if (/\btext-right\b/.test(cls) || /text-align\s*:\s*right/i.test(style)) classes.push('r-right')
   if (/\bitalic\b/.test(cls) && name !== 'em' && name !== 'i') classes.push('r-italic')
-  if (/\bfont-(?:semibold|bold|extrabold)\b/.test(cls) && ['p', 'div', 'span', 'li'].includes(name) && textLength <= 160) classes.push('r-strong')
+  if (/\bfont-(?:semibold|bold|extrabold)\b/.test(cls) && ['p', 'div', 'span', 'li'].includes(name) && textLength <= 160 && !classes.includes('r-quote')) classes.push('r-strong')
   if (/\buppercase\b/.test(cls) && textLength <= 80) classes.push('r-caps')
   if (/\b(?:text-sm|text-xs|opacity-\d+|text-text-muted|text-text-light)\b/.test(cls) && ['p', 'span', 'div', 'small'].includes(name)) classes.push('r-muted')
 
@@ -165,6 +165,9 @@ function transformNode(node: HtmlNode): HtmlNode[] {
   if (!KEEP_ELEMENTS.has(sourceName)) return children
 
   const text = children.map(textOf).join('').replace(/\s+/g, ' ').trim()
+  if (sourceName === 'div' && source['aria-hidden'] === 'true' && text && !/[\p{L}\p{N}]/u.test(text)) {
+    return [element('hr', {}, [])]
+  }
   const { classes, callout } = readerClasses(sourceName, source.class ?? '', source.style ?? '', text.length)
   const attributes = keepAttributes(sourceName, source)
   if (classes.length) attributes.class = classes.join(' ')
@@ -190,23 +193,53 @@ function transformNode(node: HtmlNode): HtmlNode[] {
   return [result]
 }
 
-/** First element in document order, ignoring whitespace. */
-function firstElement(nodes: HtmlNode[]): { node: HtmlNode, siblings: HtmlNode[] } | null {
+/** First heading or <header> in document order, ignoring whitespace. */
+function firstTitleElement(nodes: HtmlNode[]): { node: HtmlNode, siblings: HtmlNode[] } | null {
   for (const node of nodes) {
     if (isBlank(node)) continue
     if (node.type !== ELEMENT_NODE) return null
-    if (HEADING.test(node.name!)) return { node, siblings: nodes }
-    if (['section', 'header', 'article'].includes(node.name!)) return firstElement(node.children ?? [])
+    if (HEADING.test(node.name!) || node.name === 'header') return { node, siblings: nodes }
+    if (['section', 'article'].includes(node.name!)) return firstTitleElement(node.children ?? [])
     return null
   }
   return null
 }
 
 function removeRepeatedTitle(nodes: HtmlNode[], chapterTitle: string): void {
-  const first = firstElement(nodes)
+  const first = firstTitleElement(nodes)
   if (!first) return
-  if (normalizeTitle(textOf(first.node)) === normalizeTitle(chapterTitle)) {
+  const expected = normalizeTitle(chapterTitle)
+
+  if (first.node.name === 'header') {
+    const headerChildren = first.node.children ?? []
+    const match = headerChildren.find(
+      child => child.type === ELEMENT_NODE && HEADING.test(child.name!) && normalizeTitle(textOf(child)) === expected,
+    )
+    if (!match) return
+    headerChildren.splice(headerChildren.indexOf(match), 1)
+    const hasContent = headerChildren.some(child => child.type === ELEMENT_NODE || !isBlank(child))
+    if (!hasContent) {
+      first.siblings.splice(first.siblings.indexOf(first.node), 1)
+    }
+    return
+  }
+
+  if (normalizeTitle(textOf(first.node)) === expected) {
     first.siblings.splice(first.siblings.indexOf(first.node), 1)
+  }
+}
+
+function pruneTrailingHr(nodes: HtmlNode[]): void {
+  while (nodes.length) {
+    const last = nodes[nodes.length - 1]!
+    if (isBlank(last) || (last.type === ELEMENT_NODE && last.name === 'hr')) {
+      nodes.pop()
+      continue
+    }
+    if (last.type === ELEMENT_NODE && ['section', 'article'].includes(last.name!) && last.children) {
+      pruneTrailingHr(last.children)
+    }
+    break
   }
 }
 
@@ -297,6 +330,7 @@ function linkFootnotes(nodes: HtmlNode[]): number {
 export function cleanChapterHtml(input: string, options: { chapterTitle: string }): CleanHtmlResult {
   const document = parse(input) as HtmlNode
   const nodes = transformNodes(document.children)
+  pruneTrailingHr(nodes)
   removeRepeatedTitle(nodes, options.chapterTitle)
   const footnotes = linkFootnotes(nodes)
 
