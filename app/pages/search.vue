@@ -9,21 +9,23 @@ const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').rep
 
 const { searchCourses, formatDuration, getCourseDuration, getCourseBySlug } = useCourses()
 
+type SearchTab = 'all' | 'courses' | 'books' | 'paths'
+
 const query = ref((route.query.q as string) || '')
-const activeTab = ref<'all' | 'courses' | 'paths'>('all')
+const activeTab = ref<SearchTab>('all')
 
 const searchTitle = computed(() => {
   const normalizedQuery = query.value.trim()
   return normalizedQuery
     ? `Kết quả tìm kiếm "${normalizedQuery}" | Chánh Đạo`
-    : 'Tìm kiếm pháp tập và pháp lộ | Chánh Đạo'
+    : 'Tìm kiếm pháp tập, kinh sách và pháp lộ | Chánh Đạo'
 })
 
 const searchDescription = computed(() => {
   const normalizedQuery = query.value.trim()
   return normalizedQuery
-    ? `Xem kết quả tìm kiếm cho "${normalizedQuery}" trên Chánh Đạo để tìm pháp tập, pháp lộ và nội dung Phật học liên quan.`
-    : 'Tìm pháp tập, pháp lộ và chủ đề Phật học trên Chánh Đạo theo tên bài học, nội dung hoặc định hướng học tập.'
+    ? `Xem kết quả tìm kiếm cho "${normalizedQuery}" trên Chánh Đạo để tìm pháp tập, kinh sách, pháp lộ và nội dung Phật học liên quan.`
+    : 'Tìm pháp tập, kinh sách trong Thư viện, pháp lộ và chủ đề Phật học trên Chánh Đạo theo tên, tác giả, nội dung hoặc định hướng học tập.'
 })
 
 const searchUrl = computed(() => {
@@ -44,14 +46,14 @@ useSeo({
   keywords: computed(() => {
     const normalizedQuery = query.value.trim()
     return normalizedQuery
-      ? [normalizedQuery, 'tìm kiếm Phật học', 'tìm pháp tập', 'tìm pháp lộ', 'Chánh Đạo']
-      : ['tìm kiếm Phật học', 'tìm pháp tập', 'tìm pháp lộ', 'Chánh Đạo']
+      ? [normalizedQuery, 'tìm kiếm Phật học', 'tìm pháp tập', 'tìm kinh sách', 'tìm pháp lộ', 'Chánh Đạo']
+      : ['tìm kiếm Phật học', 'tìm pháp tập', 'tìm kinh sách', 'tìm pháp lộ', 'Chánh Đạo']
   }),
   about: computed(() => {
     const normalizedQuery = query.value.trim()
     return normalizedQuery
-      ? ['tìm kiếm nội dung Phật học', normalizedQuery, 'pháp tập', 'pháp lộ']
-      : ['tìm kiếm nội dung Phật học', 'pháp tập', 'pháp lộ']
+      ? ['tìm kiếm nội dung Phật học', normalizedQuery, 'pháp tập', 'kinh sách', 'pháp lộ']
+      : ['tìm kiếm nội dung Phật học', 'pháp tập', 'kinh sách', 'pháp lộ']
   }),
   audience: 'Người Việt đang tìm nội dung Phật học phù hợp',
   schemas: computed(() => [{
@@ -71,6 +73,17 @@ const courseResults = computed(() => {
   return searchCourses(query.value)
 })
 
+// Thư viện books, by title, series, author and description. Books without
+// video, audio or questions are not pháp tập, so this is where they turn up.
+const { data: library } = await useLibraryIndex()
+const bookResults = computed(() => {
+  const q = query.value.trim().toLowerCase()
+  if (!q) return []
+  return (library.value?.books ?? []).filter(book =>
+    [book.title, book.series, book.author, book.description].some(field => field?.toLowerCase().includes(q)),
+  )
+})
+
 const pathResults = computed(() => {
   if (!query.value.trim()) return []
   const q = query.value.toLowerCase()
@@ -80,7 +93,7 @@ const pathResults = computed(() => {
   )
 })
 
-const totalResults = computed(() => courseResults.value.length + pathResults.value.length)
+const totalResults = computed(() => courseResults.value.length + bookResults.value.length + pathResults.value.length)
 
 function handleSearch(q: string) {
   query.value = q
@@ -132,8 +145,12 @@ watch(() => route.query.q, (newQ) => {
   <div>
     <section class="pt-[170px] px-5 pb-10 text-center max-md:pt-[150px] max-md:px-4 max-md:pb-8 max-sm:pt-[140px] max-sm:px-3 max-sm:pb-6">
       <div class="max-w-[600px] mx-auto">
-        <h1 class="gradient-text text-3xl md:text-4xl font-bold mb-6">Tìm kiếm pháp tập & pháp lộ</h1>
-        <SearchBar @search="handleSearch" />
+        <h1 class="gradient-text text-3xl md:text-4xl font-bold mb-6">Tìm kiếm pháp tập, kinh sách & pháp lộ</h1>
+        <SearchBar
+          placeholder="Tìm pháp tập, kinh sách, pháp lộ..."
+          label="Tìm pháp tập, kinh sách và pháp lộ"
+          @search="handleSearch"
+        />
       </div>
     </section>
 
@@ -150,6 +167,7 @@ watch(() => route.query.q, (newQ) => {
             v-for="tab in [
               { key: 'all', label: `Tất cả (${totalResults})` },
               { key: 'courses', label: `Pháp tập (${courseResults.length})` },
+              { key: 'books', label: `Thư viện (${bookResults.length})` },
               { key: 'paths', label: `Pháp lộ (${pathResults.length})` },
             ]"
             :key="tab.key"
@@ -159,7 +177,7 @@ watch(() => route.query.q, (newQ) => {
                 ? 'bg-brand-primary/15 border-brand-primary text-brand-accent'
                 : 'border-brand-primary/10 bg-transparent text-text-muted hover:border-brand-primary/40 hover:text-text-primary'
             ]"
-            @click="activeTab = tab.key as 'all' | 'courses' | 'paths'"
+            @click="activeTab = tab.key as SearchTab"
           >
             {{ tab.label }}
           </button>
@@ -173,6 +191,18 @@ watch(() => route.query.q, (newQ) => {
           <div class="card-grid">
             <CourseCard v-for="course in courseResults" :key="course.id" :course="course" />
           </div>
+        </div>
+
+        <!-- Library section -->
+        <div v-if="(activeTab === 'all' || activeTab === 'books') && bookResults.length" class="mb-12">
+          <h2 v-if="activeTab === 'all'" class="flex items-center gap-2 text-xl font-bold font-serif mb-5 text-text-primary">
+            <Icon name="mdi:bookshelf" class="text-brand-accent" /> Thư viện
+          </h2>
+          <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <li v-for="book in bookResults" :key="book.slug" class="flex">
+              <LibraryBookCard :book="book" class="w-full" />
+            </li>
+          </ul>
         </div>
 
         <!-- Paths section -->
@@ -237,7 +267,10 @@ watch(() => route.query.q, (newQ) => {
           <Icon name="mdi:magnify-close" class="text-text-light text-5xl mb-4" />
           <h3 class="text-xl font-semibold mb-2">Không tìm thấy kết quả</h3>
           <p class="text-text-muted mb-4">Thử tìm với từ khóa khác.</p>
-          <NuxtLink to="/phap-quyen" class="btn btn-outline btn-sm">Xem tất cả pháp tập</NuxtLink>
+          <div class="flex flex-wrap justify-center gap-3">
+            <NuxtLink to="/phap-quyen" class="btn btn-outline btn-sm">Xem tất cả pháp tập</NuxtLink>
+            <NuxtLink to="/thu-vien" class="btn btn-outline btn-sm">Vào Thư viện</NuxtLink>
+          </div>
         </div>
       </template>
 
@@ -245,7 +278,7 @@ watch(() => route.query.q, (newQ) => {
         <div class="text-center py-[60px] px-5 max-sm:py-10 max-sm:px-3">
           <Icon name="mdi:magnify" class="text-text-light text-5xl mb-4" />
           <h3 class="text-xl font-semibold mb-2">Bạn muốn học gì hôm nay?</h3>
-          <p class="text-text-muted">Hãy tìm pháp tập và pháp lộ theo tên, chủ đề hoặc kỹ năng.</p>
+          <p class="text-text-muted">Hãy tìm pháp tập, kinh sách và pháp lộ theo tên, tác giả hoặc chủ đề.</p>
         </div>
       </template>
     </section>

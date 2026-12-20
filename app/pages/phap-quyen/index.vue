@@ -53,6 +53,20 @@ const filteredCourses = computed(() => {
   return result
 })
 
+// Thư viện: books without video, audio or questions yet are not pháp tập, so
+// they are only found there (the library build leaves out their course path).
+const { data: library } = await useLibraryIndex()
+const libraryBookCount = computed(() => library.value?.books.length ?? 0)
+const libraryOnlyTitles = computed(() => (library.value?.books ?? [])
+  .filter(book => !book.coursePath)
+  .map(book => book.title))
+/** The first few by name, then a count: "A, B, C và 4 cuốn khác". */
+const libraryOnlyText = computed(() => {
+  const named = libraryOnlyTitles.value.slice(0, 3)
+  const rest = libraryOnlyTitles.value.length - named.length
+  return rest ? `${named.join(', ')} và ${rest} cuốn khác` : joinVietnameseList(named)
+})
+
 const difficulties = ['all', 'beginner', 'intermediate', 'advanced']
 const difficultyLabels: Record<string, string> = {
   all: 'Tất cả cấp độ',
@@ -81,6 +95,30 @@ const difficultyLabels: Record<string, string> = {
 
     <!-- Filters & Grid -->
     <section class="section">
+      <!-- Thư viện -->
+      <NuxtLink
+        v-if="libraryBookCount"
+        to="/thu-vien"
+        class="group mb-10 flex flex-col gap-4 rounded-card border border-brand-primary/25 bg-gradient-to-r from-[#FFFDF5] to-[#F9EDCB] p-5 text-text-primary no-underline shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-primary/50 hover:text-text-primary hover:shadow-brand sm:flex-row sm:items-center sm:gap-5 sm:p-6"
+      >
+        <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-brand-primary/15 text-brand-accent">
+          <Icon name="mdi:bookshelf" class="text-2xl" aria-hidden="true" />
+        </span>
+        <span class="min-w-0 flex-1">
+          <span class="block font-serif text-lg font-bold leading-snug sm:text-xl">Muốn đọc trọn bộ kinh sách? Mở Thư viện</span>
+          <span class="mt-1 block text-sm leading-relaxed text-text-secondary">
+            {{ libraryBookCount }} bộ kinh sách đọc như sách giấy: lật trang, tô sáng, ghi chú, đọc khi không có mạng.
+            <template v-if="libraryOnlyTitles.length">
+              <strong class="font-semibold text-text-primary">{{ libraryOnlyText }}</strong>
+              hiện chỉ có trong Thư viện.
+            </template>
+          </span>
+        </span>
+        <span class="btn btn-primary btn-sm shrink-0 self-start sm:self-auto">
+          Vào Thư viện <Icon name="mdi:arrow-right" aria-hidden="true" />
+        </span>
+      </NuxtLink>
+
       <!-- Difficulty Filter -->
       <div class="flex gap-2.5 flex-wrap mb-6">
         <button

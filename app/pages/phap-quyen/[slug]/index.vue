@@ -124,21 +124,35 @@ useSchemaOrg([{
             </span>
           </div>
 
-          <div v-if="availableLessons.length" class="mt-6 flex flex-wrap items-center gap-3">
-            <NuxtLink
-              :to="getLessonPath(course.slug, availableLessons[0]!.slug)"
-              class="btn btn-primary"
-            >
-              <Icon name="mdi:play" /> Bắt đầu học
-            </NuxtLink>
+          <template v-if="availableLessons.length">
+            <div class="mt-6 flex flex-wrap items-center gap-3">
+              <NuxtLink
+                :to="getLessonPath(course.slug, availableLessons[0]!.slug)"
+                class="btn btn-primary"
+              >
+                <Icon name="mdi:play" /> Bắt đầu học
+              </NuxtLink>
+            </div>
+
+            <!-- The same text as a book in Thư viện -->
             <NuxtLink
               v-if="isLibraryCourse(course.slug)"
               :to="libraryBookPath(course.slug)"
-              class="btn btn-outline btn-sm"
+              prefetch-on="interaction"
+              class="group mt-5 flex max-w-2xl items-start gap-4 rounded-card border border-brand-primary/25 bg-gradient-to-r from-[#FFFDF5] to-[#F9EDCB] p-4 text-text-primary no-underline shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-primary/50 hover:text-text-primary hover:shadow-brand sm:items-center sm:p-5"
             >
-              <Icon name="mdi:book-open-page-variant" /> Đọc dạng sách
+              <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-brand-primary/15 text-brand-accent">
+                <Icon name="mdi:book-open-page-variant" class="text-2xl" aria-hidden="true" />
+              </span>
+              <span class="min-w-0 flex-1">
+                <span class="block font-serif text-lg font-bold leading-snug">Đọc dạng sách trong Thư viện</span>
+                <span class="mt-1 block text-sm leading-relaxed text-text-secondary">
+                  Lật trang như sách giấy, tô sáng và ghi chú, tải về đọc khi không có mạng. Chỗ đang đọc được lưu lại để lần sau đọc tiếp.
+                </span>
+              </span>
+              <Icon name="mdi:arrow-right" class="mt-1 shrink-0 text-xl text-brand-accent transition-transform duration-300 group-hover:translate-x-0.5 sm:mt-0" aria-hidden="true" />
             </NuxtLink>
-          </div>
+          </template>
 
           <div v-else class="mt-6 rounded-xl border border-dashed border-brand-primary/20 bg-brand-primary/5 py-3 px-4 text-sm text-text-secondary">
             Nội dung bài học đang được cập nhật. Cấu trúc pháp tập đã sẵn sàng và bài học sẽ mở dần.

@@ -24,6 +24,10 @@ import kinhVoLuongTho from './kinh-vo-luong-tho'
 import anQuangDaiSuGiaNgonLuc from './an-quang-dai-su-gia-ngon-luc'
 import kinhADiDaYeuGiai from './kinh-a-di-da-yeu-giai'
 import kinhThuLangNghiemLuocGiang from './kinh-thu-lang-nghiem-luoc-giang'
+import bayCauHoiVePhapMonTinhDo from './7-cau-hoi-ve-phap-mon-tinh-do'
+import khaiThiVaPhatNguyenVangSanh from './khai-thi-va-phat-nguyen-vang-sanh'
+import muonVangSanhCoMayDieuKien from './muon-vang-sanh-co-may-dieu-kien'
+import nhungDiemThietYeuCuaNguoiTuTinhDo from './nhung-diem-thiet-yeu-cua-nguoi-tu-tinh-do'
 
 const allCourses: Course[] = [
   phatHocPhoThongQuyen1,
@@ -36,6 +40,10 @@ const allCourses: Course[] = [
   anQuangDaiSuGiaNgonLuc,
   kinhADiDaYeuGiai,
   kinhThuLangNghiemLuocGiang,
+  bayCauHoiVePhapMonTinhDo,
+  khaiThiVaPhatNguyenVangSanh,
+  muonVangSanhCoMayDieuKien,
+  nhungDiemThietYeuCuaNguoiTuTinhDo,
 ].map(normalizeCourseDurationMetadata)
 
 export default allCourses

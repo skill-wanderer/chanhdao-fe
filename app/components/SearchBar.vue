@@ -1,4 +1,13 @@
 <script setup lang="ts">
+withDefaults(defineProps<{
+  placeholder?: string
+  /** Accessible name of the search field. */
+  label?: string
+}>(), {
+  placeholder: 'Tìm pháp tập, pháp lộ, kỹ năng...',
+  label: 'Tìm pháp tập và pháp lộ',
+})
+
 const query = ref('')
 const emit = defineEmits<{
   (e: 'search', value: string): void
@@ -21,9 +30,9 @@ function handleSearch() {
     <input
       v-model="query"
       type="search"
-      placeholder="Tìm pháp tập, pháp lộ, kỹ năng..."
+      :placeholder="placeholder"
       class="flex-1 bg-transparent border-none text-text-primary text-base outline-none placeholder:text-text-light min-w-0 max-[500px]:w-full max-[500px]:text-[0.95rem]"
-      aria-label="Tìm pháp tập và pháp lộ"
+      :aria-label="label"
     />
     <button type="submit" class="btn btn-primary btn-sm max-[500px]:w-full max-[500px]:justify-center">Tìm kiếm</button>
   </form>

@@ -54,7 +54,7 @@ const navLinks = [
 
       <!-- Search + Auth + CTA -->
       <div class="hidden lg:flex items-center gap-3">
-        <NuxtLink to="/search" class="flex items-center text-text-secondary transition-colors duration-300 hover:text-brand-accent" aria-label="Tìm kiếm pháp tập">
+        <NuxtLink to="/search" class="flex items-center text-text-secondary transition-colors duration-300 hover:text-brand-accent" aria-label="Tìm kiếm pháp tập, kinh sách và pháp lộ">
           <Icon name="mdi:magnify" size="22" />
         </NuxtLink>
 

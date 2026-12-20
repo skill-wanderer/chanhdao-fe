@@ -140,6 +140,44 @@ const projectRepositories: ProjectRepository[] = [
       </div>
     </section>
 
+    <!-- Thư viện -->
+    <section class="section section-narrow pt-0" aria-labelledby="thu-vien-heading">
+      <div class="rounded-card border border-brand-primary/30 bg-gradient-to-br from-[#FFFDF5] via-[#FDF7E6] to-[#F8EBC8] p-8 shadow-brand md:p-10">
+        <div class="flex gap-4 items-start">
+          <Icon name="mdi:bookshelf" class="text-brand-primary text-3xl mt-1 shrink-0" aria-hidden="true" />
+          <div class="space-y-4">
+            <h2 id="thu-vien-heading" class="text-2xl md:text-3xl font-bold font-serif gradient-text">Thư viện: kinh điển đã số hóa, đọc được ngay hôm nay</h2>
+            <p class="text-text-secondary leading-relaxed">
+              “Số hóa kinh điển” là một phần trong mục đích của Chánh Đạo. Thư viện là nơi mục đích ấy đã thành hình:
+              các bộ kinh sách được đưa lên trọn vẹn và dàn trang cẩn thận để bạn đọc trên điện thoại, máy tính bảng hay máy tính,
+              miễn phí và không cần đăng nhập.
+            </p>
+            <ul class="grid gap-x-6 gap-y-2.5 text-text-secondary sm:grid-cols-2">
+              <li class="flex items-start gap-2">
+                <Icon name="mdi:check-circle-outline" class="mt-1 shrink-0 text-brand-accent" aria-hidden="true" />
+                <span>Lật trang như sách giấy, chọn màu nền và kiểu chữ</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="mdi:check-circle-outline" class="mt-1 shrink-0 text-brand-accent" aria-hidden="true" />
+                <span>Tô sáng, ghi chú và đánh dấu trang</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="mdi:check-circle-outline" class="mt-1 shrink-0 text-brand-accent" aria-hidden="true" />
+                <span>Tìm một chữ, một câu trong cả cuốn sách</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <Icon name="mdi:check-circle-outline" class="mt-1 shrink-0 text-brand-accent" aria-hidden="true" />
+                <span>Tải về đọc khi không có mạng, cài như một ứng dụng</span>
+              </li>
+            </ul>
+            <NuxtLink to="/thu-vien" class="btn btn-primary">
+              Vào Thư viện <Icon name="mdi:arrow-right" aria-hidden="true" />
+            </NuxtLink>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Why a Custom LMS -->
     <section class="section section-narrow">
       <h2 class="text-3xl md:text-4xl font-bold font-serif gradient-text mb-6 text-center">Tầm nhìn và hướng đi</h2>

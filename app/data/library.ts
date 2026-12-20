@@ -82,6 +82,30 @@ export const libraryBooks: LibraryBookConfig[] = [
     author: 'Ấn Quang Đại Sư · Kết tập: Lý Viên Tịnh · Việt dịch: Như Hòa',
     description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
   },
+  {
+    course: '7-cau-hoi-ve-phap-mon-tinh-do',
+    title: '7 Câu Hỏi Về Pháp Môn Tịnh Độ',
+    author: 'Cố Hòa thượng Thích Giác Khang',
+    description: 'Bảy câu hỏi – đáp căn bản về mục đích tu niệm Phật, xứ Cực Lạc, thần thức vãng sanh và ba điều kiện Tín – Hạnh – Nguyện.',
+  },
+  {
+    course: 'khai-thi-va-phat-nguyen-vang-sanh',
+    title: 'Khai Thị & Phát Nguyện Vãng Sanh',
+    author: 'Cố Hòa thượng Thích Giác Khang',
+    description: 'Hướng dẫn khai thị lúc lâm chung, cách hộ niệm cho người thân, ấn chứng vãng sanh, kiêng ăn và nghi thức phát nguyện niệm Phật cầu vãng sanh.',
+  },
+  {
+    course: 'muon-vang-sanh-co-may-dieu-kien',
+    title: 'Muốn Vãng Sanh Về Xứ Cực Lạc Của Phật A Di Đà Có Mấy Điều Kiện?',
+    author: 'Cố Hòa thượng Thích Giác Khang',
+    description: 'Phân tích ba điều kiện Tín – Hạnh – Nguyện (tin sâu, hành chuyên, nguyện thiết) tương ưng với Định – Giới – Tuệ và chín phẩm vãng sanh.',
+  },
+  {
+    course: 'nhung-diem-thiet-yeu-cua-nguoi-tu-tinh-do',
+    title: 'Những Điểm Thiết Yếu Của Người Tu Tịnh Độ',
+    author: 'Cố Hòa thượng Thích Giác Khang · Biên tập: Nhóm Pháp Âm Sư Khang',
+    description: 'Toàn văn bài giảng Pháp môn Tịnh Độ tại Tịnh Xá Ngọc Lợi – Bạc Liêu (10 – 12/11/2007), gồm Lời Ngỏ, Lời Nói Đầu và 13 chương giảng giải chi tiết.',
+  },
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {

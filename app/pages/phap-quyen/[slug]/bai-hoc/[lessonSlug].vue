@@ -1,5 +1,8 @@
 <script setup lang="ts">
 import { getAllLessons, isPublishedLesson, isSectionHeaderLesson, isStandaloneSectionHeaderLesson } from '~/types/course'
+import { isLibraryCourse } from '~/data/library'
+import type { LibraryBook } from '~/types/library'
+import { libraryBookDataUrl, libraryChapterPath } from '~/types/library'
 
 const route = useRoute()
 // Courses with a custom path (e.g. /ban-do-tu-phat) pass their slug via route meta.
@@ -55,6 +58,29 @@ useLessonSeo({
   dateModified: lesson.updatedAt || course.updatedAt,
   videoUrl: firstVideoUrl,
   author: course.author ? { name: course.author.name, url: course.author.websiteUrl } : undefined,
+})
+
+// The same text as a chapter of the Thư viện book, when this course is one.
+// Looked up in the book the library build wrote, so the link never points at
+// a chapter that was left out; only the chapter's slug goes into the payload.
+const { data: libraryChapterSlug, error: libraryChapterError, refresh: findLibraryChapter } = useLazyAsyncData(
+  `library-lesson-chapter:${courseSlug}:${lessonSlug}`,
+  async () => {
+    if (!isLibraryCourse(courseSlug)) return null
+    // Lessons the build did not prerender are rendered by the Cloudflare
+    // worker, which cannot read the library's static files: the browser looks
+    // the chapter up instead, once the page has loaded (below).
+    if (import.meta.server && !import.meta.prerender && !import.meta.dev) {
+      throw createError({ statusCode: 501, statusMessage: 'Library data is read in the browser' })
+    }
+    const book = await $fetch<LibraryBook>(libraryBookDataUrl(courseSlug))
+    return book.chapters.find(chapter => chapter.slug === lessonSlug && chapter.title === lesson.title)?.slug ?? null
+  },
+  { default: () => null },
+)
+
+onMounted(() => {
+  if (libraryChapterError.value) findLibraryChapter()
 })
 
 const currentIndex = allLessons.findIndex(l => l.slug === lessonSlug)
@@ -307,6 +333,17 @@ async function toggleComplete() {
               Cập nhật: {{ new Date(lesson.updatedAt || course.updatedAt).toLocaleDateString('vi-VN', { year: 'numeric', month: 'short', day: 'numeric' }) }}
             </span>
           </div>
+          <NuxtLink
+            v-if="libraryChapterSlug"
+            :to="libraryChapterPath(courseSlug, libraryChapterSlug)"
+            prefetch-on="interaction"
+            class="mt-5 inline-flex max-w-full items-center gap-2 rounded-pill border border-brand-primary/30 bg-brand-primary/[0.06] px-4 py-2 text-sm font-semibold text-brand-accent no-underline transition-colors duration-200 hover:border-brand-primary/60 hover:bg-brand-primary/[0.12]"
+          >
+            <Icon name="mdi:book-open-page-variant" class="shrink-0 text-base" aria-hidden="true" />
+            <span>Đọc bài này trong Thư viện</span>
+            <span class="font-normal text-text-muted max-md:hidden">· lật trang, tô sáng, ghi chú, đọc offline</span>
+            <Icon name="mdi:arrow-right" class="shrink-0" aria-hidden="true" />
+          </NuxtLink>
         </div>
 
         <!-- Lesson Cover -->
