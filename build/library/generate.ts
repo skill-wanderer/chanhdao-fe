@@ -1,23 +1,26 @@
 /**
  * Builds the library data served at /_library from the course data.
  *
- *   index.json                    books on the shelf
+ *   index.json                    books on the shelf, and the categories they are in
  *   books/<book>.json             one book: details and table of contents
  *   books/<book>/<chapter>.json   one chapter: clean HTML, materials, prev/next
  *   search/<book>.json            plain text of the book, for search in the reader
  *
  * Pages fetch one of these files at a time, so reading a chapter downloads
- * only that chapter instead of the bundle that holds every course.
+ * only that chapter instead of the bundle that holds every course. The author
+ * and category pages (/thu-vien/tac-gia/<slug>, /thu-vien/the-loai/<slug>)
+ * are built from index.json.
  */
 import { mkdir, rm, writeFile } from 'node:fs/promises'
 import { dirname, join } from 'node:path'
 import { createJiti } from 'jiti'
 import type { Course, Lesson } from '../../app/types/course'
 import { isVisibleCourse } from '../../app/types/course'
-import type { LibraryBookConfig } from '../../app/data/library'
+import type { LibraryAuthorConfig, LibraryBookConfig, LibraryCategoryConfig } from '../../app/data/library'
 import type {
   LibraryBook,
   LibraryBookSummary,
+  LibraryCategory,
   LibraryChapter,
   LibraryChapterRef,
   LibraryIndex,
@@ -25,8 +28,16 @@ import type {
   LibraryPart,
   LibrarySearchData,
 } from '../../app/types/library'
-import { libraryBookPath, libraryChapterPath, LIBRARY_BASE_PATH } from '../../app/types/library'
+import {
+  libraryAuthorPath,
+  libraryBookPath,
+  libraryCategoryPath,
+  libraryChapterPath,
+  LIBRARY_BASE_PATH,
+  LIBRARY_RESERVED_SLUGS,
+} from '../../app/types/library'
 import { getCoursePath, getLessonPath } from '../../app/utils/course-paths'
+import { checkLibraryCatalog, formatCredits, resolveBookCatalog, type LibraryCatalog } from './catalog'
 import { cleanChapterHtml } from './html'
 
 /** Reading speed for Vietnamese text, in words (syllables) per minute. */
@@ -97,7 +108,10 @@ async function writeJson(path: string, data: unknown): Promise<void> {
   await writeFile(path, JSON.stringify(data), 'utf8')
 }
 
-function buildBook(config: LibraryBookConfig, course: Course, logger?: Logger) {
+function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCatalog, logger?: Logger) {
+  const { categories, authors, warnings } = resolveBookCatalog(config, catalog)
+  for (const warning of warnings) logger?.warn(warning)
+
   const usedSlugs = new Set<string>()
   const parts: LibraryPart[] = []
   const drafts: DraftChapter[] = []
@@ -150,13 +164,16 @@ function buildBook(config: LibraryBookConfig, course: Course, logger?: Logger) {
     title: config.title ?? course.title,
     ...(config.series ? { series: config.series } : {}),
     ...(config.volume ? { volume: config.volume } : {}),
-    author: config.author ?? course.author?.name ?? course.instructor,
+    author: authors.length ? formatCredits(authors) : (course.author?.name ?? course.instructor),
+    authors,
+    categories,
     description: config.description ?? course.excerpt,
     cover: config.cover ?? course.thumbnail,
     chapterCount: drafts.length,
     words,
     minutes: minutesFor(words),
     firstChapter: drafts[0]?.ref.slug ?? '',
+    addedAt: course.createdAt,
     updatedAt,
     ...(hasCoursePage ? { coursePath: getCoursePath(course.slug) } : {}),
   }
@@ -208,7 +225,19 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
     interopDefault: true,
   })
 
-  const { libraryBooks } = await jiti.import<{ libraryBooks: LibraryBookConfig[] }>(join(srcDir, 'data', 'library.ts'))
+  const { libraryBooks, libraryCategories, libraryAuthors } = await jiti.import<{
+    libraryBooks: LibraryBookConfig[]
+    libraryCategories?: LibraryCategoryConfig[]
+    libraryAuthors?: Record<string, LibraryAuthorConfig>
+  }>(join(srcDir, 'data', 'library.ts'))
+
+  const catalog: LibraryCatalog = { categories: libraryCategories ?? [], authors: libraryAuthors ?? {} }
+  checkLibraryCatalog(catalog)
+  for (const config of libraryBooks) {
+    if (LIBRARY_RESERVED_SLUGS.includes(config.course)) {
+      throw new Error(`Thư viện: a book cannot have the slug "${config.course}" (app/data/library.ts): ${LIBRARY_BASE_PATH}/${config.course} is a page of its own.`)
+    }
+  }
 
   await rm(outDir, { recursive: true, force: true })
   await mkdir(outDir, { recursive: true })
@@ -228,7 +257,7 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
       continue
     }
 
-    const { summary, book, chapters, search } = buildBook(config, course, logger)
+    const { summary, book, chapters, search } = buildBook(config, course, catalog, logger)
     if (!chapters.length) {
       logger?.warn(`Thư viện: course "${config.course}" has no lesson text yet, so it is not in the library.`)
       continue
@@ -246,8 +275,19 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
     chapterTotal += chapters.length
   }
 
+  // Only categories and people with a book on the shelf get a page.
+  const shelved = new Set(index.books.flatMap(book => book.categories?.map(category => category.slug) ?? []))
+  index.categories = catalog.categories
+    .filter(category => shelved.has(category.slug))
+    .map(({ slug, name, description }): LibraryCategory => (description ? { slug, name, description } : { slug, name }))
+  const credited = new Set(index.books.flatMap(book => book.authors?.map(author => author.slug) ?? []))
+  routes.push(
+    ...index.categories.map(category => libraryCategoryPath(category.slug)),
+    ...[...credited].map(libraryAuthorPath),
+  )
+
   await writeJson(join(outDir, 'index.json'), index)
-  logger?.info(`Thư viện: ${index.books.length} book(s), ${chapterTotal} chapter(s) written to ${outDir}`)
+  logger?.info(`Thư viện: ${index.books.length} book(s), ${chapterTotal} chapter(s), ${index.categories.length} categories and ${credited.size} author(s) written to ${outDir}`)
 
   return { routes, books: index.books.length, chapters: chapterTotal }
 }

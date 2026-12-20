@@ -1,7 +1,8 @@
 import { defineSitemapEventHandler, asSitemapUrl } from '#imports'
 import allCourses from '~/data/courses'
-import { libraryBooks } from '~/data/library'
+import { libraryAuthors, libraryBooks, libraryCategories } from '~/data/library'
 import { isVisibleCourse } from '~/types/course'
+import { libraryAuthorPath, libraryCategoryPath } from '~/types/library'
 import { getCoursePath, getLessonPath } from '~/utils/course-paths'
 
 /**
@@ -41,6 +42,30 @@ export default defineSitemapEventHandler(() => {
         priority: 0.7,
       }),
     )
+  }
+
+  // Library category and author pages, for the categories and people of
+  // published books, each dated by its most recently updated book.
+  const latest = new Map<string, string>()
+  for (const book of libraryBooks) {
+    const course = allCourses.find(item => item.slug === book.course)
+    if (!course || course.status === 'draft') continue
+    const date = course.updatedAt || course.createdAt
+    const pages = [
+      ...book.categories.map(libraryCategoryPath),
+      ...book.authors.map(credit => libraryAuthorPath(typeof credit === 'string' ? credit : credit.author)),
+    ]
+    for (const loc of pages) {
+      if (date > (latest.get(loc) ?? '')) latest.set(loc, date)
+    }
+  }
+  const libraryPages = [
+    ...libraryCategories.map(category => libraryCategoryPath(category.slug)),
+    ...Object.keys(libraryAuthors).map(libraryAuthorPath),
+  ]
+  for (const loc of libraryPages) {
+    const lastmod = latest.get(loc)
+    if (lastmod) urls.push(asSitemapUrl({ loc, lastmod, changefreq: 'weekly', priority: 0.6 }))
   }
 
   // Course listing page + individual course pages + all lesson pages

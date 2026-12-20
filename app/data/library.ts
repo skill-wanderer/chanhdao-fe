@@ -8,10 +8,76 @@
  * Reading-only courses (no video, audio, slide, infographic, or quiz) are
  * automatically hidden from Pháp tập (/phap-quyen) and shown in Thư viện only.
  *
- * The order of this list is the order of the library shelf.
+ * The order of this list is the "Đề xuất" (suggested) order of the library
+ * shelf; readers can also sort it by title, length or date added.
+ *
+ * Every book names its categories (from libraryCategories) and the people
+ * credited on it (from libraryAuthors). The shelf filters on both, and each
+ * category and author used by a book gets a page of its own:
+ * /thu-vien/the-loai/<slug> and /thu-vien/tac-gia/<slug>. The build stops with
+ * an error when a book names a category or author that is not listed here.
  *
  * Kept free of `~` imports so the build module (build/library) can load it.
  */
+
+export interface LibraryCategoryConfig {
+  /** URL slug: /thu-vien/the-loai/<slug>. Lowercase letters, digits and dashes. */
+  slug: string
+  /** Name on the shelf and the category page, e.g. "Kinh điển". */
+  name: string
+  /** One or two sentences for the category page and the filtered shelf. */
+  description?: string
+}
+
+/** Categories in the order the shelf lists them. Categories without books are left out. */
+export const libraryCategories: LibraryCategoryConfig[] = [
+  {
+    slug: 'kinh-dien',
+    name: 'Kinh điển',
+    description: 'Kinh văn do Đức Phật thuyết, cùng các bản chú giải và giảng giải của chư Tổ, chư tôn đức.',
+  },
+  {
+    slug: 'tinh-do',
+    name: 'Tịnh độ',
+    description: 'Pháp môn niệm Phật cầu vãng sanh Cực Lạc: kinh điển, lời khai thị và bài giảng về Tín – Nguyện – Hạnh.',
+  },
+  {
+    slug: 'phat-hoc-can-ban',
+    name: 'Phật học căn bản',
+    description: 'Giáo lý nền tảng, học tuần tự từ thấp đến cao, dành cho người bắt đầu tìm hiểu Phật pháp.',
+  },
+]
+
+export interface LibraryAuthorConfig {
+  /** Name as the library prints it, with the title it uses, e.g. "Hòa thượng Thích Thiện Hoa". */
+  name: string
+}
+
+/**
+ * Everyone credited on a library book (authors, translators, compilers,
+ * editors), keyed by the slug of their page: /thu-vien/tac-gia/<slug>.
+ * Lowercase letters, digits and dashes.
+ */
+export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
+  'thich-thien-hoa': { name: 'Hòa thượng Thích Thiện Hoa' },
+  'thich-giac-khang': { name: 'Cố Hòa thượng Thích Giác Khang' },
+  'nhom-phap-am-su-khang': { name: 'Nhóm Pháp Âm Sư Khang' },
+  'an-quang-dai-su': { name: 'Ấn Quang Đại Sư' },
+  'ly-vien-tinh': { name: 'Lý Viên Tịnh' },
+  'nhu-hoa': { name: 'Như Hòa' },
+  'ngau-ich-dai-su': { name: 'Ngẫu Ích Đại Sư' },
+  'thich-tue-nhuan': { name: 'Thích Tuệ Nhuận' },
+  'ha-lien-cu': { name: 'Hạ Liên Cư' },
+  'thich-minh-canh': { name: 'Thích Minh Cảnh' },
+  'tam-minh-le-dinh-tham': { name: 'Tâm Minh Lê Đình Thám' },
+}
+
+/**
+ * One person on a book's credit line: the slug of an author, or the slug and
+ * what they did for this book, e.g. { author: 'thich-tue-nhuan', role: 'Việt dịch' }.
+ */
+export type LibraryCreditConfig = string | { author: string, role: string }
+
 export interface LibraryBookConfig {
   /** Slug of the course whose lessons make up the book. Also the book's URL slug. */
   course: string
@@ -21,8 +87,15 @@ export interface LibraryBookConfig {
   series?: string
   /** Short label printed on the cover, e.g. "Quyển 1". */
   volume?: string
-  /** Author line. Defaults to the course author or instructor. */
-  author?: string
+  /** Slugs from libraryCategories. The first is the book's main category, printed on its card. */
+  categories: string[]
+  /**
+   * People credited on the book, in the order of its credit line:
+   * ['ngau-ich-dai-su', { author: 'thich-tue-nhuan', role: 'Việt dịch' }]
+   * prints "Ngẫu Ích Đại Sư · Việt dịch: Thích Tuệ Nhuận". If empty, the book
+   * shows the course author or instructor and has no author filter or page.
+   */
+  authors: LibraryCreditConfig[]
   /** Short description for the shelf and the book page. Defaults to the course excerpt. */
   description?: string
   /** Cover image path or URL. Defaults to the course thumbnail. */
@@ -35,6 +108,8 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Phật học phổ thông – Quyển 1',
     series: 'Phật học phổ thông',
     volume: 'Quyển 1',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-hoa'],
     description: 'Khóa thứ nhất đến khóa thứ tư: Nhơn thừa, Thiên thừa, Thinh văn thừa, Duyên giác thừa và Bồ tát thừa Phật giáo.',
   },
   {
@@ -42,6 +117,8 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Phật học phổ thông – Quyển 2',
     series: 'Phật học phổ thông',
     volume: 'Quyển 2',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-hoa'],
     description: 'Khóa thứ năm đến khóa thứ tám: lịch sử truyền bá Phật giáo, mười tông phái và vũ trụ nhân sanh, đại cương Kinh Lăng Nghiêm và toàn bộ Kinh Viên Giác.',
   },
   {
@@ -49,6 +126,8 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Phật học phổ thông – Quyển 3',
     series: 'Phật học phổ thông',
     volume: 'Quyển 3',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-hoa'],
     description: 'Khóa thứ chín đến khóa thứ mười hai: Luận Đại thừa Trăm pháp, Duy thức và Nhơn minh luận, Luận Đại thừa Khởi tín, Kinh Kim Cang và Tâm Kinh.',
   },
   {
@@ -56,54 +135,64 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Bản đồ tu Phật',
     series: 'Phật học phổ thông',
     volume: 'Quyển 4',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-hoa'],
     description: 'Mười tập Bản đồ tu Phật: giải thích nghĩa chữ tu, lối tu thông thường của quần chúng và Phật tử, pháp tu chuyên môn của mười tông phái, con đường Đại thừa Bồ tát và Năm thừa.',
   },
   {
     course: 'kinh-vo-luong-tho',
     title: 'Kinh Đại Thừa Vô Lượng Thọ',
-    author: 'Hội tập: Hạ Liên Cư · Việt dịch: Thích Minh Cảnh',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [{ author: 'ha-lien-cu', role: 'Hội tập' }, { author: 'thich-minh-canh', role: 'Việt dịch' }],
     description: 'Kinh Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác, gồm lời cẩn bạch, nghi thức trì tụng, chánh kinh, Kinh Tinh Yếu và chú thích.',
   },
   {
     course: 'kinh-a-di-da-yeu-giai',
     title: 'Kinh A Di Đà Yếu Giải',
-    author: 'Ngẫu Ích Đại Sư · Việt dịch: Thích Tuệ Nhuận',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: ['ngau-ich-dai-su', { author: 'thich-tue-nhuan', role: 'Việt dịch' }],
     description: 'Kinh A Di Đà bản dịch Sư cụ Thích Tuệ Nhuận kèm khóa lễ Tịnh độ và phần Yếu Giải của Ngẫu Ích Đại Sư.',
   },
   {
     course: 'kinh-thu-lang-nghiem-luoc-giang',
     title: 'Kinh Thủ Lăng Nghiêm Lược Giảng',
-    author: 'Biên dịch: Tâm Minh Lê Đình Thám',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tam-minh-le-dinh-tham', role: 'Biên dịch' }],
     description: 'Kinh Đại Phật Đỉnh Thủ Lăng Nghiêm trọn bộ 10 quyển kèm phần lược giảng của cư sĩ Tâm Minh Lê Đình Thám, gồm tiểu sử dịch giả, lời nói đầu, chánh kinh, Thần chú Lăng Nghiêm và lời sau cùng.',
   },
   {
     course: 'an-quang-dai-su-gia-ngon-luc',
     title: 'Ấn Quang Đại Sư Gia Ngôn Lục',
-    author: 'Ấn Quang Đại Sư · Kết tập: Lý Viên Tịnh · Việt dịch: Như Hòa',
+    categories: ['tinh-do'],
+    authors: ['an-quang-dai-su', { author: 'ly-vien-tinh', role: 'Kết tập' }, { author: 'nhu-hoa', role: 'Việt dịch' }],
     description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
   },
   {
     course: '7-cau-hoi-ve-phap-mon-tinh-do',
     title: '7 Câu Hỏi Về Pháp Môn Tịnh Độ',
-    author: 'Cố Hòa thượng Thích Giác Khang',
+    categories: ['tinh-do'],
+    authors: ['thich-giac-khang'],
     description: 'Bảy câu hỏi – đáp căn bản về mục đích tu niệm Phật, xứ Cực Lạc, thần thức vãng sanh và ba điều kiện Tín – Hạnh – Nguyện.',
   },
   {
     course: 'khai-thi-va-phat-nguyen-vang-sanh',
     title: 'Khai Thị & Phát Nguyện Vãng Sanh',
-    author: 'Cố Hòa thượng Thích Giác Khang',
+    categories: ['tinh-do'],
+    authors: ['thich-giac-khang'],
     description: 'Hướng dẫn khai thị lúc lâm chung, cách hộ niệm cho người thân, ấn chứng vãng sanh, kiêng ăn và nghi thức phát nguyện niệm Phật cầu vãng sanh.',
   },
   {
     course: 'muon-vang-sanh-co-may-dieu-kien',
     title: 'Muốn Vãng Sanh Về Xứ Cực Lạc Của Phật A Di Đà Có Mấy Điều Kiện?',
-    author: 'Cố Hòa thượng Thích Giác Khang',
+    categories: ['tinh-do'],
+    authors: ['thich-giac-khang'],
     description: 'Phân tích ba điều kiện Tín – Hạnh – Nguyện (tin sâu, hành chuyên, nguyện thiết) tương ưng với Định – Giới – Tuệ và chín phẩm vãng sanh.',
   },
   {
     course: 'nhung-diem-thiet-yeu-cua-nguoi-tu-tinh-do',
     title: 'Những Điểm Thiết Yếu Của Người Tu Tịnh Độ',
-    author: 'Cố Hòa thượng Thích Giác Khang · Biên tập: Nhóm Pháp Âm Sư Khang',
+    categories: ['tinh-do'],
+    authors: ['thich-giac-khang', { author: 'nhom-phap-am-su-khang', role: 'Biên tập' }],
     description: 'Toàn văn bài giảng Pháp môn Tịnh Độ tại Tịnh Xá Ngọc Lợi – Bạc Liêu (10 – 12/11/2007), gồm Lời Ngỏ, Lời Nói Đầu và 13 chương giảng giải chi tiết.',
   },
 ]

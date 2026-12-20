@@ -30,18 +30,47 @@ export interface LibraryPart {
   entries: LibraryTocEntry[]
 }
 
+/** A category as books carry it. */
+export interface LibraryCategoryRef {
+  slug: string
+  name: string
+}
+
+export interface LibraryCategory extends LibraryCategoryRef {
+  description?: string
+}
+
+/** Someone on a book's credit line. */
+export interface LibraryContributor {
+  slug: string
+  name: string
+  /** What they did for this book, e.g. "Việt dịch". Omitted for the author. */
+  role?: string
+}
+
+/*
+ * `authors`, `categories` and `addedAt` are optional because data saved for
+ * offline reading by an older version of the site does not have them.
+ */
 export interface LibraryBookSummary {
   slug: string
   title: string
   series?: string
   volume?: string
+  /** Credit line, e.g. "Ngẫu Ích Đại Sư · Việt dịch: Thích Tuệ Nhuận". */
   author?: string
+  /** The people on the credit line, in its order. */
+  authors?: LibraryContributor[]
+  /** The book's categories, its main one first. */
+  categories?: LibraryCategoryRef[]
   description: string
   cover?: string
   chapterCount: number
   words: number
   minutes: number
   firstChapter: string
+  /** When the book's course was created, for "Mới thêm" (newest first). */
+  addedAt?: string
   updatedAt: string
   /** Course page for the same text, with video, audio, slides and quizzes. Omitted for reading-only books hidden from Pháp tập. */
   coursePath?: string
@@ -85,6 +114,8 @@ export interface LibraryChapter {
 
 export interface LibraryIndex {
   generatedAt: string
+  /** Categories that have books, in shelf order. */
+  categories?: LibraryCategory[]
   books: LibraryBookSummary[]
 }
 
@@ -97,8 +128,22 @@ export interface LibrarySearchData {
 export const LIBRARY_BASE_PATH = '/thu-vien'
 export const LIBRARY_DATA_PATH = '/_library'
 
+const AUTHOR_SEGMENT = 'tac-gia'
+const CATEGORY_SEGMENT = 'the-loai'
+
+/** Path segments under /thu-vien that are pages of their own, so no book can have them as its slug. */
+export const LIBRARY_RESERVED_SLUGS: readonly string[] = [AUTHOR_SEGMENT, CATEGORY_SEGMENT]
+
 export function libraryBookPath(book: string): string {
   return `${LIBRARY_BASE_PATH}/${book}`
+}
+
+export function libraryAuthorPath(author: string): string {
+  return `${LIBRARY_BASE_PATH}/${AUTHOR_SEGMENT}/${author}`
+}
+
+export function libraryCategoryPath(category: string): string {
+  return `${LIBRARY_BASE_PATH}/${CATEGORY_SEGMENT}/${category}`
 }
 
 export function libraryChapterPath(book: string, chapter: string): string {

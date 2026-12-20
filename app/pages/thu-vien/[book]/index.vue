@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { libraryBookPath, libraryChapterPath } from '~/types/library'
+import type { LibraryContributor } from '~/types/library'
+import { libraryAuthorPath, libraryBookPath, libraryCategoryPath, libraryChapterPath } from '~/types/library'
 
 const route = useRoute()
 const bookSlug = route.params.book as string
@@ -29,13 +30,37 @@ const config = useRuntimeConfig()
 const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').replace(/\/+$/, '')
 const absolute = (path?: string) => (path && !/^https?:/i.test(path) ? `${siteUrl}${path}` : path)
 
+const people = computed(() => book.value?.authors ?? [])
+const categories = computed(() => book.value?.categories ?? [])
+
+/** The credit line as schema.org Book properties: author, translator (roles with "dịch") or contributor. */
+function creditSchema(): Record<string, unknown> {
+  const person = (author: LibraryContributor) => ({ '@type': 'Person', 'name': author.name, 'url': `${siteUrl}${libraryAuthorPath(author.slug)}` })
+  const authors = people.value.filter(author => !author.role)
+  const translators = people.value.filter(author => author.role && /dịch/i.test(author.role))
+  const contributors = people.value.filter(author => author.role && !/dịch/i.test(author.role))
+  if (!people.value.length && book.value?.author) return { author: { '@type': 'Person', 'name': book.value.author } }
+  return {
+    ...(authors.length ? { author: authors.map(person) } : {}),
+    ...(translators.length ? { translator: translators.map(person) } : {}),
+    ...(contributors.length ? { contributor: contributors.map(person) } : {}),
+  }
+}
+
 useSeo({
   title: () => `${book.value!.title} | Thư viện Chánh Đạo`,
   description: () => `Đọc trọn ${book.value!.title}${book.value!.author ? ` của ${book.value!.author}` : ''}: ${book.value!.description}`,
   url: libraryBookPath(bookSlug),
   image: () => book.value!.cover,
   pageType: 'WebPage',
-  keywords: () => [book.value!.title, book.value!.series ?? '', book.value!.author ?? '', 'đọc sách Phật giáo', 'thư viện Phật học'],
+  keywords: () => [
+    book.value!.title,
+    book.value!.series ?? '',
+    ...(people.value.length ? people.value.map(author => author.name) : [book.value!.author ?? '']),
+    ...categories.value.map(category => category.name),
+    'đọc sách Phật giáo',
+    'thư viện Phật học',
+  ],
   dateModified: () => book.value!.updatedAt,
   breadcrumbs: () => [
     { name: 'Trang chủ', url: '/' },
@@ -51,7 +76,8 @@ useSeo({
     'isAccessibleForFree': true,
     'url': `${siteUrl}${libraryBookPath(bookSlug)}`,
     ...(book.value!.cover ? { image: absolute(book.value!.cover) } : {}),
-    ...(book.value!.author ? { author: { '@type': 'Person', 'name': book.value!.author } } : {}),
+    ...creditSchema(),
+    ...(categories.value.length ? { genre: categories.value.map(category => category.name) } : {}),
     ...(book.value!.series ? { isPartOf: { '@type': 'BookSeries', 'name': book.value!.series } } : {}),
   }],
 })
@@ -76,12 +102,34 @@ useSeo({
           <h1 class="gradient-text font-serif text-[clamp(1.9rem,4vw,2.8rem)] font-bold leading-tight">
             {{ book.title }}
           </h1>
-          <p v-if="book.author" class="mt-2 text-lg text-text-secondary">
+          <p v-if="people.length" class="mt-2 text-lg text-text-secondary">
+            <template v-for="(person, index) in people" :key="`${person.slug}-${index}`">
+              <span v-if="index" aria-hidden="true"> · </span>
+              <span v-if="person.role">{{ person.role }}: </span>
+              <NuxtLink
+                :to="libraryAuthorPath(person.slug)"
+                class="text-text-secondary underline decoration-brand-primary/40 decoration-1 underline-offset-4 transition-colors hover:text-brand-accent hover:decoration-brand-accent"
+              >{{ person.name }}</NuxtLink>
+            </template>
+          </p>
+          <p v-else-if="book.author" class="mt-2 text-lg text-text-secondary">
             {{ book.author }}
           </p>
           <p class="mt-4 max-w-2xl leading-[1.8] text-text-secondary">
             {{ book.description }}
           </p>
+
+          <ul v-if="categories.length" class="mt-4 flex flex-wrap gap-2" aria-label="Thể loại">
+            <li v-for="category in categories" :key="category.slug">
+              <NuxtLink
+                :to="libraryCategoryPath(category.slug)"
+                class="inline-flex min-h-9 items-center gap-1.5 rounded-full border border-brand-primary/25 bg-white px-3.5 text-sm font-medium text-text-secondary no-underline transition-colors hover:border-brand-primary hover:text-brand-accent"
+              >
+                <Icon name="mdi:tag-outline" aria-hidden="true" />
+                {{ category.name }}
+              </NuxtLink>
+            </li>
+          </ul>
 
           <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-text-muted">
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:format-list-bulleted" aria-hidden="true" /> {{ book.chapterCount }} chương</span>

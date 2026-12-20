@@ -13,6 +13,8 @@ const props = defineProps<{
 }>()
 
 const to = computed(() => libraryBookPath(props.book.slug))
+/** The series, or else the book's main category. */
+const label = computed(() => props.book.series ?? props.book.categories?.[0]?.name)
 </script>
 
 <template>
@@ -26,8 +28,8 @@ const to = computed(() => libraryBookPath(props.book.slug))
     </div>
 
     <div class="flex min-w-0 flex-1 flex-col">
-      <p v-if="book.series" class="mb-1 text-xs font-semibold uppercase tracking-wider text-brand-accent">
-        {{ book.series }}
+      <p v-if="label" class="mb-1 text-xs font-semibold uppercase tracking-wider text-brand-accent">
+        {{ label }}
       </p>
       <h3 class="font-serif text-lg font-bold leading-snug transition-colors group-hover:text-brand-accent sm:text-xl">
         {{ book.title }}

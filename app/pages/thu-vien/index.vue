@@ -9,20 +9,23 @@ if (error.value || !library.value) {
 useLibraryApp()
 
 const books = computed(() => library.value?.books ?? [])
+const {
+  filter,
+  results,
+  counts,
+  categoryOptions,
+  authorOptions,
+  isFiltered,
+  clear,
+  commitSearch,
+} = useLibraryShelf(books, computed(() => library.value?.categories))
+
 const reading = useReadingState()
 const offline = useLibraryOffline()
 const bookTitles = computed(() => Object.fromEntries(books.value.map(book => [book.slug, book.title])))
 const recentBookmarks = computed(() => reading.recentBookmarks.value
   .filter(bookmark => bookTitles.value[bookmark.bookSlug])
   .slice(0, 5))
-
-function percentFor(bookSlug: string): number | undefined {
-  return reading.loaded.value ? reading.progressFor(bookSlug)?.percent : undefined
-}
-
-function isDownloaded(bookSlug: string): boolean {
-  return offline.supported.value ? offline.isDownloaded(bookSlug) : false
-}
 
 const config = useRuntimeConfig()
 const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').replace(/\/+$/, '')
@@ -92,17 +95,36 @@ useSeo({
         <h2 id="tu-sach" class="mb-5 font-serif text-2xl font-bold text-text-primary">
           Tủ sách
         </h2>
-        <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          <li v-for="(book, index) in books" :key="book.slug" class="flex">
-            <LibraryBookCard
-              :book="book"
-              :percent="percentFor(book.slug)"
-              :downloaded="isDownloaded(book.slug)"
-              :eager="index < 3"
-              class="w-full"
-            />
-          </li>
-        </ul>
+
+        <LibraryShelfToolbar
+          v-model:query="filter.query"
+          v-model:category="filter.category"
+          v-model:author="filter.author"
+          v-model:sort="filter.sort"
+          :categories="categoryOptions"
+          :authors="authorOptions"
+          :all-count="counts.all"
+          :shown="results.length"
+          :total="books.length"
+          :filtered="isFiltered"
+          @clear="clear"
+          @commit="commitSearch"
+        />
+
+        <LibraryBookGrid v-if="results.length" :books="results" />
+        <div v-else class="rounded-card border border-dashed border-brand-primary/30 bg-white/60 px-5 py-12 text-center">
+          <Icon name="mdi:book-search-outline" class="mb-3 text-5xl text-text-light" aria-hidden="true" />
+          <h3 class="mb-2 font-serif text-xl font-bold text-text-primary">
+            Không tìm thấy sách phù hợp
+          </h3>
+          <p class="mx-auto mb-5 max-w-md text-text-muted">
+            Thử từ khóa ngắn hơn, hoặc bỏ bớt thể loại và tác giả đã chọn.
+          </p>
+          <button type="button" class="btn btn-outline btn-sm" @click="clear">
+            <Icon name="mdi:filter-remove-outline" aria-hidden="true" />
+            Xóa bộ lọc
+          </button>
+        </div>
       </section>
 
       <div class="mt-12 grid gap-8" :class="recentBookmarks.length ? 'lg:grid-cols-2' : 'max-w-2xl'">

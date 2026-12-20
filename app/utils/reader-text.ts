@@ -255,6 +255,11 @@ export function createSearchableText(raw: string): SearchableText {
   return { raw, folded, offsets }
 }
 
+/** Text as search compares it: lowercase, without accents, single spaces. "Đạo Phật" gives "dao phat". */
+export function foldSearchText(value: string): string {
+  return createSearchableText(value).folded.trim()
+}
+
 /** Spelling with accents; "hòa" and "hoà" count as the same word. */
 function spelling(value: string): string {
   return value.normalize('NFD').toLowerCase().replace(/ð/g, 'đ').trim().split(/\s+/)

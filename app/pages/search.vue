@@ -73,15 +73,14 @@ const courseResults = computed(() => {
   return searchCourses(query.value)
 })
 
-// Thư viện books, by title, series, author and description. Books without
-// video, audio or questions are not pháp tập, so this is where they turn up.
+// Thư viện books, found as the library shelf finds them: by title, credits,
+// series, category and description, accents optional, best matches first.
+// Books without video, audio or questions are not pháp tập, so this is where
+// they turn up.
 const { data: library } = await useLibraryIndex()
 const bookResults = computed(() => {
-  const q = query.value.trim().toLowerCase()
-  if (!q) return []
-  return (library.value?.books ?? []).filter(book =>
-    [book.title, book.series, book.author, book.description].some(field => field?.toLowerCase().includes(q)),
-  )
+  if (!query.value.trim()) return []
+  return filterLibraryShelf(library.value?.books ?? [], { query: query.value })
 })
 
 const pathResults = computed(() => {
