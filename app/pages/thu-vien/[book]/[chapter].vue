@@ -119,9 +119,17 @@ watch(() => settingsOpen.value || helpOpen.value || (panelOpen.value && !isLarge
 })
 
 // ---- Saving the place ----
+// The most recent reading wins on every device, so only reading counts: a page
+// that is just opened, looked at or closed must not undo what was read elsewhere.
+
+/** The reader moved, and that is not saved yet. */
+let unsaved = false
+/** They chose this chapter on a page that showed their latest place. */
+const chosen = import.meta.client && !nuxtApp.isHydrating && reading.settled.value
 
 function saveNow() {
   if (!ready.value) return
+  unsaved = false
   reading.recordProgress({
     bookSlug,
     chapterSlug: chapter.value.slug,
@@ -130,14 +138,37 @@ function saveNow() {
     percent: bookPercent.value,
   })
 }
-const saveSoon = useDebounceFn(saveNow, 800)
+function saveMoves() {
+  if (unsaved) saveNow()
+}
+const saveSoon = useDebounceFn(saveMoves, 800)
 
 /** After the reader moved: save the place and put away what was about the old one. */
 function moved() {
+  unsaved = true
   footnote.value = null
   closeMenu()
   saveSoon()
 }
+
+/** Offers the latest place in the book when it is not the one on screen. */
+function offerLatest() {
+  const latest = reading.progressFor(bookSlug)
+  if (!ready.value || busy.value || unsaved || !latest) return
+  if (latest.chapterSlug === chapter.value.slug && layout.isShowing(Math.round(latest.position * layout.length.value))) return
+  showToast(`Chỗ đọc gần nhất: ${latest.chapterTitle || 'chương khác'}`, {
+    label: 'Đến đó',
+    run: () => { goTo(latest.chapterSlug, { position: latest.position }) },
+  })
+}
+// Another device read on while this page was open.
+watch(() => reading.progressFor(bookSlug)?.readAt, offerLatest)
+
+/** A book opened for the first time starts here. */
+function saveFirstPlace() {
+  if (ready.value && reading.settled.value && !reading.progressFor(bookSlug)) saveNow()
+}
+watch(reading.settled, saveFirstPlace)
 
 // ---- Headings of this chapter ----
 
@@ -824,11 +855,11 @@ useEventListener(document, 'mousemove', (event) => {
 // ---- Page life cycle ----
 
 useEventListener(window, 'popstate', () => { fromHistory = true })
-useEventListener(window, 'pagehide', saveNow)
+useEventListener(window, 'pagehide', saveMoves)
 useEventListener(document, 'visibilitychange', () => {
-  if (document.visibilityState === 'hidden') saveNow()
+  if (document.visibilityState === 'hidden') saveMoves()
 })
-onBeforeRouteLeave(() => { saveNow() })
+onBeforeRouteLeave(() => { saveMoves() })
 
 onMounted(() => {
   applyReaderSettings(settings.value)
@@ -864,9 +895,11 @@ function openBook() {
   showReader()
   lastScrollY = window.scrollY
   ready.value = true
-  saveNow()
+  if (chosen || Number.isFinite(asked)) saveNow()
+  else saveFirstPlace()
 
   if (resuming) showToast('Đã mở lại chỗ bạn đọc dở', { label: 'Về đầu chương', run: () => openHeading(0) })
+  else offerLatest()
   if (Number.isFinite(asked)) router.replace({ query: {} })
 }
 

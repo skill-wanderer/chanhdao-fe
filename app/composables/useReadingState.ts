@@ -217,6 +217,8 @@ const state = reactive({
   data: emptyData(),
   status: 'local' as ReadingSyncStatus,
   lastSyncedAt: 0,
+  /** What other devices did is known: the server copy was pulled since loading, or this is a guest. */
+  settled: false,
 })
 
 let syncTimer: ReturnType<typeof setTimeout> | null = null
@@ -339,6 +341,7 @@ function createReadingState() {
     state.data = readData(next)
     lastPulledAt = 0
     state.status = next === GUEST_OWNER ? 'local' : 'idle'
+    state.settled = next === GUEST_OWNER
     setupListeners()
 
     if (next !== GUEST_OWNER) {
@@ -488,6 +491,7 @@ function createReadingState() {
         if (state.owner === owner) {
           state.status = 'synced'
           state.lastSyncedAt = Date.now()
+          state.settled = true
         }
       }
       catch {
@@ -624,6 +628,7 @@ function createReadingState() {
 
   return {
     loaded,
+    settled: computed(() => state.settled),
     isSignedIn,
     isAuthEnabled,
     canSync: api.isAvailable,
