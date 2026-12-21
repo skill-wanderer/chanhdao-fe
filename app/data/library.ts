@@ -110,7 +110,8 @@ export interface LibraryBookConfig {
   /**
    * Slugs from libraryCategories. The first is the book's main category,
    * printed on its card. A volume of several texts gets the kind of text that
-   * makes up most of it: Phật học phổ thông Quyển 3 is mostly Luận.
+   * makes up most of it: of Phật học phổ thông, Quyển 2 is mostly Kinh and
+   * Quyển 3 mostly Luận.
    */
   categories: string[]
   /**
@@ -141,7 +142,7 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Phật học phổ thông – Quyển 2',
     series: 'Phật học phổ thông',
     volume: 'Quyển 2',
-    categories: ['phat-hoc-can-ban'],
+    categories: ['phat-hoc-can-ban', 'kinh-dien'],
     authors: ['thich-thien-hoa'],
     description: 'Khóa thứ năm đến khóa thứ tám: lịch sử truyền bá Phật giáo, mười tông phái và vũ trụ nhân sanh, đại cương Kinh Lăng Nghiêm và toàn bộ Kinh Viên Giác.',
   },
