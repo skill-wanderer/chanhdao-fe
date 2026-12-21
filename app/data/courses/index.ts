@@ -24,6 +24,9 @@ import kinhVoLuongTho from './kinh-vo-luong-tho'
 import anQuangDaiSuGiaNgonLuc from './an-quang-dai-su-gia-ngon-luc'
 import kinhADiDaYeuGiai from './kinh-a-di-da-yeu-giai'
 import kinhThuLangNghiemLuocGiang from './kinh-thu-lang-nghiem-luoc-giang'
+import kinhTrungBoTap1 from './kinh-trung-bo-tap-1'
+import kinhTrungBoTap2 from './kinh-trung-bo-tap-2'
+import kinhTrungBoTap3 from './kinh-trung-bo-tap-3'
 import bayCauHoiVePhapMonTinhDo from './7-cau-hoi-ve-phap-mon-tinh-do'
 import khaiThiVaPhatNguyenVangSanh from './khai-thi-va-phat-nguyen-vang-sanh'
 import muonVangSanhCoMayDieuKien from './muon-vang-sanh-co-may-dieu-kien'
@@ -40,6 +43,9 @@ const allCourses: Course[] = [
   anQuangDaiSuGiaNgonLuc,
   kinhADiDaYeuGiai,
   kinhThuLangNghiemLuocGiang,
+  kinhTrungBoTap1,
+  kinhTrungBoTap2,
+  kinhTrungBoTap3,
   bayCauHoiVePhapMonTinhDo,
   khaiThiVaPhatNguyenVangSanh,
   muonVangSanhCoMayDieuKien,

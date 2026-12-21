@@ -29,12 +29,31 @@ export interface LibraryCategoryConfig {
   description?: string
 }
 
-/** Categories in the order the shelf lists them. Categories without books are left out. */
+/**
+ * Categories in the order the shelf lists them: kinds of text first (Kinh,
+ * Luật, Luận, Khai thị), then topics. Categories without books are left out,
+ * so Luật shows up with the first book that names it.
+ */
 export const libraryCategories: LibraryCategoryConfig[] = [
   {
     slug: 'kinh-dien',
     name: 'Kinh điển',
     description: 'Kinh văn do Đức Phật thuyết, cùng các bản chú giải và giảng giải của chư Tổ, chư tôn đức.',
+  },
+  {
+    slug: 'luat',
+    name: 'Luật',
+    description: 'Giới luật do Đức Phật chế định cho hàng xuất gia và tại gia, cùng các bản chú giải và giảng giải của chư Tổ, chư tôn đức.',
+  },
+  {
+    slug: 'luan',
+    name: 'Luận',
+    description: 'Các bộ luận do chư Bồ tát, chư Tổ trước tác để làm sáng tỏ nghĩa lý trong kinh, cùng các bản chú giải và giảng giải.',
+  },
+  {
+    slug: 'khai-thi',
+    name: 'Khai thị',
+    description: 'Lời dạy, thư từ, vấn đáp và bài giảng của chư Tổ, chư tôn đức, chỉ dẫn người học trên đường tu tập.',
   },
   {
     slug: 'tinh-do',
@@ -70,6 +89,7 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'ha-lien-cu': { name: 'Hạ Liên Cư' },
   'thich-minh-canh': { name: 'Thích Minh Cảnh' },
   'tam-minh-le-dinh-tham': { name: 'Tâm Minh Lê Đình Thám' },
+  'thich-minh-chau': { name: 'Hòa thượng Thích Minh Châu' },
 }
 
 /**
@@ -87,7 +107,11 @@ export interface LibraryBookConfig {
   series?: string
   /** Short label printed on the cover, e.g. "Quyển 1". */
   volume?: string
-  /** Slugs from libraryCategories. The first is the book's main category, printed on its card. */
+  /**
+   * Slugs from libraryCategories. The first is the book's main category,
+   * printed on its card. A volume of several texts gets the kind of text that
+   * makes up most of it: Phật học phổ thông Quyển 3 is mostly Luận.
+   */
   categories: string[]
   /**
    * People credited on the book, in the order of its credit line:
@@ -126,7 +150,7 @@ export const libraryBooks: LibraryBookConfig[] = [
     title: 'Phật học phổ thông – Quyển 3',
     series: 'Phật học phổ thông',
     volume: 'Quyển 3',
-    categories: ['phat-hoc-can-ban'],
+    categories: ['phat-hoc-can-ban', 'luan'],
     authors: ['thich-thien-hoa'],
     description: 'Khóa thứ chín đến khóa thứ mười hai: Luận Đại thừa Trăm pháp, Duy thức và Nhơn minh luận, Luận Đại thừa Khởi tín, Kinh Kim Cang và Tâm Kinh.',
   },
@@ -161,37 +185,64 @@ export const libraryBooks: LibraryBookConfig[] = [
     description: 'Kinh Đại Phật Đỉnh Thủ Lăng Nghiêm trọn bộ 10 quyển kèm phần lược giảng của cư sĩ Tâm Minh Lê Đình Thám, gồm tiểu sử dịch giả, lời nói đầu, chánh kinh, Thần chú Lăng Nghiêm và lời sau cùng.',
   },
   {
+    course: 'kinh-trung-bo-tap-1',
+    title: 'Kinh Trung Bộ – Tập 1',
+    series: 'Kinh Trung Bộ',
+    volume: 'Tập 1',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-minh-chau', role: 'Việt dịch' }],
+    description: 'Lời nói đầu, lời giới thiệu của dịch giả và 50 kinh đầu của Trung Bộ Kinh (Majjhima Nikāya, kinh 1–50): Pháp Môn Căn Bản, Tất Cả Các Lậu Hoặc, Niệm Xứ, Thánh Cầu, Ví Dụ Con Rắn…',
+  },
+  {
+    course: 'kinh-trung-bo-tap-2',
+    title: 'Kinh Trung Bộ – Tập 2',
+    series: 'Kinh Trung Bộ',
+    volume: 'Tập 2',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-minh-chau', role: 'Việt dịch' }],
+    description: '50 kinh tiếp theo của Trung Bộ Kinh (Majjhima Nikāya, kinh 51–100): Giáo Giới La-hầu-la, Tiểu Kinh Mālunkyā, Dạy Vacchagotta, Angulimāla, Vāsettha, Sangārava…',
+  },
+  {
+    course: 'kinh-trung-bo-tap-3',
+    title: 'Kinh Trung Bộ – Tập 3',
+    series: 'Kinh Trung Bộ',
+    volume: 'Tập 3',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-minh-chau', role: 'Việt dịch' }],
+    description: '52 kinh cuối của Trung Bộ Kinh (Majjhima Nikāya, kinh 101–152): Nhập Tức Xuất Tức Niệm, Thân Hành Niệm, Tiểu Không, Đại Không, Nhất Dạ Hiền Giả, Căn Tu Tập…',
+  },
+  {
     course: 'an-quang-dai-su-gia-ngon-luc',
     title: 'Ấn Quang Đại Sư Gia Ngôn Lục',
-    categories: ['tinh-do'],
+    categories: ['tinh-do', 'khai-thi'],
     authors: ['an-quang-dai-su', { author: 'ly-vien-tinh', role: 'Kết tập' }, { author: 'nhu-hoa', role: 'Việt dịch' }],
     description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
   },
   {
     course: '7-cau-hoi-ve-phap-mon-tinh-do',
     title: '7 Câu Hỏi Về Pháp Môn Tịnh Độ',
-    categories: ['tinh-do'],
+    categories: ['tinh-do', 'khai-thi'],
     authors: ['thich-giac-khang'],
     description: 'Bảy câu hỏi – đáp căn bản về mục đích tu niệm Phật, xứ Cực Lạc, thần thức vãng sanh và ba điều kiện Tín – Hạnh – Nguyện.',
   },
   {
     course: 'khai-thi-va-phat-nguyen-vang-sanh',
     title: 'Khai Thị & Phát Nguyện Vãng Sanh',
-    categories: ['tinh-do'],
+    categories: ['tinh-do', 'khai-thi'],
     authors: ['thich-giac-khang'],
     description: 'Hướng dẫn khai thị lúc lâm chung, cách hộ niệm cho người thân, ấn chứng vãng sanh, kiêng ăn và nghi thức phát nguyện niệm Phật cầu vãng sanh.',
   },
   {
     course: 'muon-vang-sanh-co-may-dieu-kien',
     title: 'Muốn Vãng Sanh Về Xứ Cực Lạc Của Phật A Di Đà Có Mấy Điều Kiện?',
-    categories: ['tinh-do'],
+    categories: ['tinh-do', 'khai-thi'],
     authors: ['thich-giac-khang'],
     description: 'Phân tích ba điều kiện Tín – Hạnh – Nguyện (tin sâu, hành chuyên, nguyện thiết) tương ưng với Định – Giới – Tuệ và chín phẩm vãng sanh.',
   },
   {
     course: 'nhung-diem-thiet-yeu-cua-nguoi-tu-tinh-do',
     title: 'Những Điểm Thiết Yếu Của Người Tu Tịnh Độ',
-    categories: ['tinh-do'],
+    categories: ['tinh-do', 'khai-thi'],
     authors: ['thich-giac-khang', { author: 'nhom-phap-am-su-khang', role: 'Biên tập' }],
     description: 'Toàn văn bài giảng Pháp môn Tịnh Độ tại Tịnh Xá Ngọc Lợi – Bạc Liêu (10 – 12/11/2007), gồm Lời Ngỏ, Lời Nói Đầu và 13 chương giảng giải chi tiết.',
   },
