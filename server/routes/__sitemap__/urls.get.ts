@@ -1,6 +1,7 @@
 import { defineSitemapEventHandler, asSitemapUrl } from '#imports'
+import { librarySitemapBooks } from '#library/sitemap-data'
 import allCourses from '~/data/courses'
-import { libraryAuthors, libraryBooks, libraryCategories } from '~/data/library'
+import { libraryAuthors, libraryCategories } from '~/data/library'
 import { isVisibleCourse } from '~/types/course'
 import { libraryAuthorPath, libraryCategoryPath } from '~/types/library'
 import { getCoursePath, getLessonPath } from '~/utils/course-paths'
@@ -31,13 +32,11 @@ export default defineSitemapEventHandler(() => {
 
   // Library book pages. Chapter pages are left out: their canonical URL is the
   // course lesson with the same text, which is listed below.
-  for (const book of libraryBooks) {
-    const course = allCourses.find(item => item.slug === book.course)
-    if (!course) continue
+  for (const book of librarySitemapBooks) {
     urls.push(
       asSitemapUrl({
-        loc: `/thu-vien/${book.course}`,
-        lastmod: course.updatedAt || course.createdAt,
+        loc: `/thu-vien/${book.slug}`,
+        ...(book.updatedAt ? { lastmod: book.updatedAt } : {}),
         changefreq: 'monthly',
         priority: 0.7,
       }),
@@ -47,13 +46,11 @@ export default defineSitemapEventHandler(() => {
   // Library category and author pages, for the categories and people of
   // published books, each dated by its most recently updated book.
   const latest = new Map<string, string>()
-  for (const book of libraryBooks) {
-    const course = allCourses.find(item => item.slug === book.course)
-    if (!course || course.status === 'draft') continue
-    const date = course.updatedAt || course.createdAt
+  for (const book of librarySitemapBooks) {
+    const date = book.updatedAt
     const pages = [
       ...book.categories.map(libraryCategoryPath),
-      ...book.authors.map(credit => libraryAuthorPath(typeof credit === 'string' ? credit : credit.author)),
+      ...book.authors.map(libraryAuthorPath),
     ]
     for (const loc of pages) {
       if (date > (latest.get(loc) ?? '')) latest.set(loc, date)

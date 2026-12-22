@@ -10,7 +10,7 @@
  */
 import { cp, readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { addServerHandler, createResolver, defineNuxtModule, useLogger } from '@nuxt/kit'
+import { addServerHandler, addServerTemplate, createResolver, defineNuxtModule, useLogger } from '@nuxt/kit'
 import { generateLibrary } from './generate'
 
 const WATCHED = /(?:^|[\\/])data[\\/](?:courses[\\/]|library\.ts$)/
@@ -53,7 +53,20 @@ export default defineNuxtModule({
       logger,
     })
 
-    let { routes } = await run()
+    let libraryResult = await run()
+
+    addServerTemplate({
+      filename: '#library/sitemap-data',
+      getContents: () => {
+        const books = libraryResult.index.books.map(book => ({
+          slug: book.slug,
+          updatedAt: book.updatedAt || book.addedAt || '',
+          categories: (book.categories ?? []).map(category => category.slug),
+          authors: (book.authors ?? []).map(author => author.slug),
+        }))
+        return `export const librarySitemapBooks = ${JSON.stringify(books)}\n`
+      },
+    })
 
     const icons = await libraryIcons(nuxt.options.srcDir)
     nuxt.hook('icon:clientBundleIcons', (bundle) => {
@@ -69,7 +82,7 @@ export default defineNuxtModule({
       }
 
       config.prerender ||= {}
-      config.prerender.routes = Array.from(new Set([...(config.prerender.routes ?? []), ...routes]))
+      config.prerender.routes = Array.from(new Set([...(config.prerender.routes ?? []), ...libraryResult.routes]))
     })
 
     // Prerendering fetches /_library before Nuxt copies public folders into
@@ -92,7 +105,7 @@ export default defineNuxtModule({
     nuxt.hook('builder:watch', (_event, path) => {
       if (!WATCHED.test(path)) return
       queue = queue
-        .then(async () => { ({ routes } = await run()) })
+        .then(async () => { libraryResult = await run() })
         .catch(error => logger.error(error))
     })
   },

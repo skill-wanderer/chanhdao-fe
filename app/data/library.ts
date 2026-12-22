@@ -90,6 +90,9 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'thich-minh-canh': { name: 'Thích Minh Cảnh' },
   'tam-minh-le-dinh-tham': { name: 'Tâm Minh Lê Đình Thám' },
   'thich-minh-chau': { name: 'Hòa thượng Thích Minh Châu' },
+  'phap-su-tinh-khong': { name: 'Lão Pháp Sư Tịnh Không' },
+  'vong-tay-cu-si': { name: 'Vọng Tây Cư Sĩ' },
+  'ban-bien-tap-tinh-khong-phap-ngu': { name: 'Ban biên tập Tịnh Không Pháp Ngữ' },
 }
 
 /**
@@ -247,6 +250,17 @@ export const libraryBooks: LibraryBookConfig[] = [
     authors: ['thich-giac-khang', { author: 'nhom-phap-am-su-khang', role: 'Biên tập' }],
     description: 'Toàn văn bài giảng Pháp môn Tịnh Độ tại Tịnh Xá Ngọc Lợi – Bạc Liêu (10 – 12/11/2007), gồm Lời Ngỏ, Lời Nói Đầu và 13 chương giảng giải chi tiết.',
   },
+  ...Array.from({ length: 19 }, (_, i): LibraryBookConfig => ({
+    course: `kinh-vo-luong-tho-giang-giai-quyen-${i + 1}`,
+    series: 'Kinh Vô Lượng Thọ Giảng Giải',
+    volume: `Quyển ${i + 1}`,
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'vong-tay-cu-si', role: 'Cẩn dịch' },
+      { author: 'ban-bien-tap-tinh-khong-phap-ngu', role: 'Biên tập' },
+    ],
+  })),
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {

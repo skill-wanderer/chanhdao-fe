@@ -59,6 +59,7 @@ export interface GenerateLibraryResult {
   routes: string[]
   books: number
   chapters: number
+  index: LibraryIndex
 }
 
 interface DraftChapter {
@@ -289,5 +290,5 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
   await writeJson(join(outDir, 'index.json'), index)
   logger?.info(`Thư viện: ${index.books.length} book(s), ${chapterTotal} chapter(s), ${index.categories.length} categories and ${credited.size} author(s) written to ${outDir}`)
 
-  return { routes, books: index.books.length, chapters: chapterTotal }
+  return { routes, books: index.books.length, chapters: chapterTotal, index }
 }
