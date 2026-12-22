@@ -6,7 +6,7 @@
  * user to the Keycloak hosted pages.  When they are absent, the LMS works as a
  * fully anonymous, open-access platform — no auth UI is shown.
  *
- * Staying signed in: the sign-in is kept in cookies for 30 days after it was
+ * Staying signed in: the sign-in is kept in cookies for one year after it was
  * last renewed. The access token itself only lives minutes, so it is renewed
  * with the refresh token: before it runs out while the site is open, and as
  * soon as someone comes back (plugins/token-refresh.client.ts). A sign-in ends
@@ -41,8 +41,13 @@ interface KeycloakTokenPayload {
   roles?: string[]
 }
 
-/** How long the sign-in cookies are kept after the sign-in was last renewed. */
-const SESSION_MAX_AGE = 60 * 60 * 24 * 30
+/**
+ * How long the sign-in cookies are kept after the sign-in was last renewed:
+ * one year, to match the Keycloak realm. They hold no sensitive data, only what
+ * keeps a reader signed in to their reading and lessons. Browsers keep a cookie
+ * for at most 400 days.
+ */
+const SESSION_MAX_AGE = 60 * 60 * 24 * 365
 /** The access token is renewed when it has less than this left. */
 const RENEW_BEFORE_MS = 60_000
 /** A token with less than this left is not sent any more. */

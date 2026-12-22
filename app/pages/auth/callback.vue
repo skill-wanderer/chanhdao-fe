@@ -66,7 +66,7 @@ onMounted(async () => {
       headers: { Authorization: `Bearer ${tokenRes.access_token}` },
     })
 
-    // Kept for 30 days from the last renewal (see useKeycloak).
+    // Kept for one year from the last renewal (see useKeycloak).
     completeSignIn(tokenRes, {
       sub: userInfo.sub,
       name: userInfo.name || userInfo.preferred_username,
