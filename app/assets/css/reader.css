@@ -497,7 +497,26 @@ html[data-reader-align='justify'] .reader-content :is(p, li, dd):not(.r-center, 
   max-height: calc(100dvh - 10rem);
   height: auto;
   margin: 1em auto;
+  object-fit: contain;
   break-inside: avoid;
+}
+
+.reader-content figure { margin: 1.5em 0; }
+.reader-content figcaption { font-size: 0.85em; color: var(--r-muted); }
+
+/* Line drawings printed on white paper take the colour of the page. Their figure
+   carries that colour itself: page turning puts the article on its own layer,
+   where there is no page behind the drawing to blend with. */
+.reader-content figure:has(> img[src*='/images/books/ornaments/']) {
+  background: var(--r-bg);
+  isolation: isolate;
+}
+
+.reader-content img[src*='/images/books/ornaments/'] { mix-blend-mode: multiply; }
+
+html[data-reader-theme='dark'] .reader-content img[src*='/images/books/ornaments/'] {
+  filter: invert(1);
+  mix-blend-mode: screen;
 }
 
 .reader-content .r-table {

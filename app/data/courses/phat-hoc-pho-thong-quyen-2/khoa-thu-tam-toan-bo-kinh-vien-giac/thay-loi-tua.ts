@@ -30,7 +30,7 @@ const content = `
 
 const lesson: Lesson = {
   id: 'lesson-khoa-8-thay-loi-tua',
-  slug: 'thay-loi-tua',
+  slug: 'thay-loi-tua-2',
   title: 'Thay lời tựa',
   type: 'article',
   status: 'published',

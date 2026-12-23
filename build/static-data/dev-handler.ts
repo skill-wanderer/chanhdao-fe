@@ -1,7 +1,7 @@
 /**
- * Dev only: serves the generated library data at /_library/** so that pages
- * rendered on the dev server can fetch it. In production the same files are
- * static assets (see ../module.ts).
+ * Dev only: serves generated JSON files (see ./serve.ts) so that pages rendered
+ * on the dev server can fetch them. In production the same files are static
+ * assets.
  */
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
@@ -9,8 +9,9 @@ import { createError, defineEventHandler, getRequestURL, setResponseHeader } fro
 import { useRuntimeConfig } from 'nitropack/runtime'
 
 export default defineEventHandler(async (event) => {
-  const dir = useRuntimeConfig(event).libraryDataDir as string
-  const file = decodeURIComponent(getRequestURL(event).pathname.replace(/^\/_library\//, ''))
+  const dirs = useRuntimeConfig(event).staticDataDirs as Record<string, string>
+  const [, name = '', file = ''] = /^\/([^/]+)\/(.+)$/.exec(decodeURIComponent(getRequestURL(event).pathname)) ?? []
+  const dir = dirs[name]
 
   if (!dir || !/^[\w/-]+\.json$/.test(file) || file.includes('..')) {
     throw createError({ statusCode: 404, statusMessage: 'Not found' })

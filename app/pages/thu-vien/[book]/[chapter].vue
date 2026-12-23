@@ -1075,8 +1075,7 @@ useSeo({
               </p>
               <ul class="reader-materials__list">
                 <li v-for="item in materials" :key="item.label">
-                  <!-- No prefetch: course pages load the full course bundle. -->
-                  <NuxtLink :to="item.to" :prefetch="false" class="reader-chip">
+                  <NuxtLink :to="item.to" prefetch-on="interaction" class="reader-chip">
                     <Icon :name="item.icon" aria-hidden="true" /> {{ item.label }}
                   </NuxtLink>
                 </li>

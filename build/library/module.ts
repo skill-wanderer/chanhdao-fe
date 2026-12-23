@@ -8,9 +8,11 @@
  * The data is written under node_modules/.cache so that `nuxi build` clearing
  * .nuxt does not remove it.
  */
-import { cp, readdir, readFile } from 'node:fs/promises'
+import { readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import { addServerHandler, addServerTemplate, createResolver, defineNuxtModule, useLogger } from '@nuxt/kit'
+import { addServerTemplate, defineNuxtModule, useLogger } from '@nuxt/kit'
+import { serveStaticData } from '../static-data/serve'
+import { updateOnChange } from '../static-data/watch'
 import { generateLibrary } from './generate'
 
 const WATCHED = /(?:^|[\\/])data[\\/](?:courses[\\/]|library\.ts$)/
@@ -43,7 +45,6 @@ export default defineNuxtModule({
   meta: { name: 'chanhdao-library' },
   async setup(_options, nuxt) {
     const logger = useLogger('thu-vien')
-    const resolver = createResolver(import.meta.url)
     const outDir = join(nuxt.options.rootDir, 'node_modules', '.cache', 'chanhdao-library')
 
     const run = () => generateLibrary({
@@ -73,40 +74,13 @@ export default defineNuxtModule({
       for (const icon of icons) bundle.add(icon)
     })
 
-    nuxt.hook('nitro:config', (config) => {
-      // In dev, Nitro's static handler would answer 404 for /_library during
-      // SSR (it has no file list yet), so the dev handler below serves it.
-      if (!nuxt.options.dev) {
-        config.publicAssets ||= []
-        config.publicAssets.push({ dir: outDir, baseURL: '/_library', maxAge: 0 })
-      }
+    serveStaticData(nuxt, '_library', outDir)
 
+    nuxt.hook('nitro:config', (config) => {
       config.prerender ||= {}
       config.prerender.routes = Array.from(new Set([...(config.prerender.routes ?? []), ...libraryResult.routes]))
     })
 
-    // Prerendering fetches /_library before Nuxt copies public folders into
-    // .output/public (that happens in the final build step), and the
-    // prerenderer only serves files already there. Put the data in place first;
-    // the later copy skips files that exist.
-    nuxt.hook('nitro:init', (nitro) => {
-      if (nuxt.options.dev) return
-      nitro.hooks.hook('prerender:init', async () => {
-        await cp(outDir, join(nitro.options.output.publicDir, '_library'), { recursive: true })
-      })
-    })
-
-    if (!nuxt.options.dev) return
-
-    nuxt.options.runtimeConfig.libraryDataDir = outDir
-    addServerHandler({ route: '/_library/**', handler: resolver.resolve('./runtime/dev-handler') })
-
-    let queue: Promise<void> = Promise.resolve()
-    nuxt.hook('builder:watch', (_event, path) => {
-      if (!WATCHED.test(path)) return
-      queue = queue
-        .then(async () => { libraryResult = await run() })
-        .catch(error => logger.error(error))
-    })
+    updateOnChange(nuxt, WATCHED, async () => { libraryResult = await run() }, logger)
   },
 })

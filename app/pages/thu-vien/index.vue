@@ -15,6 +15,7 @@ const {
   counts,
   categoryOptions,
   authorOptions,
+  translatorOptions,
   isFiltered,
   clear,
   commitSearch,
@@ -100,9 +101,11 @@ useSeo({
           v-model:query="filter.query"
           v-model:category="filter.category"
           v-model:author="filter.author"
+          v-model:translator="filter.translator"
           v-model:sort="filter.sort"
           :categories="categoryOptions"
           :authors="authorOptions"
+          :translators="translatorOptions"
           :all-count="counts.all"
           :shown="results.length"
           :total="books.length"
@@ -118,7 +121,7 @@ useSeo({
             Không tìm thấy sách phù hợp
           </h3>
           <p class="mx-auto mb-5 max-w-md text-text-muted">
-            Thử từ khóa ngắn hơn, hoặc bỏ bớt thể loại và tác giả đã chọn.
+            Thử từ khóa ngắn hơn, hoặc bỏ bớt thể loại, tác giả và dịch giả đã chọn.
           </p>
           <button type="button" class="btn btn-outline btn-sm" @click="clear">
             <Icon name="mdi:filter-remove-outline" aria-hidden="true" />

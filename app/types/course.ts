@@ -65,6 +65,11 @@ export interface Lesson {
   order: number
   durationMinutes?: number
   hideCompletion?: boolean
+  /**
+   * Whether the lesson has anything to open. Set in the course catalogue, whose
+   * lessons come without their text, study materials and quiz (see build/courses).
+   */
+  hasContent?: boolean
   createdAt?: string
   updatedAt?: string
   learningMethods?: LearningMethod[]
@@ -96,6 +101,8 @@ export function isSectionHeaderLesson(lesson: Lesson): boolean {
 }
 
 export function hasLessonContent(lesson: Lesson): boolean {
+  if (lesson.hasContent !== undefined) return lesson.hasContent
+
   const hasLearningMethodContent = (lesson.learningMethods ?? []).some(method =>
     Boolean(
       (method.readingContent && stripHtmlContent(method.readingContent).length > 0)

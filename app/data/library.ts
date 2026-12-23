@@ -93,6 +93,12 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'phap-su-tinh-khong': { name: 'Lão Pháp Sư Tịnh Không' },
   'vong-tay-cu-si': { name: 'Vọng Tây Cư Sĩ' },
   'ban-bien-tap-tinh-khong-phap-ngu': { name: 'Ban biên tập Tịnh Không Pháp Ngữ' },
+  'thich-tri-tinh': { name: 'Hòa thượng Thích Trí Tịnh' },
+  'thich-duy-luc': { name: 'Hòa thượng Thích Duy Lực' },
+  'thich-thanh-tu': { name: 'Hòa thượng Thích Thanh Từ' },
+  'tuyen-hoa': { name: 'Hòa thượng Tuyên Hóa' },
+  'thich-minh-dinh': { name: 'Tỳ kheo Thích Minh Định' },
+  'ban-phien-dich-viet-ngu': { name: 'Ban Phiên Dịch Việt Ngữ' },
 }
 
 /**
@@ -187,6 +193,50 @@ export const libraryBooks: LibraryBookConfig[] = [
     categories: ['kinh-dien'],
     authors: [{ author: 'tam-minh-le-dinh-tham', role: 'Biên dịch' }],
     description: 'Kinh Đại Phật Đỉnh Thủ Lăng Nghiêm trọn bộ 10 quyển kèm phần lược giảng của cư sĩ Tâm Minh Lê Đình Thám, gồm tiểu sử dịch giả, lời nói đầu, chánh kinh, Thần chú Lăng Nghiêm và lời sau cùng.',
+  },
+  // Reading-only books (app/data/courses/reading-book.ts); each takes its
+  // description from the course excerpt.
+  {
+    course: 'kinh-kim-cang-tri-tinh',
+    series: 'Kinh Kim Cang',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-tri-tinh', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-kim-cang-duy-luc',
+    series: 'Kinh Kim Cang',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-duy-luc', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-kim-cang-giang-giai-thanh-tu',
+    series: 'Kinh Kim Cang',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-thanh-tu', role: 'Giảng giải' }],
+  },
+  {
+    course: 'kinh-kim-cang-luoc-giang-tuyen-hoa',
+    series: 'Kinh Kim Cang',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Lược giảng' }, { author: 'ban-phien-dich-viet-ngu', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-phap-hoa-tri-tinh',
+    series: 'Kinh Pháp Hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-tri-tinh', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-phap-hoa-giang-giai-thanh-tu',
+    series: 'Kinh Pháp Hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-thanh-tu', role: 'Giảng giải' }],
+  },
+  {
+    course: 'kinh-phap-hoa-giang-giai-tuyen-hoa',
+    series: 'Kinh Pháp Hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-minh-dinh', role: 'Việt dịch' }],
   },
   {
     course: 'kinh-trung-bo-tap-1',

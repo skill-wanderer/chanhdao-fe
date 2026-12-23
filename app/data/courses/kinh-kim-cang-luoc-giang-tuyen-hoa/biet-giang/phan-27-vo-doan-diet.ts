@@ -1,0 +1,14 @@
+export default {
+  slug: 'phan-27-vo-doan-diet',
+  title: 'Phần 27: Vô đoạn diệt',
+  content: `
+<blockquote>
+<p>Tu-bồ-đề! Ví như ông có ý này: Như-lai chẳng do các tướng đầy đủ để được <em>a-nậu-đa-la tam-miệu tam-bồ-đề</em>. Tu-bồ-đề! Đừng nghĩ như thế, rằng Như-lai chẳng nhờ các tướng đầy đủ để được <em>a-nậu-đa-la tam-miệu tam-bồ-đề</em>. Tu-bồ-đề! Nếu ông có ý tưởng ấy, kẻ phát tâm <em>a-nậu-đa-la tam-miệu tam-bồ-đề</em> ắt nói rằng các pháp đoạn diệt. Đừng nghĩ như vậy! Tại sao? Người phát tâm <em>a-nậu-đa-la tam-miệu tam-bồ-đề</em>, nơi pháp chẳng nói tướng đoạn diệt.</p>
+</blockquote>
+<h3>Lược giải</h3>
+<p>Tới đây, Phật e rằng các chúng sanh có thể hoài nghi, mà tự hỏi nếu chẳng thể lấy ba mươi hai tướng để quán Như-lai thì Phật lấy gì để chứng vô thượng chánh đẳng chánh giác. Cho nên Phật mới thuyết giảng đoạn văn kinh này.</p>
+<p>Phật bảo: “Tu-bồ-đề! Ví như ông khởi ý nghĩ rằng Như-lai chẳng do các tướng đầy đủ phước đức và trí-tuệ để chứng vô thượng chánh đẳng chánh giác. Tu-bồ-đề! Ông nên nhớ, đừng có khởi lên ý nghĩ đó. Tại sao vậy? Nếu cho là a-nậu-đa-la tam-miệu tam-bồ-đề là đoạn diệt của các tướng, tức có nghĩa là Như-lai không có các tướng đầy đủ phước huệ mà chứng được vô thượng chánh đẳng chánh giác, ý tưởng đó chính là tướng đoạn diệt.”</p>
+<p>Phật sợ mọi người có thể rơi vào tướng đoạn diệt nên nói: “Người phát tâm cầu vô thượng chánh đẳng chánh giác, không thể nói rằng các pháp là đoạn diệt. Không nên như vậy! Tại sao? Bởi người phát tâm cầu vô thượng chánh đẳng chánh giác, đối với mọi pháp đều giữ lẽ trung đạo, chẳng nói pháp đoạn, chẳng nói pháp thường, chẳng rơi vào hai kiến chấp thường và đoạn. Nếu bị vướng mắc hai chấp thường đoạn, tức không hợp với pháp Phật, chẳng thể thành Phật được. Bởi các lý do đó, người tu học pháp Phật, phải hết sức minh bạch lẽ trung đạo, và cố xa lìa chấp thường cũng như chấp đoạn.”</p>
+<p>Hiện này, Phật-giáo tại các nước Tây phương hãy còn mới mẻ, nên mỗi người trong chúng ta phải hết lòng hoằng dương. Tất cả những ai thích Phật-pháp phải tự gánh lấy trách nhiệm này, không nên tìm cách lảng tránh coi như đây là nhiệm vụ của người khác. Mỗi cá nhân đều phải lấy việc truyền bá, giảng kinh, thuyết pháp, làm công việc của chính mình, coi như thiên chức của mình vậy. Ngày đêm sáu thời, tự hỏi lòng mình: “Ta là một Phật tử, đã quy y Tam-bảo, ta có gì để cống hiến cho Phật giáo? Ta đã đóng góp được gì?” Nếu đã góp phần rồi thì ta hãy góp thêm; nếu chưa có, ta lại càng phải cố gắng. Phật giáo chưa phổ biến rộng lớn, cũng do chúng ta chưa hết lòng vị đạo. Chúng ta có tận tâm trong việc hoằng dương Phật-pháp, mới có thể nói là làm tròn trách vụ của chúng ta, hoàn thành thiên chức đã được giao phó. Chúng ta không thể lười biếng, cầu an cho riêng mình. Người Tây phương chưa hiểu biết về Phật-giáo cũng vì thái độ lười biếng của chúng ta, bởi vậy qúy vị hãy nỗ lực thêm lên.</p>
+`,
+}

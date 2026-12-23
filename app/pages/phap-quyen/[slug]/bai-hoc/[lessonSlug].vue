@@ -17,15 +17,21 @@ if (!course) {
 }
 
 const allLessons = getAllLessons(course)
-const lesson = allLessons.find(l => l.slug === lessonSlug)
+const listedLesson = allLessons.find(l => l.slug === lessonSlug)
 
-if (!lesson) {
+if (!listedLesson) {
   throw createError({ statusCode: 404, statusMessage: 'Không tìm thấy bài học' })
 }
 
-if (!isPublishedLesson(lesson)) {
+if (!isPublishedLesson(listedLesson)) {
   throw createError({ statusCode: 404, statusMessage: 'Bài học chưa được công bố' })
 }
+
+const { data: loadedLesson, error: lessonError } = await useCourseLesson(courseSlug, lessonSlug)
+if (lessonError.value || !loadedLesson.value) {
+  throw createError({ statusCode: 503, statusMessage: 'Không tải được bài học', fatal: true })
+}
+const lesson = loadedLesson.value
 
 function stripHtmlContent(content?: string): string {
   return (content || '')
@@ -63,25 +69,15 @@ useLessonSeo({
 // The same text as a chapter of the Thư viện book, when this course is one.
 // Looked up in the book the library build wrote, so the link never points at
 // a chapter that was left out; only the chapter's slug goes into the payload.
-const { data: libraryChapterSlug, error: libraryChapterError, refresh: findLibraryChapter } = useLazyAsyncData(
+const { data: libraryChapterSlug } = useLazyAsyncData(
   `library-lesson-chapter:${courseSlug}:${lessonSlug}`,
   async () => {
     if (!isLibraryCourse(courseSlug)) return null
-    // Lessons the build did not prerender are rendered by the Cloudflare
-    // worker, which cannot read the library's static files: the browser looks
-    // the chapter up instead, once the page has loaded (below).
-    if (import.meta.server && !import.meta.prerender && !import.meta.dev) {
-      throw createError({ statusCode: 501, statusMessage: 'Library data is read in the browser' })
-    }
     const book = await $fetch<LibraryBook>(libraryBookDataUrl(courseSlug))
     return book.chapters.find(chapter => chapter.slug === lessonSlug && chapter.title === lesson.title)?.slug ?? null
   },
   { default: () => null },
 )
-
-onMounted(() => {
-  if (libraryChapterError.value) findLibraryChapter()
-})
 
 const currentIndex = allLessons.findIndex(l => l.slug === lessonSlug)
 const prevLesson = currentIndex > 0 ? allLessons[currentIndex - 1] : null
@@ -125,8 +121,10 @@ const processedContent = computed(() => {
 })
 
 const router = useRouter()
+// The built page has the first tab open: see LessonMultiLearn.
+const isMounted = useMounted()
 const activeTab = computed<'summary' | 'quiz'>({
-  get: () => route.query.tab === 'quiz' ? 'quiz' : 'summary',
+  get: () => isMounted.value && route.query.tab === 'quiz' ? 'quiz' : 'summary',
   set: (val) => {
     router.replace({ query: { ...route.query, tab: val === 'quiz' ? 'quiz' : undefined } })
   },
@@ -285,6 +283,7 @@ async function toggleComplete() {
               <NuxtLink
                 v-if="!isStandaloneSectionHeaderLesson(l) && isPublishedLesson(l)"
                 :to="getLessonPath(course.slug, l.slug)"
+                prefetch-on="interaction"
                 :class="[
                   'flex items-center gap-2.5 py-2.5 px-3 rounded-lg no-underline text-[0.85rem] transition-all duration-200',
                   l.slug === lessonSlug

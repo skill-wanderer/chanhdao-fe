@@ -1,8 +1,6 @@
 <script setup lang="ts">
 import allPaths from '~/data/paths'
-import allCourses from '~/data/courses'
 import { libraryBooks } from '~/data/library'
-import { isVisibleCourse } from '~/types/course'
 import { libraryBookPath, libraryChapterPath } from '~/types/library'
 
 const config = useRuntimeConfig()
@@ -96,7 +94,7 @@ const features = [
   },
 ]
 
-const publishedCourseCount = allCourses.filter(isVisibleCourse).length
+const publishedCourseCount = useCourses().courses.value.length
 
 // Thư viện: the shelf as the library build wrote it. If it cannot be loaded,
 // the section still shows, without the covers.

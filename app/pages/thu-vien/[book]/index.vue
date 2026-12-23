@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { LibraryContributor } from '~/types/library'
 import { libraryAuthorPath, libraryBookPath, libraryCategoryPath, libraryChapterPath } from '~/types/library'
+import { isLibraryTranslatorRole } from '~/utils/library-shelf'
 
 const route = useRoute()
 const bookSlug = route.params.book as string
@@ -37,8 +38,8 @@ const categories = computed(() => book.value?.categories ?? [])
 function creditSchema(): Record<string, unknown> {
   const person = (author: LibraryContributor) => ({ '@type': 'Person', 'name': author.name, 'url': `${siteUrl}${libraryAuthorPath(author.slug)}` })
   const authors = people.value.filter(author => !author.role)
-  const translators = people.value.filter(author => author.role && /dịch/i.test(author.role))
-  const contributors = people.value.filter(author => author.role && !/dịch/i.test(author.role))
+  const translators = people.value.filter(author => isLibraryTranslatorRole(author.role))
+  const contributors = people.value.filter(author => author.role && !isLibraryTranslatorRole(author.role))
   if (!people.value.length && book.value?.author) return { author: { '@type': 'Person', 'name': book.value.author } }
   return {
     ...(authors.length ? { author: authors.map(person) } : {}),

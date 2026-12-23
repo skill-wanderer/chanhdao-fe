@@ -3,22 +3,23 @@ import type { LibraryCategory } from '~/types/library'
 import type { LibraryShelfAuthor, LibrarySortKey } from '~/utils/library-shelf'
 import { LIBRARY_SORTS } from '~/utils/library-shelf'
 
-/** Search, category, author and sort controls of the Thư viện shelf. */
+/** Search, category, author, translator and sort controls of the Thư viện shelf. */
 const props = defineProps<{
   categories: (LibraryCategory & { count: number })[]
   authors: LibraryShelfAuthor[]
-  /** Books under "Tất cả": those that pass the search and the author filter. */
+  translators: LibraryShelfAuthor[]
+  /** Books under "Tất cả": those that pass the search and the author and translator filters. */
   allCount: number
   /** Books the shelf shows. */
   shown: number
   /** Books on the shelf. */
   total: number
-  /** A search, category or author is set. */
+  /** A search, category, author or translator is set. */
   filtered: boolean
 }>()
 
 const emit = defineEmits<{
-  /** Clear the search, category and author. */
+  /** Clear the search, category, author and translator. */
   clear: []
   /** The reader is done typing (Enter, or the search box lost focus). */
   commit: []
@@ -27,6 +28,7 @@ const emit = defineEmits<{
 const query = defineModel<string>('query', { required: true })
 const category = defineModel<string>('category', { required: true })
 const author = defineModel<string>('author', { required: true })
+const translator = defineModel<string>('translator', { required: true })
 const sort = defineModel<LibrarySortKey>('sort', { required: true })
 
 const input = ref<HTMLInputElement | null>(null)
@@ -74,11 +76,14 @@ const fieldClass = 'h-12 w-full rounded-pill border border-brand-primary/25 bg-w
 
 <template>
   <div class="mb-6">
-    <!-- Phones: one control a row, so the chosen author reads in full. Tablets: the search, then
-         author and sort side by side. Desktops: one row; 22rem fits the longest author name today,
-         a longer one is cut short with an ellipsis. -->
-    <div class="grid items-end gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,13rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)_minmax(0,13rem)]">
-      <form role="search" class="min-w-0 sm:col-span-2 lg:col-span-1" @submit.prevent="onSubmit">
+    <!-- Phones: one control a row, so the chosen name reads in full. Small tablets: the search, then
+         author and translator side by side, then sort. Tablets and laptops: the search, then the
+         three selects in a row. Wide screens: one row. A name too long for its select is cut short
+         with an ellipsis. -->
+    <div
+      class="grid items-end gap-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)_minmax(0,13rem)] xl:grid-cols-[minmax(0,1fr)_minmax(0,20rem)_minmax(0,16rem)_minmax(0,12rem)]"
+    >
+      <form role="search" class="min-w-0 sm:col-span-2 md:col-span-3 xl:col-span-1" @submit.prevent="onSubmit">
         <label for="shelf-search" class="mb-1.5 block text-sm font-semibold text-text-primary">Tìm sách</label>
         <div class="relative">
           <Icon name="mdi:magnify" class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-xl text-text-light" aria-hidden="true" />
@@ -123,6 +128,21 @@ const fieldClass = 'h-12 w-full rounded-pill border border-brand-primary/25 bg-w
       </div>
 
       <div class="min-w-0">
+        <label for="shelf-translator" class="mb-1.5 block text-sm font-semibold text-text-primary">Dịch giả</label>
+        <div class="relative">
+          <select id="shelf-translator" v-model="translator" :class="[fieldClass, 'cursor-pointer appearance-none truncate pl-5 pr-11']">
+            <option value="">
+              Tất cả dịch giả
+            </option>
+            <option v-for="person in translators" :key="person.slug" :value="person.slug">
+              {{ person.name }} ({{ person.count }})
+            </option>
+          </select>
+          <Icon name="mdi:chevron-down" class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-xl text-text-muted" aria-hidden="true" />
+        </div>
+      </div>
+
+      <div class="min-w-0 sm:col-span-2 md:col-span-1">
         <label for="shelf-sort" class="mb-1.5 block text-sm font-semibold text-text-primary">Sắp xếp</label>
         <div class="relative">
           <select id="shelf-sort" v-model="sort" :class="[fieldClass, 'cursor-pointer appearance-none truncate pl-5 pr-11']">

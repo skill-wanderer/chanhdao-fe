@@ -25,7 +25,7 @@ useSeo({
       <span class="text-[clamp(5rem,15vw,10rem)] font-black font-serif leading-none block mb-4 gradient-text">{{ statusCode }}</span>
       <h1 class="text-[clamp(1.3rem,4vw,1.8rem)] font-bold font-serif mb-3">{{ message }}</h1>
       <p class="text-text-secondary text-base mb-8">
-        Trang bạn cần tìm không tồn tại hoặc đã được di chuyển.
+        {{ statusCode === 404 ? 'Trang bạn cần tìm không tồn tại hoặc đã được di chuyển.' : 'Vui lòng kiểm tra kết nối mạng rồi tải lại trang.' }}
       </p>
       <div class="flex gap-4 justify-center flex-wrap max-sm:flex-col max-sm:items-center max-sm:gap-3">
         <NuxtLink to="/" class="btn btn-primary">

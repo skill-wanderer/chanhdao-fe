@@ -120,23 +120,60 @@ test('Vietnamese title order: "Đ" after "D", numbers by value', () => {
   assert.deepEqual(slugs(shelf.filterLibraryShelf(titled, { sort: 'ten' })), ['An lạc', 'Ấn Quang', 'Duy thức', 'Đạo Phật', 'Quyển 2', 'Quyển 10'])
 })
 
-test('counts each category and author under the rest of the filter', () => {
+test('the author and translator filters only match their own credits', () => {
+  // Thích Tuệ Nhuận translated Kinh A Di Đà Yếu Giải: not one of its authors.
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(books, { author: 'thich-tue-nhuan' })), [])
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(books, { translator: 'thich-tue-nhuan' })), ['kinh-a-di-da-yeu-giai'])
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(books, { translator: 'ngau-ich-dai-su' })), [])
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(books, { author: 'ngau-ich-dai-su', translator: 'thich-tue-nhuan' })), ['kinh-a-di-da-yeu-giai'])
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(books, { author: 'thich-giac-khang', translator: 'thich-tue-nhuan' })), [])
+  // Compilers and editors are filed with the authors.
+  const compiled = [book('vo-luong-tho', { authors: [{ slug: 'ha-lien-cu', name: 'Hạ Liên Cư', role: 'Hội tập' }, tueNhuan] })]
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(compiled, { author: 'ha-lien-cu' })), ['vo-luong-tho'])
+  assert.deepEqual(slugs(shelf.filterLibraryShelf(compiled, { translator: 'ha-lien-cu' })), [])
+})
+
+test('tells translator roles from the rest', () => {
+  for (const role of ['Việt dịch', 'Biên dịch', 'Cẩn dịch', 'Cẩn dịch'.normalize('NFD')]) assert.equal(shelf.isLibraryTranslatorRole(role), true, role)
+  for (const role of [undefined, '', 'Hội tập', 'Kết tập', 'Biên tập']) assert.equal(shelf.isLibraryTranslatorRole(role), false, role)
+})
+
+test('counts each category, author and translator under the rest of the filter', () => {
   const all = shelf.libraryShelfCounts(books, {})
   assert.equal(all.all, 4)
   assert.deepEqual(Object.fromEntries(all.categories), { 'phat-hoc-can-ban': 1, 'kinh-dien': 2, 'tinh-do': 2 })
+  assert.deepEqual(Object.fromEntries(all.authors), { 'thich-thien-hoa': 1, 'ngau-ich-dai-su': 1, 'thich-giac-khang': 1 })
+  assert.deepEqual(Object.fromEntries(all.translators), { 'thich-tue-nhuan': 1, 'tam-minh-le-dinh-tham': 1 })
 
   const byAuthor = shelf.libraryShelfCounts(books, { author: 'ngau-ich-dai-su', category: 'tinh-do' })
   assert.equal(byAuthor.all, 1)
   assert.deepEqual(Object.fromEntries(byAuthor.categories), { 'kinh-dien': 1, 'tinh-do': 1 })
-  assert.deepEqual(Object.fromEntries(byAuthor.authors), { 'ngau-ich-dai-su': 1, 'thich-tue-nhuan': 1, 'thich-giac-khang': 1 })
+  assert.deepEqual(Object.fromEntries(byAuthor.authors), { 'ngau-ich-dai-su': 1, 'thich-giac-khang': 1 })
+  assert.deepEqual(Object.fromEntries(byAuthor.translators), { 'thich-tue-nhuan': 1 })
+
+  const byTranslator = shelf.libraryShelfCounts(books, { translator: 'tam-minh-le-dinh-tham' })
+  assert.equal(byTranslator.all, 1)
+  assert.deepEqual(Object.fromEntries(byTranslator.categories), { 'kinh-dien': 1 })
+  // Kinh Thủ Lăng Nghiêm Lược Giảng credits no author.
+  assert.deepEqual(Object.fromEntries(byTranslator.authors), {})
+  assert.deepEqual(Object.fromEntries(byTranslator.translators), { 'thich-tue-nhuan': 1, 'tam-minh-le-dinh-tham': 1 })
 })
 
-test('lists authors by number of books, then name, and their roles', () => {
+test('lists people by number of books, then name, and their roles', () => {
   const more = [...books, book('khai-thi', { title: 'Khai Thị', authors: [giacKhang], categories: [tinhDo] })]
   assert.deepEqual(shelf.libraryShelfAuthors(more).map(person => [person.slug, person.count]), [
     ['thich-giac-khang', 2],
     ['thich-thien-hoa', 1],
     ['ngau-ich-dai-su', 1],
+    ['tam-minh-le-dinh-tham', 1],
+    ['thich-tue-nhuan', 1],
+  ])
+  assert.deepEqual(shelf.libraryShelfAuthors(more, 'author').map(person => [person.slug, person.count]), [
+    ['thich-giac-khang', 2],
+    ['thich-thien-hoa', 1],
+    ['ngau-ich-dai-su', 1],
+  ])
+  assert.deepEqual(shelf.libraryShelfAuthors(more, 'translator').map(person => [person.slug, person.count]), [
     ['tam-minh-le-dinh-tham', 1],
     ['thich-tue-nhuan', 1],
   ])
@@ -152,12 +189,16 @@ test('lists the categories that have books, in the index order', () => {
 test('reads and writes the shelf address', () => {
   assert.deepEqual(
     shelf.parseLibraryShelfQuery({ 'q': ' tịnh độ ', 'the-loai': ['tinh-do', 'kinh-dien'], 'sap-xep': 'bogus', 'utm_source': 'x' }),
-    { query: 'tịnh độ', category: 'tinh-do', author: '', sort: 'de-xuat' },
+    { query: 'tịnh độ', category: 'tinh-do', author: '', translator: '', sort: 'de-xuat' },
   )
-  assert.deepEqual(shelf.libraryShelfQuery({ query: '  ', category: '', author: '', sort: 'de-xuat' }), {})
+  assert.deepEqual(shelf.libraryShelfQuery({ query: '  ', category: '', author: '', translator: '', sort: 'de-xuat' }), {})
   assert.deepEqual(
-    shelf.libraryShelfQuery({ query: 'a di da ', category: 'tinh-do', author: 'ngau-ich-dai-su', sort: 'ten' }),
-    { 'q': 'a di da', 'the-loai': 'tinh-do', 'tac-gia': 'ngau-ich-dai-su', 'sap-xep': 'ten' },
+    shelf.libraryShelfQuery({ query: 'a di da ', category: 'tinh-do', author: 'ngau-ich-dai-su', translator: 'thich-tue-nhuan', sort: 'ten' }),
+    { 'q': 'a di da', 'the-loai': 'tinh-do', 'tac-gia': 'ngau-ich-dai-su', 'dich-gia': 'thich-tue-nhuan', 'sap-xep': 'ten' },
+  )
+  assert.deepEqual(
+    shelf.parseLibraryShelfQuery({ 'tac-gia': 'ngau-ich-dai-su', 'dich-gia': 'thich-tue-nhuan' }),
+    { query: '', category: '', author: 'ngau-ich-dai-su', translator: 'thich-tue-nhuan', sort: 'de-xuat' },
   )
 })
 

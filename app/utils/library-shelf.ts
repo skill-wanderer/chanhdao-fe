@@ -1,11 +1,12 @@
 /**
- * Finding books on the Thư viện shelf: search, category and author filters,
- * sort orders, and the shelf's address (/thu-vien?q=…&the-loai=…&tac-gia=…&sap-xep=…).
+ * Finding books on the Thư viện shelf: search, category, author and translator
+ * filters, sort orders, and the shelf's address
+ * (/thu-vien?q=…&the-loai=…&tac-gia=…&dich-gia=…&sap-xep=…).
  *
  * Plain functions, so the shelf, the author and category pages and the site
  * search find books the same way, and tests can run them without Nuxt.
  */
-import type { LibraryBookSummary, LibraryCategory } from '~/types/library'
+import type { LibraryBookSummary, LibraryCategory, LibraryContributor } from '~/types/library'
 import { foldSearchText } from './reader-text'
 
 export type LibrarySortKey = 'de-xuat' | 'moi-them' | 'ten' | 'ngan' | 'dai'
@@ -23,12 +24,29 @@ export interface LibraryShelfFilter {
   query: string
   /** Category slug; '' for every category. */
   category: string
-  /** Author slug; '' for everyone. */
+  /** Slug of someone credited as an author (see LibraryCreditKind); '' for everyone. */
   author: string
+  /** Slug of someone credited as a translator; '' for everyone. */
+  translator: string
   sort: LibrarySortKey
 }
 
-export const EMPTY_LIBRARY_SHELF_FILTER: Readonly<LibraryShelfFilter> = { query: '', category: '', author: '', sort: 'de-xuat' }
+export const EMPTY_LIBRARY_SHELF_FILTER: Readonly<LibraryShelfFilter> = { query: '', category: '', author: '', translator: '', sort: 'de-xuat' }
+
+/**
+ * How the shelf files a credit: "translator" for a role that names a
+ * translation ("Việt dịch", "Biên dịch", "Cẩn dịch"), "author" for everything
+ * else: the author (no role), and compilers and editors ("Hội tập", "Biên tập").
+ */
+export type LibraryCreditKind = 'author' | 'translator'
+
+export function isLibraryTranslatorRole(role: string | undefined): boolean {
+  return Boolean(role && /dịch/i.test(role.normalize('NFC')))
+}
+
+export function libraryCreditKind(person: LibraryContributor): LibraryCreditKind {
+  return isLibraryTranslatorRole(person.role) ? 'translator' : 'author'
+}
 
 export interface LibraryShelfAuthor {
   slug: string
@@ -38,17 +56,19 @@ export interface LibraryShelfAuthor {
 }
 
 export interface LibraryShelfCounts {
-  /** Books that pass the search and author filter, whatever their category: the "Tất cả" count. */
+  /** Books that pass the search, author and translator filters, whatever their category: the "Tất cả" count. */
   all: number
-  /** Per category slug: books that pass the search and author filter. */
+  /** Per category slug: books that pass the search, author and translator filters. */
   categories: Map<string, number>
-  /** Per author slug: books that pass the search and category filter. */
+  /** Per author slug: books that credit them as an author and pass the search, category and translator filters. */
   authors: Map<string, number>
+  /** Per translator slug: books that credit them as a translator and pass the search, category and author filters. */
+  translators: Map<string, number>
 }
 
 // ---- The shelf's address ----
 
-const PARAMS = { query: 'q', category: 'the-loai', author: 'tac-gia', sort: 'sap-xep' } as const
+const PARAMS = { query: 'q', category: 'the-loai', author: 'tac-gia', translator: 'dich-gia', sort: 'sap-xep' } as const
 
 /** Query parameters the shelf owns; any others in its address are left alone. */
 export const LIBRARY_SHELF_PARAMS: readonly string[] = Object.values(PARAMS)
@@ -69,6 +89,7 @@ export function parseLibraryShelfQuery(query: Record<string, unknown>): LibraryS
     query: firstValue(query[PARAMS.query]),
     category: firstValue(query[PARAMS.category]),
     author: firstValue(query[PARAMS.author]),
+    translator: firstValue(query[PARAMS.translator]),
     sort: isSortKey(sort) ? sort : EMPTY_LIBRARY_SHELF_FILTER.sort,
   }
 }
@@ -80,6 +101,7 @@ export function libraryShelfQuery(filter: Partial<LibraryShelfFilter>): Record<s
   if (text) query[PARAMS.query] = text
   if (filter.category) query[PARAMS.category] = filter.category
   if (filter.author) query[PARAMS.author] = filter.author
+  if (filter.translator) query[PARAMS.translator] = filter.translator
   if (filter.sort && filter.sort !== EMPTY_LIBRARY_SHELF_FILTER.sort) query[PARAMS.sort] = filter.sort
   return query
 }
@@ -149,8 +171,24 @@ export function hasLibraryCategory(book: LibraryBookSummary, category: string): 
   return Boolean(book.categories?.some(item => item.slug === category))
 }
 
-export function hasLibraryAuthor(book: LibraryBookSummary, author: string): boolean {
-  return Boolean(book.authors?.some(person => person.slug === author))
+/** Whether a book credits someone: in any role, or with `kind`, only as an author or only as a translator. */
+export function hasLibraryAuthor(book: LibraryBookSummary, author: string, kind?: LibraryCreditKind): boolean {
+  return Boolean(book.authors?.some(person => person.slug === author && (!kind || libraryCreditKind(person) === kind)))
+}
+
+/** The slugs a book credits as `kind`, each once. */
+function creditedSlugs(book: LibraryBookSummary, kind: LibraryCreditKind): Set<string> {
+  return new Set((book.authors ?? []).filter(person => libraryCreditKind(person) === kind).map(person => person.slug))
+}
+
+type ShelfFacet = 'category' | 'author' | 'translator'
+
+/** Whether a book passes the category, author and translator filters, leaving out `skip`. */
+function passesFacets(book: LibraryBookSummary, filter: Partial<LibraryShelfFilter>, skip?: ShelfFacet): boolean {
+  if (skip !== 'category' && filter.category && !hasLibraryCategory(book, filter.category)) return false
+  if (skip !== 'author' && filter.author && !hasLibraryAuthor(book, filter.author, 'author')) return false
+  if (skip !== 'translator' && filter.translator && !hasLibraryAuthor(book, filter.translator, 'translator')) return false
+  return true
 }
 
 let collator: Intl.Collator | undefined
@@ -182,8 +220,7 @@ export function filterLibraryShelf(books: LibraryBookSummary[], filter: Partial<
   const words = librarySearchWords(filter.query ?? '')
   const ranked: RankedBook[] = []
   books.forEach((book, order) => {
-    if (filter.category && !hasLibraryCategory(book, filter.category)) return
-    if (filter.author && !hasLibraryAuthor(book, filter.author)) return
+    if (!passesFacets(book, filter)) return
     const score = libraryBookScore(book, words)
     if (score) ranked.push({ book, order, score })
   })
@@ -191,31 +228,42 @@ export function filterLibraryShelf(books: LibraryBookSummary[], filter: Partial<
   return ranked.sort((a, b) => compare(a, b) || a.order - b.order).map(item => item.book)
 }
 
-/** How many books each category and each author would show, given the rest of the filter. */
+/** How many books each category, author and translator would show, given the rest of the filter. */
 export function libraryShelfCounts(books: LibraryBookSummary[], filter: Partial<LibraryShelfFilter>): LibraryShelfCounts {
   const words = librarySearchWords(filter.query ?? '')
-  const found = books.filter(book => libraryBookScore(book, words) > 0)
-  const byAuthor = filter.author ? found.filter(book => hasLibraryAuthor(book, filter.author!)) : found
-  const byCategory = filter.category ? found.filter(book => hasLibraryCategory(book, filter.category!)) : found
+  const add = (counts: Map<string, number>, slug: string) => counts.set(slug, (counts.get(slug) ?? 0) + 1)
 
+  let all = 0
   const categories = new Map<string, number>()
-  for (const book of byAuthor) {
-    for (const category of book.categories ?? []) categories.set(category.slug, (categories.get(category.slug) ?? 0) + 1)
-  }
   const authors = new Map<string, number>()
-  for (const book of byCategory) {
-    for (const slug of new Set((book.authors ?? []).map(person => person.slug))) authors.set(slug, (authors.get(slug) ?? 0) + 1)
+  const translators = new Map<string, number>()
+  for (const book of books) {
+    if (!libraryBookScore(book, words)) continue
+    if (passesFacets(book, filter, 'category')) {
+      all++
+      for (const category of book.categories ?? []) add(categories, category.slug)
+    }
+    if (passesFacets(book, filter, 'author')) {
+      for (const slug of creditedSlugs(book, 'author')) add(authors, slug)
+    }
+    if (passesFacets(book, filter, 'translator')) {
+      for (const slug of creditedSlugs(book, 'translator')) add(translators, slug)
+    }
   }
-  return { all: byAuthor.length, categories, authors }
+  return { all, categories, authors, translators }
 }
 
-/** Everyone credited on the books, those with the most books first, then by name. */
-export function libraryShelfAuthors(books: LibraryBookSummary[]): LibraryShelfAuthor[] {
+/**
+ * People credited on the books, those with the most books first, then by name:
+ * everyone, or with `kind`, only the authors or only the translators, each
+ * counted by the books that credit them that way.
+ */
+export function libraryShelfAuthors(books: LibraryBookSummary[], kind?: LibraryCreditKind): LibraryShelfAuthor[] {
   const authors = new Map<string, LibraryShelfAuthor>()
   for (const book of books) {
     const seen = new Set<string>()
     for (const person of book.authors ?? []) {
-      if (seen.has(person.slug)) continue
+      if (seen.has(person.slug) || (kind && libraryCreditKind(person) !== kind)) continue
       seen.add(person.slug)
       const entry = authors.get(person.slug)
       if (entry) entry.count++

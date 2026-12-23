@@ -28,6 +28,7 @@ const lessonDuration = computed(() => getLessonDuration(props.lesson))
   <NuxtLink
     v-if="!isStandaloneSectionHeader && isAvailable"
     :to="getLessonPath(courseSlug, lesson.slug)"
+    prefetch-on="interaction"
     class="lesson-item glass-card flex items-center gap-4 py-4 px-5 no-underline text-text-primary"
     :aria-label="`Bài học ${index + 1}: ${lesson.title}`"
   >

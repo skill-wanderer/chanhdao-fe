@@ -32,9 +32,14 @@ const allTabs = computed(() => {
   return tabs
 })
 
+// Lesson pages are built without the "?tab=" of their address, so their HTML has the
+// first tab open. The first render in the browser must match that HTML, or the wrong
+// tab stays highlighted. The tab in the address opens right after.
+const isMounted = useMounted()
+
 const activeTab = computed<TabType>({
   get: () => {
-    const tab = route.query.tab as string
+    const tab = isMounted.value ? route.query.tab as string : undefined
     if (tab && allTabs.value.some(t => t.type === tab)) return tab as TabType
     return allTabs.value[0]?.type ?? 'video'
   },
@@ -57,11 +62,12 @@ function markTabVisited(tab: TabType) {
   completedTabs.value.add(tab)
 }
 
-watch(activeTab, (tab) => {
-  markTabVisited(tab)
-}, { immediate: true })
+// From here on the tab in the address is open, so the first tab is not counted by mistake.
+onMounted(() => {
+  watch(activeTab, markTabVisited, { immediate: true })
+})
 
-const visitedCount = computed(() => completedTabs.value.size)
+const visitedCount = computed(() => completedTabs.value.size || 1)
 const totalTabs = computed(() => allTabs.value.length)
 
 function scrollToSection(id: string) {

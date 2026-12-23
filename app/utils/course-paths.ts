@@ -16,3 +16,8 @@ export function getCoursePath(courseSlug: string): string {
 export function getLessonPath(courseSlug: string, lessonSlug: string): string {
   return `${getCoursePath(courseSlug)}/bai-hoc/${lessonSlug}`
 }
+
+/** The complete lesson, as build/courses wrote it. */
+export function getLessonDataUrl(courseSlug: string, lessonSlug: string): string {
+  return `/_courses/${courseSlug}/${lessonSlug}.json`
+}

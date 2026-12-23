@@ -1,8 +1,8 @@
 import { defineSitemapEventHandler, asSitemapUrl } from '#imports'
+import allCourses from '#courses/catalog'
 import { librarySitemapBooks } from '#library/sitemap-data'
-import allCourses from '~/data/courses'
 import { libraryAuthors, libraryCategories } from '~/data/library'
-import { isVisibleCourse } from '~/types/course'
+import { getAllLessons, isPublishedLesson } from '~/types/course'
 import { libraryAuthorPath, libraryCategoryPath } from '~/types/library'
 import { getCoursePath, getLessonPath } from '~/utils/course-paths'
 
@@ -66,7 +66,7 @@ export default defineSitemapEventHandler(() => {
   }
 
   // Course listing page + individual course pages + all lesson pages
-  for (const course of allCourses.filter(isVisibleCourse)) {
+  for (const course of allCourses) {
     urls.push(
       asSitemapUrl({
         loc: getCoursePath(course.slug),
@@ -76,17 +76,16 @@ export default defineSitemapEventHandler(() => {
       }),
     )
 
-    for (const module of course.modules) {
-      for (const lesson of module.lessons) {
-        urls.push(
-          asSitemapUrl({
-            loc: getLessonPath(course.slug, lesson.slug),
-            lastmod: course.updatedAt || course.createdAt,
-            changefreq: 'monthly',
-            priority: 0.6,
-          }),
-        )
-      }
+    // Section titles and drafts have no page of their own.
+    for (const lesson of getAllLessons(course).filter(isPublishedLesson)) {
+      urls.push(
+        asSitemapUrl({
+          loc: getLessonPath(course.slug, lesson.slug),
+          lastmod: course.updatedAt || course.createdAt,
+          changefreq: 'monthly',
+          priority: 0.6,
+        }),
+      )
     }
   }
 
