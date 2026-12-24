@@ -99,6 +99,7 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'tuyen-hoa': { name: 'Hòa thượng Tuyên Hóa' },
   'thich-minh-dinh': { name: 'Tỳ kheo Thích Minh Định' },
   'ban-phien-dich-viet-ngu': { name: 'Ban Phiên Dịch Việt Ngữ' },
+  'thich-nhuan-chau': { name: 'Thích Nhuận Châu' },
 }
 
 /**
@@ -311,6 +312,18 @@ export const libraryBooks: LibraryBookConfig[] = [
       { author: 'ban-bien-tap-tinh-khong-phap-ngu', role: 'Biên tập' },
     ],
   })),
+  ...Array.from({ length: 10 }, (_, i): LibraryBookConfig => ({
+    course: `kinh-thu-lang-nghiem-giang-giai-tuyen-hoa-quyen-${i + 1}`,
+    series: 'Kinh Thủ Lăng Nghiêm Giảng Giải',
+    volume: `Quyển ${i + 1}`,
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-nhuan-chau', role: 'Việt dịch' }],
+  })),
+  {
+    course: 'kinh-phap-cu',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-minh-chau', role: 'Việt dịch' }],
+  },
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {

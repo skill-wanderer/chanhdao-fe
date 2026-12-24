@@ -9,7 +9,7 @@ export interface ReadingBookPart {
 }
 
 export type ReadingBookInfo = Pick<Course, 'slug' | 'title' | 'excerpt' | 'description' | 'tags'>
-  & { thumbnail: string, instructor: string }
+  & { thumbnail: string, instructor: string, createdAt?: string }
 
 // Books that are only read in Thư viện. Their text is loaded book by book by the
 // library generator, so do not add them to the eager course catalogue (index.ts)
@@ -28,13 +28,15 @@ export function createReadingBook(info: ReadingBookInfo, parts: ReadingBookPart[
     })),
   }))
 
+  const { createdAt = '2026-12-23', ...rest } = info
+
   return {
-    ...info,
+    ...rest,
     id: `course-${info.slug}`,
     difficulty: 'intermediate',
     lessonCount: modules.reduce((count, part) => count + part.lessons.length, 0),
     modules,
-    createdAt: '2026-12-23',
-    updatedAt: '2026-12-23',
+    createdAt,
+    updatedAt: createdAt,
   }
 }
