@@ -98,6 +98,8 @@ const { isFullscreen, isSupported: canFullscreen, toggle: toggleFullscreen } = u
 
 const bookPlace = computed(() => chapter.value.bookStart + chapter.value.bookShare * (finished.value ? 1 : position.value))
 const bookPercent = computed(() => Math.min(100, Math.round(bookPlace.value * 100)))
+/** How much of the book they have read, wherever they are in it now. */
+const readPercent = computed(() => reading.progressFor(bookSlug)?.percent ?? 0)
 const minutesLeft = computed(() => finished.value
   ? 0
   : Math.max(1, Math.ceil((1 - position.value) * chapter.value.words / WORDS_PER_MINUTE)))
@@ -119,23 +121,27 @@ watch(() => settingsOpen.value || helpOpen.value || (panelOpen.value && !isLarge
 })
 
 // ---- Saving the place ----
-// The most recent reading wins on every device, so only reading counts: a page
-// that is just opened, looked at or closed must not undo what was read elsewhere.
+// Only reading counts: a page that is just opened, looked at or closed must not
+// undo what was read, here or elsewhere, nor count as having read up to it.
 
 /** The reader moved, and that is not saved yet. */
 let unsaved = false
+/** They came straight to this place, and have not read on from it yet. */
+let jumped = true
 /** They chose this chapter on a page that showed their latest place. */
 const chosen = import.meta.client && !nuxtApp.isHydrating && reading.settled.value
 
 function saveNow() {
   if (!ready.value) return
   unsaved = false
+  // Looking something up further back does not lose the place.
+  if (jumped && readPercent.value > bookPercent.value) return
   reading.recordProgress({
     bookSlug,
     chapterSlug: chapter.value.slug,
     chapterTitle: chapter.value.title,
     position: position.value,
-    percent: bookPercent.value,
+    ...(jumped ? {} : { percent: bookPercent.value }),
   })
 }
 function saveMoves() {
@@ -144,7 +150,8 @@ function saveMoves() {
 const saveSoon = useDebounceFn(saveMoves, 800)
 
 /** After the reader moved: save the place and put away what was about the old one. */
-function moved() {
+function moved(by: 'reading' | 'jump') {
+  jumped = by === 'jump'
   unsaved = true
   footnote.value = null
   closeMenu()
@@ -261,7 +268,7 @@ async function goTo(slug: string, target: Target, turn: -1 | 0 | 1 = 0) {
   if (busy.value) return
   if (slug === chapter.value.slug) {
     layout.show(placeOf(target))
-    moved()
+    moved('jump')
     return
   }
   pending = { chapter: slug, target, turn }
@@ -292,7 +299,7 @@ function turn(direction: -1 | 1) {
   if (busy.value) return
   pickedHeading.value = null
   if (layout.turn(direction)) {
-    moved()
+    moved('reading')
     return
   }
   const next = direction === 1 ? chapter.value.next : chapter.value.prev
@@ -331,7 +338,9 @@ watch(error, (problem) => {
 })
 
 // The new chapter is in the page: lay it out and show the right place.
-watch(() => chapter.value.slug, (slug) => {
+watch(() => chapter.value.slug, (slug, previous) => {
+  // Going on to the next chapter is reading; going to any other is a jump.
+  jumped = previous !== chapter.value.prev?.slug
   openText(pending?.chapter === slug ? pending.target : { at: 'start' }, pending?.turn ?? 0)
   pending = null
   busy.value = false
@@ -582,7 +591,7 @@ function openResult(result: BookSearchResult, words: string) {
 
 function openHeading(offset: number) {
   layout.show(offset)
-  moved()
+  moved('jump')
   pickedHeading.value = offset
   if (!docked.value) panelOpen.value = false
 }
@@ -604,7 +613,7 @@ const panelProps = computed(() => ({
   chapter: chapter.value,
   headings: headings.value,
   currentHeading: currentHeading.value,
-  percent: bookPercent.value,
+  percent: readPercent.value,
 }))
 const panelEvents = {
   'update:tab': (tab: ReaderPanelTab) => { panelTab.value = tab },
@@ -774,8 +783,8 @@ function onKey(event: KeyboardEvent) {
           'ArrowDown': () => turn(1),
           'PageUp': () => turn(-1),
           'ArrowUp': () => turn(-1),
-          'Home': () => { layout.show('start'); moved() },
-          'End': () => { layout.show('end'); moved() },
+          'Home': () => { layout.show('start'); moved('jump') },
+          'End': () => { layout.show('end'); moved('jump') },
           ...(onControl ? {} : { ' ': () => turn(event.shiftKey ? -1 : 1) }),
         }
       : {}),
@@ -813,7 +822,7 @@ useEventListener(window, 'scroll', () => {
     if (!layout.scrolled()) return
     if (Math.abs(step) > 6 && (!isLarge.value || isFullscreen.value)) barsHidden.value = step > 0 && y > 160
     if (y + window.innerHeight >= document.documentElement.scrollHeight - 4) barsHidden.value = false
-    moved()
+    moved('reading')
   })
 }, { passive: true })
 

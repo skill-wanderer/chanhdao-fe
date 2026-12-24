@@ -7,8 +7,8 @@
  * - changes are queued and sent shortly after they happen, or when the
  *   connection comes back. Nothing leaves the queue until the server has it;
  * - the server copy is pulled on load and then at most once a minute;
- * - for progress, the most recent reading wins (by the time it was read); for
- *   highlights, the most recent edit;
+ * - progress only ever adds up: the furthest reading wins, on every device (see
+ *   utils/reading-progress). For highlights, the most recent edit wins;
  * - what a guest read on this device moves into their account when they
  *   sign in.
  *
@@ -17,6 +17,7 @@
  */
 import type { HighlightColor } from './useReaderHighlights'
 import type { RemoteBookmark, RemoteHighlight, RemoteReadingProgress } from './useLibraryApi'
+import { isFurther } from '~/utils/reading-progress'
 
 export interface ReadingProgress {
   bookSlug: string
@@ -24,7 +25,7 @@ export interface ReadingProgress {
   chapterTitle?: string
   /** Place in the chapter's text, 0–1 (see utils/reader-text). */
   position: number
-  /** Position within the whole book, 0–100. */
+  /** How much of the book has been read, 0–100. Stays when they go back to an earlier place. */
   percent: number
   /** When this was read (ms since epoch). */
   readAt: number
@@ -65,8 +66,11 @@ export const NOTE_LIMIT = 5000
 
 export type ReadingSyncStatus = 'local' | 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
 
+/** 2: progress only adds up. Before, the most recent place won, even if it was further back. */
+const STORE_VERSION = 2
+
 interface StoreData {
-  version: 1
+  version: number
   progress: Record<string, ReadingProgress>
   bookmarks: ReadingBookmark[]
   highlights: ReadingHighlight[]
@@ -85,7 +89,7 @@ const PULL_INTERVAL_MS = 60_000
 
 function emptyData(): StoreData {
   return {
-    version: 1,
+    version: STORE_VERSION,
     progress: {},
     bookmarks: [],
     highlights: [],
@@ -101,7 +105,15 @@ function emptyData(): StoreData {
 function readData(owner: string): StoreData {
   try {
     const raw = localStorage.getItem(STORAGE_PREFIX + owner)
-    return raw ? { ...emptyData(), ...JSON.parse(raw) as Partial<StoreData> } : emptyData()
+    if (!raw) return emptyData()
+    const data: StoreData = { ...emptyData(), ...JSON.parse(raw) as Partial<StoreData> }
+    if (data.version < STORE_VERSION) {
+      data.version = STORE_VERSION
+      // Another device may have set the account back. Send what this one knows
+      // once more; the server keeps whichever is further.
+      if (owner !== GUEST_OWNER) data.pendingProgress = Object.keys(data.progress)
+    }
+    return data
   }
   catch {
     return emptyData()
@@ -278,7 +290,7 @@ function createReadingState() {
 
     for (const entry of guestProgress) {
       const mine = state.data.progress[entry.bookSlug]
-      if (!mine || mine.readAt < entry.readAt) {
+      if (!mine || isFurther(entry, mine)) {
         state.data.progress[entry.bookSlug] = entry
         addUnique(state.data.pendingProgress, entry.bookSlug)
       }
@@ -367,7 +379,14 @@ function createReadingState() {
   }
 
   async function pushPending(data: StoreData): Promise<void> {
+    // First, so that a book that was removed and then opened again starts over.
+    for (const bookSlug of [...data.pendingProgressDeletes]) {
+      if (await sendQueued(`progress:${bookSlug}`, () => api.deleteProgress(bookSlug))) removeValue(data.pendingProgressDeletes, bookSlug)
+    }
+
     for (const bookSlug of [...data.pendingProgress]) {
+      // Removed and opened again just now: the removal has to go first, next time.
+      if (data.pendingProgressDeletes.includes(bookSlug)) continue
       const entry = data.progress[bookSlug]
       if (entry) {
         const sentReadAt = entry.readAt
@@ -383,14 +402,11 @@ function createReadingState() {
         })
         // Keep it queued if it was refused, or if the reader moved on meanwhile.
         if (!sent || data.progress[bookSlug]?.readAt !== sentReadAt) continue
-        // Another device read on after this: continue from there.
-        if (stored && new Date(stored.readAt).getTime() > sentReadAt) data.progress[bookSlug] = fromRemoteProgress(stored)
+        // The account is further in the book: continue from there.
+        const kept = stored && fromRemoteProgress(stored)
+        if (kept && isFurther(kept, entry)) data.progress[bookSlug] = kept
       }
       removeValue(data.pendingProgress, bookSlug)
-    }
-
-    for (const bookSlug of [...data.pendingProgressDeletes]) {
-      if (await sendQueued(`progress:${bookSlug}`, () => api.deleteProgress(bookSlug))) removeValue(data.pendingProgressDeletes, bookSlug)
     }
 
     for (const id of [...data.pendingBookmarks]) {
@@ -457,7 +473,8 @@ function createReadingState() {
     }
     for (const bookSlug of data.pendingProgress) {
       const local = data.progress[bookSlug]
-      if (local && (!progress[bookSlug] || progress[bookSlug]!.readAt <= local.readAt)) progress[bookSlug] = local
+      const remote = progress[bookSlug]
+      if (local && (!remote || !isFurther(remote, local))) progress[bookSlug] = local
     }
     data.progress = progress
     data.bookmarks = mergeItems(remoteBookmarks.map(fromRemoteBookmark), data.bookmarks, data.pendingBookmarks, data.pendingBookmarkDeletes)
@@ -510,20 +527,23 @@ function createReadingState() {
     return syncInFlight
   }
 
-  function recordProgress(entry: Omit<ReadingProgress, 'readAt'>): void {
+  /**
+   * Saves the reader's place. `percent` is how much of the book they have read
+   * by now: it can raise what is saved, never lower it. Leave it out for a place
+   * they went to without reading up to it.
+   */
+  function recordProgress(entry: Omit<ReadingProgress, 'readAt' | 'percent'> & { percent?: number }): void {
     ensureLoaded()
     if (!state.owner) return
     const position = clamp01(entry.position)
     const current = state.data.progress[entry.bookSlug]
-    if (current && current.chapterSlug === entry.chapterSlug && Math.abs(current.position - position) < 0.000_001 && current.percent === entry.percent) {
+    const percent = Math.max(current?.percent ?? 0, entry.percent ?? 0)
+    if (current && current.chapterSlug === entry.chapterSlug && Math.abs(current.position - position) < 0.000_001 && current.percent === percent) {
       return
     }
 
-    state.data.progress[entry.bookSlug] = { ...entry, position, readAt: Date.now() }
-    if (isSignedIn.value) {
-      addUnique(state.data.pendingProgress, entry.bookSlug)
-      removeValue(state.data.pendingProgressDeletes, entry.bookSlug)
-    }
+    state.data.progress[entry.bookSlug] = { ...entry, position, percent, readAt: Date.now() }
+    if (isSignedIn.value) addUnique(state.data.pendingProgress, entry.bookSlug)
     persist()
     scheduleSync()
   }
