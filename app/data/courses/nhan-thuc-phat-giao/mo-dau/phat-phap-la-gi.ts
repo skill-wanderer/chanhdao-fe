@@ -1,0 +1,8 @@
+export default {
+  slug: 'phat-phap-la-gi',
+  title: 'II. Phật pháp là gì?',
+  content: `
+<p>[Nói đến việc] học Phật, ngày nay chúng ta ở rất nhiều địa phương, khu vực, quốc gia nhìn thấy người học Phật càng ngày càng nhiều, nhưng rốt cuộc Phật pháp là gì? Người thật sự có thể nói được rõ ràng, làm cho sáng tỏ thực sự không nhiều. Do đó, đề mục này đích thực là vô cùng quan trọng. Trước đây ở Trung Quốc, vào những năm đầu Dân Quốc, hình như là năm Dân Quốc thứ 12, khi đó có một vị tiên sinh tên là Âu Dương Cánh Vô, tôi nghĩ những người có hiểu biết đôi chút đối với Phật giáo thời cận đại của Trung Quốc đều biết đại sư Âu Dương. Ông đã từng ở trường Đại học Trung Sơn Đệ Tứ tổ chức một buổi diễn giảng, đề mục của ông là: <em>“Phật pháp không phải là tôn giáo, không phải là triết học, mà là điều người thời nay không thể thiếu.”</em> Lần diễn giảng ấy quả thật đã làm chấn động cả giới Phật giáo Trung Quốc. Bởi vì thông thường mọi người đều xem Phật giáo là tôn giáo. Vì sao Phật giáo không phải là tôn giáo? Trong giới học thuật, đặc biệt là giới học thuật Nhật Bản đã xem Phật giáo thành triết học, đại sư Âu Dương nói Phật giáo cũng không phải triết học. Nhưng rốt cuộc Phật giáo là gì thì ông ấy không nói. Ông chỉ nói, “là điều mà người thời nay không thể thiếu”, chính là điều mà người thời nay nhất định phải học tập.</p>
+<p>Lần diễn giảng này, do học trò của ông là cư sĩ Vương Ân Dương ghi chép lại và lưu thông, cũng rất nổi tiếng vào những năm đầu Dân Quốc. Vào năm 1977, tôi ở thư viện Phật Giáo Trung Hoa Hồng Kông xem thấy bản chép của buổi diễn giảng này, sau đó tôi mang đến Đài Loan in lại, cũng đã lưu thông không ít. Sau khi chúng tôi đọc xong quyển sách nhỏ này thì cảm thấy quan điểm của ông rất chính xác.</p>
+`,
+}

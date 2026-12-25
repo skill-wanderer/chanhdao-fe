@@ -1029,6 +1029,10 @@ html[data-reader-layout='paged'] .is-bars-hidden .reader-bar { border-color: tra
   right: 0.35rem;
 }
 
+/* A note that sets out a table keeps its ruled cells in the popup. */
+.reader-note table { width: 100%; border-collapse: collapse; font-size: 0.82em; }
+.reader-note :is(th, td) { padding: 0.3em 0.4em; border: 1px solid var(--r-border); text-align: left; vertical-align: top; }
+
 @media (min-width: 640px) {
   .reader-note {
     inset: var(--note-top, 5rem) auto auto var(--note-left, 1rem);

@@ -100,6 +100,13 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'thich-minh-dinh': { name: 'Tỳ kheo Thích Minh Định' },
   'ban-phien-dich-viet-ngu': { name: 'Ban Phiên Dịch Việt Ngữ' },
   'thich-nhuan-chau': { name: 'Thích Nhuận Châu' },
+  'luu-thua-phu': { name: 'Cư sĩ Lưu Thừa Phù' },
+  'phap-am-tuyen-luu': { name: 'Pháp Âm Tuyên Lưu' },
+  'minh-tri': { name: 'Minh Trí' },
+  'hanh-chon': { name: 'Hạnh Chơn' },
+  'lien-hai': { name: 'Liên Hải' },
+  'nhom-dieu-am': { name: 'Nhóm Diệu Âm' },
+  'nhu-thuan': { name: 'Nhu Thuận' },
 }
 
 /**
@@ -323,6 +330,88 @@ export const libraryBooks: LibraryBookConfig[] = [
     course: 'kinh-phap-cu',
     categories: ['kinh-dien'],
     authors: [{ author: 'thich-minh-chau', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-a-di-da-yeu-giai-giang-ky',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'ngau-ich-dai-su', role: 'Yếu Giải' },
+      { author: 'luu-thua-phu', role: 'Ghi chép' },
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+    ],
+  },
+  ...Array.from({ length: 3 }, (_, i): LibraryBookConfig => ({
+    course: `thap-thien-nghiep-dao-kinh-giang-ky-quyen-${i + 1}`,
+    series: 'Thập Thiện Nghiệp Đạo Kinh Giảng Ký',
+    volume: `Quyển ${i + 1}`,
+    categories: ['kinh-dien'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'phap-am-tuyen-luu', role: 'Việt dịch' },
+      { author: 'minh-tri', role: 'Chủ biên, hiệu đính' },
+    ],
+  })),
+  {
+    course: 'nhan-thuc-phat-giao',
+    categories: ['phat-hoc-can-ban', 'khai-thi'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'minh-tri', role: 'Việt dịch' },
+      { author: 'nhu-thuan', role: 'Việt dịch' },
+    ],
+  },
+  {
+    course: 'lieu-pham-tu-huan',
+    categories: ['khai-thi', 'phat-hoc-can-ban'],
+    authors: ['phap-su-tinh-khong', { author: 'phap-am-tuyen-luu', role: 'Việt dịch' }],
+  },
+  {
+    course: 'tinh-nghiep-tam-phuoc',
+    categories: ['tinh-do', 'khai-thi'],
+    authors: ['phap-su-tinh-khong'],
+  },
+  {
+    course: 'tinh-khong-phap-su-gia-ngon-luc',
+    categories: ['khai-thi', 'tinh-do'],
+    authors: ['phap-su-tinh-khong', { author: 'vong-tay-cu-si', role: 'Việt dịch' }],
+  },
+  {
+    course: 'dai-the-chi-bo-tat-niem-phat-vien-thong-chuong',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'hanh-chon', role: 'Việt dịch' },
+      { author: 'lien-hai', role: 'Việt dịch' },
+    ],
+  },
+  {
+    course: 'dai-the-chi-bo-tat-niem-phat-vien-thong-chuong-luoc-giang',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'luu-thua-phu', role: 'Bút ký' },
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+    ],
+  },
+  {
+    course: 'quan-the-am-bo-tat-nhi-can-vien-thong-chuong',
+    categories: ['kinh-dien'],
+    authors: [
+      'phap-su-tinh-khong',
+      { author: 'hanh-chon', role: 'Việt dịch' },
+      { author: 'lien-hai', role: 'Việt dịch' },
+    ],
+  },
+  {
+    course: 'quan-vo-luong-tho-phat-kinh-so-sao-dien-nghia',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: ['phap-su-tinh-khong', { author: 'nhu-hoa', role: 'Việt dịch' }],
+  },
+  {
+    course: 'dia-tang-bo-tat-bon-nguyen-kinh-giang-ky',
+    categories: ['kinh-dien'],
+    authors: ['phap-su-tinh-khong', { author: 'nhom-dieu-am', role: 'Việt dịch' }],
   },
 ]
 
