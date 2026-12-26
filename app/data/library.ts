@@ -308,6 +308,14 @@ export const libraryBooks: LibraryBookConfig[] = [
     authors: ['thich-giac-khang', { author: 'nhom-phap-am-su-khang', role: 'Biên tập' }],
     description: 'Toàn văn bài giảng Pháp môn Tịnh Độ tại Tịnh Xá Ngọc Lợi – Bạc Liêu (10 – 12/11/2007), gồm Lời Ngỏ, Lời Nói Đầu và 13 chương giảng giải chi tiết.',
   },
+  // Tập 1: Phần 1–18, Tập 2: Phần 19–30, Tập 3: Phần 31–37.
+  ...Array.from({ length: 3 }, (_, i): LibraryBookConfig => ({
+    course: `phap-mon-tinh-do-tap-${i + 1}`,
+    series: 'Pháp Môn Tịnh Độ',
+    volume: `Tập ${i + 1}`,
+    categories: ['tinh-do', 'khai-thi'],
+    authors: ['thich-giac-khang', { author: 'nhom-phap-am-su-khang', role: 'Biên tập' }],
+  })),
   ...Array.from({ length: 19 }, (_, i): LibraryBookConfig => ({
     course: `kinh-vo-luong-tho-giang-giai-quyen-${i + 1}`,
     series: 'Kinh Vô Lượng Thọ Giảng Giải',

@@ -11,6 +11,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Phật Thuyết A Di Đà Kinh Yếu Giải Giảng Ký (Tịnh Không) | art added |
 | Thập Thiện Nghiệp Đạo Kinh Giảng Ký, Quyển 1–3 (Tịnh Không) | distinct art for all three volumes |
 | Quán Thế Âm and Đại Thế Chí Viên Thông (with Lược Giảng), Tịnh Nghiệp Tam Phước, Gia Ngôn Lục, Địa Tạng Giảng Ký, Quán Kinh Sớ Sao Diễn Nghĩa, Liễu Phàm Tứ Huấn, Nhận Thức Phật Giáo (Tịnh Không) | art added |
+| Pháp Môn Tịnh Độ, Tập 1–3 (Thích Giác Khang) | distinct art for all three volumes |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -464,4 +465,70 @@ warm light pouring out along a stone path between two lotus ponds.
 Text, exactly, elegant serif, gold: at the top "NHẬN THỨC PHẬT GIÁO"; at the
 bottom "Pháp sư Tịnh Không".
 No people, no watermark, no logo, no other text.
+```
+
+## Pháp Môn Tịnh Độ – Tập 1 to 3 – Thích Giác Khang
+
+All three covers use Vietnamese text typeset separately in Times New Roman,
+with a bold title and an italic lecture range.
+
+The three volumes share one design, in the style of the cover of Những Điểm
+Thiết Yếu Của Người Tu Tịnh Độ: attach
+`public/images/courses/nhung-diem-thiet-yeu-cua-nguoi-tu-tinh-do.jpg` as the
+style reference. Only the picture in the middle and the range of lectures
+differ.
+
+The site adds the volume number. Keep the bottom 280 px of the 1200 px cover
+clear (the author's name sits higher than on the reference), so the label sits
+below the author even on the 112 px wide mobile shelf.
+
+### Tập 1 – the western sun
+
+`public/images/courses/phap-mon-tinh-do-tap-1.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: an ornate dark
+brown frame with golden lotus corners around a cream parchment centre, faint
+cloud motifs, soft golden light, calm, generous empty space.
+Subject: a golden lotus bud beginning to open on gently rippling water, a large
+soft setting sun low in the west behind it.
+Text, exactly, elegant serif, dark brown: near the top "PHÁP MÔN TỊNH ĐỘ" and
+below it "Bài giảng Phần 1 – 18"; under the picture, with a small golden divider,
+"Cố Hòa thượng Thích Giác Khang". Leave the bottom quarter of the parchment and
+frame free of text and important detail.
+No people, no volume number, no watermark, no logo, no other text.
+```
+
+### Tập 2 – reciting with one mind
+
+`public/images/courses/phap-mon-tinh-do-tap-2.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: an ornate dark
+brown frame with golden lotus corners around a cream parchment centre, faint
+cloud motifs, soft golden light, calm, generous empty space.
+Subject: a half-open golden lotus on still water, a wooden string of prayer beads
+coiled around it, quiet rings spreading across the surface.
+Text, exactly, elegant serif, dark brown: near the top "PHÁP MÔN TỊNH ĐỘ" and
+below it "Bài giảng Phần 19 – 30"; under the picture, with a small golden divider,
+"Cố Hòa thượng Thích Giác Khang". Leave the bottom quarter of the parchment and
+frame free of text and important detail.
+No people, no volume number, no watermark, no logo, no other text.
+```
+
+### Tập 3 – rebirth in the lotus
+
+`public/images/courses/phap-mon-tinh-do-tap-3.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: an ornate dark
+brown frame with golden lotus corners around a cream parchment centre, faint
+cloud motifs, soft golden light, calm, generous empty space.
+Subject: a great lotus in full bloom rising above a lotus pond, an empty lotus
+seat at its heart, long gentle rays of light descending from the upper left.
+Text, exactly, elegant serif, dark brown: near the top "PHÁP MÔN TỊNH ĐỘ" and
+below it "Bài giảng Phần 31 – 37"; under the picture, with a small golden divider,
+"Cố Hòa thượng Thích Giác Khang". Leave the bottom quarter of the parchment and
+frame free of text and important detail.
+No people, no volume number, no watermark, no logo, no other text.
 ```
