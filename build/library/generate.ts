@@ -5,6 +5,7 @@
  *   books/<book>.json             one book: details and table of contents
  *   books/<book>/<chapter>.json   one chapter: clean HTML, materials, prev/next
  *   search/<book>.json            plain text of the book, for search in the reader
+ *   covers/<book>.webp            small copy of the cover, for lists (see ./covers.ts)
  *
  * Pages fetch one of these files at a time, so reading a chapter downloads
  * only that chapter instead of the bundle that holds every course. The author
@@ -33,11 +34,13 @@ import {
   libraryBookPath,
   libraryCategoryPath,
   libraryChapterPath,
+  libraryThumbUrl,
   LIBRARY_BASE_PATH,
   LIBRARY_RESERVED_SLUGS,
 } from '../../app/types/library'
 import { getCoursePath, getLessonPath } from '../../app/utils/course-paths'
 import { checkLibraryCatalog, formatCredits, resolveBookCatalog, type LibraryCatalog } from './catalog'
+import { writeSmallCover } from './covers'
 import { cleanChapterHtml } from './html'
 
 /** Reading speed for Vietnamese text, in words (syllables) per minute. */
@@ -51,6 +54,8 @@ interface Logger {
 export interface GenerateLibraryOptions {
   rootDir: string
   srcDir: string
+  /** Where the site's own files are, such as the covers. */
+  publicDir: string
   outDir: string
   logger?: Logger
 }
@@ -219,7 +224,7 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
 }
 
 export async function generateLibrary(options: GenerateLibraryOptions): Promise<GenerateLibraryResult> {
-  const { rootDir, srcDir, outDir, logger } = options
+  const { rootDir, srcDir, publicDir, outDir, logger } = options
   const jiti = createJiti(import.meta.url, {
     alias: { '~': srcDir, '@': srcDir, '~~': rootDir, '@@': rootDir },
     moduleCache: false,
@@ -263,6 +268,10 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
       logger?.warn(`Thư viện: course "${config.course}" has no lesson text yet, so it is not in the library.`)
       continue
     }
+
+    const thumb = await writeSmallCover(summary.cover, publicDir, join(outDir, 'covers', `${book.slug}.webp`))
+    if (thumb.written) summary.thumb = libraryThumbUrl(book.slug)
+    if (thumb.problem) logger?.warn(`Thư viện: "${book.slug}" has no small cover, so phones load the full one. ${thumb.problem}`)
 
     index.books.push(summary)
     await writeJson(join(outDir, 'books', `${book.slug}.json`), book)

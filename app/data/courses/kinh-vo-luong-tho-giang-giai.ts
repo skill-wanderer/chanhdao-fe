@@ -25,7 +25,7 @@ export function createVolume(volume: number, excerpt: string, parts: { slug: str
     title: `Kinh Vô Lượng Thọ Giảng Giải – Quyển ${volume}`,
     excerpt,
     description: `Phật Thuyết Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác Kinh Giảng Giải. ${excerpt}`,
-    thumbnail: '/images/courses/kinh-vo-luong-tho-giang-giai.svg',
+    thumbnail: '/images/courses/kinh-vo-luong-tho-giang-giai.jpg',
     difficulty: 'intermediate',
     lessonCount: modules.reduce((count, part) => count + part.lessons.length, 0),
     modules,

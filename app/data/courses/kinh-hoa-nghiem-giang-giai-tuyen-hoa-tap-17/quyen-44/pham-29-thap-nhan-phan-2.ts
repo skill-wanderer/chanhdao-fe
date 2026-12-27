@@ -1,0 +1,132 @@
+export default {
+  slug: 'pham-29-thap-nhan-phan-2',
+  title: 'Phẩm 29: Thập Nhẫn (phần 2)',
+  content: `
+<h3>THỨ BẢY, NHƯ VANG NHẪN</h3>
+<blockquote>
+<p>Phật tử! Thế nào là như vang nhẫn của đại Bồ Tát?</p>
+<p>Phật tử! Đại Bồ Tát nầy, nghe Phật thuyết pháp, quán các pháp tánh, tu học thành tựu, đến nơi bờ kia, biết tất cả âm thanh, đều giống như vang, không đến, không đi, thị hiện như vậy.</p>
+</blockquote>
+<p>Bồ Tát Phổ Hiền lại gọi một tiếng các vị đệ tử của Phật! Thế nào là như vang nhẫn của đại Bồ Tát tu? Các vị đệ tử của Phật! Vị đại Bồ Tát này, Ngài luôn luôn lắng nghe chư Phật diễn nói tất cả các pháp, dùng trí huệ để quán sát pháp tánh của tất cả các pháp, y pháp để tu học, thành tựu pháp môn tu hành, đến được Niết Bàn bờ bên kia. Bồ Tát biết hết thảy tất cả âm thanh, đều giống như tiếng vang, chẳng đến, cũng chẳng đi, đó đều là thị hiện mà thôi.</p>
+<blockquote>
+<p>Phật tử! Đại Bồ Tát nầy, quán tiếng Như Lai, chẳng từ trong ra, chẳng từ ngoài ra, cũng chẳng từ trong ngoài mà ra. Chỉ biết tiếng đó, chẳng trong, chẳng ngoài, chẳng trong ngoài ra, mà có thể thị hiện khéo léo danh từ câu văn, thành tựu diễn nói.</p>
+</blockquote>
+<p>Các vị đệ tử của Phật! Vị đại Bồ Tát nầy, Ngài có thể quán sát âm thanh của Phật phát ra, chẳng phải từ bên trong phát ra, cũng chẳng phải từ bên ngoài phát ra, cũng chẳng phải ở trung gian trong ngoài phát ra. Tuy Bồ Tát biết rõ âm thanh đó, chẳng phải từ bên trong bên ngoài phát ra, nhưng có thể thị hiện khéo léo danh từ câu văn, thành tựu để diễn nói tất cả các pháp.</p>
+<blockquote>
+<p>Ví như tiếng vang hang động, do duyên mà khởi, với pháp tánh chẳng có trái nhau, khiến cho các chúng sinh, tuỳ loại đều hiểu, mà được tu học.</p>
+<p>Như phu nhân của trời Đế Thích, con gái của vua A tu la, tên là Xá Chi. Ở trong một tiếng, mà vang ra ngàn thứ tiếng, tâm cũng chẳng nghĩ làm ra như vậy.</p>
+<p>Đại Bồ Tát cũng lại như thế, vào cõi không phân biệt, thành tựu thiện xảo tuỳ loại tiếng. Ở trong vô biên thế giới, luôn chuyển bánh xe pháp.</p>
+</blockquote>
+<p>Ví như hang động truyền thanh, tiếng nói trong hang núi sẽ hồi lại. Trong hang động lớn tiếng niệm « Nam Mô A Di Đà Phật », tích tắc sẽ dội lại tiếng « Nam Mô A Di Đà Phật », đó tức là như vang ứng tiếng. Cảnh giới này là do nhân duyên mà khởi, song với pháp tánh bổn lai chẳng trái với nhau. Thứ tiếng đó, khiến cho tất cả chúng sinh tuỳ loại đều hiểu được, dù nói với bất cứ loài chúng sinh nào, nghe được đều hiểu rõ ràng, đều y theo pháp tu hành.</p>
+<p>Giống như phu nhân của trời Đế Thích, cô ta là con gái của vua A tu la, tên là Xá Chi. Cô ta ở trong một thứ tiếng, phát ra ngàn thứ tiếng. Đó là tự nhiên biến hoá ra, chẳng phải do tâm cô ta nghĩ làm ra tiếng ấy. Tóm lại, không cần tâm nghĩ, mà có thể thành tựu tiếng đó. Nếu dùng tâm để nghĩ, thì thành vọng tưởng, do đó :</p>
+<p class="text-center">« Vô tâm là cảm ứng,<br>
+Có tâm là vọng tưởng ».</p>
+<p>Đủ thứ tiếng êm tai của cô Xá Chi, khiến cho ai ai cũng đều hoan hỉ thưởng thức.</p>
+<p>Đại Bồ Tát cũng lại như thế, chứng được cảnh giới không phân biệt, thành tựu thiện xảo tiếng tuỳ loại, để giáo hoá chúng sinh. Tóm lại, Bồ Tát đến nơi nào giáo hoá chúng sinh, thì dùng ngôn ngữ ở địa phương đó để nói pháp, hoặc giáo hoá loại chúng sinh nào, thì dùng ngôn ngữ của loài chúng sinh đó để thuyết pháp. Ví như, thấy ngựa thì dùng lời nói của ngựa để thuyết pháp, thấy bò thì dùng lời nói bò để thuyết pháp. Bồ Tát ở trong vô biên thế giới, thường chuyển bánh xe diệu pháp, không có lúc nào ngừng nghỉ.</p>
+<blockquote>
+<p>Bồ Tát nầy khéo hay quán sát tất cả chúng sinh, dùng tướng lưỡi rộng dài mà vì họ diễn nói, âm thanh đó vô ngại, khắp mười phương cõi nước, khiến tuỳ sở nghi, nghe pháp đều khác nhau. Tuy biết tiếng không khởi mà khắp hiện âm thanh. Tuy biết vô sở thuyết mà diễn nói các pháp, diệu âm bình đẳng, tuỳ loại đều hiểu được, đều dùng trí huệ mà thấu đạt được.</p>
+</blockquote>
+<p>Vị đại Bồ Tát nầy, Ngài khéo hay quán sát nhân duyên của tất cả chúng sinh, mà vì chúng sinh thuyết pháp (dùng tướng lưỡi rộng dài, tức là thuyết pháp). Ngài quán sát căn tánh, nên nói pháp gì, thì nói pháp đó. Do đó : « Quán cơ thí giáo, vì người thuyết pháp ». Bồ Tát dùng tướng lưỡi rộng dài, mà vì chúng sinh diễn nói tất cả diệu pháp, âm thanh đó viên dung vô ngại, khắp cùng mười phương cõi nước chư Phật, Bồ Tát tuỳ căn cơ mà vì họ nói pháp, chúng sinh đợi diệu pháp nầy để khai thị. Do đó :</p>
+<p class="text-center">« Bồ Tát một tiếng diễn nói pháp,<br>
+Chúng sinh theo loài đều hiểu được »,</p>
+<p>Đó tức là đạo lý nghe pháp đều khác nhau. Ngộ nghĩa lý cũng có sâu có cạn, có nhiều có ít. Đây chẳng phải là tâm Bồ Tát thiên lệch, mà là quan hệ tâm lượng lớn nhỏ của chúng sinh. Chúng sinh tâm lượng lớn, thì được nhiều hơn một chút; chúng sinh tâm lượng nhỏ thì ít hơn một chút. Đó là vấn đề tâm lượng lớn nhỏ của chúng sinh, chứ chẳng phải tâm phân biệt của Bồ Tát. Bồ Tát có tư tưởng vô duyên đại từ, đồng thể đại bi, một luật bình đẳng giống nhau, không phân biệt xa gần dày mỏng, đều là chúng sinh mà Ngài phải độ.</p>
+<p>Tuy Bồ Tát biết âm thanh chẳng khởi chẳng diệt, nhưng khắp cùng hết thảy thế giới, mà hiện hiện ra âm thanh, vì chúng sinh thuyết pháp. Tuy Bồ Tát biết vô ngôn thuyết tướng, vô văn tự tướng, vô tâm duyên tướng, cho dù tâm tưởng niệm cũng không còn, hà huống có thể nói ra ? Bổn lai ngôn ngữ tánh không, nói mà không nói. Tuy nhiên biết vô sở thuyết, nhưng vẫn phải đối với tất cả chúng sinh diễn nói tất cả các pháp, khiến cho chúng sinh nghe pháp khai ngộ. Âm thanh vi diệu của Bồ Tát diễn nói pháp môn bình đẳng, chúng sinh tuỳ theo loài đều hiểu được. Hết thảy chúng sinh đều vận dụng trí huệ mà thấu đạt được đạo lý thật tướng của các pháp.</p>
+<blockquote>
+<p>Đó là như vang nhẫn thứ bảy của đại Bồ Tát.</p>
+</blockquote>
+<p>Đó tức là pháp môn nhẫn thứ bảy của đại Bồ Tát tu, gọi là như vang nhẫn.</p>
+<h3>THỨ TÁM, NHƯ ẢNH NHẪN</h3>
+<blockquote>
+<p>Phật tử! Thế nào là như ảnh nhẫn của đại Bồ Tát? Phật tử! Đại Bồ Tát nầy, chẳng sinh ở thế gian, chẳng diệt ở thế gian. Chẳng ở trong thế gian, chẳng ở ngoài thế gian. Chẳng tu hành ở thế gian, chẳng phải chẳng tu hành ở thế gian. Chẳng đồng nơi ở thế gian, chẳng khác nơi ở thế gian. Chẳng qua lại ở thế gian, chẳng phải chẳng qua lại ở thế gian. Chẳng trụ ở thế gian, chẳng phải chẳng trụ ở thế gian. Chẳng phải là thế gian, chẳng phải là xuất thế gian.</p>
+</blockquote>
+<p>Bồ Tát Phổ Hiền lại gọi một tiếng các vị đệ tử của Phật! Thế nào là như ảnh nhẫn của đại Bồ Tát tu? Các vị đệ tử của Phật! Vị đại Bồ Tát nầy, chẳng phải sinh tại thế gian, chẳng phải diệt tại thế gian, cũng chẳng phải ở trong thế gian, cũng chẳng phải ở ngoài thế gian. Đó là tự tại của Bồ Tát, vô câu vô thúc, vô quái vô ngại, cho nên chẳng giống với phàm phu.</p>
+<p>Bồ Tát cũng chẳng phải tu hành tại thế gian, cũng chẳng phải chẳng tu hành tại thế gian, chẳng phải đồng nơi ở thế gian, chẳng phải khác nơi ở thế gian, chẳng phải qua lại ở thế gian, chẳng phải chẳng qua lại nơi thế gian, chẳng phải trụ nơi thế gian, chẳng phải chẳng trụ nơi thế gian, cũng chẳng phải tu pháp nhập thế, cũng chẳng phải tu pháp xuất thế gian, tức là ở giữa nhập thế xuất thế, xuất thế nhập thế.</p>
+<blockquote>
+<p>Chẳng tu hành Bồ Tát hạnh, chẳng xả bỏ đại nguyện, chẳng thật, chẳng không thật. Tuy thường hành tất cả Phật pháp, mà làm được tất cả việc thế gian, chẳng tuỳ theo dòng thế gian, cũng chẳng trụ dòng pháp.</p>
+</blockquote>
+<p>Bồ Tát tuy tu hành Bồ Tát hạnh, nhưng cũng chẳng chấp trước Bồ Tát hạnh, cũng chẳng xả bỏ đại nguyện của Bồ Tát. Pháp môn của Bồ Tát tu, Ngài cũng chẳng chấp trước là thật, cũng chẳng chấp là chẳng thật, tất cả đều không chấp trước. Bồ Tát tuy thường tu hành hết thảy tất cả Phật pháp, mà biện lý được tất cả việc thế gian, cũng chẳng xả tục đế thế gian, mà tu chân đế. Tuy tu chân đế, mà chẳng lìa tục đế thế gian. Ngài làm sở vô sự, pháp thế gian tức là pháp xuất thế gian, pháp xuất thế gian tức là pháp thế gian. Chẳng có mọi sự phân biệt và mọi sự chấp trước. Bồ Tát tuy xử lý tất cả tục đế pháp thế gian, nhưng Ngài vẫn tuỳ duyên bất biến, chẳng có chấp trước. Lại có thể bất biến tuỳ duyên, chẳng chấp trước vào dòng pháp.</p>
+<blockquote>
+<p>Ví như mặt trời mặt trăng, người nam người nữ, nhà cửa núi rừng, sông suối các thứ vật.</p>
+</blockquote>
+<p>Giống như mặt trời và mặt trăng. Lại giống như người nam và người nữ. Lại giống như nhà cửa và núi rừng, lại giống như sông ngòi và suối chảy các thứ vật.</p>
+<blockquote>
+<p>Đều hiện bóng ở trong vật thanh tịnh, như trong dầu, trong nước, trong thân, trong châu báu, trong gương sáng.</p>
+</blockquote>
+<p>Phàm là vật thanh tịnh, thì đều hiện ra hình bóng của nó, như ở trong dầu, ở trong nước, ở trong thân, ở trong châu báu, ở trong gương sáng.</p>
+<blockquote>
+<p>Bóng và dầu .v.v… chẳng một, chẳng khác, chẳng lìa, chẳng hợp. Trong dòng nước chảy cũng chẳng bị trôi đi, ở trong ao giếng cũng chẳng bị chìm mất. Tuy hiện ở trong đó, mà không chấp trước.</p>
+</blockquote>
+<p>Bóng và dầu .v.v… các thứ vật, chẳng phải một, chẳng phải hai, chẳng lìa khỏi, chẳng hợp lại. Bóng và dầu ở trong nước cũng chẳng trôi đi, ở trong ao giếng cũng chẳng chìm đắm. Tuy nhiên hiện ở trong đó, bóng và dầu đều không chấp trước.</p>
+<blockquote>
+<p>Các chúng sinh biết ở nơi đây có bóng đó hiện, cũng biết ở nơi kia không có bóng như vậy. Vật xa, vật gần, tuy đều hiện bóng, bóng chẳng tuỳ vật mà có gần xa.</p>
+</blockquote>
+<p>Ở trước có nói tất cả chúng sinh biết ở nơi đây có bóng nầy hiện ra, cũng biết ở nơi kia chẳng có bóng như vậy. Vật xa và vật gần, tuy đều hiện bóng, nhưng bóng chẳng tuỳ vật mà có gần xa, nghĩa là vật có gần xa, mà bóng chẳng có gần xa.</p>
+<blockquote>
+<p>Đại Bồ Tát cũng lại như thế, biết thân mình và thân họ, tất cả đều là cảnh giới của trí, không cho là hai, rằng mình và họ khác nhau, mà nơi cõi nước mình, nơi cõi nước họ đều khác biệt, một thời hiện khắp.</p>
+</blockquote>
+<p>Đại Bồ Tát cũng tình hình như thế, biết tâm thân của mình và tâm thân của người khác, tất cả đều vì có trí huệ, mới biết có cảnh giới như thế. Thân mình và thân họ, không cho đó là hai, nói rằng thân mình và thân họ có sự phân biệt, mà đối với cõi nước của mình ở, đối với cõi nước của họ ở đều khác biệt, một thời hiện ra khắp đủ thứ cõi nước.</p>
+<blockquote>
+<p>Như trong hạt giống, không có rễ mầm thân đốt nhánh lá, mà hay sinh ra các việc như thế. Đại Bồ Tát cũng lại như thế, ở trong pháp không hai, phân biệt hai tướng, phương tiện khéo léo, thông đạt vô ngại.</p>
+</blockquote>
+<p>Giống như ở trong hạt giống, vốn chẳng có rễ, mầm, thân, đốt, nhánh, lá .v.v… mà hay sinh ra các việc như thế. Đại Bồ Tát cũng lại như thế, ở trong pháp không hai, miễn cưỡng phân biệt có hai tướng, vốn chẳng có hai tướng, nhưng dùng phương tiện khéo léo để nói thành hai tướng, thông đạt đạo lý hai mà chẳng hai, chẳng hai mà hai, viên dung vô ngại.</p>
+<blockquote>
+<p>Đó là như ảnh nhẫn thứ tám của đại Bồ Tát.</p>
+</blockquote>
+<p>Đó tức là pháp môn nhẫn thứ tám của đại Bồ Tát, gọi là như ảnh nhẫn.</p>
+<h3>THỨ CHÍN, NHƯ HOÁ NHẪN</h3>
+<blockquote>
+<p>Đại Bồ Tát thành tựu nhẫn nầy, tuy chẳng qua đến mười phương cõi nước, mà có thể hiện khắp tất cả cõi Phật, cũng chẳng lìa đây, cũng chẳng đến kia. Như bóng hiện khắp, sở hành vô ngại, khiến cho các chúng sinh thấy thân khác nhau. Đồng tướng kiên thật nơi thế gian, mà đây khác biệt tức chẳng khác biệt, khác và chẳng khác không có chướng ngại. Bồ Tát nầy, từ nơi chủng tánh Như Lai mà sinh ra, thân lời và ý thanh tịnh vô ngại, nên đắc được thân vô biên sắc tướng thanh tịnh.</p>
+</blockquote>
+<p>Đại Bồ Tát thành tựu nhẫn nầy, sắc thân của Ngài tuy chẳng qua đến mười phương cõi nước, mà có thể hiện khắp tất cả cõi Phật, cũng chẳng lìa khỏi cõi nước của mình ở, cũng chẳng đến cõi nước chư Phật. Giống như bóng hiện khắp mọi nơi có ánh sáng, Bồ Tát hành pháp môn nầy, có thần thông tự tại thiên biến vạn hoá, do đó mà sở hành vô ngại, khiến cho tất cả chúng sinh nhìn thấy được thân Bồ Tát khác nhau, đồng như tướng kiên thật nơi thế gian. Tuy nhiên sự khác nhau đó, nhưng vẫn là một dạng. Giống nhau và khác nhau, chẳng có sự chướng ngại, do đó : « Viên dung vô ngại », có thể nói là giống, cũng có thể nói là khác.</p>
+<p>Vị Bồ Tát nầy, từ nơi chủng tánh của Phật mà sinh ra, thân cũng thanh tịnh, lời cũng thanh tịnh và ý cũng thanh tịnh, ba nghiệp thanh tịnh, chẳng có chướng ngại, bởi vậy, cho nên đắc được diệu sắc thân vô biên sắc tướng thanh tịnh.</p>
+<blockquote>
+<p>Phật tử! Thế nào là như hoá nhẫn của đại Bồ Tát ? Phật tử! Đại Bồ Tát nầy, biết tất cả thế gian thảy đều như hoá.</p>
+</blockquote>
+<p>Bồ Tát Phổ Hiền lại gọi một tiếng các vị đệ tử của Phật! Thế nào là như hoá nhẫn của đại Bồ Tát tu? Các vị đệ tử của Phật! Ngài biết tất cả thế gian đều như hoá mà có, chẳng thật.</p>
+<blockquote>
+<p>Đó là : Tất cả chúng sinh ý nghiệp hoá, vì giác tưởng khởi lên. Tất cả thế gian các hành vi hoá, vì phân biệt khởi lên. Tất cả khổ vui điên đảo hoá, vì vọng chấp lấy sở khởi. Tất cả thế gian chẳng thật pháp hoá, vì lời nói sở hiện. Tất cả phiền não phân biệt hoá, vì tưởng nhớ khởi lên.</p>
+</blockquote>
+<p>Tất cả chúng sinh ý nghiệp chẳng thanh tịnh mà có biến hoá. Giống như chúng ta hôm nay muốn làm việc này, ngày mai lại muốn làm việc khác; hôm nay muốn xuất gia tu đạo, ngày mai lại muốn hoàn tục kết hôn, đó tức là ý nghiệp hoá. Ý chẳng nhất định, chẳng có định lực, giữ yên không được, vẫn tuỳ thuận ý nghiệp biến hoá khởi lên. Đó tức là giác quán các ác khởi lên. Giác nầy, chẳng phải là giác tốt, mà là ngu giác, tức cũng là nghĩ muốn biết thế nào là ngu si ? Sao lại có thể đoạ địa ngục ? Sao lại không thể giữ quy cụ ? Giác tưởng nầy tức là tà tri tà kiến. Có tà tri tà kiến rồi, thì sẽ chi phối bạn điên đảo, hồ đồ, cho nên tu đạo chẳng dễ dàng.</p>
+<p>Chúng ta người tu đạo, phải nhận thức rõ ràng sáu tên tặc (mắt, tai, mũi, lưỡi, thân, ý), đừng chạy theo chúng, vì chúng hay tạo ra cho bạn rất nhiều phiền não, khiến cho bạn sinh phiền não, khiến cho bạn sinh ra vô minh. Cho nên người tu đạo, phải có chánh tri chánh kiến, lúc nào cũng phải nghĩ đến tu hành như thế nào, thành tựu đạo nghiệp như thế nào? Nghĩ tưởng như thế tức là chánh tri chánh kiến. Có chánh tri chánh kiến thì sẽ nghĩ tưởng thông suốt, sẽ buông bỏ đặng, không còn chấp trước, do đó : « Tâm không quái ngại ». Nếu cứ nghĩ tà tri tà kiến thì làm gì cũng không tự chủ được, mà tuỳ theo cảnh giới chuyển. Khi bị cảnh giới chuyển thì sẽ điên đảo. Các vị ! Phải đặc biệc chú ý ! Đừng bị cảnh giới chuyển, mà phải chuyển cảnh giới, chìa khoá tu đạo là tại chỗ này.</p>
+<p>Thế gian tất cả hết thảy các hành vi hoá, tức cũng là hết thảy tất cả hành vi của chúng sinh. Tại sao thế gian có những hành vi khác nhau như thế ? Vì do trong tâm của chúng sinh phân biệt mà sinh ra. Chúng sinh thế gian lấy khổ làm vui, lấy vui làm khổ. Vui là nhân của khổ, khổ là quả của vui. Cho nên người tu đạo phải tu khổ hạnh, thì tương lai sẽ đắc được khoái lạc chân chánh (Thường, lạc, ngã, tịnh, bốn đức Niết Bàn). Người không tu hành chỉ tạm thời được khoái lạc, nhưng phải thọ khổ sở lâu dài. Tại sao phải đoạ địa ngục ? Vì tham đồ khoái lạc của thế gian. Tại sao phải sinh về trời ? Vì khi tu hành thì thọ khổ. Chúng sinh chẳng minh bạch đạo lý này, cứ làm những việc điên đảo, chỉ tham đồ khoái lạc trước mắt, chẳng cầu khoái lạc vĩnh cửu. Chúng sinh ngu si, chẳng muốn tạm thời thọ khổ, mà muốn thọ khổ vĩnh viễn, đây tức là điên đảo hoá. Lấy giả làm thật, lấy thật làm giả, nhận giặc làm con, đó là do vọng chấp lấy sở sinh khởi.</p>
+<p>Tất cả hết thảy thế gian đều chẳng thật tại, đều là huyễn hoá, đó là do lời nói biểu hiện. Phàm là do lời nói sở hiện, thì đều không rốt ráo, cho nên nói chẳng phải là thật pháp. Người thế gian đều chạy theo sau phiền não, có phiền não rồi, thì có sự phân biệt; có phân biệt rồi, thì liền có phiền não. Tại sao có phiền não ? Vì có vọng tưởng, có vọng tưởng rồi thì liền có phân biệt, cho nên nói do vọng niệm khởi lên.</p>
+<blockquote>
+<p>Lại có thanh tịnh điều phục hoá, vì không phân biệt sở hiện. Nơi ba đời không chuyển hoá, vì vô sanh bình đẳng. Bồ Tát nguyện lực hoá, vì tu hành rộng lớn. Như Lai đại bi hoá, vì phương tiện thị hiện. Chuyển pháp luân phương tiện hoá, vì trí huệ vô uý biện tài sở thuyết.</p>
+</blockquote>
+<p>Lại có một sự biến hoá thanh tịnh điều phục chúng sinh, giáo hoá chúng sinh, đó là do chẳng có tâm phân biệt biểu hiện. Tại sao ở trong ba đời không thể chuyển hoá ? Vì có pháp môn vô sanh bình đẳng. Bồ Tát dùng đại nguyện đại lực để giáo hoá chúng sinh. Làm thế nào để đắc được đại nguyện đại lực ? Vì phát bồ đề tâm rộng lớn, chân thật tu hành. Phật có tâm đại bi, nhổ sạch khổ của chúng sinh, dùng đủ thứ phương tiện khéo léo để thị hiện, giáo hoá chúng sinh, phát bồ đề tâm, tu vô thượng đạo. Thường chuyển diệu pháp luân, phương tiện giáo hoá chúng sinh. Người có đại trí huệ, mới chuyển được bánh xe pháp. Còn cần phải có tinh thần đại vô uý, cần phải có cảnh giới biện tài vô ngại, mới có thể giảng kinh thuyết pháp, khiến cho chúng sinh đắc được lợi ích Phật pháp.</p>
+<blockquote>
+<p>Bồ Tát như vậy, biết rõ thế gian, xuất thế gian hoá. Biết hiện chứng, biết rộng lớn, biết vô biên, biết như việc, biết tự tại, biết chân thật, chẳng hư vọng thấy có thể khuynh động được, tuỳ sở hành thế gian, cũng chẳng hoại mất.</p>
+</blockquote>
+<p>Bồ Tát biết rõ huyễn hoá của thế gian và xuất thế gian rồi, biết hiện chứng, biết rộng lớn, biết vô biên, biết như việc, biết tự tại, biết chân thật, chẳng phải kiến giải hư vọng có thể khuynh động được, nghĩa là không thể lay động được. Bồ Tát tuy nhiên tuỳ thuận tục đế của thế gian để xử lý tất cả mọi việc, nhưng vẫn không hoại chân đế. Tuy thuận nơi sự, mà chẳng ngại nơi lý; tuy thuận nơi lý, mà chẳng ngại nơi sự. Sự lý viên dung, chân giả chẳng hai, cho nên mới nói cũng chẳng hư hoại mất. Sự bất hoại nầy, có thể nói bất hoại tục đế, do đó « Chân chẳng lìa tục », lại có thể nói chẳng hoại chân đế, do đó « Tục chẳng lìa chân ».</p>
+<blockquote>
+<p>Ví như hoá, chẳng từ tâm khởi, chẳng từ tâm pháp khởi, chẳng từ nghiệp khởi, chẳng thọ quả báo. Chẳng phải thế gian sinh, chẳng phải thế gian diệt, chẳng thể theo đuổi, chẳng thể xúc chạm, chẳng thể ở lâu, chẳng thể ở giây lát, chẳng hành thế gian, chẳng lìa thế gian, chẳng chuyên về một phương, chẳng thuộc khắp các phương, chẳng hữu lượng, chẳng vô lượng, chẳng nhàm, chẳng nghỉ, chẳng phải không nhàm nghỉ, chẳng phàm, chẳng Thánh, chẳng nhiễm, chẳng tịnh, chẳng sinh, chẳng chết, chẳng trí, chẳng ngu, chẳng thấy, chẳng không thấy, chẳng nương thế gian, chẳng vào pháp giới, chẳng thông minh, chẳng đần độn, chẳng lấy chẳng không lấy, chẳng sinh tử, chẳng Niết Bàn, chẳng có, chẳng không có.</p>
+</blockquote>
+<p>Giống như biến hoá, biến hoá là từ không hoá có, từ có hoá không, biến hoá vô cùng. Tuy nhiên là tâm khiến nó biến hoá, nhưng hoá ở đây chẳng phải tâm, cho nên nói hoá chẳng từ tâm khởi, cũng chẳng phải từ tâm pháp khởi, cũng chẳng phải từ nghiệp khởi, cũng chẳng thọ quả báo gì hết. Chẳng phải từ thế gian sinh ra, cũng chẳng phải từ thế gian diệt. Biến hoá ở đây, vốn chẳng có, không thể theo đuổi, không thể xúc chạm. Biến hoá ở đây, chẳng phải ở lâu, chẳng phải ở tạm, chẳng phải hành nơi thế gian, chẳng phải lìa nơi thế gian. Biến hoá ở đây, chẳng chuyên về một phương, cũng chẳng khắp thuộc về nhiều phương. Chẳng phải hữu lượng, chẳng phải vô lượng. Cũng chẳng nhàm mỏi, cũng chẳng nghỉ ngơi. Chẳng phải chẳng nhàm mỏi, chẳng phải chẳng nghỉ ngơi. Biến hoá ở đây, cũng chẳng thuộc về phàm phu, cũng chẳng thuộc về Thánh nhân. Cũng chẳng thuộc về pháp nhiễm, cũng chẳng thuộc về pháp tịnh. Biến hoá ở đây, cũng chẳng có sinh, cũng chẳng có chết. Cũng chẳng phải trí huệ, cũng chẳng phải ngu si. Chẳng phải thấy, cũng chẳng phải chẳng thấy. Biến hoá ở đây, cũng chẳng phải nương thế gian mà sinh, cũng chẳng phải vào pháp giới. Chẳng phải thuộc về thông minh, chẳng phải thuộc về ngu si. Cũng chẳng lấy, cũng chẳng không lấy. Biến hoá ở đây, cũng chẳng thuộc về sinh tử, cũng chẳng thuộc về Niết Bàn. Cũng chẳng thuộc về có, cũng chẳng thuộc về chẳng có.</p>
+<blockquote>
+<p>Bồ Tát phương tiện khéo léo như vậy, tu hành nơi thế gian, tu Bồ Tát đạo. Biết rõ pháp thế gian, phân thân hoá vãng, chẳng chấp thế gian, chẳng thủ lấy thân mình. Nơi thế gian, nơi thân mình, không có phân biệt. Chẳng trụ thế gian, chẳng lìa thế gian, chẳng trụ nơi pháp, chẳng lìa nơi pháp.</p>
+<p>Vì nhờ nguyện xưa, mà chẳng xả bỏ một cõi chúng sinh nào, chẳng điều phục ít cõi chúng sinh, chẳng phân biệt pháp, chẳng phải không phân biệt. Biết các pháp tánh, không đến, không đi. Tuy không chỗ có, mà đầy đủ Phật pháp, biết rõ pháp như hoá, chẳng có, chẳng không.</p>
+</blockquote>
+<p>Bồ Tát giống như sự biến hoá như vậy, dùng đủ thứ pháp môn phương tiện khéo léo, tu hành nơi thế gian hành Bồ Tát đạo. Biết rõ tất cả pháp thế gian, hay phân thân hoá vãng đến mười phương cõi nước chư Phật. Tại mười phương thế giới, chẳng trụ vào nơi thế gian, cũng chẳng chấp lấy thân thể của mình. Chẳng có ngã chấp, chẳng có pháp chấp, cho nên đối với pháp thế gian, đối với thân tướng của mình, chẳng có sự phân biệt. Cũng chẳng trụ vào thế gian, cũng chẳng lìa khỏi thế gian. Cũng chẳng trụ nơi pháp tướng, cũng chẳng lìa khỏi pháp tướng.</p>
+<p>Bồ Tát nhờ vào nguyện lực xưa kia của mình đã phát, cho nên chẳng xả bỏ một cõi chúng sinh nào, chẳng điều phục ít cõi chúng sinh. Chẳng phân biệt nơi pháp, cũng chẳng phải chẳng phân biệt pháp. Biết tất cả pháp tánh, chẳng có một thể tánh, chẳng từ đâu đến, cũng chẳng đi về đâu. Tuy nhiên pháp tánh là không chỗ có, nhưng vẫn dùng phương tiện khéo léo để diễn nói diệu pháp của chư Phật nói, khiến cho tất cả chúng sinh đều đầy đủ Phật pháp. Bồ Tát biết rõ đạo lý của tất cả các pháp, như huyễn như hoá, chẳng có chẳng không.</p>
+<blockquote>
+<p>Phật tử ! Khi đại Bồ Tát an trụ như hoá nhẫn như vậy, thì đều được đầy đủ đạo bồ đề của tất cả chư Phật, lợi ích chúng sinh.</p>
+</blockquote>
+<p>Các vị đệ tử của Phật ! Khi đại Bồ Tát an trụ như hoá nhẫn như vậy, thì Ngài được đầy đủ đạo bồ đề của tất cả chư Phật tu, hay lợi ích tất cả chúng sinh.</p>
+<blockquote>
+<p>Đó gọi là như hoá nhẫn thứ chín của đại Bồ Tát.</p>
+</blockquote>
+<p>Đó tức là pháp môn nhẫn thứ chín của đại Bồ Tát tu, gọi là như hoá nhẫn.</p>
+<blockquote>
+<p>Đại Bồ Tát thành tựu nhẫn này, phàm có làm gì, đều giống như hoá. Ví như hoá sĩ, ở trong tất cả cõi Phật không chỗ nương trụ, ở trong tất cả thế gian không có thủ trước, đối với tất cả Phật pháp không sinh phân biệt, mà hướng về Phật bồ đề không có lười mỏi.</p>
+<p>Tu Bồ Tát hạnh, lìa các điên đảo. Tuy không có thân, mà hiện tất cả thân. Tuy không chỗ ở, mà ở các cõi nước. Tuy không có sắc, mà hiện khắp các sắc. Tuy chẳng chấp thật tế, mà chiếu rõ pháp tánh, bình đẳng viên mãn.</p>
+</blockquote>
+<p>Khi đại Bồ Tát thành tựu thứ nhẫn nầy, thì bất cứ làm gì cũng đều giống như huyễn hoá, cho nên chẳng chấp trước, chẳng bị cảnh giới chuyển. Ví như hoá sĩ, đối với tất cả cõi nước chư Phật không chỗ nương trụ. Tại sao ? Vì nó là biến hoá. Cõi nước biến hoá không thể nương tựa, không thể an trụ. Đối với tất cả thế gian không thủ trước. Tại sao ? Vì nó là biến hoá. Thế gian biến hoá, không thể chấp, không thể trước, mà là độc lập. Đồi với tất cả Phật pháp chẳng sinh phân biệt, nhưng hướng về Phật bồ đề chẳng có khi nào giải đãi. Chẳng giống như phàm phu chúng ta, tu hành hai ngày rưỡi, cảm thấy chẳng thành tựu, thì bỏ sự tu hành, hoặc giải đãi. Mọi người phải biết đạo lý không tu thì không đắc. Do đó : « Ông tu ông đắc, bà tu bà đắc », nghĩa là ai chịu thật tâm tu hành, thì người đó đến được cảnh vui bờ bên kia. Tu hành Bồ Tát hạnh, mới xa lìa tất cả điên đảo mộng tưởng.</p>
+<p>Bồ Tát vốn là người không, pháp không, chẳng chấp trước cái ta, chẳng chấp trước pháp. Tức nhiên chẳng chấp trước cái ta, vậy là chẳng có thân. Tuy nhiên chẳng có thân, nhưng vẫn thị hiện tất cả thân. Tuy không chỗ ở, mà vẫn ở trong mười phương cõi nước chư Phật. Tuy chẳng chấp trước về sắc, mà vẫn hiện khắp trong các sắc. Tuy nhiên chẳng chấp vào thật tế lý thể, mà trí huệ quang minh chiếu khắp pháp tánh, vừa bình đẳng, vừa viên mãn.</p>
+<blockquote>
+<p>Phật tử ! Đại Bồ Tát này, nơi tất cả pháp, không chỗ y chỉ, gọi là bậc giải thoát. Tất cả lỗi lầm, thảy đều xả lìa, gọi là bậc điều phục. Chẳng động chẳng chuyển, vào khắp tất cả chúng hội của Như Lai, gọi là bậc thần thông. Nơi pháp vô sanh, đã được khéo léo, gọi là bậc không thối chuyển. Đủ tất cả lực, Tu Di Thiết Vi không thể làm chướng ngại được, gọi là bậc vô ngại.</p>
+</blockquote>
+<p>Các vị đệ tử của Phật ! Vị đại Bồ Tát này, đối với tất cả các pháp, không chỗ y chỉ, vì chẳng còn chấp trước, cho nên pháp cũng không nương tựa. Có người nói : « Tôi phải học Bồ Tát, chẳng y chỉ vào pháp. Tôi chẳng cần học Phật pháp, vì tôi đối với tất cả pháp, không chỗ y chỉ ». Kiến giải của bạn thật là cao minh, nhưng trí huệ của bạn vẫn không đủ, vẫn là ngu si. Tại sao ? Vì Bồ Tát đã minh bạch tất cả các pháp, nên hay thủ nơi pháp, hay dùng nơi pháp. Pháp với pháp là viên dung vô ngại, cho nên Ngài chẳng y chỉ nơi pháp. Phải biết Bồ Tát phương tiện dụng pháp, giống như dụng nước, khoang đào hướng đông thì chảy hương đông; khoang đào hướng tây, thì chảy hướng tây. Lúc nào dùng, thì lúc đó có, do đó :</p>
+<p class="text-center">« Lấy không hết, dùng không cạn ».</p>
+<p>Bồ Tát có cảnh giới biện tài vô ngại, hỏi gì thì biết đó, có hỏi thì đáp, đạo lý bạn không hiểu mà Ngài hiểu. Nếu bạn đạt đến trình độ nầy, thì mới có thể không y chỉ vào pháp. Hiện tại bạn một pháp cũng không thông : Thế nào là chân như ? Thế nào là thật tướng ? Vẫn không hiểu rõ ràng. Đã không minh bạch, không biết, thì nên y vào pháp tu hành. Nếu vào sâu được tạng kinh, thì trí huệ như biển, lúc đó, mới có thể không y chỉ vào pháp.</p>
+<p>Bồ Tát đối với tất cả các pháp, không chỗ y chỉ, đây tức là Bồ Tát giải thoát. Vì ngã pháp cả hai đều không, cho nên đối với tất cả lỗi lầm thảy đều xả lìa, đây tức là Bồ Tát điều phục. Điều phục gì ? Điều phục thân, điều phục tâm, điều phục tất cả lỗi lầm. Bồ Tát chẳng động chẳng chuyển (chẳng động bổn toà), mà đến khắp đạo tràng chúng hội của mười phương chư Phật, nghe kinh nghe pháp, đây tức là Bồ Tát thần thông. Bồ Tát đối với vô sanh pháp nhẫn, đã đắc được phương tiện khéo léo, để giáo hoá chúng sinh, đây tức là Bồ Tát bất thối. Bất thối cái gì ? Bất thối chuyển quả vị Vô Thượng Chánh Đẳng Chánh Giác. Bồ Tát đầy đủ tất cả sức lực, dù núi Tu Di và núi Thiết Vi, cũng không thể chướng ngại được, sức lực nầy phá hoại được vật kiên cố, vào sâu được chất kim cang. Tóm lại, bất cứ vật gì, cũng không chướng ngại được, đây là Bồ Tát vô ngại.</p>`,
+}

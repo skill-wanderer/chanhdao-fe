@@ -1,6 +1,6 @@
 /**
- * Serves generated JSON files at a path of their own, such as /_library. Pages
- * fetch one small file at a time, so none of it ends up in the app's JavaScript.
+ * Serves generated files at a path of their own, such as /_library. Pages fetch
+ * one small file at a time, so none of it ends up in the app's JavaScript.
  *
  * Write the files under node_modules/.cache, so that `nuxi build` clearing
  * .nuxt does not remove them.

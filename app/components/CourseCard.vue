@@ -32,17 +32,13 @@ const difficultyLabel = computed(() => {
   <NuxtLink :to="getCoursePath(course.slug)" class="group glass-card flex flex-col overflow-hidden no-underline text-text-primary" :aria-label="`Xem pháp tập: ${course.title}`">
     <div class="relative aspect-video overflow-hidden bg-brand-primary/[0.03]">
       <NuxtImg
-        v-if="course.thumbnail"
-        :src="course.thumbnail"
-        :alt="course.title"
+        :src="course.thumbnail || '/images/courses/default-course.jpg'"
+        :alt="course.thumbnail ? course.title : ''"
         width="400"
         height="225"
         loading="lazy"
         class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
       />
-      <div v-else class="w-full h-full flex items-center justify-center text-brand-primary/30 bg-brand-primary/5">
-        <Icon name="mdi:school-outline" size="48" />
-      </div>
       <span class="badge badge-free absolute top-3 right-3">Miễn phí</span>
     </div>
 

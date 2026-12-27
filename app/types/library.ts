@@ -65,6 +65,8 @@ export interface LibraryBookSummary {
   categories?: LibraryCategoryRef[]
   description: string
   cover?: string
+  /** Small copy of the cover, for lists (see build/library/covers.ts). Omitted when there is none: use the cover. */
+  thumb?: string
   chapterCount: number
   words: number
   minutes: number
@@ -74,6 +76,16 @@ export interface LibraryBookSummary {
   updatedAt: string
   /** Course page for the same text, with video, audio, slides and quizzes. Omitted for reading-only books hidden from Pháp tập. */
   coursePath?: string
+}
+
+/** What this reader has done with a book, as lists show it. Known only in the browser. */
+export interface LibraryBookMarks {
+  /** How much of it they have read, 0–100, once they have started. */
+  percent?: number
+  /** When they last read it (ms since epoch). */
+  readAt?: number
+  /** Saved on this device for offline reading. */
+  downloaded?: boolean
 }
 
 export interface LibraryBook extends LibraryBookSummary {
@@ -164,4 +176,8 @@ export function libraryChapterDataUrl(book: string, chapter: string): string {
 
 export function librarySearchDataUrl(book: string): string {
   return `${LIBRARY_DATA_PATH}/search/${book}.json`
+}
+
+export function libraryThumbUrl(book: string): string {
+  return `${LIBRARY_DATA_PATH}/covers/${book}.webp`
 }

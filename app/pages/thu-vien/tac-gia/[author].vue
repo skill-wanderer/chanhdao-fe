@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { LIBRARY_BASE_PATH, libraryAuthorPath, libraryBookPath } from '~/types/library'
-import { hasLibraryAuthor, libraryAuthorRoles } from '~/utils/library-shelf'
+import { formatShelfSize, hasLibraryAuthor, libraryAuthorRoles, libraryShelfWorks } from '~/utils/library-shelf'
 
 /** Everything on the shelf that credits one person: as author, translator, compiler or editor. */
 const route = useRoute()
 const authorSlug = route.params.author as string
 
 const { data: library } = await useLibraryIndex()
-const books = computed(() => (library.value?.books ?? []).filter(book => hasLibraryAuthor(book, authorSlug)))
+const shelf = computed(() => library.value?.books ?? [])
+const books = computed(() => shelf.value.filter(book => hasLibraryAuthor(book, authorSlug)))
+const works = computed(() => libraryShelfWorks(shelf.value, { author: authorSlug }))
 const person = computed(() => books.value[0]?.authors?.find(author => author.slug === authorSlug))
 if (!person.value) {
   throw createError({ statusCode: 404, statusMessage: 'Không tìm thấy tác giả', fatal: true })
@@ -69,11 +71,11 @@ useSeo({
           {{ name }}
         </h1>
         <p class="mt-3 text-[1.05rem] leading-[1.8] text-text-secondary">
-          {{ books.length }} cuốn sách trong Thư viện
+          {{ formatShelfSize(works) }} trong Thư viện
         </p>
       </header>
 
-      <LibraryBookGrid :books="books" />
+      <LibraryBookGrid :works="works" />
 
       <NuxtLink :to="LIBRARY_BASE_PATH" class="btn btn-outline btn-sm mt-10">
         <Icon name="mdi:bookshelf" aria-hidden="true" />

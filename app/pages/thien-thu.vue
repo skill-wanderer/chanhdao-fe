@@ -36,8 +36,8 @@ useSeo({
       <div class="glass-card p-6 md:p-8 flex justify-center">
         <div class="w-full max-w-[320px]">
           <NuxtImg
-            src="/images/thien-thu.jpg"
-            alt="Ảnh tạm cho Thiện Thư"
+            src="/images/thien-thu-portrait.jpg"
+            alt="Thiện Thư chỉ vào trang kinh bên ngọn đèn hoa sen trong thư phòng"
             width="640"
             height="800"
             class="w-full rounded-[28px] border border-brand-primary/20 shadow-[0_18px_60px_rgba(109,76,20,0.18)]"

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { LIBRARY_BASE_PATH, libraryBookPath, libraryCategoryPath } from '~/types/library'
-import { hasLibraryCategory, libraryShelfCategories } from '~/utils/library-shelf'
+import { formatShelfSize, hasLibraryCategory, libraryShelfCategories, libraryShelfWorks } from '~/utils/library-shelf'
 
 /** The books of one category, in shelf order. */
 const route = useRoute()
@@ -17,6 +17,7 @@ if (!category.value) {
 useLibraryApp()
 
 const books = computed(() => shelf.value.filter(book => hasLibraryCategory(book, categorySlug)))
+const works = computed(() => libraryShelfWorks(shelf.value, { category: categorySlug }))
 const otherCategories = computed(() => categories.value.filter(item => item.slug !== categorySlug))
 const name = computed(() => category.value?.name ?? '')
 const titles = computed(() => books.value.map(book => book.title))
@@ -73,11 +74,11 @@ useSeo({
           {{ category.description }}
         </p>
         <p class="mt-2 text-sm text-text-muted">
-          {{ books.length }} cuốn sách
+          {{ formatShelfSize(works) }}
         </p>
       </header>
 
-      <LibraryBookGrid :books="books" />
+      <LibraryBookGrid :works="works" by-teacher />
 
       <nav v-if="otherCategories.length" aria-labelledby="the-loai-khac" class="mt-12">
         <h2 id="the-loai-khac" class="mb-3 font-serif text-xl font-bold text-text-primary">

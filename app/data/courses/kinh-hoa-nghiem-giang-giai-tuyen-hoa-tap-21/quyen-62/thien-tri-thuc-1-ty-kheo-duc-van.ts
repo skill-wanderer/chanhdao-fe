@@ -1,0 +1,88 @@
+export default {
+  slug: 'thien-tri-thuc-1-ty-kheo-duc-van',
+  title: '1. Tỳ Kheo Đức Vân',
+  content: `
+<blockquote>
+<p>Thiện Tài đồng tử đi đến nước Thắng Lạc, lên núi Diệu Phong. Trên núi đó, quan sát đông tây nam bắc, bốn hướng trên dưới để tìm cầu, khát ngưỡng muốn gặp Tỳ Kheo Đức Vân. Trải qua bảy ngày, gặp được vị Tỳ Kheo đó, đang ở trên ngọn núi khác, đi kinh hành từng bước, từng bước.</p>
+</blockquote>
+<p>Thiện Tài đồng tử đi về phương nam, đến nước Thắng Lạc, lên đỉnh núi Diệu Phong. Trên núi đó, Thiện Tài quan sát đông tây nam bắc, bốn hướng trên dưới, để tìm cầu Tỳ Kheo Đức Vân, rất khát ngưỡng muốn gặp Tỳ Kheo Đức Vân. Trải qua bảy ngày bảy đêm mới gặp được vị Tỳ Kheo đó, đang ở trên ngọn núi khác, đi kinh hành từng bước từng bước.</p>
+<blockquote>
+<p>Gặp rồi bèn đi đến, đảnh lễ dưới chân vị Tỳ Kheo đó, đi nhiễu bên phải ba vòng, bèn đứng lại ở trước, mà nói rằng: Bạch đức Thánh! Con đã phát tâm A nậu đa la tam miệu tam bồ đề, mà chưa biết Bồ Tát làm thế nào học Bồ Tát hạnh, thế nào tu Bồ Tát hạnh, cho đến nên làm thế nào để sớm được viên mãn hạnh Phổ Hiền? Con nghe đức Thánh khéo dạy dỗ. Xin hãy từ bi, vì con mà nói: Bồ Tát làm thế nào mà được thành tựu A nậu đa la tam miệu tam bồ đề?</p>
+</blockquote>
+<p>Thiện Tài đồng tử gặp Tỳ Kheo Đức Vân rồi, bèn đi đến trước mặt, đảnh lễ dưới chân vị Tỳ Kheo đó, đi nhiễu bên phải ba vòng, bèn đừng lại ở trước mặt Tỳ Kheo Đức Vân, mà nói rằng: "Bạch đức Thánh! Con sớm đã phát tâm A nậu đa la tam miệu tam bồ đề, mà con chưa biết Bồ Tát làm thế nào học Bồ Tát hạnh? Thế nào tu Bồ Tát hạnh? Cho đến nên làm thế nào để sớm được viên mãn đại hạnh Phổ Hiền? Con nghe Bồ Tát Văn Thù Sư Lợi giới thiệu về đức Thánh khéo dạy dỗ. Xin Ngài hãy từ bi, vì con mà nói: Bồ Tát làm thế nào mà được thành tựu A nậu đa la tam miệu tam bồ đề"?</p>
+<p>Đây là Thiện Tài đồng tử bắt đầu tham vấn 53 vị thiện tri thức, vị thứ nhất là Tỳ Kheo Đức Vân. Đây là Bồ Tát Văn Thù Sư Lợi giới thiệu Ngài đi đến tham vấn Tỳ Kheo Đức Vân, chứ chẳng phải Ngài tự đi, hoặc lại nói: "Bồ Tát Văn Thù Sư Lợi chẳng có đạo đức lớn, không thể dạy dỗ tôi, cho nên tôi đi đến lạy Tỳ Kheo Đức Vân làm thầy". Thiện Tài đồng tử chẳng như thế, đây là mệnh lệnh của Bồ Tát Văn Thù Sư Lợi, kêu Ngài đi đến gần gũi Tỳ Kheo Đức Vân, thỉnh giáo tầm sư học đạo.</p>
+<p>Nhưng người Trung Quốc đều hay hồ đồ nói: "Thiện Tài đồng tử tham vấn 53 vị, còn tôi thỉnh giáo tới 54 vị cũng không nhiều". Bởi nói như vậy làm cho Phật giáo đại loạn, ai ai cũng đều tranh lấy đệ tử, tranh đoạt đệ tử của người khác, mà dạy họ nói : "Quý vị phải tham vấn Sư, phải quy y lại". Như vậy là lấy bậy truyền bậy, lấy mù dẫn mù, khiến cho người quy y cho rằng quy y càng nhiều thì càng tốt, quy y nhiều thì tiêu nghiệp chướng, cuối cùng tiêu trừ được bao nhiêu nghiệp chướng? Họ cũng chẳng biết, tức là hồ đồ trong sự hồ đồ, đây gọi là "mơ hồ truyền mơ hồ", cho nên Phật giáo Trung Quốc thật là đáng thương xót!</p>
+<blockquote>
+<p>Bấy giờ, Tỳ Kheo Đức Vân bảo Thiện Tài rằng: Lành thay, lành thay! Thiện nam tử! Con đã phát được tâm A nậu đa la tam miệu tam bồ đề. Lại hay thưa hỏi các hạnh của Bồ Tát, những việc như vậy, là khó trong sự khó.</p>
+</blockquote>
+<p>Lúc đó, Tỳ Kheo Đức Vân bảo Thiện Tài rằng: "Lành thay lành thay! Thiện nam tử! Con đã phát được đạo tâm A nậu đa la tam miệu tam bồ đề. Lại hay thưa hỏi các hạnh của Bồ Tát tu, con thành tâm như vậy, thật là một sự việc khó trong sự khó! Hiện tại con làm được, thật là khó làm mà làm được, khó nhẫn con cũng nhẫn được, khó tu con cũng tu được! Con thật là một vị tu hành tốt ở trong Phật giáo".</p>
+<blockquote>
+<p>Đó là: Cầu hạnh Bồ Tát. Cầu cảnh giới Bồ Tát. Cầu đạo xuất ly của Bồ Tát. Cầu đạo thanh tịnh của Bồ Tát. Cầu tâm thanh tịnh rộng lớn của Bồ Tát. Cầu thành tựu thần thông của Bồ Tát. Cầu thị hiện môn giải thoát của Bồ Tát. Cầu thị hiện sở tác nghiệp thế gian của Bồ Tát. Cầu tâm tuỳ thuận chúng sinh của Bồ Tát. Cầu môn sinh tử Niết Bàn của Bồ Tát. Cầu quán sát hữu vi vô vi của Bồ Tát, mà tâm không chấp trước.</p>
+</blockquote>
+<p>Đó là:</p>
+<p>1. Không dễ gì cầu được hạnh Bồ Tát, mà con cũng cầu được.</p>
+<p>2. Không dễ gì cầu được cảnh giới Bồ Tát, con cũng cầu được.</p>
+<p>3. Không dễ gì cầu được đạo xuất ly của Bồ Tát, con cũng cầu được.</p>
+<p>4. Không dễ gì cầu được đạo thanh tịnh của Bồ Tát, con cũng cầu được.</p>
+<p>5. Không dễ gì cầu được tâm thanh tịnh rộng lớn của Bồ Tát, con cũng cầu được.</p>
+<p>6. Không dễ gì cầu được thành tựu thần thông của Bồ Tát, con cũng cầu được.</p>
+<p>7. Không dễ gì cầu được thị hiện môn giải thoát của Bồ Tát, con cũng cầu được.</p>
+<p>8. Không dễ gì cầu được cảnh giới thị hiện tất cả sở tác nghiệp nơi thế gian của Bồ Tát, con cũng cầu được, tức sự nghiệp tuỳ thuận.</p>
+<p>9. Không dễ gì cầu được tâm tuỳ thuận chúng sinh của Bồ Tát, con cũng cầu được, mà theo cơ tuỳ thuận.</p>
+<p>10. Không dễ gì cầu môn sinh tử Niết Bàn của Bồ Tát, con cũng cầu được. Do đó: "Chẳng trụ Niết Bàn, là môn sinh tử. Chẳng trụ sinh tử, tức môn Niết Bàn".</p>
+<p>11. Không dễ gì cầu quán sát hữu vi và vô vi của Bồ Tát, mà trong tâm không chấp trước, nhưng con cũng cầu được đạo lý thấu rõ chẳng một, chẳng khác, trong tâm chẳng chấp trước, tức cũng là sớm sẽ được đầy đủ đại hạnh của Phổ Hiền.</p>
+<blockquote>
+<p>Thiện nam tử! Ta đắc được lực tự tại quyết định giải, mắt tin thanh tịnh, trí huệ quang minh chiếu sáng.</p>
+</blockquote>
+<p>Thiện nam tử! Ta đắc được tam muội thắng giải quán cảnh tử tại, tác dụng tự tại, trí quyết định, tin không do dự. Mắt tin của ta thanh tịnh, thấy rõ phân minh, trí huệ quang minh quyết định của ta chiếu sáng tất cả.</p>
+<blockquote>
+<p>Quán khắp cảnh giới, lìa khỏi tất cả chướng ngại, khéo léo quán sát. Mắt sáng thấu triệt khắp, đầy đủ hạnh thanh tịnh. Đi đến mười phương tất cả cõi nước, cung kính cúng dường tất cả chư Phật. Thường niệm tất cả chư Phật Như Lai, tổng trì chánh pháp của tất cả chư Phật. Thường thấy tất cả chư Phật mười phương.</p>
+</blockquote>
+<p>Ta dùng mắt tin để quán sát khắp tất cả cảnh giới, lìa khỏi tất cả chướng ngại, và tất cả các cái, các thủ. Ta khéo léo quán sát tất cả sắc tướng, dùng mắt tin quán khắp cảnh giới, tận cùng như pháp giới, cảnh giới gì ta cũng đều nhận thức được, đầy đủ hạnh thanh tịnh. Ta có thể đi đến mười phương tất cả cõi nước, cung kính cúng dường tất cả chư Phật. Lại hay thường niệm danh hiệu tất cả chư Phật Như Lai, tổng trì chánh pháp của tất cả chư Phật. Thường thấy tất cả chư Phật mười phương.</p>
+<blockquote>
+<p>Đó là: Ở phương đông thấy một đức Phật. Hai đức Phật. Mười đức Phật. Trăm đức Phật. Ngàn đức Phật. Trăm ngàn đức Phật. Ức đức Phật. Ngàn ức đức Phật. Trăm ngàn ức đức Phật. Na do tha ức đức Phật. Trăm Na do tha ức đức Phật. Ngàn Na do tha ức đức Phật. Trăm ngàn Na do tha ức đức Phật. Cho đến thấy vô số. Vô lượng. Vô biên. Vô đẳng. Bất khả số. Bất khả xưng. Bất khả tư. Bất khả lượng. Bất khả thuyết. Bất khả thuyết bất khả thuyết đức Phật. Cho đến thấy các đức Phật nhiều như số hạt bụi cõi Diêm Phù Đề. Các đức Phật nhiều như số hạt bụi bốn thiên hạ. Các đức Phật nhiều như số hạt bụi ngàn thế giới. Các đức Phật nhiều như số hạt bụi hai ngàn thế giới. Các đức Phật nhiều như số hạt bụi ba ngàn thế giới. Các đức Phật nhiều như số hạt bụi mười cõi Phật. Cho đến các đức Phật nhiều như số hạt bụi bất khả thuyết bất khả thuyết cõi Phật. Như ở phương đông, phương nam tây bắc, bốn hướng, trên dưới, cũng lại như thế.</p>
+</blockquote>
+<p>Đó là: Ở phương đông thấy một đức Phật. Hai đức Phật. Mười đức Phật. Trăm đức Phật. Ngàn đức Phật. Trăm ngàn đức Phật. Ức đức Phật. Ngàn ức đức Phật. Trăm ngàn ức đức Phật. Na do tha ức đức Phật. Trăm Na do tha ức đức Phật. Ngàn Na do tha ức đức Phật. Trăm ngàn Na do tha ức đức Phật. Cho đến thấy vô số. Vô lượng. Vô biên. Vô đẳng. Bất khả số. Bất khả xưng. Bất khả tư. Bất khả lượng. Bất khả thuyết. Bất khả thuyết bất khả thuyết đức Phật. Cho đến thấy các đức Phật nhiều như số hạt bụi cõi Diêm Phù Đề. Các đức Phật nhiều như số hạt bụi bốn thiên hạ. Các đức Phật nhiều như số hạt bụi ngàn thế giới. Các đức Phật nhiều như số hạt bụi hai ngàn thế giới. Các đức Phật nhiều như số hạt bụi ba ngàn thế giới. Các đức Phật nhiều như số hạt bụi mười cõi Phật. Cho đến các đức Phật nhiều như số hạt bụi bất khả thuyết bất khả thuyết cõi Phật. Như ở phương đông, phương nam tây bắc, bốn hướng, trên dưới, cũng lại như thế.</p>
+<blockquote>
+<p>Trong mỗi phương: Hết thảy chư Phật, đủ thứ sắc tướng, đủ thứ thân hình, đủ thứ thần thông, đủ thứ du hí, đủ thứ chúng hội đạo tràng trang nghiêm, đủ thứ quang minh vô biên chiếu sáng, đủ thứ cõi nước, đủ thứ thọ mạng. Tuỳ thuận đủ thứ tâm ưa thích của chúng sinh, mà thị hiện đủ thứ môn thành Chánh Giác. Ở trong đại chúng mà làm sư tử hống.</p>
+</blockquote>
+<p>Trong mỗi phương: Hết thảy chư Phật, đều dùng đủ thứ sắc tướng, đủ thứ thân hình, đủ thứ thần thông, đủ thứ du hí, đủ thứ chúng hội đạo tràng trang nghiêm, dùng đủ thứ quang minh vô biên chiếu sáng tất cả, đủ thứ cõi nước, đủ thứ thọ mạng. Tuỳ thuận đủ thứ tâm ưa thích của chúng sinh, mà thị hiện đủ thứ pháp môn thành Chánh Giác, thành Phật. Ở trong đại chúng mà sư tử hống, thuyết pháp giáo hoá chúng sinh.</p>
+<blockquote>
+<p>Thiện nam tử! Ta chỉ đắc được pháp môn nghĩ nhớ tất cả cảnh giới chư Phật trí huệ quang minh thấy khắp. Đâu thể biết rõ vô biên hạnh môn trí huệ thanh tịnh của các đại Bồ Tát.</p>
+</blockquote>
+<p>Thiện nam tử! Ta chỉ đắc được pháp môn nghĩ nhớ tất cả cảnh giới chư Phật, dùng trí huệ quang minh thấy khắp tất cả chư Phật. Ta đâu thể nào biết rõ vô biên hạnh môn trí huệ thanh tịnh của tất cả các đại Bồ Tát?</p>
+<p>Trong Đại Trí Độ Luận có nói: "Bồ Tát dùng Bát Nhã Ba La Mật làm mẹ, ban chu tam muội làm cha, nương Phật mới thành thắng hạnh khác". Cho nên pháp niệm Phật, là đạo thượng Thánh hạ phàm cùng tu, là pháp bậc trí kẻ ngu đều tu hành, nhờ vào sự chuyên nhất và Phật lực, nên đắc được lợi ích thù thắng, vượt qua các pháp môn khác. Ở trong Kinh Đại Tập có nói: "Thời mạt pháp, người tu hiếm người đắc đạo, chỉ có nương vào niệm Phật mới vượt qua được sinh tử".</p>
+<blockquote>
+<p>Đó là: Môn niệm Phật trí quang chiếu khắp, vì thường thấy tất cả cõi nước chư Phật, đủ thứ cung điện đều nghiêm tịnh. Môn khiến cho tất cả chúng sinh niệm Phật, vì tuỳ tâm ưa thích của các chúng sinh, đều khiến cho thấy Phật được thanh tịnh. Môn khiến cho an trụ lực niệm Phật, vì khiến cho nhập vào trong mười lực của Như Lai. Môn an trụ pháp niệm Phật, vì thấy vô lượng Phật lắng nghe pháp. Môn niệm Phật chiếu sáng các phương, vì đều thấy biển chư Phật trong tất cả thế giới đồng nhau không khác biệt. Môn niệm Phật vào không thể thấy xứ, vì đều thấy việc thần thông tự tại của chư Phật trong tất cả cảnh vi tế. Môn niệm Phật trụ nơi các kiếp, vì trong tất cả kiếp, thường thấy các việc làm của Như Lai, không tạm bỏ. Môn niệm Phật trụ tất cả thời, vì nơi tất cả thời thường thấy Như Lai cùng ở gần gũi, chẳng xả lìa. Môn niệm Phật trụ tất cả cõi, vì tất cả cõi nước, đều thấy thân Phật, vượt qua tất cả không gì bằng. Môn niệm Phật trụ tất cả đời, vì tuỳ sự ưa thích nơi tâm mình, thấy khắp các Như Lai ba đời.</p>
+</blockquote>
+<p>Đó là: Pháp môn niệm Phật trí huệ quang minh chiếu khắp, vì thường thấy cảnh giới tất cả cõi nước chư Phật đủ thứ cung điện đều trang nghiêm thanh tịnh. Lại có pháp môn khiến cho tất cả chúng sinh niệm Phật, vì tuỳ thuận tâm ưa thích của các chúng sinh, đều khiến cho họ thấy được Phật, mà đắc được diệu đạo thanh tịnh vô vi. Lại có pháp môn niệm Phật khiến cho chúng sinh an trụ vào trong mười lực của Phật, vì khiến cho chúng sinh chứng nhập vào trong mười lực của Như Lai. Lại có pháp môn niệm Phật khiến cho chúng sinh an trụ vào trong Phật pháp, vì thấy được vô lượng Phật, lắng nghe chánh pháp. Lại có pháp môn niệm Phật chiếu sáng các phương, vì hoàn toàn đều thấy được biển chư Phật trong tất cả thế giới, đồng nhau không khác biệt. Lại có pháp môn niệm Phật chứng nhập không thể thấy xứ, vì đều thấy được việc thần thông tự tại của chư Phật trong tất cả cảnh giới vi tế. Lại có pháp môn niệm Phật trụ trong tất cả kiếp, vì trong tất cả kiếp thời gian lâu dài, thường thấy các việc làm của Như Lai, không tạm bỏ. Lại có pháp môn niệm Phật trụ vào tất cả thời, vì tất cả thời thường thấy Như Lai cùng ở gần gũi, chẳng xả lìa. Lại có pháp môn niệm Phật trụ nơi tất cả cõi Phật, vì trong tất cả cõi nước, đều thấy thân Phật, tướng tốt quang minh vượt qua hết thảy tất cả không gì sánh bằng. Lại có pháp môn niệm Phật trụ nơi tất cả đời, vì tuỳ sự ưa thích nơi tâm mình, thấy khắp cảnh giới các Như Lai ba đời.</p>
+<blockquote>
+<p>Môn niệm Phật trụ tất cả cảnh giới, vì khắp trong tất cả các cảnh giới, thấy các Như Lai thứ lớp thị hiện.</p>
+<p>Môn niệm Phật trụ tịch diệt, vì ở trong một niệm, thấy tất cả cõi, tất cả chư Phật thị hiện Niết Bàn.</p>
+<p>Môn niệm Phật trụ xa lìa, vì ở trong một niệm, thấy tất cả chư Phật, từ chỗ ở mà ra đi.</p>
+<p>Môn niệm Phật trụ rộng lớn, vì tâm thường quán sát mỗi mỗi thân Phật, đầy khắp tất cả các pháp giới.</p>
+<p>Môn niệm Phật trụ vi tế, vì nơi đầu sợi lông, có bất khả thuyết Như Lai xuất hiện, đều đến chỗ Phật mà thừa sự.</p>
+<p>Môn niệm Phật trụ trang nghiêm, vì trong một niệm, thấy tất cả cõi đều có chư Phật thành Đẳng Chánh Giác hiện thần biến.</p>
+<p>Môn niệm Phật trụ năng sự, vì thấy tất cả chư Phật xuất hiện thế gian, phóng trí huệ quang, chuyển bánh xe pháp.</p>
+<p>Môn niệm Phật trụ tâm tự tại, vì biết tuỳ theo hết thảy sự mong muốn của tâm mình, tất cả chư Phật hiện hình tượng.</p>
+<p>Môn niệm Phật trụ nghiệp mình, vì biết tuỳ theo sự tích tập nghiệp của chúng sinh, hiện hình tượng khiến cho họ giác ngộ.</p>
+<p>Môn niệm Phật trụ thần biến, vì thấy Phật ngồi hoa sen rộng lớn, khắp cùng pháp giới mà nở ra.</p>
+<p>Môn niệm Phật trụ hư không, vì quán sát hết thảy thân mây của Như Lai, trang nghiêm pháp giới hư không giới.</p>
+</blockquote>
+<p>Lại có pháp môn niệm Phật trụ tất cả cảnh giới, vì khắp trong tất cả các cảnh giới, thấy các Như Lai thứ lớp thị hiện thành Phật. Lại có pháp môn niệm Phật trụ nơi tịch diệt, vì ở trong một niệm, thấy tất cả cõi và tất cả chư Phật thị hiện Niết Bàn. Lại có pháp môn niệm Phật trụ nơi xa lìa, vì ở trong một niệm, thấy tất cả chư Phật, từ chỗ đạo tràng của mình ở mà ra đi, đi đến đạo tràng thế giới khác. Lại có pháp môn niệm Phật trụ nơi rộng lớn, vì tâm thường quán sát mỗi mỗi thân Phật, đầy khắp tất cả các pháp giới, không thiếu không thừa. Lại có pháp môn niệm Phật trụ nơi vi tế, vì nơi đầu một sợi lông, có bất khả thuyết Như Lai xuất hiện, đều đi đến chỗ các Ngài mà thừa sự lễ bái. Lại có pháp môn niệm Phật trụ nơi trang nghiêm, vì ở trong một niệm, thấy tất cả cõi đều có chư Phật thành Đẳng Chánh Giác thị hiện thần thông biến hoá. Lại có pháp môn niệm Phật trụ nơi năng sự, vì thấy tất cả chư Phật xuất hiện nơi thế gian, phóng trí huệ quang minh, chuyển bánh xe pháp. Lại có pháp môn niệm Phật trụ nơi tâm tự tại, vì biết tuỳ theo hết thảy sự mong muốn của tâm mình, tất cả chư Phật thị hiện hình tượng. Lại có pháp môn niệm Phật trụ nơi nghiệp mình, vì biết tuỳ thuận sự tích tập nghiệp của tất cả chúng sinh, mà hiện hình tượng, thọ đủ thứ quả báo, khiến cho họ giác ngộ mà thoát khỏi ba cõi. Lại có pháp môn niệm Phật trụ nơi thần biến, vì thấy Phật ngồi hoa sen rộng lớn, nở ra khắp cùng pháp giới, để vì chúng sinh thuyết pháp. Lại có pháp môn niệm Phật trụ nơi hư không, vì để quán sát hết thảy thân mây của Như Lai, trang nghiêm đầy khắp pháp giới hư không giới.</p>
+<blockquote>
+<p>Mà ta làm sao biết được nói được hạnh công đức đó?</p>
+<p>Thiện nam tử! Ở phương nam có nước tên là Hải Môn. Ở đó có vị Tỳ Kheo hiệu là Hải Vân, ngươi hãy đi đến đó hỏi: Bồ Tát làm thế nào học Bồ Tát hạnh, tu Bồ Tát đạo?</p>
+</blockquote>
+<p>Ta chỉ đắc được pháp môn niệm Phật như đã nói ở trên, làm sao ta biết được, nói được, hạnh công đức của Bồ Tát tu hành?</p>
+<p>Thiện nam tử! Ở phương nam có một nước, tên là Hải Môn. Ở đó có vị Tỳ Kheo Thánh nhân hiệu là Hải Vân. Vị Tỳ Kheo đó lấy sự quán biển làm pháp môn, dùng phổ nhãn pháp vân thấm nhuần tất cả, tâm ý mây từ bi sâu rộng. Thiện nam tử, ngươi hãy đi đến đó hỏi: "Bồ Tát làm thế nào học hạnh của Bồ Tát tu hành và đạo của Bồ Tát tu hành"!</p>
+<blockquote>
+<p>Tỳ Kheo Hải Vân có thể phân biệt nói phát khởi nhân duyên căn lành rộng lớn.</p>
+<p>Thiện nam tử! Tỳ Kheo Hải Vân sẽ khiến cho ngươi vào bậc trợ đạo rộng lớn. Sẽ khiến cho ngươi sinh sức căn lành rộng lớn. Sẽ vì ngươi nói nhân phát tâm bồ đề. Sẽ khiến cho ngươi sinh thừa quang minh rộng lớn. Sẽ khiến cho ngươi tu Ba La Mật rộng lớn. Sẽ khiến cho ngươi vào các biển hạnh rộng lớn. Sẽ khiến cho ngươi viên mãn bánh xe thệ nguyện rộng lớn. Sẽ khiến cho ngươi thanh tịnh môn trang nghiêm rộng lớn. Sẽ khiến cho ngươi sinh sức từ bi rộng lớn.</p>
+</blockquote>
+<p>Tỳ Kheo Hải Vân có thể vì ngươi phân biệt giải nói kỹ càng, khiến cho ngươi phát khởi nhân duyên căn lành rộng lớn. Thiện nam tử! Tỳ Kheo Hải Vân sẽ khiến cho ngươi chứng nhập vào bậc trợ đạo rộng lớn. Sẽ khiến cho ngươi sinh ra sức căn lành rộng lớn. Sẽ vì ngươi nói nhân phát tâm bồ đề. Sẽ khiến cho ngươi sinh Phật thừa quang minh rộng lớn. Sẽ khiến cho ngươi tu pháp môn Ba La Mật đến bờ kia rộng lớn. Sẽ khiến cho ngươi chứng nhập vào các biển hạnh rộng lớn. Sẽ khiến cho ngươi viên mãn bánh xe pháp thệ nguyện rộng lớn. Sẽ khiến cho ngươi thanh tịnh môn trang nghiêm rộng lớn. Sẽ khiến cho ngươi sinh sức từ bi rộng lớn.</p>
+<blockquote>
+<p>Bấy giờ, Thiện Tài đồng tử đảnh lễ Tỳ Kheo Đức Vân, đi nhiễu bên phải quán sát, rồi từ tạ mà đi.</p>
+</blockquote>
+<p>Lúc đó, Thiện Tài đồng tử đảnh lễ dưới chân Tỳ Kheo Đức Vân, năm thể sát đất, sau đó đi nhiễu bên phải Tỳ Kheo Đức Vân, quán sát đức hạnh của Tỳ Kheo Đức Vân và từ biệt mà đi. Đi đến tham kiến vị thiện tri thức thứ hai.</p>`,
+}

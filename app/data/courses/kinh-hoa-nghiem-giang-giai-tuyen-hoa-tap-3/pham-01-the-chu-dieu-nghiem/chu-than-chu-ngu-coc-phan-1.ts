@@ -1,0 +1,84 @@
+export default {
+  slug: 'chu-than-chu-ngu-coc-phan-1',
+  title: 'Chư Thần Chủ Ngũ Cốc (phần 1)',
+  content: `
+<blockquote>
+<p>Lại nữa, Chủ Giá Thần Nhu Nhuyến Thắng Vị, được môn giải thoát, làm cho tất cả chúng sinh được pháp từ vị, khiến cho thành tựu thân Phật.</p>
+</blockquote>
+<p>Ở trên đã giảng qua mười vị Chủ Hà Thần, các Ngài mỗi vị đều nói một bài kệ, để ca ngợi công đức của Phật, sau đây lại có mười vị Chủ Giá Thần, tiếp tục diễn xướng nghĩa lý đại hội Hoa Nghiêm. Bây giờ dùng trường hàng để nói rõ cảnh giới Hoa Nghiêm là không thể nghĩ bàn. Đạo lý cảnh giới này, chẳng phải phàm phu và người nhị thừa hiểu rõ được, cho nên “lại nữa“nghĩa là ý nghĩa ở trên chưa nói xong, nay lại tiếp tục nói.</p>
+<p>Vị Nhu Nhuyến Thắng Vị Chủ Giá Thần. Nhu nhuyến tức là pháp phương tiện, khiến cho chúng sinh nghe pháp, đều có cảm giác dễ chịu thư thái. Thắng vị tức là vị đạo thù thắng, tức cũng là : Chua, ngọt, đắng, cay, mặn, năm vị. Giá tức là giá sắc, "giá" là trồng trọt ; "sắc" là thu hoạch. Thần Nông thời xưa, dạy nhân dân phương pháp trồng trọt thu hoạch; cách thức gieo giống, chăm sóc, tưới nước, bón phân, thu hoạch .v.v. Vị Thần này tức là Thần quản lý trồng trọt thu hoạch.</p>
+<p>Người thế gian ưa thích năm mùi vị này, mỗi người đều có sở thích khác nhau. Có người thích mặn, có người thích ngọt, có người thích đắng, có người thích chua, có người thích cay. Song, vị mà mọi người thích đó, là vị bình thường, chẳng phải là thắng vị. Thắng vị là gì ? Tức là phương tiện trong sự phương tiện, liễu nghĩa trong sự liễu nghĩa. Vị này thắng hơn tất cả các vị, là một thứ pháp từ vị đặc biệt thù thắng.</p>
+<p>Căn tánh của mọi người đều khác nhau, do đó sự ưa thích cũng khác nhau. Người thích Thiên Chúa giáo, thì cho rằng Thiên Chúa giáo chí cao vô thượng, người thích Cơ Đốc giáo, thì cho rằng Cơ Đốc giáo là đệ nhất thế giới, người thích Nho giáo, thì cho rằng: Nhân, nghĩa, lễ, trí, tín, ngũ thường là đạo đức toàn thiện nhất, người thích Đạo giáo, thì cho rằng luyện đan là thuốc tiên trrường sinh bất lão, người thích Phật giáo, thì cho rằng đạo Phật cứu kính liễu sinh thoát tử.</p>
+<p>Chúng ta người tu đạo, tức là người làm ruộng đất, hãy tự làm tự ăn, hãy tự lực cánh sinh. Đem hạt giống bồ đề trồng vào ruộng phước của Phật, khiến cho nó nảy mầm đâm chồi lớn lên thành cây bồ đề, kết quả bồ đề thật, đắc được cảnh giới giải thoát. Do đó : “<em>Người chưa trồng căn lành, thì khiến cho trồng căn lành, người đã trồng căn lành, thì khiến cho lớn lên, đã lớn lên thì khiến cho chín mùi, đã chín mùi thì khiến cho giải thoát</em>.” Vị Chủ Giá Thần này, quản lý về việc này. Ai trồng nhân bồ đề, thì tương lai sẽ đắc được quả bồ đề. Tóm lại, ai tu hành thì người đó đắc được; ai chẳng tu thì người đó chẳng đắc được. Đắc được hay không đắc được, chỉ xem tu hay không tu. Nếu y giáo phụng hành, y pháp tu hành thì sẽ đắc được thứ pháp từ vị này.</p>
+<p>Pháp từ vị này ngon ngọt nhất, thù thắng nhất. Nếu hoàn toàn nếm được, thì vị đó là thắng vị trong thắng vị. Pháp từ vị này có tám vạn bốn ngàn pháp môn, hãy vun bồi, tưới nước vào ruộng pháp tính để thành tựu Phật quả. Thành Phật rồi sẽ giáo hóa chúng sinh, khiến cho chúng sinh cũng thành Phật. Công tác của Phật là phổ độ giáo hóa chúng sinh.</p>
+<p>Vị Chủ Giá Thần này, khiến cho tất cả chúng sinh đều đắc được pháp từ vị mà thành tựu thân Phật. Ngài minh bạch cảnh giới này mà vào môn giải thoát từ vị.</p>
+<blockquote>
+<p>Chủ Giá Thần Thời Hoa Tịnh Quang, được môn giải thoát, khiến cho tất cả chúng sinh, thọ vui sướng rộng lớn.</p>
+</blockquote>
+<p>Vị Thời Hoa Tịnh Quang Chủ Giá Thần này, có hoa sen lớn đẹp, một năm bốn mùa đều thường nở hoa. Đóa hoa sen đẹp này, phóng ra quang minh thanh tịnh, chiếu soi tất cả chúng sinh trong mười phương pháp giới, khiến cho tất cả chúng sinh, đắc được vui sướng rộng lớn, đó là môn giải thoát vị này đắc được.</p>
+<p>Tất cả chúng sinh tức là bạn, tôi, họ, đều bao quát hết thảy. Vị Chủ Giá Thần này, khiến cho chúng ta thọ được sự chiếu sáng của quang minh, mà đắc được pháp ích. Chỉ cần tinh tấn tu hành, thì cuối cùng sẽ đắc được môn giải thoát vui sướng rộng lớn.</p>
+<blockquote>
+<p>Chủ Giá Thần Sắc Lực Dũng Kiện, được môn giải thoát, dùng tất cả pháp môn viên mãn, tịnh các cảnh giới.</p>
+</blockquote>
+<p>Sắc Lực Dũng Kiện Chủ Giá Thần, sắc lực tức là thân thể, dũng kiện tức là dũng mãnh tráng kiện, cho nên thân thể của vị này, cường tráng vô cùng. Vì giáo hóa chúng sinh, mà Ngài ngày đêm luôn luôn tinh tấn, không ngại gian lao, cũng chẳng thối tâm, cho nên Ngài tu viên mãn tất cả pháp môn, để giáo hóa chúng sinh, khiến cho chúng sinh trở về nguồn cội, đắc được bổn thể thanh tịnh, tức cũng khiến cho chúng sinh bỏ mê về giác, cải tà quy chánh, hành Bồ Tát đạo, thành tựu Phật quả, đó là môn giải thoát vị này đắc được.</p>
+<p>Cảnh giới của Kinh Hoa Nghiêm diệu không thể tả, không thể nghĩ bàn, chẳng phải tri kiến của phàm phu chúng ta có thể nói được viên mãn, dù chư Phật ở cõi Thường Tịch Quang Tịnh Độ, giờ phút đều giảng, cũng nói không hết đạo lý Hoa Nghiêm. Hiện tại chỉ bất quá nói đại khái một ít trong vạn phần mà thôi.</p>
+<p>Các vị thiện tri thức, nếu cảm thấy có vấn đề gì, thì hãy đưa ra để mọi người cùng dụng chân tâm nghiên cứu. Chỗ vĩ đại của Phật giáo là, dù có nghi vấn thì có thể nghiên cứu, chẳng giống như các tôn giáo khác, chỉ cho nghe giảng mà không cho nghi vấn, đó mới là mê tín.</p>
+<blockquote>
+<p>Chủ Giá Thần Tăng Ích Tinh Khí, được môn giải thoát, thấy sức đại bi vô lượng thần thông biến hóa của Phật.</p>
+</blockquote>
+<p>Vị Tăng Ích Tinh Khí Chủ Giá Thần. Tăng ích tức là tăng thêm lợi ích, lợi ích gì ? Lợi ích tăng thêm tinh khí. Vị Chủ Giá Thần này quản lý trồng trọt và thu hoạch, khiến cho ngũ cốc phong phú, cho nên tăng thêm tinh khí. Tinh khí sung túc thì thân thể kiện khang, thân thể kiện khang mới tu hành được. Nếu thân thể suy nhược, có muốn dụng công tu hành cũng bất tiện. Thân thể đau ốm thì không thể chuyên tâm tu hành. Cho nên nói tu hành chẳng dễ dàng, chẳng phải là việc đơn giản.</p>
+<p>Vị Chủ Giá Thần này, đắc được cảnh giới của Phật, thấy được đời quá khứ của Đức Phật tu pháp môn đại bi tâm, được vô lượng vô biên sức thần thông biến hóa không thể nghĩ bàn. Vị này tăng thêm pháp thân huệ mạng, lại trợ giúp cho chúng sinh tăng thêm bồ đề tâm, tức cũng khiến cho chúng sinh tăng thêm tâm thiện pháp, tiêu diệt tất cả pháp ác. Pháp thiện tức là bồ đề tâm, pháp ác tức là tâm sân hận, cho nên khiến cho chúng sinh trồng ruộng công đức kết công đức quả.</p>
+<p>Nếu chúng ta nương theo pháp tu hành, siêng tu tâm đại bi, thì cũng đắc được vô lượng vô biên sức thần thông biến hóa. Biến hóa là chẳng có pháp nhất định. Một số người biến hóa, thì ở trong động biến hóa, mà ở trong tĩnh không biến hóa được. Cảnh giới của Phật thì không những ở trong động thiên biến vạn hóa, mà ở trong tĩnh cũng có thần thông biến hóa, bất cứ động tĩnh đều biến hóa được, cho nên Phật theo căn cơ mà thuyết pháp, giáo hóa chúng sinh. Vị Chủ Giá Thần này, minh bạch Phật pháp một phần nhỏ mà vào môn giải thoát này.</p>
+<p>Người xưa nói : “Động tắc biến, biến tắc hóa, vi thiên hạ chí thành.” Tôi thường nói, động thì có biến hóa.</p>
+<p>Các bạn không ngại tu thần thông để xem thử, tu được thần thông thì sẽ hiểu sự biến hóa này. Bạn hiểu được tức là chí thành, đạo chí thành thì có thể biết trước. Thành đến cực điểm thì việc gì cũng đều biết trước được, nhưng cứ lo đắc được sự biết trước, thì cũng đừng biết quá nhiều, biết quá nhiều cũng có phiền não, đó tức là động, cũng là vọng tưởng.</p>
+<blockquote>
+<p>Chủ Giá Thần Phổ Sinh Căn Quả, được môn giải thoát, hiện khắp ruộng phước của Phật, khiến cho hạt giống trồng xuống không hư hoại.</p>
+</blockquote>
+<p>Vị Phổ Sinh Căn Quả Chủ Giá Thần, không những năng động mà cũng năng sinh. Sinh gì ? Sinh căn, sinh quả. Sinh căn gì ? Sinh căn quả. Sinh quả gì ? Sinh quả căn. Có căn mới có quả, có quả tất có căn. Căn là căn gì ? Là căn bồ đề, quả là quả gì ? Là quả bồ đề. Đạo lý này không hiểu tức là ngu si. Tại sao ? Trường hàng ở dưới đây nói rất rõ ràng.</p>
+<p>Vị Chủ Giá Thần này, đắc được môn giải thoát, hiện khắp ruộng phước của Phật, khiến cho hạt giống gieo xuống không hư hoại, những gì trồng ở trong ruộng phước của Phật, đều là căn bồ đề, thì sẽ kết quả bồ đề, không thể hư hoại, không thể không sinh ra, cũng không thể mất đi. Bất cứ lúc nào, chắc chắn sẽ sinh căn bồ đề, mà kết quả bồ đề. Chỉ cần tinh tấn thì sớm sẽ sinh căn, sớm sẽ nở hoa, sớm sẽ kết quả.</p>
+<p>Vị Chủ Giả Thần này, thường giúp đỡ chúng sinh trồng căn bồ đề, trừ khi chẳng nghe được Kinh Hoa Nghiêm, đó là chuyện khác, tạm thời không bàn tới. Chỉ cần nghe được Kinh Hoa Nghiêm, một khi lọt vào tai, thì đã trồng xuống hạt giống thành đạo, đó tức là hạt giống trồng xuống không hư mất. Giống như nuốt chất kim cang vào trong bụng, bất cứ bộ tiêu hóa mạnh như thế nào, cũng không thể tiêu hóa được chất kim cang, cho nên chất kim cang không bao giờ hư hoại. Căn và quả bồ đề cũng chẳng hư hoại như kim cang, cho nên nói một khi Kinh Hoa Nghiêm nghe lọt vào tai, thì nhất định sẽ phát bồ đề tâm. Giống như các vị phát bồ đề tâm, đó đều là căn lành đã thành thục. Các bạn ở trong quá khứ có đủ thứ nhân duyên khác nhau, có đủ thứ nhân duyên chẳng giống nhau. Cho nên có người phát tâm rất thuân lợi công đức viên mãn, có người muốn phát tâm thì có nhiều sự chướng ngại phát sinh. Nhưng nếu đã trồng xuống hạt giống bồ đề này, thì sẽ chẳng mất đi. Hạt giống này cuối cùng sẽ mọc rễ, đâm chồi, đơm hoa, kết quả; đừng lo lắng, sớm hay muộn gì đều sẽ thành Phật. Ai muốn vào môn giải thoát này, thì phải sớm phát bồ đề tâm.</p>
+<blockquote>
+<p>Chủ Giá Thần Diệu Nghiêm Hoàn Kế, được môn giải thoát, khiến khắp chúng sinh phát hoa tịnh tín.</p>
+</blockquote>
+<p>Vị Diệu Nghiêm Hoàn Kế Chủ Giá Thần này, có công đức vi diệu không thể nghĩ bàn, để trang nghiêm hoàn kế. Hoàn kế là đồ trang sức hình tròn, "hoàn" là biểu thị sự vô tận, "kế" là biểu thị tướng công đức trang nghiêm. Nói tóm lại, nếu nói tỉ mỉ thì khó mà nói hết được.</p>
+<p>Vị này minh bạch một cảnh giới của Phật, đó là khiến khắp chúng sinh phát hoa tịnh tín. Hoa tịnh tín là gì ? Tức là trước kia rất nhiều sự nhiễm ô, rất nhiều vọng tưởng, rất nhiều lòng tham muốn cho riêng mình, mà không thể phát hoa tịnh tín. Bây giờ đã phát rồi, thì chúng sinh chưa trồng căn lành, khiến cho họ trồng căn lành, chúng sinh chưa phát tâm lành, thì khiến cho họ phát tâm lành, đó là tác dụng của sự phát khởi. Giống như trồng ngũ cốc xuống đất, được sự trợ duyên của ánh sáng mặt trời, được sự trợ duyên của nước, và các sự trợ duyên khác, thì mới đâm chồi nảy lộc lớn lên, phát hoa tịnh tín thì kết quả tịnh tín. Không thể có hoa mà chẳng có quả, trừ khi đó là hoa dại, cũng không thể có quả mà chẳng có hoa. Hoa tịnh tín này là công đức thành tựu. Đó là một sự biểu hiện thành tựu đạo bồ đề, tức cũng là hoa kết quả giác viên mãn.</p>
+<p>Vị Chủ Giá Thần này, minh bạch hoa tịnh tín thì kết quả giác đạo, tức cũng là thành Phật quả. Vị này liễu ngộ cảnh giới này, mà vào môn giải thoát này.</p>
+<blockquote>
+<p>Chủ Giá Thần Nhuận Trạch Tịnh Hoa, được môn giải thoát, đại từ thương xót cứu độ các chúng sinh, khiến cho họ tăng trưởng biển phước đức.</p>
+</blockquote>
+<p>Vị Nhuận Trạch Tịnh Hoa Chủ Giá Thần này, thường nhuận trạch hoa tịnh tín. Làm sao để nhuận trạch ? Là dùng đủ thứ công đức để nhuận trạch. Đầy đủ vô lượng công đức, thì đóa hoa tịnh tín này tươi tốt. Vị này đắc được pháp môn đại từ thương xót cứu độ các chúng sinh. Phật giáo thì thương xót cứu hộ chúng sinh đều bình đẳng. Ví như có người qua bờ sinh tử, cũng chẳng đến bờ bên kia, cũng chẳng ở bờ bên này, đang ở giữa dòng sắp chết đuối, lúc đó dùng cái phao cứu sống họ, hoặc vớt họ lên thuyền, đưa họ từ bờ này qua bờ kia, đó là cứu độ.</p>
+<p>Bất hạnh thay, thuyền đến giữa dòng thì lủng lỗ, chẳng có sức lực đến được bờ kia. Lúc đó, lại dùng chiếc thuyền khác đưa họ qua bờ bên kia, đó gọi là tế độ. Phật giáo dùng giới định huệ ba học vô lậu, làm thuyền cứu độ chúng sinh, khiến cho họ đến được bờ bên kia cứu kính Niết Bàn.</p>
+<p>Thời xưa, có câu chuyện về qua sông rồi đốt hết thuyền. Có vị đại tướng quân xuất lãnh đội quân đi chinh phạt nước khác, qua sông lớn rồi ra lệnh cho quân lính đốt sạch hết các chiếc thuyền, đó là biểu thị tuyệt lộ, chỉ có tiến chứ không thể lùi, vị tướng quân nói với quân lính : “Các anh em phải dũng mãnh đánh địch, thì còn có hy vọng sống sót; nếu bị bại thì chẳng có cơ hội về nước.” Đó là cảnh cáo quân đội phải bỏ sự sống quên sự chết, gác sự sống chết ra ngoài, mới có thể chiến thắng khải hoàn trở về.</p>
+<p>Chúng ta người tu đạo, phải có sự phát tâm phá vỡ thuyền chìm, mới đạt đến bờ bên kia Niết Bàn. Đến được bờ bên kia rồi, thì đừng nghĩ trở lại thế giới Ta Bà nữa, cho nên qua được rồi, thuyền cũng đốt sạch, đó là biện pháp một khi đã dứt, thì vĩnh viễn dứt hẳn, một phen lao nhọc vĩnh viễn an nhàn.</p>
+<p>Chẳng phải tế độ một chúng sinh đến bờ kia, mà là tế độ tất cả chúng sinh đến bờ kia. Tế độ chúng sinh đến bờ kia để làm gì ? Khiến cho họ tăng trưởng biển phước đức. Ví như độ chúng sinh về thế giới Cực Lạc tu hành, khi phước đức của họ tăng trưởng rộng lớn như biển, thì có thể thành Phật. Vị Chủ Giá Thần này, minh bạch cảnh giới này mà vào môn giải thoát này.</p>
+<blockquote>
+<p>Chủ Giá Thần Thành Tựu Diệu Hương, được môn giải thoát, rộng khai thị tất cả pháp môn tu hành.</p>
+</blockquote>
+<p>Vị Thành Tựu Diệu Hương Chủ Giá Thần này, thành tựu đủ thứ diệu hương, khiến cho chúng sinh ngửi được thứ diệu hương này, thì sẽ cải ác hướng thiện, phát bồ đề tâm, cho nên gọi là diệu hương. Thứ diệu hương này, tức là giới hương, định hương, huệ hương, giải thoát hương, giải thoát tri kiến hương.</p>
+<p>Vị này đắc được một cảnh giới của Phật, cho nên rộng khai thị pháp môn tu hành cho tất cả chúng sinh, chỉ bày cho tất cả chúng sinh, vô lượng vô biên pháp môn của chư Phật tu hành trong quá khứ, hiện tại và vị lai, ba đời chư Phật đều từ pháp môn này mà ngộ đạo.</p>
+<p>Chúng ta đừng sinh tâm sợ hãi đối với pháp môn tu hành, thấy biển mà thở dài, tức là nói Phật pháp như biển cả, vừa rộng lớn lại vừa sâu thăm thẳm, chừng nào mới có thể học hết những pháp môn nhiều như thế ? Ví như có người đứng ở bờ biển, thấy biển cả rộng lớn mênh mông vô tận thì trong tâm nghĩ : “Biết bao giờ mới có thể qua được biển này“? Do đó mà thở dài, đó là ý nghĩa thấy biển mà thở dài.</p>
+<p>Vậy làm thế nào để biết ? Đừng hấp tấp, chỉ cần cung hành tực tiễn, chân thật dụng công tu hành, cuối cùng sẽ có ngày thành tựu. Do đó:</p>
+<p class="text-center">“Đàn chỉ viên thành tám vạn môn“.</p>
+<p>Nghĩa là thời gian khoảng khảy móng tay, thì có thể viên mãn thành tựu tám vạn pháp môn. Tại sao ? Vì :</p>
+<p class="text-center">"Nhất thông nhất thiết thông".</p>
+<p>Một pháp môn mà tu thành công, thì tất cả pháp môn đều thông đạt vô ngại, đều thành công. Cho nên nói :</p>
+<p class="text-center">“Sát na diệt trừ tam kỳ kiếp.”</p>
+<p>Trong khoảng một sát na, thì công đức tu trong ba đại A tăng kỳ kiếp đều viên mãn. Cho nên, đừng sinh tâm khó tu hành đối với Phật pháp.</p>
+<p>Vị Chủ Giá Thần này, khai thị cho tất cả chúng sinh tu tám vạn bốn ngàn pháp môn, mà không sinh tâm sợ hãi. Vị này minh bạch đạo lý này, mà vào được môn giải thoát này.</p>
+<p>Hôm nay, tôi có vấn đề này muốn hỏi các bạn, mong các bạn nói ra ! Tôi không biết trong tám vạn bốn ngàn pháp môn, pháp môn nào là đệ nhất ?</p>
+<p>Có vị đệ tử đáp : “Tám vạn bốn ngàn pháp môn, chẳng có môn nào đệ nhất, nhưng đều là đệ nhất.”</p>
+<p>Tại sao có nhiều đệ nhất như thế ?</p>
+<p>Lại đáp : “Vì có nhiều chúng sinh, mỗi chúng sinh đều có pháp môn của họ, khiến cho họ thành Phật. Cho nên pháp nào hợp với họ là đệ nhất, do đó mới nói đều là đệ nhất.”</p>
+<p>Vậy pháp môn đệ nhất của bạn là gì ?</p>
+<p>Đáp : “Là ngủ“.</p>
+<p>Bạn có thật ngủ chăng ?</p>
+<p>Đáp : “Không”.</p>
+<p>Vậy không ngủ sao lại có pháp môn ngủ ? Nếu có pháp môn ngủ thì sẽ đắc được "ngủ tam muội". Ngủ tức cũng là tỉnh, tỉnh cũng tức là ngủ, tỉnh ngủ nhất như, chẳng có phân biệt. Khi tỉnh và ngủ chẳng có phân biệt, khi ngủ và tỉnh cũng chẳng phân biệt, đó tức là đắc được "ngủ tam muội". Đắc được ngủ tam muội thì tỉnh ngủ, ngủ tỉnh đều là một.</p>
+<p>Pháp môn của bạn có phải như thế chăng ?</p>
+<p>Đáp : “Chẳng phải như thế.”</p>
+<p>Vậy ra làm sao ?</p>
+<p>Đáp : “Vọng tưởng lung tung.”</p>
+<p>Vọng tưởng cũng là pháp môn, thêm một cái đệ nhất. Tại sao phải nói như thế ? Vì đó là căn cứ, chẳng phải tùy tiện nói, cũng chẳng phải nói vu vơ, càng chẳng phải nói bậy bạ, mà là căn cứ kinh điển nói. Trong Kinh Kim Cang có nói :</p>
+<p class="text-center">“Là pháp bình đẳng, chẳng có cao thấp.”</p>
+<p>Chẳng có pháp nào đệ nhất, cũng chẳng có đệ nhị. Nếu không tin thì hãy đi nghiên cứu. Pháp môn nào hợp với bạn thì là đệ nhất; ngủ. Pháp môn nào hợp với tôi thì là đệ nhất; ăn cơm. Pháp môn nào hợp với họ thì là đệ nhất; mặc áo. Ăn cơm, ngủ nghỉ, mặc áo, đều là đệ nhất, chẳng có gì khác, tức là ba việc này.</p>`,
+}

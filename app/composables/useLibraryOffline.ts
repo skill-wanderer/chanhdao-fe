@@ -327,6 +327,7 @@ export function useLibraryOffline() {
       if (book.cover) coverSet.add(book.cover)
       for (const summary of indexData?.books ?? []) {
         if (summary.cover) coverSet.add(summary.cover)
+        if (summary.thumb) coverSet.add(summary.thumb)
       }
       await Promise.allSettled([
         ...[...coverSet].map(url => cacheExternalImage(assets, url)),

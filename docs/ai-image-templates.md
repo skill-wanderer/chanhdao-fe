@@ -12,6 +12,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Thập Thiện Nghiệp Đạo Kinh Giảng Ký, Quyển 1–3 (Tịnh Không) | distinct art for all three volumes |
 | Quán Thế Âm and Đại Thế Chí Viên Thông (with Lược Giảng), Tịnh Nghiệp Tam Phước, Gia Ngôn Lục, Địa Tạng Giảng Ký, Quán Kinh Sớ Sao Diễn Nghĩa, Liễu Phàm Tứ Huấn, Nhận Thức Phật Giáo (Tịnh Không) | art added |
 | Pháp Môn Tịnh Độ, Tập 1–3 (Thích Giác Khang) | distinct art for all three volumes |
+| Kinh Vô Lượng Thọ Giảng Giải, Quyển 1–19 (Tịnh Không) | one shared cover for all nineteen volumes |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -26,7 +27,7 @@ Kinh Pháp Cú. All eleven covers use Vietnamese text typeset separately in
 Times New Roman, with a bold title and an italic subtitle.
 
 The site adds the volume number. Keep the bottom 280 px of the 1200 px cover
-clear so the label sits below the author even on the 112 px wide mobile shelf.
+clear so the label sits below the author even on the shelf's 160 px wide covers.
 
 ### Quyển 1 – searching for the mind
 
@@ -276,7 +277,7 @@ No other people, no watermark, no logo, no other text.
 ## Thập Thiện Nghiệp Đạo Kinh Giảng Ký – Quyển 1 to 3
 
 The site adds the volume number. Keep the bottom 280 px of the 1200 px cover
-clear so the label sits below the author even on the 112 px wide mobile shelf.
+clear so the label sits below the author even on the shelf's 160 px wide covers.
 
 ### Quyển 1 – the teaching in the dragon palace
 
@@ -480,7 +481,7 @@ differ.
 
 The site adds the volume number. Keep the bottom 280 px of the 1200 px cover
 clear (the author's name sits higher than on the reference), so the label sits
-below the author even on the 112 px wide mobile shelf.
+below the author even on the shelf's 160 px wide covers.
 
 ### Tập 1 – the western sun
 
@@ -532,3 +533,23 @@ below it "Bài giảng Phần 31 – 37"; under the picture, with a small golden
 frame free of text and important detail.
 No people, no volume number, no watermark, no logo, no other text.
 ```
+
+## Kinh Vô Lượng Thọ Giảng Giải – Quyển 1 to 19
+
+`public/images/courses/kinh-vo-luong-tho-giang-giai.jpg`
+
+All nineteen volumes share this cover. The site adds the volume count on the
+shelf and the volume number on each book page. Keep the bottom 280 px clear.
+
+```text
+Vietnamese Buddhist book cover, portrait 2:3, 800 × 1200 px. Deep cinnabar
+silk with a narrow double gold rule and angular fretwork in the corners.
+A single luminous golden lotus floats on fine ripples of water, with a golden
+sun and wisps of mist behind it. Keep the illustration in the middle third.
+Leave the silk above and below free for lettering. No people, words, numbers,
+logos or watermarks.
+```
+
+Typeset the gold lettering separately in Times New Roman. Use “KINH” and
+“VÔ LƯỢNG THỌ” in bold, “Giảng Giải” in italics and “Lão Pháp Sư Tịnh Không”
+beneath the lotus.

@@ -11,12 +11,12 @@ useLibraryApp()
 const books = computed(() => library.value?.books ?? [])
 const {
   filter,
-  results,
+  works,
   counts,
   categoryOptions,
   authorOptions,
-  translatorOptions,
   isFiltered,
+  byTeacher,
   clear,
   commitSearch,
 } = useLibraryShelf(books, computed(() => library.value?.categories))
@@ -62,14 +62,15 @@ useSeo({
     </div>
 
     <section class="section !pt-6 md:!pt-8">
-      <header class="mb-8">
+      <header class="mb-6 md:mb-8">
         <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-brand-accent">
           Thư viện
         </p>
         <h1 class="gradient-text font-serif text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight">
           Đọc kinh sách trên mọi thiết bị
         </h1>
-        <p class="mt-4 max-w-2xl text-[1.05rem] leading-[1.8] text-text-secondary">
+        <!-- Left out on phones, where the search and the list come first. -->
+        <p class="mt-4 hidden max-w-2xl text-[1.05rem] leading-[1.8] text-text-secondary sm:block">
           Đọc trọn văn bản trên điện thoại, máy tính bảng hay máy tính. Chỉnh cỡ chữ và màu nền cho dễ đọc,
           đánh dấu trang, tải sách về để đọc khi không có mạng, và mở lại đúng chỗ đang đọc dở.
         </p>
@@ -86,42 +87,40 @@ useSeo({
         </p>
       </ClientOnly>
 
-      <LibraryInstallPrompt class="mb-10" />
+      <LibraryShelfToolbar
+        v-model:query="filter.query"
+        v-model:author="filter.author"
+        :authors="authorOptions"
+        class="mb-8"
+        @commit="commitSearch"
+      />
 
+      <!-- Out of the way of a search: its results show right below the search box. -->
       <ClientOnly>
-        <LibraryContinueShelf :books="books" />
+        <LibraryContinueShelf v-if="!isFiltered" :books="books" />
       </ClientOnly>
 
       <section aria-labelledby="tu-sach">
-        <h2 id="tu-sach" class="mb-5 font-serif text-2xl font-bold text-text-primary">
-          Tủ sách
-        </h2>
-
-        <LibraryShelfToolbar
-          v-model:query="filter.query"
+        <LibraryShelfFilters
           v-model:category="filter.category"
-          v-model:author="filter.author"
-          v-model:translator="filter.translator"
           v-model:sort="filter.sort"
+          heading-id="tu-sach"
           :categories="categoryOptions"
-          :authors="authorOptions"
-          :translators="translatorOptions"
           :all-count="counts.all"
-          :shown="results.length"
+          :works="works"
           :total="books.length"
           :filtered="isFiltered"
           @clear="clear"
-          @commit="commitSearch"
         />
 
-        <LibraryBookGrid v-if="results.length" :books="results" />
+        <LibraryBookGrid v-if="works.length" :works="works" :by-teacher="byTeacher" />
         <div v-else class="rounded-card border border-dashed border-brand-primary/30 bg-white/60 px-5 py-12 text-center">
           <Icon name="mdi:book-search-outline" class="mb-3 text-5xl text-text-light" aria-hidden="true" />
           <h3 class="mb-2 font-serif text-xl font-bold text-text-primary">
             Không tìm thấy sách phù hợp
           </h3>
           <p class="mx-auto mb-5 max-w-md text-text-muted">
-            Thử từ khóa ngắn hơn, hoặc bỏ bớt thể loại, tác giả và dịch giả đã chọn.
+            Thử từ khóa ngắn hơn, hoặc bỏ bớt thể loại và tác giả đã chọn.
           </p>
           <button type="button" class="btn btn-outline btn-sm" @click="clear">
             <Icon name="mdi:filter-remove-outline" aria-hidden="true" />
@@ -129,6 +128,10 @@ useSeo({
           </button>
         </div>
       </section>
+
+      <div class="mt-12">
+        <LibraryInstallPrompt />
+      </div>
 
       <div class="mt-12 grid gap-8" :class="recentBookmarks.length ? 'lg:grid-cols-2' : 'max-w-2xl'">
         <ClientOnly>

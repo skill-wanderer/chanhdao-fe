@@ -74,13 +74,13 @@ const courseResults = computed(() => {
 })
 
 // Thư viện books, found as the library shelf finds them: by title, credits,
-// series, category and description, accents optional, best matches first.
-// Books without video, audio or questions are not pháp tập, so this is where
-// they turn up.
+// series, category and description, accents optional, best matches first, the
+// volumes of a series as one result. Books without video, audio or questions
+// are not pháp tập, so this is where they turn up.
 const { data: library } = await useLibraryIndex()
 const bookResults = computed(() => {
   if (!query.value.trim()) return []
-  return filterLibraryShelf(library.value?.books ?? [], { query: query.value })
+  return libraryShelfWorks(library.value?.books ?? [], { query: query.value })
 })
 
 const pathResults = computed(() => {
@@ -197,11 +197,7 @@ watch(() => route.query.q, (newQ) => {
           <h2 v-if="activeTab === 'all'" class="flex items-center gap-2 text-xl font-bold font-serif mb-5 text-text-primary">
             <Icon name="mdi:bookshelf" class="text-brand-accent" /> Thư viện
           </h2>
-          <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            <li v-for="book in bookResults" :key="book.slug" class="flex">
-              <LibraryBookCard :book="book" class="w-full" />
-            </li>
-          </ul>
+          <LibraryBookGrid :works="bookResults" />
         </div>
 
         <!-- Paths section -->

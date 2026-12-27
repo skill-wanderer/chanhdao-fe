@@ -9,7 +9,7 @@
  * .nuxt does not remove it.
  */
 import { readdir, readFile } from 'node:fs/promises'
-import { join } from 'node:path'
+import { join, resolve } from 'node:path'
 import { addServerTemplate, defineNuxtModule, useLogger } from '@nuxt/kit'
 import { serveStaticData } from '../static-data/serve'
 import { updateOnChange } from '../static-data/watch'
@@ -50,6 +50,7 @@ export default defineNuxtModule({
     const run = () => generateLibrary({
       rootDir: nuxt.options.rootDir,
       srcDir: nuxt.options.srcDir,
+      publicDir: resolve(nuxt.options.rootDir, nuxt.options.dir.public),
       outDir,
       logger,
     })

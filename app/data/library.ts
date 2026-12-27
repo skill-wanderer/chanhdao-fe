@@ -9,7 +9,12 @@
  * automatically hidden from Pháp tập (/phap-quyen) and shown in Thư viện only.
  *
  * The order of this list is the "Đề xuất" (suggested) order of the library
- * shelf; readers can also sort it by title, length or date added.
+ * shelf; readers can also sort it by title, length or date added. On phones
+ * that order is shown by teacher: under the first person each book credits, in
+ * the order those people come up here.
+ *
+ * Books with the same `series` and a `volume` each are volumes of one work,
+ * which the shelf shows as a single entry that opens to its volumes.
  *
  * Every book names its categories (from libraryCategories) and the people
  * credited on it (from libraryAuthors). The shelf filters on both, and each
@@ -122,7 +127,11 @@ export interface LibraryBookConfig {
   title?: string
   /** Series the book belongs to, e.g. "Phật học phổ thông". */
   series?: string
-  /** Short label printed on the cover, e.g. "Quyển 1". */
+  /**
+   * Which volume of the series it is, e.g. "Quyển 1"; printed on the cover.
+   * Leave it out for a series of separate works, such as the translations of
+   * Kinh Kim Cang: with it, they would become one entry on the shelf.
+   */
   volume?: string
   /**
    * Slugs from libraryCategories. The first is the book's main category,
@@ -140,7 +149,11 @@ export interface LibraryBookConfig {
   authors: LibraryCreditConfig[]
   /** Short description for the shelf and the book page. Defaults to the course excerpt. */
   description?: string
-  /** Cover image path or URL. Defaults to the course thumbnail. */
+  /**
+   * Cover image, as a path under public/. Defaults to the course thumbnail,
+   * which can be on another site: then phones load it at full size, as the
+   * build only makes small copies of the site's own files.
+   */
   cover?: string
 }
 
@@ -187,6 +200,7 @@ export const libraryBooks: LibraryBookConfig[] = [
     categories: ['kinh-dien', 'tinh-do'],
     authors: [{ author: 'ha-lien-cu', role: 'Hội tập' }, { author: 'thich-minh-canh', role: 'Việt dịch' }],
     description: 'Kinh Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác, gồm lời cẩn bạch, nghi thức trì tụng, chánh kinh, Kinh Tinh Yếu và chú thích.',
+    cover: '/images/courses/kinh-vo-luong-tho.jpg',
   },
   {
     course: 'kinh-a-di-da-yeu-giai',
@@ -279,6 +293,7 @@ export const libraryBooks: LibraryBookConfig[] = [
     categories: ['tinh-do', 'khai-thi'],
     authors: ['an-quang-dai-su', { author: 'ly-vien-tinh', role: 'Kết tập' }, { author: 'nhu-hoa', role: 'Việt dịch' }],
     description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
+    cover: '/images/courses/an-quang-dai-su-gia-ngon-luc.jpg',
   },
   {
     course: '7-cau-hoi-ve-phap-mon-tinh-do',
@@ -421,6 +436,20 @@ export const libraryBooks: LibraryBookConfig[] = [
     categories: ['kinh-dien'],
     authors: ['phap-su-tinh-khong', { author: 'nhom-dieu-am', role: 'Việt dịch' }],
   },
+  ...Array.from({ length: 4 }, (_, i): LibraryBookConfig => ({
+    course: `kinh-hoa-nghiem-tri-tinh-quyen-${i + 1}`,
+    series: 'Kinh Hoa Nghiêm',
+    volume: `Quyển ${i + 1}`,
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-tri-tinh', role: 'Việt dịch' }],
+  })),
+  ...Array.from({ length: 25 }, (_, i): LibraryBookConfig => ({
+    course: `kinh-hoa-nghiem-giang-giai-tuyen-hoa-tap-${i + 1}`,
+    series: 'Kinh Hoa Nghiêm Giảng Giải',
+    volume: `Tập ${i + 1}`,
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-minh-dinh', role: 'Việt dịch' }],
+  })),
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {
