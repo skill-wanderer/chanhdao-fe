@@ -1,0 +1,14 @@
+export default {
+  slug: 'chu-de-99',
+  title: '99. Vô Thượng Bồ Đề',
+  content: `
+<h4>【Vô Thượng Bồ Đề.】</h4>
+<p>Đạt đến đỉnh cao tột cùng, bên trên không còn gì nữa, đây gọi là Vô Thượng Bồ Đề, là quả vị của Như Lai.</p>
+<p>“Chánh Đẳng Chánh Giác” thuộc về Nhân, nghĩa là từ khi phát tâm cho đến lúc thành tựu, đều là ở địa vị Nhân (Nhân địa), đều là đang tu Nhân. “Vô Thượng” thuộc về Quả, đạt đến Vô Thượng Bồ Đề là quả báo cứu cánh viên mãn thật sự. Đây là điều thường được nói đến trong các kinh “Bát Nhã”, được giải thích trong “Đại Luận”, đây cũng thuộc về thường thức Phật học, chúng ta hiểu rõ là được rồi.</p>
+<p>Đại sư Ngẫu Ích ở trong “Kinh Di Đà Yếu Giải” đã giảng giải cho chúng ta vô cùng hay. Cách nói đó của Ngài là “phát cổ nhân chi sở vị phát” (khơi dậy những điều mà người xưa chưa từng nói). Người xưa chưa từng giảng qua, nhưng Ngài đã giảng giải rõ ràng cho chúng ta. Thật sự đây là một nghi vấn rất lớn đối với chúng ta, và Ngài đã thay chúng ta giải đáp rồi. Cái nghi vấn rất sâu này chính là: Tâm Bồ Đề, rốt cuộc chúng ta phải phát như thế nào?</p>
+<p>Căn cứ theo “Đại Thừa Khởi Tín Luận”, Bồ Tát Mã Minh đã nói là: “Trực tâm, Thâm tâm, Đại bi tâm”. Thế Tôn ở trong “Kinh Quán Vô Lượng Thọ” giảng về tâm Bồ Đề, Ngài dạy là: “Chí thành tâm, Thâm tâm, Phát nguyện hồi hướng tâm”. Nói thật ra, những danh từ này đều không dễ hiểu. Chúng ta xem lời giải thích của người xưa, càng xem lại càng thấy mơ hồ, không biết phải bắt đầu từ đâu? Nhưng Đại thừa pháp nếu như không phát tâm Bồ Đề thì làm sao có thể thành tựu? Chúng ta niệm Phật, Tịnh Tông là Đại thừa, không phát tâm Bồ Đề thì làm sao có thể vãng sanh?</p>
+<p>Tuy nhiên, chúng ta lại có một nghi hoặc. Có rất nhiều ông cụ, bà lão, chữ cũng chẳng biết, kinh cũng chưa từng nghe, họ cứ suốt ngày niệm A Di Đà Phật, A Di Đà Phật. Khi họ vãng sanh thì đứng mà vãng sanh, ngồi mà vãng sanh. Họ đâu có phát tâm Bồ Đề, tại sao họ lại có thể vãng sanh? Đây là mối nghi hoặc rất sâu của chúng ta. Đọc được “Yếu Giải” của Đại sư Ngẫu Ích rồi mới hốt nhiên đại ngộ.</p>
+<p>Ngài bảo cho chúng ta biết, dùng một cái tâm chân thành, quý vị phát tâm chân thành cầu nguyện vãng sanh, cái tâm đó gọi là tâm Vô Thượng Bồ Đề. Điều này thì chúng ta đã hiểu rõ rồi.</p>
+<p>Bà lão tuy rằng chẳng biết chữ, chưa từng nghe kinh, nhưng bà niệm A Di Đà Phật, bà là thật tâm. Bà thật lòng muốn sanh về Tịnh Độ, thật lòng muốn gặp A Di Đà Phật, cái tâm đó chính là tâm Vô Thượng Bồ Đề mà Đại sư Ngẫu Ích đã nói. Vậy thì việc bà vãng sanh là điều đương nhiên, bà chẳng thiếu sót điều nào cả! Đại Thừa Tam Phước bà thảy đều đầy đủ, một chút cũng không sai! Đại sư Ngẫu Ích đem vấn đề này giải đáp cho chúng ta, giải đáp được vô cùng hay, vô cùng viên mãn. Chúng ta ngẫm nghĩ kỹ, càng nghĩ càng thấy có đạo lý, lời của Ngài đơn giản mà minh bạch.</p>
+`,
+}

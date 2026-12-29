@@ -1,0 +1,14 @@
+export default {
+  slug: 'chu-de-408',
+  title: '408. Đây Là Phương Tiện Quét Sạch Trần Cảnh, Dần Dần Tâm Mới Không Vướng Mảy Trần',
+  content: `
+<h4>【Đây là phương tiện quét sạch trần cảnh, dần dần tâm mới không vướng mảy trần.】</h4>
+<p>“Tâm không vướng mảy trần” chính là tâm địa thanh tịnh mà chúng ta thường nói; Lục Tổ từng dạy: “Xưa nay không một vật, chỗ nào dính bụi trần”, chính là mang ý nghĩa này, đây mới là công phu chân thật. Tâm thanh tịnh thì trí tuệ liền khai mở; tâm thanh tịnh khởi tác dụng, chính là trí tuệ Bát-nhã vốn có sẵn trong tự tánh. Cho nên, trí tuệ này không phải từ bên ngoài mang đến, cũng không phải do tu mà có được.</p>
+<p>Mọi người ngàn vạn lần chớ nên hiểu lầm rằng, chúng ta đọc tụng Kinh điển Đại thừa cho nhiều thì sẽ khai mở trí tuệ, hoàn toàn không có chuyện đó đâu. Chẳng những Tông môn (Thiền Tông) không thừa nhận, mà Giáo hạ (các tông phái nương theo kinh giáo) cũng không thừa nhận.</p>
+<p>Đại sư Thanh Lương trong phần chú giải Kinh Hoa Nghiêm là cuốn “Hoa Nghiêm Kinh Sớ Sao” đã từng giảng: “Hữu giải vô hành” (Có hiểu mà không có hành), đây chính là nói đọc Kinh Đại thừa cho thật nhiều, nhưng “vô hành” là gì? Là không có chân thật tu hành. Chân thật tu hành là “ly niệm ly tướng” (lìa vọng niệm, lìa hình tướng), “vô hành” tức là không có lìa niệm, không có lìa tướng. Đọc tụng Kinh Đại thừa thật nhiều, thì kết quả đó lại là “tăng trưởng tà kiến”, chẳng phải tăng trưởng trí tuệ, mà là tăng trưởng tà kiến.</p>
+<p>Chúng ta thấu hiểu đạo lý này, hiểu rõ sự thật này, mới biết tại sao bậc chơn chánh thiện tri thức lại bảo quý vị chỉ đọc một bộ Kinh, mà không bảo quý vị đọc hai bộ Kinh. Tâm quý vị chưa thanh tịnh, vẫn còn vọng tưởng, vẫn còn phiền não, vẫn còn thị phi, vẫn còn nhân ngã, thì quý vị dẫu có đọc nhiều đi chăng nữa, cũng chỉ tăng trưởng tà kiến, chứ không phải tăng trưởng trí tuệ.</p>
+<p>Lại có một số người mang quan niệm sai lầm, cho rằng: “Tôi chỉ cần chân thật dụng công là được rồi, không cần phải đi lý giải những bộ Kinh Đại thừa này, không cần đọc Kinh, ở nhà dụng công, tham thiền cũng tốt, niệm Phật cũng tốt, tất cả Kinh giáo đều không cần đến”. Đại sư Thanh Lương cũng từng nói: “Hữu hành vô giải, tăng trưởng vô minh” (Có hành mà không có hiểu, thì tăng trưởng vô minh), như vậy đều sai cả rồi. Đây là lời của vị Tổ sư tông Hoa Nghiêm nói ra, làm sao có thể sai được?</p>
+<p>Điều này cũng giống như nguyên lý đã giảng trong Kinh Kim Cang, hai bên “Không” và “Hữu” đều không được chấp trước. Chấp trước một bên là sai lầm, chấp “Hữu” là sai rồi, mà chấp “Không” cũng sai nốt. Do đó, trong hành môn (môn tu hành), nhất định phải là “Giải Hành tương ưng”, như vậy mới đúng, Giải (hiểu) và Hành (thực hành) phải tương ưng với nhau.</p>
+<p>Nhất định phải có Bổn sư (người Thầy) chỉ đạo, thì mới không đến nỗi đi sai phương hướng, mới không đến nỗi đi biết bao đoạn đường oan uổng, điều này là vô cùng quan trọng!</p>
+`,
+}

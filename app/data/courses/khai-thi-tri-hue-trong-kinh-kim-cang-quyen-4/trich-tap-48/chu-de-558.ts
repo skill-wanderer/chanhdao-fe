@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-558',
+  title: '558. Pháp Pháp Đều Ly Tướng, Thì Pháp Pháp Chẳng Rời Bát- Nhã. Pháp Pháp Chính Là Bát-Nhã',
+  content: `
+<h4>【Pháp pháp đều ly tướng, thì pháp pháp chẳng rời Bát-nhã. Pháp pháp chính là Bát-nhã.】</h4>
+<p>Tại sao Đức Phật Thích Ca Mâu Ni đến thành lớn Xá Vệ để khất thực, đắp y, trì bát, Tôn giả Tu-bồ-đề lại tán thán Ngài: “Hy hữu, Thế Tôn”? Vì sao ngài ấy lại tán thán Phật? Chính là vì đắp y là Bát-nhã, khất thực cũng là Bát-nhã. Đức Phật Thích Ca Mâu Ni từ Tinh xá Kỳ Thọ Cấp Cô Độc Viên đi đến thành lớn Xá Vệ, trên kinh ghi chép, từ Kỳ Thọ Cấp Cô Độc Viên đến thành lớn là ba dặm đường, có một khoảng cách xa như vậy, là ba dặm. Đức Phật Thích Ca Mâu Ni đi từng bước từng bước đến nơi đó, bước bước đều là Bát-nhã Ba-la-mật. Tôn giả Tu-bồ-đề nhìn thấy, điều này thật quá hy hữu, đây mới thực sự gọi là không thể nghĩ bàn!</p>
+<p>Điều này đã nói lên rằng, toàn bộ đời sống chính là Bát-nhã Ba-la-mật. Chúng ta hãy nhìn lại phàm phu chúng ta, toàn bộ đời sống là vọng tưởng, phân biệt, chấp trước, phiền não, đang tạo nghiệp, những gì chúng ta làm chỉ là những thứ này. Từng ly từng tí những việc Phật Bồ-tát làm thảy đều là Bát-nhã Ba-la-mật viên mãn, chúng ta học Phật là học cái gì? Chính là học cái này. Không dụng công ngay trên chỗ này, không học tập ngay trên chỗ này, thì quý vị không phải là đang học Phật; học Phật không phải là bảo mọi người đến đây để học tụng kinh, không phải vậy!</p>
+<p>Nếu quý vị biết tụng, thì mỗi một chữ đều không trước tướng, quyển kinh này mở ra, chữ chữ đều là Bát-nhã Ba-la-mật. Vì sao vậy? Phía trước đã giảng, không trước tướng văn tự, không trước tướng ngôn thuyết. Không trước tướng ngôn thuyết, thì mỗi ngày quý vị có nói với người ta nhiều lời đến mấy đi chăng nữa, thì toàn bộ đều là Bát-nhã Ba-la-mật ; nếu quý vị trước tướng, thì đều là những chuyện thị phi khẩu thiệt, đều là đang tạo khẩu nghiệp ở ngay đó. Một khi không trước tướng, thì toàn bộ liền biến thành Bát-nhã Ba-la-mật, phải nên học tập ở ngay chỗ này.</p>
+`,
+}

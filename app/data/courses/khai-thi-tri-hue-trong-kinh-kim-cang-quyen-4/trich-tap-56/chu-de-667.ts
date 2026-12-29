@@ -1,0 +1,11 @@
+export default {
+  slug: 'chu-de-667',
+  title: '667. Tâm Thanh Tịnh Thì Cõi Phật Thanh Tịnh',
+  content: `
+<h4>【Tâm thanh tịnh thì cõi Phật thanh tịnh, là không chấp trước vào</h4>
+<h4>“Có”. Cầu Đức Di Đà tiếp dẫn, là không chấp trước vào “Không”.】</h4>
+<p>Đoạn này là giảng cho quý vị rõ, pháp môn niệm Phật chính là cùng tu cả Bát Nhã và Tịnh Độ. Cho nên mọi người cứ việc niệm Phật, cứ niệm mãi đi. Hãy tin tưởng sâu sắc rằng ở phương Tây có thế giới Cực Lạc; chớ nên nghe người ta nói bậy bạ. Người ta bảo phương Tây, quý vị đi về hướng Tây, trái đất thì hình tròn, hiện nay đi máy bay bay mấy tiếng đồng hồ lại bay trở về chỗ cũ rồi, vậy phương Tây ở đâu? Nói những lời này chẳng phải là Phật nói, mà là ma nói. Ma đến để phá hoại tín tâm của quý vị, chúng không hy vọng quý vị được vãng sanh, bởi vì quý vị vãng sanh thì chúng sẽ không thể khống chế [quý vị] được nữa. Hy vọng của chúng là quý vị mãi mãi không thoát khỏi bàn tay của ma, chúng mong quý vị vĩnh viễn nằm trong lòng bàn tay ma của chúng, chịu sự khống chế của chúng. Quý vị vừa niệm Phật liền thoát ra ngoài, đây là điều chúng sợ hãi nhất, khiếp sợ nhất, nên nghĩ ra đủ mọi cách để phá hoại quý vị.</p>
+<p>Chúng ta chớ nên nghe theo, hãy tin tưởng lời Phật, Phật nói phương Tây thì chúng ta liền hướng tâm về phương Tây. Đây là để cầu cảm ứng, chứ không phải thực sự có một phương hướng cố định nào đó; chúng ta chính từ ngay phương Tây chân thật này, từ nơi đây mà cầu cảm ứng, đạo lý là như vậy. Phương Tây rốt cuộc ở đâu? Chớ nên lo lắng! Một câu Phật hiệu “A Di Đà Phật” này chính là làn sóng vô tuyến điện, liền có thể kết nối với thế giới Tây phương Cực Lạc. Câu Phật hiệu này là la bàn dẫn đường, chỉ cần nương theo câu Phật hiệu này thì quyết định không sai lầm; huống hồ đến lúc đó Phật còn đến tiếp dẫn chúng ta, bận tâm làm gì cơ chứ!</p>
+<p>Cho nên phương hướng, con đường ở đâu? Đừng đi phân biệt, đừng bận lòng để ý rằng thế giới phương Tây có rất nhiều hành tinh, rốt cuộc hành tinh nào là thế giới Cực Lạc, đừng khởi lên vọng tưởng này; khởi lên vọng tưởng này là sai rồi. Vì sao vậy? Quý vị lại khởi lên vọng tưởng, phân biệt, chấp trước, vậy là sai rồi. Phật dạy quý vị phải lìa tất cả tướng, quý vị cứ làm đúng như vậy là được rồi. Cho nên, hai bên “Không” và “Có” đều không dính mắc.</p>
+`,
+}

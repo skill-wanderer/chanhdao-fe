@@ -14,6 +14,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Pháp Môn Tịnh Độ, Tập 1–3 (Thích Giác Khang) | distinct art for all three volumes |
 | Kinh Vô Lượng Thọ Giảng Giải, Quyển 1–19 (Tịnh Không) | one shared cover for all nineteen volumes |
 | Bát Nhã Tâm Kinh Lược Giảng, Chứng Đạo Ca Thiển Thích, Kinh Địa Tạng Thiển Thích, Quê Hương Cực Lạc (Tuyên Hóa) | art added |
+| Tịnh Độ Đại Kinh Giải Diễn Nghĩa (both translations), A Di Đà Kinh Sớ Sao Diễn Nghĩa, Cảm Ứng Thiên, Thập Thiện (80 tập), Khai Thị Kinh Kim Cang, Vấn Đáp Học Phật, Tuyển Chọn Vấn Đáp, Kinh Vô Lượng Thọ (Singapore and Tinh Hoa), Địa Tạng Huyền Nghĩa, Bát Nhã Tâm Kinh, Tịnh Tông Nhập Môn, Bài Văn Sám Hối (Tịnh Không) | plain stand-ins, to be replaced |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -613,5 +614,245 @@ Subject: the Western Pure Land, a pond of lotuses in bud and in bloom, jewelled
 trees and golden pavilions beyond it, warm light falling from the west.
 Text, exactly, elegant serif, gold: at the top "QUÊ HƯƠNG CỰC LẠC"; at the bottom
 "Hòa thượng Tuyên Hóa".
+No people, no watermark, no logo, no other text.
+```
+
+## Tịnh Độ Đại Kinh Giải Diễn Nghĩa – Quyển 1 to 20 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/tinh-do-dai-kinh-giai-dien-nghia.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep warm brown (#2b2117 to #5a4526) background, soft light, calm, generous empty space.
+Subject: Amitabha Buddha seated on a lotus above the lake of the Western Pure
+Land, rows of jewel trees on both sides, lotus buds opening on the still water.
+Text, exactly, elegant serif, gold: at the top "TỊNH ĐỘ ĐẠI KINH" and below it "Giải Diễn Nghĩa"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No other people, no watermark, no logo, no other text.
+```
+
+## Tịnh Độ Đại Kinh Giải Diễn Nghĩa (Pháp Âm Tuyên Lưu) – Quyển 1 to 5 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/tinh-do-dai-kinh-giai-dien-nghia-phap-am.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep pine green (#16221b to #2a3e2e) background, soft light, calm, generous empty space.
+Subject: the Three Sages of the West, Amitabha Buddha with Avalokiteshvara and
+Mahasthamaprapta Bodhisattvas, standing on lotus blossoms above soft clouds.
+Text, exactly, elegant serif, gold: at the top "TỊNH ĐỘ ĐẠI KINH", below it "Giải Diễn Nghĩa" and smaller
+"Pháp Âm Tuyên Lưu"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No other people, no watermark, no logo, no other text.
+```
+
+## A Di Đà Kinh Sớ Sao Diễn Nghĩa – Quyển 1 to 10 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/a-di-da-kinh-so-sao-dien-nghia.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep cinnabar silk (#38100e to #68221a) background, soft light, calm, generous empty space.
+Subject: a Ming dynasty hermitage among bamboo on a misty mountain, a lotus
+pond before it, an open commentary and a brush on a low desk at the window.
+Text, exactly, elegant serif, gold: at the top "A DI ĐÀ KINH" and below it "Sớ Sao Diễn Nghĩa"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text.
+```
+
+## Thái Thượng Cảm Ứng Thiên Giảng Giải – Quyển 1 to 2 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/thai-thuong-cam-ung-thien.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep olive (#24200f to #423c1e) background, soft light, calm, generous empty space.
+Subject: an old scroll unrolling across clouds beside a golden balance scale, one
+side of the sky clearing into warm light.
+Text, exactly, elegant serif, gold: at the top "THÁI THƯỢNG CẢM ỨNG THIÊN" and below it "Giảng Giải"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text. The scroll carries no writing.
+```
+
+## Thập Thiện Nghiệp Đạo Kinh Giảng Giải (80 Tập) – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/thap-thien-nghiep-dao-kinh-giang-giai-80-tap.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep teal (#0e2124 to #1c3e42) background, soft light, calm, generous empty space.
+Subject: ten small lotus lamps set in an arc around an open sutra, their light
+joining into one halo.
+Text, exactly, elegant serif, gold: at the top "THẬP THIỆN NGHIỆP ĐẠO KINH" and below it
+"Giảng Giải – 80 Tập"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Những Lời Khai Thị Trí Huệ Trong Kinh Kim Cang – Quyển 1 to 6 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/khai-thi-tri-hue-trong-kinh-kim-cang.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep indigo (#18152e to #2e2856) background, soft light, calm, generous empty space.
+Subject: a golden vajra resting above a still lake, clear rings of light moving
+out across the water.
+Text, exactly, elegant serif, gold: at the top "KHAI THỊ TRÍ HUỆ" and below it "Trong Kinh Kim Cang"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text.
+```
+
+## Vấn Đáp Học Phật – Quyển 1 to 4 – Tịnh Không
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/van-dap-hoc-phat-tinh-khong.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep plum (#261424 to #462642) background, soft light, calm, generous empty space.
+Subject: a quiet Dharma hall at evening, a teacher's empty seat with a teacup
+and a lamp, rows of meditation cushions before it.
+Text, exactly, elegant serif, gold: at the top "VẤN ĐÁP HỌC PHẬT"; below the picture, above the empty bottom band,
+"Pháp sư Tịnh Không".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text.
+```
+
+## Tuyển Chọn Học Phật Vấn Đáp – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tuyen-chon-hoc-phat-van-dap.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep night blue (#141a2a to #26304a) background, soft light, calm, generous empty space.
+Subject: a stack of hand-written letters tied with cord beside prayer beads and
+one small oil lamp.
+Text, exactly, elegant serif, gold: at the top "TUYỂN CHỌN HỌC PHẬT VẤN ĐÁP"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text. The letters carry no writing.
+```
+
+## Kinh Vô Lượng Thọ Giảng Tại Singapore (1994) – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-vo-luong-tho-giang-tai-singapore.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep cinnabar silk (#38100e to #68221a) background, soft light, calm, generous empty space.
+Subject: a great golden lotus opening above an open sutra, a soft mandala of
+light behind it.
+Text, exactly, elegant serif, gold: at the top "KINH VÔ LƯỢNG THỌ" and below it "Giảng tại Singapore, 1994"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Địa Tạng Kinh Huyền Nghĩa – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/dia-tang-kinh-huyen-nghia.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep olive (#24200f to #423c1e) background, soft light, calm, generous empty space.
+Subject: a ringed pilgrim staff and a glowing wish-fulfilling pearl standing by
+an open sutra on a rock, clouds far below.
+Text, exactly, elegant serif, gold: at the top "ĐỊA TẠNG KINH" and below it "Huyền Nghĩa"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Bát Nhã Ba La Mật Đa Tâm Kinh Giảng Giải – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/bat-nha-tam-kinh-giang-giai-tinh-khong.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep night blue (#141a2a to #26304a) background, soft light, calm, generous empty space.
+Subject: one brush-drawn gold circle, open and unfinished, above a single
+lotus on calm water.
+Text, exactly, elegant serif, gold: at the top "BÁT NHÃ BA LA MẬT ĐA TÂM KINH" and below it
+"Giảng Giải"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text.
+```
+
+## Kinh Vô Lượng Thọ Tinh Hoa – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-vo-luong-tho-tinh-hoa.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep teal (#0e2124 to #1c3e42) background, soft light, calm, generous empty space.
+Subject: one radiant lotus holding drops of golden dew, seen close, its petals
+catching the light.
+Text, exactly, elegant serif, gold: at the top "KINH VÔ LƯỢNG THỌ" and below it "Tinh Hoa"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text.
+```
+
+## Tịnh Tông Nhập Môn – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tinh-tong-nhap-mon.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep pine green (#16221b to #2a3e2e) background, soft light, calm, generous empty space.
+Subject: an open wooden temple gate, a stone path beyond it leading toward a
+great setting sun over a lotus pond.
+Text, exactly, elegant serif, gold: at the top "TỊNH TÔNG NHẬP MÔN"; at the bottom
+"Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text.
+```
+
+## Bài Văn Phát Nguyện Sám Hối Với Tất Cả Oan Gia Trái Chủ – Tịnh Không
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/bai-van-phat-nguyen-sam-hoi.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep indigo (#18152e to #2e2856) background, soft light, calm, generous empty space.
+Subject: a single small oil lamp and a stick of incense on a stone, rain
+clearing behind them into a faint round halo of light.
+Text, exactly, elegant serif, gold: at the top "BÀI VĂN PHÁT NGUYỆN SÁM HỐI" and below it
+"Với tất cả oan gia trái chủ"; at the bottom
+"Pháp sư Tịnh Không".
 No people, no watermark, no logo, no other text.
 ```

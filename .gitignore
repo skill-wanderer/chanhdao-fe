@@ -23,6 +23,9 @@ logs
 .env.*
 !.env.example
 
+# Keys and notes for running the site. Never commit.
+/devop/
+
 # Local source books
 /books/
 

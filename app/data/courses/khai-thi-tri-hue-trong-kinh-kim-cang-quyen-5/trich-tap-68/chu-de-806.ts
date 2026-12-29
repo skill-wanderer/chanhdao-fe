@@ -1,0 +1,14 @@
+export default {
+  slug: 'chu-de-806',
+  title: '806. Tam Chướng Đã Tiêu, Thì Tam Đức Viên Thành, Tam Thân Hiển Lộ Trọn Vẹn',
+  content: `
+<p><strong>【Tam chướng ký tiêu, tiện tam đức viên thành, tam thân viên hiển.</strong></p>
+<h4>Thử kinh, đích thị đoạn hoặc trừ chướng, đạt ư cứu cánh chi kinh.】</h4>
+<p>(Tam chướng đã tiêu, thì tam đức viên thành, tam thân hiển lộ trọn vẹn. Bộ kinh này, đích thực là kinh điển đoạn hoặc trừ chướng, đạt đến chỗ rốt ráo).</p>
+<p>Mấy câu sau cùng này là lời tán thán “Kinh Kim Cang Bát Nhã Ba La Mật”. Tam chướng là Hoặc, Nghiệp, Khổ tiêu trừ rồi, thì tam đức là Pháp thân, Bát Nhã, Giải thoát [sẽ hiện tiền]. Ngày nay chúng ta y theo pháp môn này để tu học, tam chướng tuy chưa được tiêu trừ sạch sẽ, nhưng hễ tiêu được một, hai phần, thì tiêu được một phần liền đạt được một phần của tam đức, tiêu được hai phần liền đạt được hai phần của tam đức. Không phải nói là nhất định phải tiêu trừ được bao nhiêu, thì tam đức bí tạng này mới có thể hiện tiền. Không phải như vậy, mà là tiêu trừ đến đâu thì đắc được đến đó (tùy tiêu tùy đắc).</p>
+<p>Ở trong đây, điều rõ rệt nhất chính là giải thoát. Bát Nhã, giải thoát; Bát Nhã chính là trí huệ được mở mang. Chúng ta thường nói, nếu quý vị thực sự y theo phương pháp này mà tu tập, thì phiền não của quý vị sẽ nhẹ đi, chấp trước cũng nhẹ đi. Dù vẫn còn chấp trước, nhưng không còn nặng nề như trước kia nữa; phân biệt chấp trước đã nhẹ đi rồi, xem nhạt được mọi duyên thế gian. Trí huệ tăng trưởng; trước kia đối nhân xử thế tiếp vật còn hồ đồ mê muội, hiện tại đã thông minh rồi, đã biết cách làm người, cũng biết cách nói chuyện, biến thành thông minh rồi. Đây chính là hiện tượng nghiệp chướng được tiêu trừ, trong cuộc sống hàng ngày đều được tự tại.</p>
+<p>Tôi tin rằng mỗi vị đồng tu nếu như chân thật nghiêm túc tu hành, thì chính quý vị sẽ có thể tự mình thể nghiệm được hiện tượng này. Người càng dụng công đắc lực, thì hiện tượng này lại càng rõ rệt.</p>
+<p>Chúng ta học Phật thường hay đọc kinh, trước kia ngày ngày đều đọc bộ kinh này nhưng không hiểu được ý nghĩa; hiện tại vừa cất tiếng đọc lên, hoát nhiên nhìn thấy được ý nghĩa ở trong đó tuôn ra, điều này liền chứng minh công phu của quý vị đã đắc lực. Tâm càng thanh tịnh, ý nghĩa của kinh càng vô cùng vô tận, mỗi một biến đọc đều có chỗ ngộ ra, cho nên quý vị đọc đến mức pháp hỷ sung mãn. Nếu như đọc mà không có chỗ ngộ, vậy thì sẽ đọc rất khổ não, khô khan vô vị. Càng đọc càng thấy có đạo vị, càng đọc càng sáng tỏ, càng đọc càng thấy ý nghĩa ở trong kinh nhiều thêm; được quý vị phát hiện, được quý vị nhìn thấu, đó mới gọi là niềm an lạc chân thật.</p>
+<p>Cho nên cảnh giới này, một số đồng tu hẳn là đã có được; điều này liền có thể chứng minh “tam chướng đã tiêu, tam đức viên thành, tam thân hiển lộ trọn vẹn”, chúng ta từ nơi đây mà nhận được một chút tin tức. Do đó, “Kinh Bát Nhã” đích xác là bộ kinh đoạn hoặc trừ chướng, giúp đỡ chúng ta đạt đến cảnh giới cứu cánh viên mãn.</p>
+`,
+}

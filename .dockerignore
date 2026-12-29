@@ -9,5 +9,6 @@ books
 *.md
 LICENSE
 .env*
+devop
 .dockerignore
 Dockerfile

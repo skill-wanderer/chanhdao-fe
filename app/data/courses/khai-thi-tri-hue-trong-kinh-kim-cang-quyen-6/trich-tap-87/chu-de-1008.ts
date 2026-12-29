@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-1008',
+  title: '1008. Tất Cả Các Pháp Chẳng Qua Chỉ Là Nhân Nhân Quả Quả, Tuần Tự Diễn Biến, Làm Hoa Mắt Mê Hoặc Lòng Người',
+  content: `
+<p><strong>【Tất cả các pháp chẳng qua chỉ là nhân nhân quả quả, tuần tự diễn biến, làm hoa mắt mê hoặc lòng người. Chẳng thể dừng trụ dù chỉ trong một sát-na, thế mà lại chấp cho là có thật.】</strong></p>
+<p>Chúng ta cùng xem đến đoạn này. Mấy câu này nếu dùng khoa học kỹ thuật hiện đại để làm ví dụ thì rất dễ hiểu! Giống như chúng ta xem điện ảnh, giống như chúng ta xem tivi, điện ảnh và tivi chính là như thế này. Màn hình tivi được cấu tạo như thế nào? Tôi nghĩ các đồng tu xem tivi mỗi ngày rất nhiều, nhưng người hiểu được đạo lý này e rằng còn chưa nhiều. Màn hình tivi là do những điểm ảnh li ti tạo thành, những hạt vô cùng vi tế đó xếp thành đường thẳng, từ đường thẳng tạo thành mặt phẳng; nếu quý vị hiểu được đạo lý này, quý vị xem tivi liền khai mở trí huệ.</p>
+<p>Người không hiểu thì xem hình ảnh trên tivi, người hiểu thì không phải xem hình ảnh trên tivi, mà là đang xem sóng ánh sáng điện tử hoạt động ở trong đó. Người không biết xem, thì xem nơi hình ảnh vốn là giả tướng; người biết xem, thì xem nơi hiện tượng sóng điện tử dao động kia, đó mới là chân tướng. Cùng hai người đang xem tivi, một người xem thấy chân tướng, một người xem thấy huyễn tướng, giả tướng, vậy làm sao mà giống nhau được? Quý vị hiểu được đạo lý này, sao lại không sinh trí huệ chứ?</p>
+<p>Cho nên, người biết xem tivi là đang tu Bát-nhã Ba-la-mật, người không biết xem tivi thì sinh phiền não ở đó, cái tâm đó bị dao động theo hình ảnh, hỉ nộ ái ố đều biểu hiện ra hết, đó là phiền não hiện tiền. Người biết xem, trong tâm “không chấp lấy tướng, như như bất động”, người đó ở ngay tại đó tu Bát-nhã Ba-la-mật, quý vị nói sự tướng làm sao có chướng ngại được? Thật sự là sự sự vô ngại. Bởi vì, hiện tượng dao động này, các nhà khoa học hiện nay cũng biết rõ, tất cả mọi hiện tượng vật chất đều là hiện tượng dao động, nó sẽ không bao giờ dừng lại, nó tương tục trong từng sát-na, từ trước đến nay chưa từng gián đoạn.</p>
+`,
+}

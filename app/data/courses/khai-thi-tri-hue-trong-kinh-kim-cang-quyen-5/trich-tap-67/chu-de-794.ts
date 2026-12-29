@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-794',
+  title: '794. Hiệu Lực Lớn Hay Nhỏ, Mau Hay Chậm, Hoàn Toàn Tùy Thuộc Vào Sức Quán Hạnh Của Chính Người Đó Ra Sao',
+  content: `
+<h4>【Hiệu lực lớn hay nhỏ, mau hay chậm, hoàn toàn tùy thuộc vào sức quán hạnh của chính người đó ra sao.】</h4>
+<p>Làm như vậy, có người đạt được hiệu lực rất lớn, rất nhanh chóng liền thấy được; nhưng cũng có người hiệu lực và kết quả lại tương đối nhỏ, hơn nữa thời gian lại rất chậm. Nguyên nhân của việc này, chính là như vừa rồi tôi đã nói, là do sự chân thành, hoàn toàn nằm ở độ thuần khiết trong tâm chân thành của quý vị. Chỗ này nói, hoàn toàn tùy thuộc vào sức quán hạnh của chính người đó, chân thành chính là nằm ở trong chữ “quán”. “Quán” là quan niệm, chính là cách suy nghĩ và cách nhìn nhận của quý vị; “hạnh” là hành vi của quý vị, là cách làm của quý vị, quý vị thực hành điều đó như thế nào.</p>
+<p>Ngày nay chúng ta thấy, thành thật mà nói khoa học kỹ thuật hiện đại phát triển rất nhanh, về sau tốc độ và phạm vi truyền bá sẽ còn rộng hơn và nhanh hơn hiện tại rất nhiều. Hiện nay máy vi tính đã có mạng lưới kết nối quốc tế, có một số đồng tu nói với tôi, tôi cũng không biết là do ai làm, có lẽ là một vài bộ kinh tôi đã giảng, họ đã đưa lên mạng lưới quốc tế rồi. Họ bảo với tôi rằng trên toàn thế giới có đến năm mươi triệu điểm truy cập có thể nhận được những tư liệu này, điều này là chuyện mà người xưa không thể nào tưởng tượng nổi. Điều này đích thực là đã đem Phật pháp quảng bá ra toàn thế giới một cách vô cùng dễ dàng.</p>
+<p>Cho nên, phương pháp thì chúng ta phải am tường, nhưng tâm chân thành của chúng ta mới là điều quan trọng nhất. Nếu như không có tâm chí thành, chân thành, thì dù có quảng bá rộng rãi đến đâu đi nữa, sức nhiếp thọ làm cảm động lòng người cũng sẽ rất mỏng manh yếu ớt, tức là sau khi người ta tiếp nhận, họ sẽ không có được sự cảm động sâu sắc. Sức nhiếp thọ cùng sự cảm động sâu sắc ấy, hoàn toàn xuất phát từ tâm chân thành mong muốn làm lợi ích cho chúng sanh.</p>
+`,
+}

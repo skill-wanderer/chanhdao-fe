@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-961',
+  title: '961. Chấp Trước Vào Đó, Nhẹ Thì Khoe Khoang Chuốc Họa, Nặng Thì Bị Ma Dựa Phát Cuồng',
+  content: `
+<h4>【Chấp trước vào đó, nhẹ thì khoe khoang chuốc họa, nặng thì bị ma dựa phát cuồng.】</h4>
+<p>Đây là điều mà chúng ta nhìn thấy ngay trước mắt, ở trong nước hay ở ngoài nước, hiện nay hiện tượng này vô cùng phổ biến. Có không ít người được tiếp nhận nền giáo dục bậc cao, lấy được học vị tiến sĩ, học vị thạc sĩ, phát tâm học Phật thật rất đỗi hiếm có; thế nhưng học chưa đến nửa năm, một năm thì đã phát thần kinh, phải đi ở bệnh viện tâm thần. Quý vị đi truy cứu nguyên nhân của nó, thì thảy đều là do ham thích thần thông, ham cầu cảm ứng, chẳng hề hay biết rằng đây chính là nhân duyên để bị ma dựa.</p>
+<p>Người niệm Phật chân chính, không cầu thần thông, không cầu cảm ứng, cứ lão thật mà niệm là đúng rồi; chẳng những không cầu thần thông cảm ứng, mà ngay cả “nhất tâm bất loạn” cũng không cầu. Những ý niệm như thấy Phật, thấy thụy tướng (điềm lành), thấy hoa sen đều không được có, hễ có ý niệm này thì thảy đều rất dễ bị ma dựa. Ngẫu nhiên nhìn thấy, thì thấy rồi cũng hãy coi như chưa từng thấy vậy. Đừng nên vừa nhìn thấy liền tự cho mình là tài giỏi xuất chúng, rồi đem khoe khoang với người khác, đây đều là những nguyên nhân dễ dẫn đến ma dựa. Phải biết rằng ma đến để chướng ngại đạo nghiệp của quý vị, ma muốn đến để phá hoại quý vị, nên mới hiện ra cảnh giới như thế này để dụ dỗ quý vị.</p>
+<p>Sự việc này, trong “Kinh Lăng Nghiêm” giảng vô cùng tường tận. Trong ba quyển cuối của “Kinh Lăng Nghiêm”, Đức Phật đã vì chúng ta mà nói ra năm mươi thứ ấm ma. Cảnh giới của ma nếu như quý vị không có năng lực phân biệt, quý vị sẽ nhận lầm nó là cảnh giới của Phật, nhưng kỳ thực nó là cảnh giới của ma, tuyệt đối không phải là cảnh giới của Phật. Cho nên người không có trí huệ, người không lão thật, thì thường thường sẽ bị mắc lừa, điều này chúng ta không thể không biết. Đối với những hiện tượng này, lời giảng ở đây nói không hề sai chút nào!</p>
+`,
+}

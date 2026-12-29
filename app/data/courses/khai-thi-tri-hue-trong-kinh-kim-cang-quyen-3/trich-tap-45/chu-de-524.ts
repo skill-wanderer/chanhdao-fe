@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-524',
+  title: '524. Đối Với Bộ Kinh Sâu Xa Này, Chẳng Những Thọ Trì Khó, Tín Giải Khó, Mà Ngay Cả Được Nghe Cũng Đã Rất Khó',
+  content: `
+<h4>【Đối với bộ kinh sâu xa này, chẳng những thọ trì khó, tín giải khó, mà ngay cả được nghe cũng đã rất khó.】</h4>
+<p>Đây là giảng rõ cho chúng ta thấy ba điều khó. Thọ trì thực sự rất khó; thọ trì là phải đích thân thực hành, buông xả vạn duyên của thân tâm thế giới, đó mới là thọ trì. Chẳng những thọ trì khó, mà có thể thấu triệt, hiểu cho thật rõ ràng ý nghĩa của <em>Kinh Kim Cang</em> cũng đều rất khó. <em>Kinh Kim Cang</em> nếu không giảng theo phương pháp này, thì ý nghĩa này chẳng thể nào diễn đạt ra được.</p>
+<p>Cách chúng ta giảng đây vẫn chưa được xem là giảng chi tiết. Nếu như phải giảng chi tiết, bộ kinh này chúng tôi dự định giảng trong bốn tháng; nhưng nếu muốn giảng thật chi tiết, người khác thì tôi không dám nói, song với năng lực của cá nhân tôi, bộ <em>Kinh Kim Cang</em> này để tôi giảng, mỗi ngày hai giờ đồng hồ, tôi có khả năng giảng trong suốt bốn năm. Người khác có cảnh giới cao hơn tôi thì tôi không dám bàn đến, nhưng với năng lực của tôi thì có thể giảng bốn năm, thật không dễ dàng gì! Nếu rút ngắn thời gian lại, giảng thì vẫn có thể giảng được, nhưng người nghe sẽ không đạt được thọ dụng, đây là sự thật. Nếu không thấu hiểu triệt để bộ kinh này, làm sao quý vị có thể đạt được thọ dụng chứ?</p>
+<p>Chẳng những thọ trì khó, mà liễu giải cũng khó; thực sự liễu giải rồi, thì tín tâm mới có thể sinh khởi. Ngay cả việc được nghe kinh cũng đã rất khó, đây là sự thật. Trong một đời này, chúng ta có được cơ duyên nghe giảng <em>Kinh Kim Cang</em>, lại được nghe chi tiết đến như vậy, thật rất khó! Chẳng phải là một việc dễ dàng. Thế nên, phải biết trân quý cơ duyên này. Trong bài Khai Kinh Kệ có câu “Bách thiên vạn kiếp nan tao ngộ” (Trăm ngàn muôn kiếp khó gặp được), câu này cũng là lời chân thật. Tương đối không dễ dàng gì, có thể đem bộ kinh này giảng giải một cách thật thấu triệt là một điều rất đỗi khó khăn.</p>
+`,
+}

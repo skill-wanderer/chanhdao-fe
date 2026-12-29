@@ -1,0 +1,22 @@
+export default {
+  slug: 'chu-de-288',
+  title: '288. Ý Nghĩa Của Câu Trả Lời Vô Cùng Sâu Xa. Đoạn Văn Tự Phía Sau Câu “Hà Dĩ Cố” (Tại Sao Vậy?), Chính Là Ngài Tự Mình Giải Thích Rõ Nguyên Do Vì Sao Lại Đáp Là “Rất Nhiều”',
+  content: `
+<p><strong>【Đáp ý thâm trường, hà dĩ cố hạ diện đích văn tự, tức tự kỷ thích minh đáp viết thậm đa chi sở dĩ nhiên.】 <em>(Ý nghĩa của câu trả lời vô cùng sâu xa. Đoạn văn tự phía sau câu “Hà dĩ cố” (Tại sao vậy?), chính là Ngài tự mình giải thích rõ nguyên do vì sao lại đáp là “rất nhiều”.)</em></strong></p>
+<p>Ngài đáp là “rất nhiều” (thậm đa), tại sao lại nói là rất nhiều? Là bởi Ngài đã nói ra cái lý ở trong đó rồi.</p>
+<p>Nếu xét trên mặt Tướng mà nói, người đó được phước đương nhiên là nhiều, điều này là chân thật, không hề hư dối. Người thế gian có ai mà không cầu phước báo? Đặc biệt là tài phú (tiền tài, của cải). Tài phú tuyệt đối không phải nói quý vị muốn cầu là đạt được đâu, làm gì có chuyện dễ dàng như vậy.</p>
+<p>Trong các Kinh Luận, Đức Phật đã giảng giải cho chúng ta vô cùng tường tận về những nhân duyên quả báo của thế gian và xuất thế gian. Vấn đề nằm ở chỗ chúng ta đọc Kinh, chúng ta nghe giảng Kinh, đọc rồi, nghe rồi, nhưng có thấu hiểu hay không? Nếu quả thật đã thấu hiểu rồi, thì quý vị có chịu y giáo phụng hành, có chịu làm theo hay không? Nếu quý vị chịu làm, thì quý vị sẽ được như ý nguyện, quý vị sẽ đạt được.</p>
+<p>Tài phú từ đâu mà có? Là quả báo của việc bố thí tài (tài thí).</p>
+<p>Đời này quý vị phát tài, là do đời trước quý vị đã tu bố thí tài. Quý vị tu nhiều thì đời này đạt được tài phú nhiều; quý vị tu ít thì đạt được ít. Những gì quý vị đạt được và những gì quý vị đã tu, nhất định là tỷ lệ thuận với nhau. Không thể nào có đạo lý nói rằng tôi bố thí nhiều mà tôi được phước ít; hay tôi bố thí ít mà tôi được phước nhiều, tuyệt đối không có đạo lý này, nhất định là thành tỷ lệ thuận.</p>
+<p>Về việc này, chư vị đồng tu hãy nên đọc cho kỹ, nghiền ngẫm cho thấu cuốn “Liễu Phàm Tứ Huấn”, thì quý vị sẽ liễu giải thôi. Đây là chúng ta nói về việc được tài phú.</p>
+<p>Ngày nay, chúng ta nhìn thấy trong xã hội có rất nhiều người phát tài, rất nhiều người giàu có, chúng ta biết rất rõ, đó là do nhân đời trước họ tu rất tốt. Tuy nhiên, chúng ta cũng từng nhìn thấy, những người phát tài ấy, có người thì rất hưởng phước; nhưng cũng có người phát tài, tiền của thì có đó, mà cuộc sống trôi qua thật đáng thương, đời sống của họ không có niềm vui sướng như chúng ta, không được tự tại như chúng ta. Nhân duyên quả báo ở trong đây rất phức tạp, do cái nhân tu được không giống nhau.</p>
+<p>Cùng là xả tài (bố thí tiền của), có người xả tài rất hoan hỷ, rất vui vẻ: <em>“Tôi đem tiền của ra bố thí, giúp đỡ người khác”</em>, trong lòng rất vui vẻ! Tương lai họ đạt được quả báo tài phú sẽ rất tự tại, một chút cũng không phải lo nghĩ, không phải phiền lòng, tài nguyên cuồn cuộn đổ về. Họ cho đi như thế nào thì thu về như thế ấy, đó là cái nhân của họ!</p>
+<p>Lại có một số người bố thí tài, nhưng bố thí rất miễn cưỡng. Thấy người khác bố thí rồi, mình không bố thí thì ngại, nên bố thí một chút, nhưng trong lòng rất khó chịu, về nhà hối hận mấy ngày trời, đau khổ còn hơn cắt thịt. Tài thì đã bố thí rồi, tương lai họ cũng sẽ đắc tài, nhưng đắc được rất không dễ dàng, kiếm tiền vô cùng vất vả, cực nhọc mới kiếm được, chân tướng sự việc là như vậy đó.</p>
+<p>Gieo nhân gì thì gặt quả nấy, nhân duyên quả báo mảy may không sai chạy. Cho nên quý vị cần phải thấu hiểu đạo lý.</p>
+<p>Khi đã minh lý rồi, quý vị sẽ cảm thấy cái mình bố thí này không hề mất đi đâu cả. Trong mạng đã có của cải, thì vứt cũng không mất, quý vị đời này xả cũng không hết. Quý vị xả ở chỗ này, qua vài ngày nó lại đến; quý vị xả càng nhiều, nó lại đến càng nhiều, đạo lý chính là như vậy.</p>
+<p>Bố thí Pháp thì được thông minh trí huệ; Bố thí Vô úy thì được khỏe mạnh sống lâu.</p>
+<p>Trì giới chính là bố thí Vô úy. Quý vị giữ giới không sát sanh, giới không trộm cắp, quý vị tu Nhẫn nhục, đây đều thuộc về bố thí Vô úy. Không có tâm hại người, đây thuộc về bố thí Vô úy, sẽ được quả báo khỏe mạnh sống lâu.</p>
+<p>Tu cái gì thì được cái đó, đây chính là cái gọi là <em>“Phật thị môn trung, hữu cầu tất ứng”</em> (Trong cửa Phật, có cầu ắt có ứng).</p>
+<p>“Cầu” ở đây không phải là cầu xin Phật Bồ Tát ban cho quý vị, nghĩ như vậy là sai rồi. Phật Bồ Tát dạy cho quý vị đạo lý, dạy cho quý vị phương pháp, quý vị tự mình phải đi làm, thì quý vị sẽ đạt được; còn nếu quý vị tự mình không chịu làm, thì Phật Bồ Tát cũng không giúp được gì, điều này nhất định phải biết.</p>
+`,
+}

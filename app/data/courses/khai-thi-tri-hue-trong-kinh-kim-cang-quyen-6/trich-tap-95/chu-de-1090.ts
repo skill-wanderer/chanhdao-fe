@@ -1,0 +1,13 @@
+export default {
+  slug: 'chu-de-1090',
+  title: '1090. Nghĩa Của Chữ “Như”: Tuy Không Phế Bỏ Tướng Nhưng Cũng Cần Phải Không Thủ Tướng, Mới Gọi Là “Như”',
+  content: `
+<h4>【Nghĩa của chữ “Như”: Tuy không phế bỏ tướng nhưng cũng cần phải không thủ tướng, mới gọi là “Như”.】</h4>
+<p>Trong Kinh văn có nói: “Như Lai giả, chư pháp như nghĩa” (Như Lai có nghĩa là các pháp đều Như). Khi nào chúng ta mới chứng được Như Lai? Chứng được Như Lai chính là “Minh tâm kiến tánh”, người niệm Phật chúng ta chính là đạt được “Lý nhất tâm bất loạn”. Khi nào có thể đạt được Lý nhất tâm bất loạn? Đạt đến “chư pháp Như” thì chứng được.</p>
+<p>Đây là Phật chỉ dạy cho chúng ta một phương pháp, đây là cái nhìn toàn diện về sự “Minh tâm kiến tánh”. “Minh tâm kiến tánh” cũng giống như việc bước vào giảng đường của chúng ta đây, làm sao để bước vào? Có rất nhiều cánh cửa, chỉ cần quý vị tìm được một lối vào, bất kể là lối nào, tìm được một lối thì có thể vào được. Chữ “Như” này cũng là một lối vào, quý vị có thể từ lối vào “Chư pháp nhất như” này mà kiến tánh.</p>
+<p>Thế nào gọi là “Như”? Là không chấp tướng, không bỏ tướng; vẫn là không dính mắc vào hai bên Không và Hữu. Không bỏ tướng tức là không rơi vào “Không”, không lấy tướng (thủ tướng) tức là không dính mắc vào “Hữu”. Không bỏ tướng chính là không chấp vào cái tướng đoạn diệt. Tướng tuy vẫn hiện hữu, nhưng ta biết rõ đó chỉ là sự tương tục sinh diệt trong từng sát-na, cớ sao phải dẹp bỏ nó! Cớ sao phải bắt nó đoạn diệt! Hoàn toàn không cần thiết phải làm như vậy.</p>
+<p>Bởi vì đó là sự tương tục sinh diệt của nghiệp quả trong từng sát-na, “đương thể tức không, liễu bất khả đắc” (ngay tự thể của nó vốn là không, trọn chẳng thể được), cho nên không cần thiết phải đi chấp trước, cũng chẳng cần phải dính mắc làm chi. Được như vậy là tốt, được như vậy mới là tự tại!</p>
+<p>Ý nghĩa này, tôi hy vọng mọi người có thể thể hội, phải thật tỉ mỉ mà thể hội. Quý vị thể hội được càng sâu, thì sự thọ dụng có được sẽ càng thù thắng. Phải đem áp dụng vào trong đời sống hàng ngày, mới có thể thực sự cùng mười phương hết thảy chư Phật “cảm ứng đạo giao”, đây chính là nhận được sự hộ niệm và gia trì của hết thảy chư Phật. Đồng thời, ta cũng có thể cùng với tất cả chúng sanh trong mười phương thế giới khởi sự “cảm ứng đạo giao”.</p>
+<p>Bởi vì y báo và chánh báo trang nghiêm của mười pháp giới đều là do tâm tánh của chính mình biến hiện ra, cho nên hướng lên trên có thể đồng thể với chư Phật, hướng xuống dưới cho đến chúng sanh trong các ác đạo, thảy đều là một thể, như vậy làm sao lại không cảm ứng cho được? Chữ “Như” này trong Kinh Kim Cang giảng quá đỗi tuyệt diệu, giảng quá đỗi thấu triệt!</p>
+`,
+}

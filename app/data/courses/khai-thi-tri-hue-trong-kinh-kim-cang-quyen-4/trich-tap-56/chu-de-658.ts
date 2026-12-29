@@ -1,0 +1,12 @@
+export default {
+  slug: 'chu-de-658',
+  title: '658. Niệm Tức Là Phật, Ngoài Phật Không Có Niệm',
+  content: `
+<p><strong>【Niệm tức là Phật, ngoài Phật chẳng có niệm. Ta và Phật Di Đà, vốn cùng với mười phương chư Phật, chúng sanh trong pháp giới, đồng một biển tự tánh (tánh hải), không có kia đây, không có sai biệt.】</strong></p>
+<p>Ý nghĩa này, Đức Thế Tôn trong tất cả kinh luận Đại thừa, chỗ nào cũng nói, lúc nào cũng nói. Tâm tánh của chư Phật, chơn tâm bổn tánh, cùng với chơn tâm bổn tánh của chính chúng ta là một chứ không phải hai. Đức Thế Tôn trong kinh “Thủ Lăng Nghiêm” nêu ra một tỷ dụ rất có ý vị, Phật đem biển cả ví dụ cho chơn như bổn tánh, đem Phật cùng với tất cả chúng sanh ví dụ thành những bọt nước nổi lên trong biển cả.</p>
+<p>Những bọt nước đó nổi lên rất nhiều, từng cái từng cái một, bọt nước từ đâu mà dấy lên? Từ biển cả dấy lên. Bọt nước vừa vỡ ra, biển cả liền hiện tiền. Tỷ dụ này thật sự rất thâm thúy! Chúng ta cùng với mười phương tất cả chư Phật cùng chung một Pháp thân, cùng chung một biển cả. Ngài là một cái bọt nước, tôi cũng là một cái bọt nước, hai chúng ta đối với nhau liền không thể dung nạp (không tương dung); bọt nước vừa vỡ ra, thì ra vốn dĩ là một, lúc này mới thấu rõ, mới giác ngộ là một chứ không phải hai.</p>
+<p>Cho nên trên thì cùng với tất cả chư Phật, dưới thì cùng với tất cả chúng sanh đồng một Thể. Thể này chính là Pháp tánh, biển là ví dụ cho Pháp tánh rộng lớn không có bờ mé. Thế gian to lớn nhất chính là biển, cho nên Phật dùng điều này để làm tỷ dụ. Không có kia đây, không có sai biệt, điều này là thật, một chút cũng chẳng sai.</p>
+<p>Trong mắt của Phật nhìn chúng sanh mười pháp giới không có sai biệt, phàm phu chúng ta nhìn thấy lại có sai biệt. Tại vì sao lại có sai biệt? Sự sai biệt đó là từ trong tâm phân biệt dấy lên, từ trong tâm chấp trước dấy lên; phân biệt là vọng tưởng, chấp trước là phiền não, chính từ chỗ này mà sanh khởi. Lìa khỏi tất cả phân biệt, chấp trước, thì bình đẳng rồi, mười pháp giới bình đẳng rồi, lục đạo bình đẳng rồi.</p>
+<p>Tâm bình đẳng vô cùng quan trọng, chúng ta bởi vì tâm không bình đẳng, nên công phu niệm Phật không thể thành phiến. Muốn công phu thành phiến, phải dùng phương pháp gì? Tâm bình đẳng, thì công phu liền thành phiến. Do đây có thể thấy, công phu đắc lực hay không đắc lực, đích thực chính là nằm ở ba nguyên tắc giảng trên tựa đề kinh “Vô Lượng Thọ”: Thanh Tịnh, Bình Đẳng, Giác. Đoạn văn chúng ta học ngày hôm nay chính là Thanh Tịnh, Bình Đẳng, Giác; “Chẳng sợ niệm khởi, chỉ sợ giác chậm”, đó chính là Giác.</p>
+`,
+}

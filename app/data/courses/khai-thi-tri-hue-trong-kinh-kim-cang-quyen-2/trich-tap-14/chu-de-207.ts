@@ -1,0 +1,13 @@
+export default {
+  slug: 'chu-de-207',
+  title: '207. Thiện Nam Tử, Thiện Nữ Nhân, Đã Phát Tâm Bồ Đề, Cho Nên Dạy Họ Hạnh Bố Thí Bất Trụ Tướng',
+  content: `
+<h4>【Thiện nam tử, thiện nữ nhân, đã phát tâm Bồ Đề, cho nên dạy họ hạnh bố thí bất trụ tướng.】</h4>
+<p>Cư sĩ Giang Vị Nông nói rằng Kinh Kim Cang là đại giáo “Cực Viên Cực Đốn” (trọn vẹn cùng cực, mau chóng cùng cực), Ngài chính là khẳng định cái ý nghĩa này. Nửa bộ đầu của kinh là thuyết cho người đã phát tâm Bồ Đề. Trong kinh nói “Thiện nam tử, thiện nữ nhân”, là chỉ những người đã phát tâm Bồ Đề.</p>
+<p>Thế nào gọi là phát tâm Bồ Đề? Là phát cái tâm học Phật, lấy Phật làm tấm gương sáng, ta noi theo Ngài, ta học tập theo Ngài, ta phải học cho đến khi giống hệt như Ngài, đấy mới gọi là học Phật. Chứ chẳng phải như chúng ta hiện nay nói học Phật là học một chút kinh điển, học niệm Phật, hay thậm chí là học gõ pháp khí. Đó không phải là “phát tâm học Phật” mà Kinh Kim Cang nói đến.</p>
+<p>Trong kinh này, Đức Phật Thích Ca Mâu Ni đại biểu cho tất cả chư Phật. Học tập theo Phật Thích Ca Mâu Ni chính là học tập theo tất cả chư Phật, ý nghĩa là như vậy. Các đồng tu tu Tịnh Độ chúng ta thì lấy Phật A Di Đà làm đại biểu, tất cả chúng ta đều phải học tập theo Phật A Di Đà, như vậy mới gọi là quý vị thật sự phát tâm Bồ Đề.</p>
+<p>Một khi quý vị phát tâm Bồ Đề, Phật nhất định phải dạy cho quý vị làm thế nào để mãn nguyện của mình, giúp quý vị thành Phật, giúp quý vị chứng đắc Phật quả rốt ráo. Ngài dạy quý vị dụng công, dạy quý vị bố thí bất trụ tướng. Tất cả chư Phật Như Lai đều dùng phương pháp này mà thành tựu, nên Phật đem phương pháp này truyền dạy cho chúng ta, đó là bố thí bất trụ tướng.</p>
+<p>Dụng công bắt đầu từ đâu? Phật cũng dạy cho chúng ta. Dạy chúng ta dụng công thì nhất định hai chữ này [Vô Trụ] phải khẳng định hoàn toàn, một mảy may do dự hoài nghi đều không có. Nghĩa là nhất định phải làm như thế, phải đạt đến mức thật sự có thể Vô trụ. Thật sự có thể Vô trụ chính là thật sự không chấp trước, không phân biệt, phải thật sự có năng lực đạt đến cảnh giới đó.</p>
+<p>Nếu như phân biệt, chấp trước vẫn còn một tơ một hào chưa sạch sẽ thì đều không được. Vì sao? Vì quý vị phát tâm là muốn thành Phật, chứ không phải thành Bồ Tát, không phải thành A La Hán. Thành Bồ Tát, thành A La Hán thì quý vị đoạn được rất nhiều phân biệt chấp trước rồi, dẫu vẫn còn sót lại một chút thì cũng còn tạm chấp nhận được. Nhưng quý vị muốn thành Phật, thành Phật nghĩa là một mảy may chưa hết cũng không được, phải đoạn trừ cho thật sạch sẽ rốt ráo. Giống như Đẳng Giác Bồ Tát mà còn một phẩm Sanh tướng vô minh cũng không được, chẳng thể lưu lại, đều phải đoạn cho sạch sẽ.</p>
+`,
+}

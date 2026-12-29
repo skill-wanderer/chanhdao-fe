@@ -1,0 +1,11 @@
+export default {
+  slug: 'chu-de-1055',
+  title: '1055. Sức Mạnh Của Đại Bi Đại Nguyện Từ Thuở Xa Xưa Huân Tập Thành Chủng Tử, Nên Mới Có Thể Có Cảm Liền Có Ứng',
+  content: `
+<h4>【Sức mạnh của đại bi đại nguyện từ thuở xa xưa huân tập thành chủng tử, nên mới có thể có cảm liền có ứng.】</h4>
+<p>Điều này, trước đây tôi đã từng thưa cùng chư vị rồi, Phật Bồ Tát có thể cùng với tất cả chúng sanh “cảm ứng đạo giao”, mà sự cảm ứng này chính là chúng sanh có “cảm”, thì Phật liền có “ứng”. Thế nhưng, cái “cảm” này của chúng sanh, nói thật ra chính chúng ta cũng không hề hay biết. Quý vị có biết thiện căn của mình khi nào chín muồi không? Không biết! Chúng ta không biết, vậy làm sao Phật biết được? Phật biết.</p>
+<p>Đạo lý này, chúng ta cần phải mượn nhờ vào khoa học kỹ thuật hiện đại, từ trên phương diện này chúng ta mới có thể thấu hiểu được đôi chút. Quý vị xem máy tính, sóng điện vi tế hiện nay, loại sóng điện cực kỳ vi tế đó đang dao động, con người chúng ta tuyệt đối không thể nào phát hiện ra. Nhưng nó thực sự đang dao động, thực sự đang dấy động. Hiện nay, phải dùng đến những thiết bị khoa học cực kỳ tinh vi mới có thể quan trắc được, chỉ một chút gợn sóng nhỏ nhoi như vậy, trong tâm Phật liền có cảm ứng. Thế nhưng, sự dao động yếu ớt này, những kẻ tâm thô ý thiển như chúng ta không có cách nào phát hiện được. Nhưng thực sự là có “cảm”, chứ không phải không có “cảm”, và Phật liền hiện đến! Thực sự là có “cảm”.</p>
+<p>Và cái “cảm” này của chúng ta, cũng chính là thiện căn từ vô thủy kiếp đến nay, đang âm thầm dao động vi tế ở bên trong A-lại-da thức. Cho nên, trong Chân như Bổn tánh của chư Phật Bồ Tát liền dấy khởi sự cảm ứng đạo giao. Sự dao động này của chúng ta, các Ngài liền cảm ứng được, để rồi hiện thân thuyết pháp.</p>
+<p>Chúng ta ở nơi đây vừa động niệm, vì sao các Ngài có thể tiếp nhận được? Đó là vì trong quá khứ, các Ngài cũng giống như chúng ta thuở sơ phát tâm, đã từng phát nguyện: “Chúng sanh vô biên thệ nguyện độ”. Đã thành Phật rồi thì không thể nói lời hư vọng, những lời đã phát thệ thuở trước đều phải được giữ trọn. Hiện tại đã thành Phật, các Ngài có thể tiếp nhận được loại sóng điện cực kỳ vi tế này, nơi nào có “cảm”, nơi đó Ngài liền có “ứng”. Cảm ứng đạo giao mảy may không sai chệch, tận hư không khắp pháp giới, không bỏ sót bất kỳ một chúng sanh nào. Đạo lý chính là như vậy.</p>
+`,
+}

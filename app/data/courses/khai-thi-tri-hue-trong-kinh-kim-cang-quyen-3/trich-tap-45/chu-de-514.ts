@@ -1,0 +1,12 @@
+export default {
+  slug: 'chu-de-514',
+  title: '514. Nói Xả (Khiển) Thì Thảy Đều Xả',
+  content: `
+<h4>【Nói xả thì thảy đều xả】</h4>
+<p>“Xả” (khiển) là rời khỏi, buông xuống, vứt bỏ; không phải nói tôi buông bên này, bên kia vẫn còn giữ lại, thế thì không được, một khi đã xả thì tất cả thảy đều phải xả. Pháp thế gian đã xả bỏ rồi, Phật pháp cũng phải xả, Phật pháp cũng không được chấp trước. Vì sao vậy? Phật pháp vẫn là pháp do nhân duyên sanh, Phật pháp và pháp thế gian vẫn là đồng thể, đồng thời, tuyệt đối không thể chấp trước; chấp trước liền sai rồi, chấp trước là căn bệnh lớn. Chấp trước Phật pháp thì cũng không có cách nào vượt thoát lục đạo luân hồi, cho nên Phật pháp cũng không thể chấp trước, đây gọi là “nhất xả nhất thiết xả” (một khi đã xả thì tất cả đều xả).</p>
+<h4>【Nói không xả thì thảy đều không xả】</h4>
+<p>“Không xả” là gì? Là nói từ trên Tướng, nói từ trên Huyễn tướng. Huyễn tướng này, thế pháp, Phật pháp, tất cả vạn tướng, nó là có, nó không phải là không có tướng, “Thể” nhất định hiện ra “Tướng”. Khi không có vọng niệm, khi không có vọng tưởng, tướng hiển hiện ra gọi là Nhất Chân pháp giới. Nếu bên trong có xen tạp vọng tưởng, phân biệt, chấp trước vào trong đó, tướng hiện ra liền gọi là Thập pháp giới, liền gọi là lục đạo luân hồi. Thế nên lục đạo, Thập pháp giới là từ trong phân biệt, chấp trước mà biến hiện ra. Cho nên, có “Thể” thì quyết định sẽ hiện “Tướng”, tướng không thể diệt được, tướng sẽ chuyển biến.</p>
+<p>Vì vậy, chư Phật Bồ Tát dạy chúng ta phải đoạn ác tu thiện; quý vị có thể đoạn ác, thì ác tướng sẽ không hiện tiền; quý vị có thể tu thiện, thì thiện tướng liền có thể hiện tiền. Nên mới nói, y báo chánh báo trang nghiêm của Thập pháp giới là do nguyên nhân gì? Chỉ là tướng tương tục (tướng tiếp nối) do nghiệp nhân quả báo biến hiện mà thôi. Bất luận là thiện cảnh giới hay nghịch cảnh giới, đều là sát-na sanh diệt, liễu bất khả đắc (trọn chẳng thể được).</p>
+<p>Do đó, chư Phật Bồ Tát ở trong ba đường ác độ chúng sanh, các Ngài không có khổ thọ; ở tại thế giới Tây Phương Cực Lạc độ chúng sanh, các Ngài cũng không có lạc thọ. Cả hai bên khổ và vui đều xả, hai bên không và có đã xả, hai bên khổ và vui cũng xả, các Ngài mới có thể được tự tại, trí tuệ này mới thực sự có thể hiện tiền. Chỉ cần có một mảy may buông không xuống, thì đó chính là vô minh, đó chính là phiền não, đó chính là cội nguồn của sanh tử, thế nên nhất định phải triệt để buông xả.</p>
+`,
+}

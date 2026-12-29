@@ -1,0 +1,13 @@
+export default {
+  slug: 'chu-de-850',
+  title: '850. Giác Tánh Viên Minh, Liền Gọi Là A-Nậu-Đa-La Tam-Miệu Tam-Bồ-Đề',
+  content: `
+<p><strong>【Giác tánh viên minh, liền gọi là A-nậu-đa-la Tam-miệu Tam-bồ-đề.</strong></p>
+<h4>Nếu có pháp trần, liền chẳng còn viên minh nữa.】</h4>
+<p>Nếu quý vị có một ý niệm “được” (đắc), đó là pháp trần; nếu quý vị có một ý niệm “tu”, cũng là pháp trần; nếu quý vị có một ý niệm “chứng”, thì vẫn là pháp trần. Lục Tổ Huệ Năng nói <em>“Bản lai vô nhất vật”</em> (Xưa nay không một vật), lời Ngài nói không hề sai. Thế nhưng nếu chúng ta nghe rồi, trong tâm dấy lên cái nghĩ nhớ <em>“xưa nay không một vật”</em>; quý vị xem, như vậy là lại có “một vật”, có cái ý niệm “xưa nay không một vật”, thế là lại hỏng mất rồi. Ý niệm “xưa nay không một vật” cũng không có, hoàn toàn không có! Điều này rất khó, chỉ sợ quý vị nghe rồi lại hiểu sai ý mà thôi.</p>
+<p>Cho nên Phật giảng đến cuối cùng đành hết cách, bất đắc dĩ mới nói: <em>“Ngôn ngữ đạo đoạn, tâm hành xứ diệt”</em> (Đường ngôn ngữ dứt, chỗ tâm hành diệt), <em>“Khởi tâm tức thác, động niệm giai quai”</em> (Khởi tâm liền sai, động niệm đều trật); đây là lời giảng đến chỗ tột cùng, vì chúng ta mà nói pháp như vậy. Không được phép khởi tâm động niệm, đây chính là sự hiển hiện của “giác tánh viên minh” nơi quý vị.</p>
+<p>Cho nên tâm của Phật, Bồ Tát, bất luận là ở trong cảnh giới nào, ở trong mười pháp giới, là thuận cảnh hay nghịch cảnh, tâm của Phật từ trước đến nay chưa từng lay động. Chúng ta thường nói là: không khởi tâm, không động niệm, không phân biệt, không chấp trước; các Ngài dùng chính là chân tâm viên mãn, chưa từng khởi tâm động niệm. Khởi tâm động niệm, nhưng không mê hoặc, người như vậy liền được gọi là Bồ Tát.</p>
+<p>Bồ Tát gọi là “Giác hữu tình”, trong Tam Quy Y có giảng <em>“Giác nhi bất mê, Chánh nhi bất tà, Tịnh nhi bất nhiễm”</em> (Giác mà không mê, Chánh mà không tà, Tịnh mà không nhiễm). Tuy có khởi tâm động niệm, nhưng các Ngài có thể giữ gìn trọn vẹn Giác - Chánh - Tịnh, đây chính là Bồ Tát.</p>
+<p>Phàm phu khởi tâm động niệm thì rơi vào mê - tà - nhiễm; chính sự mê - tà - nhiễm này liền biến hiện ra lục đạo, biến hiện ra cảnh giới này. Phật, Bồ Tát khởi tâm động niệm thì các Ngài nương vào Giác - Chánh - Tịnh, cho nên cảnh giới do các Ngài biến hiện ra là Tứ thánh pháp giới, đó chính là Báo độ thanh tịnh; còn của chúng ta ở đây là Báo độ uế ác. Điều này cũng chứng minh rằng: <em>“Nhất thiết pháp tùng tâm tưởng sanh”</em> (Tất cả pháp đều từ tâm tưởng mà sanh). Cho nên tâm Phật không động, tâm giống như một tấm gương sáng vậy, sạch sẽ, thực sự là một trần cũng không nhiễm.</p>
+`,
+}

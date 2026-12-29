@@ -1,0 +1,11 @@
+export default {
+  slug: 'chu-de-859',
+  title: '859. Tuy Có Đắc Nhưng Ắt Quy Về Vô Sở Đắc',
+  content: `
+<p><strong>【Cho nên tuy đắc mà ắt quy về vô sở đắc. Rõ được lý này, liền biết không nên tồn tại ý nghĩ về pháp (pháp tưởng), không nên tồn tại ý nghĩ về được (đắc tưởng).】</strong></p>
+<p>“Bát Nhã Tâm Kinh” chính là tổng cương lĩnh của Bát Nhã, “Kinh Kim Cang” là cương lĩnh, “Tâm Kinh” lại là cương lĩnh của “Kinh Kim Cang”, mà kết luận cuối cùng của “Tâm Kinh” chính là “Vô trí diệc vô đắc” (Không có trí cũng không có đắc). Thế Tôn quả thật đã đem chân tướng sự thật nói cho chúng ta biết một cách vô cùng viên mãn. Vô trí, quý vị cớ sao phải cầu trí? Vô đắc, quý vị cớ sao phải cầu đắc? Trí không cần phải cầu, nếu quý vị đem cái ý niệm cầu trí buông xả đi, thì chân trí tuệ liền hiện tiền. Vì sao vậy? Trí tuệ Bát Nhã là thứ vốn dĩ tự có đầy đủ (bổn lai cụ túc) ở ngay trong tự tánh của quý vị, không phải từ bên ngoài đến.</p>
+<p>Quý vị muốn cầu trí, đi ra bên ngoài để cầu, thì làm sao có thể cầu cho được? Những thứ cầu được từ bên ngoài, toàn bộ đều là chướng ngại. Chướng ngại gì? Đó là <strong>Sở tri chướng</strong>. Quý vị đi cầu, thứ quý vị cầu được gọi là Sở tri chướng; những danh văn lợi dưỡng mà quý vị cầu được đó chính là <strong>Phiền não chướng</strong>. Không cầu, thì chướng ngại liền không còn nữa; trí tuệ Bát Nhã xứng tánh, vạn đức vạn năng xứng tánh đều hiện tiền, công đức của tự tánh thật không thể nghĩ bàn!</p>
+<p>Cho nên Phật dạy chúng ta là phải hướng vào trong tự tánh mà cầu. Phật pháp được gọi là “Nội học”, được gọi là “Nội minh”. Nội tức là hướng vào tâm tánh để cầu, không hướng ra bên ngoài cầu. Tâm tánh là gì? Là hướng đến chỗ “năng biến” mà cầu, đừng hướng đến chỗ “sở biến” mà cầu. Hướng trên cái cảnh giới “sở biến” để cầu, thì sai rồi; phải hướng trên cái bổn tánh “năng biến” để cầu, vậy thì chính là “hữu cầu tất ứng” (có cầu ắt có ứng) rồi.</p>
+<p>Hôm nay chúng ta cầu, nhưng đối tượng đã bị nhầm lẫn, không biết hướng vào trong tự tánh để cầu, đạo lý này quý vị cần phải biết rõ. Cho dù là cầu được, thì cũng là vô sở đắc; được cái vô sở đắc, điều này trong “Kinh Kim Cang” giảng rất thấu triệt, phần trước chúng ta cũng đã giảng rất nhiều rồi.</p>
+`,
+}

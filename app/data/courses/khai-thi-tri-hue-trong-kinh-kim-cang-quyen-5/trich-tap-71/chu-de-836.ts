@@ -1,0 +1,10 @@
+export default {
+  slug: 'chu-de-836',
+  title: '836. Nói Lìa Mọi Tướng, Mới Thực Sự Là Phát Bồ Đề Tâm, Bồ Tát Lợi Ích Chúng Sanh',
+  content: `
+<p><strong>【Nói lìa tất cả tướng, mới thực sự là phát tâm Bồ đề, Bồ Tát lợi ích chúng sanh, trừ sạch căn bệnh trụ trước vào ngã và pháp, hai bên đều không dính mắc.】</strong></p>
+<p>Điều này mới hiển lộ sự khởi dụng của trí tuệ Bát Nhã vốn sẵn có nơi tự tánh. “Chương” (hiển lộ) chính là khởi tác dụng, trí tuệ khởi tác dụng thì lìa tất cả tướng. Thế nào gọi là phát tâm Bồ đề? Lìa tướng chính là phát Bồ đề tâm; chẳng phải nói là ngoài việc lìa tướng ra, lại có riêng một tâm Bồ đề khác để phát, không có chuyện đó đâu! Lìa tướng gọi là không chấp trước; không chấp trước thì đó chính là tâm Bồ đề, không chấp trước chính là giác ngộ, chấp trước chính là mê hoặc. Nói cách khác, Phật và Bồ Tát giác ngộ.</p>
+<p>Chữ “Phật” dịch sang nghĩa tiếng Trung gọi là bậc Giác giả, chữ “Bồ Tát” dịch sang nghĩa tiếng Trung gọi là chúng sanh hữu tình đã giác ngộ, các Ngài giác. Thế nào gọi là giác? Không chấp trước chính là giác. Phàm phu không giác, họ không giác ở chỗ nào? Mọi thứ đều chấp trước, chấp trước thì không giác, không chấp trước thì giác, điều này cần phải làm cho thật rõ ràng. Không chấp trước chính là tâm Bồ đề. Tuyệt đối không phải nói rằng ngoài ra còn có một tâm Bồ đề khác, không có chuyện này đâu, chỉ cần đối với tất cả mọi sự mọi vật đều không chấp trước là được rồi.</p>
+<p>Bồ Tát hoằng pháp lợi sanh chân chính nhất định là hai bên đều không chấp trước (nhị biên bất trước); hai bên không chấp trước nghĩa là hai bên “không” và “có”, tuyệt đối không có Tứ tướng: Ngã tướng, Nhân tướng, Chúng sanh tướng, Thọ giả tướng. Nếu như vẫn còn Tứ tướng, thì vị Bồ Tát này cho dù nói là có thể lợi ích chúng sanh, tuyệt đối chẳng phải là lợi ích rốt ráo, chẳng phải là lợi ích chân thật, mà chỉ là mang đến cho chúng sanh một chút lợi ích nhỏ nhoi mà thôi. Lợi ích nhỏ nhoi gì? Đó là khiến cho tất cả chúng sanh kết một cái duyên với Phật pháp, kết duyên rồi, trong đời này có thể đạt được sự thọ dụng hay không? Không thể, chắc chắn là không thể. Đây là điều mà chúng ta nhất định phải hiểu cho rõ.</p>
+`,
+}
