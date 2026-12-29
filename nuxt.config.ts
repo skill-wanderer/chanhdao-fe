@@ -175,7 +175,8 @@ export default defineNuxtConfig({
   },
 
   nitro: {
-    compressPublicAssets: true,
+    // No compressPublicAssets: Cloudflare compresses responses itself and never
+    // picks up .br/.gz copies, which would triple the files and slow the build.
     preset: 'cloudflare_module',
     cloudflare: {
       deployConfig: true,
