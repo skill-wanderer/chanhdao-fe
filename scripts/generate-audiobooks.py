@@ -420,12 +420,19 @@ def format_mmss(seconds: float) -> str:
     return f"{minutes:02d}:{rest:02d}"
 
 
-def sort_books(books: list[Book], order: str) -> list[Book]:
+def sort_books(books: list[Book], order: str, first: list[str] | None = None) -> list[Book]:
     if order == "shortest":
-        return sorted(books, key=lambda book: (book.words, book.slug))
-    if order == "slug":
-        return sorted(books, key=lambda book: book.slug)
-    return books
+        ordered = sorted(books, key=lambda book: (book.words, book.slug))
+    elif order == "slug":
+        ordered = sorted(books, key=lambda book: book.slug)
+    else:
+        ordered = list(books)
+    if not first:
+        return ordered
+    rank = {slug: idx for idx, slug in enumerate(first)}
+    front = sorted([book for book in ordered if book.slug in rank], key=lambda book: rank[book.slug])
+    rest = [book for book in ordered if book.slug not in rank]
+    return front + rest
 
 
 class Batch:
@@ -454,10 +461,16 @@ class Batch:
         """Reads the books, counts what is finished, and returns the chapters still to do."""
         self.logger.write("Looking at the books and the audio there is…")
         only = {slug.strip() for slug in self.args.books.split(",") if slug.strip()} if self.args.books else None
-        books = sort_books(load_library(refresh_text(self.audio_dir, say=self.logger.write), only), self.args.order)
+        raw_first = getattr(self.args, "first", None)
+        first = [slug.strip() for slug in raw_first.split(",") if slug.strip()] if raw_first else None
+        books = sort_books(load_library(refresh_text(self.audio_dir, say=self.logger.write), only), self.args.order, first)
         unknown = sorted((only or set()) - {book.slug for book in books})
         if unknown:
             raise SystemExit(f"There is no such book in the library: {', '.join(unknown)}")
+        if first and not only:
+            unknown_first = sorted(set(first) - {book.slug for book in books})
+            if unknown_first:
+                raise SystemExit(f"There is no such book in the library: {', '.join(unknown_first)}")
 
         self.books = books
         self.left = {}
@@ -759,6 +772,7 @@ def main() -> int:
     command.add_argument("--status", action="store_true", help="Say what the batch is doing")
     command.add_argument("--dry-run", action="store_true", help="List the chapters that would be read")
     parser.add_argument("--books", default=None, help="Only these books: slugs with commas between them")
+    parser.add_argument("--first", default=None, help="Read these books first, in this order: slugs with commas between them")
     parser.add_argument("--redo", default=None, help="Read these chapters again: book/chapter, with commas between them")
     parser.add_argument("--order", choices=("shortest", "library", "slug"), default="shortest")
     parser.add_argument("--limit-chapters", type=int, default=0, help="Stop after this many chapters (0 = all)")
