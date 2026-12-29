@@ -163,6 +163,8 @@ export default defineNuxtConfig({
       keycloakRealm: process.env.NUXT_PUBLIC_KEYCLOAK_REALM || '',
       keycloakClientId: process.env.NUXT_PUBLIC_KEYCLOAK_CLIENT_ID || '',
       apiBaseUrl: process.env.NUXT_PUBLIC_API_BASE_URL || '',
+      // Where books read aloud are kept (scripts/publish-audiobooks.py).
+      audioBaseUrl: process.env.NUXT_PUBLIC_AUDIO_BASE_URL || 'https://audio.chanhdao.vn',
       anLacVien: {
         apiUrl: process.env.NUXT_PUBLIC_ANLACVIEN_API_URL || '',
         domains: process.env.NUXT_PUBLIC_ANLACVIEN_DOMAINS || 'localhost',

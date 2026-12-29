@@ -29,6 +29,7 @@ html[data-reader-theme] {
   --r-hl-orange: #FFD6AD;
   --r-hl-search: #FFE7A8;
   --r-hl-found: #FFB340;
+  --r-hl-spoken: #F5E6BC;
   --r-select: #CBE1FF;
 }
 
@@ -49,6 +50,7 @@ html[data-reader-theme='sepia'] {
   --r-hl-blue: #BCD8EA;
   --r-hl-pink: #F2C3D0;
   --r-hl-orange: #F5C793;
+  --r-hl-spoken: #E8D3A0;
 }
 
 html[data-reader-theme='green'] {
@@ -68,6 +70,7 @@ html[data-reader-theme='green'] {
   --r-hl-blue: #B5D9EE;
   --r-hl-pink: #F0C6D6;
   --r-hl-orange: #F6CC98;
+  --r-hl-spoken: #C3DDB0;
 }
 
 html[data-reader-theme='dark'] {
@@ -91,6 +94,7 @@ html[data-reader-theme='dark'] {
   --r-hl-orange: #713F17;
   --r-hl-search: #5C4A17;
   --r-hl-found: #80520A;
+  --r-hl-spoken: #40371F;
   --r-select: #33507A;
 }
 
@@ -255,7 +259,7 @@ html[data-reader-waiting] .reader-article {
   padding:
     calc(3.5rem + env(safe-area-inset-top) + 2.25rem)
     max(1.25rem, env(safe-area-inset-right))
-    calc(3.25rem + 3rem + env(safe-area-inset-bottom))
+    calc(3.25rem + 3rem + var(--r-player, 0px) + env(safe-area-inset-bottom))
     calc(var(--r-dock, 0px) + max(1.25rem, env(safe-area-inset-left)));
 }
 
@@ -282,7 +286,7 @@ html[data-reader-layout='paged'] .reader-main {
   inset:
     calc(3.5rem + env(safe-area-inset-top))
     0
-    calc(3.25rem + env(safe-area-inset-bottom))
+    calc(3.25rem + var(--r-player, 0px) + env(safe-area-inset-bottom))
     var(--r-dock, 0px);
   display: flex;
   justify-content: center;
@@ -394,6 +398,16 @@ html[data-reader-layout='paged'] .reader-ribbon {
 
 .reader-head__meta {
   margin: 0.75rem 0 0;
+  font-size: 0.85rem;
+  color: var(--r-muted);
+}
+
+.reader-listen {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.75rem;
+  margin: 1rem 0 0;
   font-size: 0.85rem;
   color: var(--r-muted);
 }
@@ -575,6 +589,7 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
 ::highlight(reader-search) { background-color: var(--r-hl-search); }
 ::highlight(reader-found) { background-color: var(--r-hl-found); }
 ::highlight(reader-pending) { background-color: var(--r-select); }
+::highlight(reader-spoken) { background-color: var(--r-hl-spoken); }
 
 .reader-content mark[data-reader-mark] { background-color: var(--r-hl-yellow); color: inherit; }
 .reader-content mark[data-reader-mark='blue'] { background-color: var(--r-hl-blue); }
@@ -634,6 +649,15 @@ html[data-reader-layout='paged'] .reader-content tr { break-inside: avoid; }
   color: var(--r-text);
   font-size: 0.875rem;
   text-decoration: none;
+  cursor: pointer;
+}
+
+.reader-done { margin-bottom: 1.5rem; }
+
+.reader-done[aria-pressed='true'] {
+  border-color: var(--r-accent);
+  color: var(--r-accent);
+  font-weight: 600;
 }
 
 .reader-chip:hover,
@@ -829,12 +853,13 @@ html:not([data-reader-layout='paged']) .reader-foot__text { grid-template-column
 /* ---- Bars out of the way ---- */
 html:not([data-reader-layout='paged']) .is-bars-hidden .reader-bar { transform: translateY(-100%); }
 html:not([data-reader-layout='paged']) .is-bars-hidden .reader-foot { transform: translateY(100%); }
+html:not([data-reader-layout='paged']) .is-bars-hidden .lib-player { transform: translateY(calc(100% + 3.25rem + env(safe-area-inset-bottom))); }
 
-html[data-reader-layout='paged'] .is-bars-hidden :is(.reader-bar, .reader-foot, .reader-turn) {
+html[data-reader-layout='paged'] .is-bars-hidden :is(.reader-bar, .reader-foot, .reader-turn, .lib-player) {
   opacity: 0;
 }
 
-html[data-reader-layout='paged'] .is-bars-hidden :is(.reader-bar, .reader-foot) {
+html[data-reader-layout='paged'] .is-bars-hidden :is(.reader-bar, .reader-foot, .lib-player) {
   pointer-events: none;
 }
 
@@ -937,6 +962,7 @@ html[data-reader-layout='paged'] .is-bars-hidden .reader-bar { border-color: tra
 
 .reader-menu__actions {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   border-top: 1px solid var(--r-border);
   padding-top: 0.35rem;
@@ -1101,6 +1127,7 @@ html[data-reader-layout='paged'] .is-bars-hidden .reader-bar { border-color: tra
   .reader-dock,
   .reader-turn,
   .reader-end,
+  .reader-listen,
   .reader-note,
   .reader-menu,
   .reader-toast { display: none !important; }

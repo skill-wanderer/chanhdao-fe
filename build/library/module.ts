@@ -3,7 +3,8 @@
  *
  * Generates the library data (see ./generate.ts) when Nuxt starts, serves it as
  * static files under /_library, and prerenders every library page. In dev it
- * regenerates the data whenever course data or app/data/library.ts changes.
+ * regenerates the data whenever course data, app/data/library.ts or the list of
+ * audio (app/data/library-audio.json) changes.
  *
  * The data is written under node_modules/.cache so that `nuxi build` clearing
  * .nuxt does not remove it.
@@ -15,7 +16,7 @@ import { serveStaticData } from '../static-data/serve'
 import { updateOnChange } from '../static-data/watch'
 import { generateLibrary } from './generate'
 
-const WATCHED = /(?:^|[\\/])data[\\/](?:courses[\\/]|library\.ts$)/
+const WATCHED = /(?:^|[\\/])data[\\/](?:courses[\\/]|library\.ts$|library-audio\.json$)/
 
 /**
  * Icons used across the library pages, shared navigation/footer layouts, and

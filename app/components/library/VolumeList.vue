@@ -28,6 +28,9 @@ function ownTitle(book: LibraryBookSummary): string {
           {{ ownTitle(book) ? `${book.volume} · ${ownTitle(book)}` : book.volume }}
         </span>
         <span class="mt-0.5 line-clamp-2 text-sm leading-relaxed text-text-secondary">{{ book.description }}</span>
+        <span v-if="book.listenMinutes" class="mt-1 flex items-center gap-1 text-xs font-semibold text-brand-accent">
+          <Icon name="mdi:headphones" aria-hidden="true" /> Có bản nghe
+        </span>
         <LibraryBookProgress :work="{ ...work, books: [book] }" :marks="marks" class="mt-1.5" />
       </NuxtLink>
     </li>

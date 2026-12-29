@@ -3,7 +3,7 @@ import { NuxtLink } from '#components'
 import type { LibraryBookMarks } from '~/types/library'
 import { libraryBookPath } from '~/types/library'
 import type { LibraryWork } from '~/utils/library-shelf'
-import { formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
+import { formatListening, formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
 
 /**
  * A work in the list on phones: a small cover, the title and one line about it.
@@ -25,13 +25,14 @@ const several = computed(() => props.work.books.length > 1)
 const book = computed(() => props.work.books[0]!)
 const unit = computed(() => volumeUnit(props.work))
 
-/** "Bộ 19 quyển · Cẩn dịch: Vọng Tây Cư Sĩ", "11 chương · Việt dịch: Thích Tuệ Nhuận". */
+/** "Bộ 19 quyển · Cẩn dịch: Vọng Tây Cư Sĩ", "11 chương · Có bản nghe · Việt dịch: Thích Tuệ Nhuận". */
 const details = computed(() => {
   const credits = book.value.author?.split(' · ') ?? []
   return [
     several.value ? formatVolumeCount(props.work) : `${book.value.chapterCount} chương`,
+    formatListening(props.work),
     ...(props.underName ? credits.slice(1) : credits),
-  ].join(' · ')
+  ].filter(Boolean).join(' · ')
 })
 </script>
 

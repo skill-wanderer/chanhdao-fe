@@ -23,6 +23,35 @@ const progress = computed(() => {
 })
 const hasNotes = computed(() => reading.loaded.value && Boolean(reading.bookmarksFor(bookSlug).length || reading.highlightsFor(bookSlug).length))
 const readPath = computed(() => libraryChapterPath(bookSlug, progress.value?.chapterSlug ?? book.value!.firstChapter))
+const finishedChapters = computed(() => reading.loaded.value ? reading.completedChapters(bookSlug) : [])
+onMounted(() => { reading.loadCompletions(bookSlug) })
+
+// ---- Listening ----
+// It starts right here, and the player at the bottom of the page leads to the words being read.
+
+const { track, playing, start, toggle } = useNarration()
+const listening = computed(() => track.value?.book === bookSlug)
+
+/** Where to listen from: the place they left, or the next chapter once they were through that one. */
+const listenAt = computed(() => {
+  const { chapters } = book.value!
+  const saved = progress.value
+  const here = chapters.findIndex(chapter => chapter.slug === saved?.chapterSlug)
+  if (saved && saved.position < 0.99 && chapters[here]?.narration) return { chapter: chapters[here], position: saved.position }
+  const chapter = chapters.slice(here + 1).find(item => item.narration) ?? chapters.find(item => item.narration)
+  return chapter ? { chapter, position: 0 } : undefined
+})
+
+function listen() {
+  if (listening.value) {
+    toggle()
+    return
+  }
+  const { chapter, position } = listenAt.value ?? {}
+  if (!chapter?.narration) return
+  start({ book: bookSlug, bookTitle: book.value!.title, chapter: chapter.slug, title: chapter.title, narration: chapter.narration }, position)
+}
+
 const updatedLabel = computed(() => book.value?.updatedAt
   ? new Date(book.value.updatedAt).toLocaleDateString('vi-VN')
   : '')
@@ -135,6 +164,7 @@ useSeo({
           <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-text-muted">
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:format-list-bulleted" aria-hidden="true" /> {{ book.chapterCount }} chương</span>
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:clock-outline" aria-hidden="true" /> Khoảng {{ formatReadingTime(book.minutes) }} đọc</span>
+            <span v-if="book.listenMinutes" class="inline-flex items-center gap-1.5"><Icon name="mdi:headphones" aria-hidden="true" /> {{ formatReadingTime(book.listenMinutes) }} nghe (giọng đọc AI)</span>
             <span v-if="updatedLabel" class="inline-flex items-center gap-1.5"><Icon name="mdi:update" aria-hidden="true" /> Cập nhật {{ updatedLabel }}</span>
           </p>
 
@@ -147,7 +177,9 @@ useSeo({
                 <div class="progress-bar-fill" :style="{ width: `${Math.max(progress.percent, 2)}%` }" />
               </div>
               <p class="mt-1 text-xs font-semibold text-brand-accent">
-                Đã đọc {{ progress.percent }}%
+                Đã đọc {{ progress.percent }}%<template v-if="finishedChapters.length">
+                  · Đã xong {{ finishedChapters.length }}/{{ book.chapterCount }} chương
+                </template>
               </p>
             </div>
           </ClientOnly>
@@ -157,6 +189,10 @@ useSeo({
               <Icon name="mdi:book-open-page-variant" aria-hidden="true" />
               {{ progress ? 'Đọc tiếp' : 'Bắt đầu đọc' }}
             </NuxtLink>
+            <button v-if="listenAt" type="button" class="btn btn-outline !border-solid" @click="listen">
+              <Icon :name="listening && playing ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
+              {{ listening && playing ? 'Tạm dừng nghe' : listening || progress ? 'Nghe tiếp' : 'Nghe sách' }}
+            </button>
             <NuxtLink v-if="book.coursePath" :to="book.coursePath" :prefetch="false" class="btn btn-outline btn-sm">
               Học theo pháp tập: video, audio, câu hỏi
               <Icon name="mdi:arrow-right" aria-hidden="true" />
@@ -176,7 +212,12 @@ useSeo({
             Mục lục
           </h2>
           <div class="rounded-card border border-brand-primary/15 bg-white p-3 shadow-card sm:p-5">
-            <LibraryToc :book="book" :current="progress?.chapterSlug" />
+            <LibraryToc
+              :book="book"
+              :current="progress?.chapterSlug"
+              :completed="finishedChapters"
+              :playing="listening && playing ? track?.chapter : undefined"
+            />
           </div>
         </section>
 

@@ -115,13 +115,14 @@ export function applyReaderSettings(settings: ReaderSettings): void {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme?.bg ?? '#FFFFFF')
 }
 
-export function applyPageBox(box: ReaderPageBox, dock: number): void {
+export function applyPageBox(box: ReaderPageBox, dock: number, player: number): void {
   const root = document.documentElement
   root.setAttribute('data-reader-layout', box.paged ? 'paged' : 'scroll')
   root.setAttribute('data-reader-columns', String(box.columns))
   root.style.setProperty('--r-page', `${box.page}px`)
   root.style.setProperty('--r-measure', `${box.measure}px`)
   root.style.setProperty('--r-dock', `${dock}px`)
+  root.style.setProperty('--r-player', `${player}px`)
 }
 
 /** The reader is at its place: show the text. */
@@ -133,7 +134,7 @@ export function showReader(): void {
 export function clearReaderSettings(): void {
   const root = document.documentElement
   for (const name of ['theme', 'font', 'align', 'layout', 'columns', 'waiting']) root.removeAttribute(`data-reader-${name}`)
-  for (const name of ['font-size', 'line-height', 'page', 'measure', 'dock']) root.style.removeProperty(`--r-${name}`)
+  for (const name of ['font-size', 'line-height', 'page', 'measure', 'dock', 'player']) root.style.removeProperty(`--r-${name}`)
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', '#D4AF37')
 }
 

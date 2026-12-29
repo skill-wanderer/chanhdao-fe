@@ -15,6 +15,10 @@ const props = defineProps<{
   headings?: { title: string, level: number, offset: number }[]
   /** Heading being read: index in `headings`. */
   currentHeading?: number
+  /** Slugs of the finished chapters. */
+  completed?: string[]
+  /** Chapter being read aloud. */
+  playing?: string
   inReader?: boolean
 }>()
 
@@ -63,7 +67,11 @@ watch(() => props.current, () => { if (props.inReader) nextTick(revealCurrent) }
               @click.capture="onChapter($event, entry.slug)"
             >
               <span class="lib-toc__title">{{ entry.title }}</span>
-              <span class="lib-toc__time">{{ entry.minutes }} phút</span>
+              <span class="lib-toc__time">
+                <Icon v-if="entry.slug === playing" name="mdi:volume-high" class="lib-toc__mark" role="img" aria-label="Đang nghe" />
+                <Icon v-if="completed?.includes(entry.slug)" name="mdi:check-circle" class="lib-toc__mark" role="img" aria-label="Đã xong" />
+                {{ entry.minutes }} phút
+              </span>
             </NuxtLink>
             <ol v-if="entry.slug === current && headings?.length" class="lib-toc__list lib-toc__inner">
               <li v-for="(heading, index) in headings" :key="heading.offset">
@@ -147,6 +155,13 @@ watch(() => props.current, () => { if (props.inReader) nextTick(revealCurrent) }
   font-size: 0.75rem;
   font-weight: 400;
   color: var(--r-muted, #8B7B5E);
+}
+
+.lib-toc__mark {
+  margin-right: 0.25rem;
+  font-size: 1rem;
+  vertical-align: -0.2em;
+  color: var(--r-accent, #B8860B);
 }
 
 .lib-toc__inner {

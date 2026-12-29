@@ -24,7 +24,7 @@ export interface PaintedSpan extends TextSpan {
 }
 
 const PREFIX = 'reader-'
-const NAMES = [...HIGHLIGHT_COLORS.map(color => color.value), 'noted', 'search', 'found', 'pending'] as const
+const NAMES = [...HIGHLIGHT_COLORS.map(color => color.value), 'noted', 'search', 'found', 'pending', 'spoken'] as const
 type HighlightName = typeof NAMES[number]
 
 function canPaint(): boolean {
@@ -91,6 +91,11 @@ export function paintSearch(map: TextMap, spans: TextSpan[], current: TextSpan |
 /** Keeps the chosen words marked while a note about them is being written. */
 export function paintPending(map: TextMap, span: TextSpan | null): void {
   paint('pending', map, span ? [span] : [])
+}
+
+/** Marks the sentence being read aloud. */
+export function paintSpoken(map: TextMap, span: TextSpan | null): void {
+  paint('spoken', map, span ? [span] : [])
 }
 
 export function clearPaint(): void {

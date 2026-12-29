@@ -107,7 +107,7 @@ function closeSidebarOnMobile() {
   }
 }
 
-const { isAuthEnabled, isAuthenticated, getAccessToken, waitForSignIn } = useKeycloak()
+const { isAuthEnabled, isAuthenticated, getAccessToken } = useKeycloak()
 const config = useRuntimeConfig()
 const apiBaseUrl = (config.public.apiBaseUrl as string).replace(/\/+$/, '')
 
@@ -130,7 +130,16 @@ const activeTab = computed<'summary' | 'quiz'>({
   },
 })
 
-const isCompleted = ref(lesson.completed ?? false)
+// Finished lessons, also those read or listened to in Thư viện. Known in the browser only.
+const reading = useReadingState()
+const completedLessons = computed(() => isMounted.value && reading.loaded.value ? reading.completedChapters(courseSlug) : [])
+const isCompleted = computed(() => completedLessons.value.includes(lessonSlug))
+const progressPercent = computed(() => {
+  const open = allLessons.filter(isPublishedLesson)
+  return Math.round(open.filter(l => completedLessons.value.includes(l.slug)).length / open.length * 100)
+})
+onMounted(() => { reading.loadCompletions(courseSlug) })
+
 const isLoading = ref(false)
 const showLoginModal = ref(false)
 const errorToast = ref('')
@@ -156,23 +165,6 @@ async function buildAuthHeaders(): Promise<Record<string, string>> {
   return headers
 }
 
-// Fetch completion status on mount if user is authenticated
-onMounted(async () => {
-  // A sign-in from an earlier visit may still be being renewed.
-  await waitForSignIn()
-  if (!apiBaseUrl || !isAuthenticated.value) return
-  const headers = await buildAuthHeaders()
-  // The sign-in just ended, or cannot be renewed right now: nothing to show.
-  if (!headers.Authorization) return
-  try {
-    const data = await $fetch<{ completed: boolean }>(buildCompletionUrl(), { headers })
-    isCompleted.value = data.completed
-  }
-  catch {
-    showError('Không thể tải trạng thái hoàn thành. Vui lòng thử lại sau.')
-  }
-})
-
 async function toggleComplete() {
   // If auth is enabled but user is not logged in, show login modal
   if (isAuthEnabled.value && !isAuthenticated.value) {
@@ -196,7 +188,7 @@ async function toggleComplete() {
     else {
       await $fetch(buildCompletionUrl(), { method: 'DELETE', headers })
     }
-    isCompleted.value = newState
+    reading.setCompleted(courseSlug, lessonSlug, newState, { saved: true })
   }
   catch {
     showError('Đã xảy ra lỗi. Vui lòng thử lại sau.')
@@ -267,7 +259,7 @@ async function toggleComplete() {
         </div>
         <div class="mb-4">
           <div class="progress-bar">
-            <div class="progress-bar-fill" :style="{ width: '0%' }" />
+            <div class="progress-bar-fill" :style="{ width: `${progressPercent}%` }" />
           </div>
         </div>
         <nav class="flex flex-col gap-0.5">
@@ -294,6 +286,7 @@ async function toggleComplete() {
               >
                 <span :class="['shrink-0 text-xs w-6', l.slug === lessonSlug ? 'text-brand-primary' : 'text-text-light']">{{ String(allLessons.indexOf(l) + 1).padStart(2, '0') }}</span>
                 <span>{{ l.title }}</span>
+                <Icon v-if="completedLessons.includes(l.slug)" name="mdi:check-circle" class="ml-auto shrink-0 text-base text-semantic-success" role="img" aria-label="Đã học xong" />
               </NuxtLink>
               <div
                 v-else-if="!isStandaloneSectionHeaderLesson(l)"
@@ -515,7 +508,7 @@ async function toggleComplete() {
     transition-all duration-200
     hover:bg-brand-primary/10 hover:border-brand-primary/40 hover:text-brand-primary
     hover:shadow-xl;
-  bottom: 24px;
+  bottom: calc(24px + var(--player-height, 0px));
   left: 24px;
   backdrop-filter: blur(12px);
 }

@@ -1,6 +1,9 @@
 /**
  * Calls to the chanhdao-be library API (reading progress, bookmarks and
  * highlights) for signed-in readers. See chanhdao-be docs/library-api.md.
+ *
+ * Finished chapters are kept as finished lessons (chanhdao-be /api/courses): a
+ * library book is a course, and its chapters are lessons with the same slugs.
  */
 import type { HighlightColor } from './useReaderHighlights'
 
@@ -39,6 +42,11 @@ export interface RemoteHighlight {
   editedAt: string
 }
 
+export interface RemoteCompletions {
+  courseSlug: string
+  completedLessons: { lessonSlug: string, completedAt: string }[]
+}
+
 export interface SaveProgressBody {
   chapterSlug: string
   chapterTitle?: string
@@ -70,7 +78,7 @@ export interface SaveHighlightBody {
   editedAt: string
 }
 
-type Method = 'GET' | 'PUT' | 'DELETE'
+type Method = 'GET' | 'POST' | 'PUT' | 'DELETE'
 
 export function useLibraryApi() {
   const config = useRuntimeConfig()
@@ -91,7 +99,7 @@ export function useLibraryApi() {
 
     try {
       // External API: Nitro's typed routes do not apply, so the type is ours.
-      return await $fetch<T>(`${apiBaseUrl}/api/library${path}`, {
+      return await $fetch<T>(`${apiBaseUrl}/api${path}`, {
         method,
         body,
         headers: { Authorization: `Bearer ${token}` },
@@ -106,23 +114,32 @@ export function useLibraryApi() {
     }
   }
 
+  const completionPath = (bookSlug: string, chapterSlug: string) =>
+    `/courses/${encodeURIComponent(bookSlug)}/lessons/${encodeURIComponent(chapterSlug)}/complete`
+
   return {
     isConfigured,
     isAvailable,
-    listProgress: () => request<RemoteReadingProgress[]>('/progress'),
+    listProgress: () => request<RemoteReadingProgress[]>('/library/progress'),
     saveProgress: (bookSlug: string, body: SaveProgressBody) =>
-      request<RemoteReadingProgress>(`/progress/${encodeURIComponent(bookSlug)}`, 'PUT', body),
+      request<RemoteReadingProgress>(`/library/progress/${encodeURIComponent(bookSlug)}`, 'PUT', body),
     deleteProgress: (bookSlug: string) =>
-      request<void>(`/progress/${encodeURIComponent(bookSlug)}`, 'DELETE'),
-    listBookmarks: () => request<RemoteBookmark[]>('/bookmarks'),
+      request<void>(`/library/progress/${encodeURIComponent(bookSlug)}`, 'DELETE'),
+    listBookmarks: () => request<RemoteBookmark[]>('/library/bookmarks'),
     saveBookmark: (id: string, body: SaveBookmarkBody) =>
-      request<RemoteBookmark>(`/bookmarks/${encodeURIComponent(id)}`, 'PUT', body),
+      request<RemoteBookmark>(`/library/bookmarks/${encodeURIComponent(id)}`, 'PUT', body),
     deleteBookmark: (id: string) =>
-      request<void>(`/bookmarks/${encodeURIComponent(id)}`, 'DELETE'),
-    listHighlights: () => request<RemoteHighlight[]>('/highlights'),
+      request<void>(`/library/bookmarks/${encodeURIComponent(id)}`, 'DELETE'),
+    listHighlights: () => request<RemoteHighlight[]>('/library/highlights'),
     saveHighlight: (id: string, body: SaveHighlightBody) =>
-      request<RemoteHighlight>(`/highlights/${encodeURIComponent(id)}`, 'PUT', body),
+      request<RemoteHighlight>(`/library/highlights/${encodeURIComponent(id)}`, 'PUT', body),
     deleteHighlight: (id: string) =>
-      request<void>(`/highlights/${encodeURIComponent(id)}`, 'DELETE'),
+      request<void>(`/library/highlights/${encodeURIComponent(id)}`, 'DELETE'),
+    listCompletions: (bookSlug: string) =>
+      request<RemoteCompletions>(`/courses/${encodeURIComponent(bookSlug)}/completions`),
+    saveCompletion: (bookSlug: string, chapterSlug: string) =>
+      request<unknown>(completionPath(bookSlug, chapterSlug), 'POST'),
+    deleteCompletion: (bookSlug: string, chapterSlug: string) =>
+      request<void>(completionPath(bookSlug, chapterSlug), 'DELETE'),
   }
 }

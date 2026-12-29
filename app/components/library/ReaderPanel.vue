@@ -14,6 +14,10 @@ defineProps<{
   headings: { title: string, level: number, offset: number }[]
   currentHeading: number
   percent: number
+  /** Slugs of the finished chapters. */
+  completed: string[]
+  /** Chapter being read aloud. */
+  playing?: string
 }>()
 
 const emit = defineEmits<{
@@ -55,7 +59,9 @@ defineExpose({ focusSearch: () => search.value?.focus() })
     <div class="reader-panel__body">
       <div v-if="tab === 'toc'" role="tabpanel" aria-label="Mục lục">
         <p class="reader-book-progress">
-          Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Đã đọc {{ percent }}% sách
+          Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Đã đọc {{ percent }}% sách<template v-if="completed.length">
+            · Đã xong {{ completed.length }} chương
+          </template>
         </p>
         <LibraryToc
           v-if="book"
@@ -63,6 +69,8 @@ defineExpose({ focusSearch: () => search.value?.focus() })
           :current="chapter.slug"
           :headings="headings"
           :current-heading="currentHeading"
+          :completed="completed"
+          :playing="playing"
           in-reader
           @open="emit('chapter', $event)"
           @heading="emit('heading', $event)"

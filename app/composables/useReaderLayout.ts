@@ -16,7 +16,7 @@ import { drawnCharacter, firstDrawnWhere } from '~/utils/reader-text'
 /** Where to open a chapter: an edge, or the offset of a character. */
 export type ReaderPlace = 'start' | 'end' | number
 
-/** Heights covered by the toolbar and the footer. Match reader.css. */
+/** Heights covered by the toolbar and the footer. Match reader.css. The player stands above the footer. */
 const TOOLBAR = 56
 const FOOTER = 52
 /** Distance from the top of the window to the line being read when scrolling. */
@@ -35,6 +35,8 @@ export function useReaderLayout(
   elements: ReaderLayoutElements,
   settings: Ref<ReaderSettings>,
   dock: Ref<number>,
+  /** Height of the player, or 0. */
+  player: Ref<number>,
 ) {
   const map = shallowRef<TextMap | null>(null)
   const paged = ref(false)
@@ -67,7 +69,7 @@ export function useReaderLayout(
 
   function applyBox() {
     const box = readerPageBox(window.innerWidth, window.innerHeight, dock.value, settings.value)
-    applyPageBox(box, dock.value)
+    applyPageBox(box, dock.value, player.value)
     paged.value = box.paged
     columns.value = box.columns
     step = box.page + READER_COLUMN_GAP
@@ -96,7 +98,7 @@ export function useReaderLayout(
       end.value = page.value >= pageCount.value - 1 ? text.length : firstDrawnWhere(text, rect => pageOf(rect) > page.value)
     }
     else {
-      const bottom = window.innerHeight - FOOTER
+      const bottom = window.innerHeight - FOOTER - player.value
       start.value = window.scrollY < 4 ? 0 : firstDrawnWhere(text, rect => rect.bottom > READING_LINE - 4)
       end.value = firstDrawnWhere(text, rect => rect.top > bottom)
     }
@@ -114,9 +116,10 @@ export function useReaderLayout(
     )
   }
 
-  /** Shows a place. `move` is false when only the layout changed. */
-  function show(place: ReaderPlace, options: { animate?: -1 | 0 | 1, move?: boolean } = {}) {
+  /** Shows a place. `move` is false when only the layout changed; `glide` scrolls there instead of jumping. */
+  function show(place: ReaderPlace, options: { animate?: -1 | 0 | 1, move?: boolean, glide?: boolean } = {}) {
     const { animate = 0, move = true } = options
+    const glide = options.glide && !window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (paged.value) {
       if (window.scrollY) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
       const found = typeof place === 'number' && map.value ? drawnCharacter(map.value, place) : null
@@ -130,8 +133,9 @@ export function useReaderLayout(
       let top = 0
       if (found) top = found.rect.top + window.scrollY - READING_LINE
       else if (place !== 'start' && place !== 0) top = document.documentElement.scrollHeight
-      scrolledItselfAt = performance.now()
-      window.scrollTo({ top: Math.max(0, top), behavior: 'instant' })
+      // Gliding there takes the browser about half a second.
+      scrolledItselfAt = performance.now() + (glide ? 700 : 0)
+      window.scrollTo({ top: Math.max(0, top), behavior: glide ? 'smooth' : 'instant' })
     }
     readVisible()
     if (move) anchor.value = place

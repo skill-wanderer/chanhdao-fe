@@ -8,10 +8,12 @@ import type { ReaderPlace } from '~/composables/useReaderLayout'
 import type { ReadingHighlight } from '~/composables/useReadingState'
 import type { LibraryBook } from '~/types/library'
 import type { TextSpan } from '~/utils/reader-text'
-import { clearPaint, paintHighlights, paintPending, paintSearch } from '~/composables/useReaderHighlights'
+import { narrationTrack, PLAYER_HEIGHT } from '~/composables/useNarration'
+import { clearPaint, paintHighlights, paintPending, paintSearch, paintSpoken } from '~/composables/useReaderHighlights'
 import { applyReaderSettings, clearReaderSettings, READER_SETTINGS_BOOT_SCRIPT, showReader } from '~/composables/useReaderSettings'
 import { libraryBookDataUrl, libraryBookPath, libraryChapterPath } from '~/types/library'
 import { createTextMap, locatePassage, offsetFromPoint, rangeToSpan, readableText, searchChapter, spanToRange } from '~/utils/reader-text'
+import { ALMOST_FINISHED, PAGE_REST_MS, REACH_SLACK, restAtTheEnd } from '~/utils/reading-progress'
 
 definePageMeta({
   layout: 'reader',
@@ -57,6 +59,7 @@ const { data: book } = useFetch<LibraryBook>(libraryBookDataUrl(bookSlug), {
 useLibraryApp()
 
 const reading = useReadingState()
+const narration = useNarration()
 const { settings, increaseFont, decreaseFont } = useReaderSettings()
 
 const FONT_FILES: Partial<Record<typeof settings.value.font, string>> = {
@@ -85,8 +88,9 @@ const panel = ref<{ focusSearch: () => void } | null>(null)
 /** The panel stands beside the text instead of covering it. */
 const docked = computed(() => panelOpen.value && isLarge.value)
 const dockWidth = computed(() => docked.value ? DOCK_WIDTH : 0)
+const playerHeight = computed(() => narration.track.value ? PLAYER_HEIGHT : 0)
 
-const layout = useReaderLayout({ viewport: viewportEl, flow: flowEl, ending: endingEl }, settings, dockWidth)
+const layout = useReaderLayout({ viewport: viewportEl, flow: flowEl, ending: endingEl }, settings, dockWidth, playerHeight)
 const { paged, columns, page, pageCount, position, finished } = layout
 
 const ready = ref(false)
@@ -120,6 +124,19 @@ watch(() => settingsOpen.value || helpOpen.value || (panelOpen.value && !isLarge
   if (covered) toast.value = null
 })
 
+// ---- The voice ----
+
+/** This book is in the player, playing or paused. */
+const listening = computed(() => narration.track.value?.book === bookSlug)
+/** This book is being read aloud. The player then keeps their place, not the page. */
+const voiceReads = computed(() => listening.value && narration.playing.value)
+/** The voice is in the chapter on screen. */
+const voiceHere = computed(() => listening.value && narration.track.value?.chapter === chapter.value.slug)
+/** The words being read, when they are in this chapter. */
+const spoken = computed(() => voiceHere.value ? narration.place.value : null)
+/** The reader left the words being read, to look at something else. The page then stays where they are. */
+const away = ref(false)
+
 // ---- Saving the place ----
 // Only reading counts: a page that is just opened, looked at or closed must not
 // undo what was read, here or elsewhere, nor count as having read up to it.
@@ -134,6 +151,7 @@ const chosen = import.meta.client && !nuxtApp.isHydrating && reading.settled.val
 function saveNow() {
   if (!ready.value) return
   unsaved = false
+  if (voiceReads.value) return
   // Looking something up further back does not lose the place.
   if (jumped && readPercent.value > bookPercent.value) return
   reading.recordProgress({
@@ -156,12 +174,14 @@ function moved(by: 'reading' | 'jump') {
   footnote.value = null
   closeMenu()
   saveSoon()
+  readSoon()
+  if (spoken.value) away.value = !layout.isShowing(spoken.value.offset)
 }
 
 /** Offers the latest place in the book when it is not the one on screen. */
 function offerLatest() {
   const latest = reading.progressFor(bookSlug)
-  if (!ready.value || busy.value || unsaved || !latest) return
+  if (!ready.value || busy.value || unsaved || !latest || listening.value) return
   if (latest.chapterSlug === chapter.value.slug && layout.isShowing(Math.round(latest.position * layout.length.value))) return
   showToast(`Chỗ đọc gần nhất: ${latest.chapterTitle || 'chương khác'}`, {
     label: 'Đến đó',
@@ -176,6 +196,49 @@ function saveFirstPlace() {
   if (ready.value && reading.settled.value && !reading.progressFor(bookSlug)) saveNow()
 }
 watch(reading.settled, saveFirstPlace)
+
+// ---- Finished chapters ----
+// A chapter is finished once they have read, or listened to, all of it. A page
+// counts as read after it has been on screen for a moment, not when it flies by.
+// The last words need longer, or going on to the next chapter.
+
+const finishedChapters = computed(() => reading.loaded.value ? reading.completedChapters(bookSlug) : [])
+const chapterDone = computed(() => finishedChapters.value.includes(chapter.value.slug))
+let readTimer: ReturnType<typeof setTimeout> | undefined
+let openedAt = 0
+
+/** The words on screen have been read, up to the last ones of the chapter or with them. */
+function readPage(last = true) {
+  const length = layout.length.value
+  if (!ready.value || !length || voiceReads.value || document.visibilityState !== 'visible') return
+  const from = layout.start.value / length
+  const to = layout.end.value / length
+  // They may have turned one page too quickly to notice.
+  reading.readThrough(bookSlug, chapter.value.slug, from, last ? to : Math.min(to, ALMOST_FINISHED), Math.max(REACH_SLACK, to - from))
+}
+
+function readSoon() {
+  clearTimeout(readTimer)
+  readTimer = setTimeout(() => {
+    readPage(false)
+    const length = layout.length.value
+    if (!length || layout.end.value < length) return
+    const words = (1 - layout.start.value / length) * chapter.value.words
+    readTimer = setTimeout(readPage, restAtTheEnd(words) - PAGE_REST_MS)
+  }, PAGE_REST_MS)
+}
+// Reading on by themselves.
+watch(voiceReads, (reads) => { if (!reads) readSoon() })
+
+/** They go on to the next chapter from the end of this one, and did not just leaf through it. */
+function readOn() {
+  const quickest = chapter.value.words / WORDS_PER_MINUTE * 60_000 * 0.1
+  if (layout.end.value >= layout.length.value && performance.now() - openedAt > quickest) readPage()
+}
+
+function toggleDone() {
+  reading.setCompleted(bookSlug, chapter.value.slug, !chapterDone.value)
+}
 
 // ---- Headings of this chapter ----
 
@@ -314,6 +377,7 @@ watch(() => router.currentRoute.value, (to) => {
   const asked = typeof to.query.pos === 'string' ? Number(to.query.pos) : Number.NaN
   if (slug !== chapterSlug.value) {
     leftAt.set(chapter.value.slug, finished.value ? 1 : position.value)
+    if (slug === chapter.value.next?.slug) readOn()
     if (pending?.chapter !== slug) {
       const left = fromHistory ? leftAt.get(slug) : undefined
       pending = { chapter: slug, target: Number.isFinite(asked) ? { position: asked } : left !== undefined ? { position: left } : { at: 'start' }, turn: 0 }
@@ -333,6 +397,8 @@ watch(loadedChapter, (loaded) => {
 })
 watch(error, (problem) => {
   if (!problem) return
+  // Not to be sent after the voice again and again.
+  away.value = listening.value
   busy.value = false
   showToast('Chưa mở được chương này. Hãy kiểm tra mạng.', { label: 'Thử lại', run: () => { busy.value = true; reloadChapter() } })
 })
@@ -341,6 +407,8 @@ watch(error, (problem) => {
 watch(() => chapter.value.slug, (slug, previous) => {
   // Going on to the next chapter is reading; going to any other is a jump.
   jumped = previous !== chapter.value.prev?.slug
+  reading.resumeChapter(chapter.value)
+  if (listening.value) away.value = !voiceHere.value
   openText(pending?.chapter === slug ? pending.target : { at: 'start' }, pending?.turn ?? 0)
   pending = null
   busy.value = false
@@ -367,6 +435,9 @@ function openText(target: Target, animate: -1 | 0 | 1) {
   const place = placeOf(target)
   if (!('search' in target)) paintResults()
   layout.open(layout.map.value, place, animate)
+  paintVoice()
+  openedAt = performance.now()
+  readSoon()
   if (paged.value) viewportEl.value?.focus({ preventScroll: true })
   prefetchNeighbours()
 }
@@ -379,6 +450,91 @@ function prefetchNeighbours() {
   }
   if ('requestIdleCallback' in window) window.requestIdleCallback(run, { timeout: 3000 })
   else setTimeout(run, 1200)
+}
+
+// ---- Listening ----
+// The page follows the voice until the reader looks at something else.
+
+function paintVoice() {
+  const text = layout.map.value
+  if (text && mappedChapter === chapter.value.slug) paintSpoken(text, spoken.value?.sentence ?? null)
+}
+watch([() => spoken.value?.sentence.start, () => spoken.value?.sentence.end], paintVoice)
+
+let followedAt = 0
+
+/** Keeps the words being read on screen. */
+function follow() {
+  const words = spoken.value
+  if (!words || !ready.value || busy.value || performance.now() - followedAt < 800) return
+  const { start, end } = words.sentence
+  if (layout.isShowing(words.offset)) {
+    away.value = false
+    // When scrolling, the whole sentence.
+    if (paged.value || !voiceReads.value || end <= layout.end.value || start <= layout.start.value) return
+    followedAt = performance.now()
+    layout.show(start, { glide: true })
+    return
+  }
+  if (away.value || !voiceReads.value) return
+  const back = words.offset < layout.start.value
+  // A sentence that began on the page before is read from its beginning. The page stays.
+  if (back && end > layout.start.value) return
+  followedAt = performance.now()
+  layout.show(words.offset, { animate: back ? -1 : 1, glide: true })
+}
+watch(spoken, follow)
+
+// The voice went on to another chapter: go along.
+watch([() => narration.track.value?.chapter, busy], () => {
+  const slug = narration.track.value?.chapter
+  if (!slug || !listening.value || voiceHere.value || away.value || busy.value || !ready.value) return
+  goTo(slug, { at: 'start' }, slug === chapter.value.prev?.slug ? -1 : 1)
+})
+
+/** Reads this chapter aloud from a place in its text. Call it in the click. */
+function listenFrom(offset: number) {
+  const track = narrationTrack(chapter.value)
+  if (!track) {
+    showToast('Chương này chưa có bản nghe')
+    return
+  }
+  away.value = false
+  followedAt = 0
+  narration.start(track, layout.length.value ? offset / layout.length.value : 0, chapter.value)
+}
+
+function goToVoice() {
+  const slug = narration.track.value?.chapter
+  if (!slug || !listening.value) return
+  away.value = false
+  if (!voiceHere.value) goTo(slug, { position: narration.position.value })
+  else if (spoken.value) layout.show(spoken.value.offset)
+  else layout.show(Math.round(narration.position.value * layout.length.value))
+}
+
+/** Pauses the voice, or has it read on: from where it was if that is on this page, else from the top of the page. */
+function toggleListening() {
+  if (voiceReads.value) narration.pause()
+  else if (spoken.value && layout.isShowing(spoken.value.offset)) narration.resume()
+  else listenFrom(layout.start.value)
+}
+
+/** The button under the title of the chapter. */
+function listenToChapter() {
+  if (!voiceHere.value) listenFrom(0)
+  else if (voiceReads.value) narration.pause()
+  else {
+    narration.resume()
+    goToVoice()
+  }
+}
+
+function listenToChoice() {
+  const start = choice.value?.span.start
+  document.getSelection()?.removeAllRanges()
+  closeMenu()
+  if (start !== undefined) listenFrom(start)
 }
 
 // ---- Choosing words ----
@@ -401,7 +557,7 @@ function boxOf(span: TextSpan): Choice['box'] | null {
   const view = viewportEl.value?.getBoundingClientRect()
   if (!range || !view) return null
   const top = 56
-  const bottom = window.innerHeight - 52
+  const bottom = window.innerHeight - 52 - playerHeight.value
   const boxes = [...range.getClientRects()].filter(rect =>
     rect.width > 0 && rect.right > view.left && rect.left < view.right && rect.bottom > top && rect.top < bottom)
   if (!boxes.length) return null
@@ -614,6 +770,8 @@ const panelProps = computed(() => ({
   headings: headings.value,
   currentHeading: currentHeading.value,
   percent: readPercent.value,
+  completed: finishedChapters.value,
+  playing: voiceReads.value ? narration.track.value?.chapter : undefined,
 }))
 const panelEvents = {
   'update:tab': (tab: ReaderPanelTab) => { panelTab.value = tab },
@@ -757,9 +915,9 @@ function onKey(event: KeyboardEvent) {
     openPanel('search')
     return
   }
+  // Sheets and dialogs handle their own keys.
+  if (settingsOpen.value || helpOpen.value || (panelOpen.value && !docked.value) || target?.closest('.lib-sheet')) return
   if (event.key === 'Escape') {
-    // An open sheet or dialog closes itself.
-    if (settingsOpen.value || helpOpen.value || (panelOpen.value && !docked.value)) return
     if (footnote.value) footnote.value = null
     else if (choice.value) closeMenu()
     else if (shownResult.value) {
@@ -770,8 +928,6 @@ function onKey(event: KeyboardEvent) {
     return
   }
   if (typing || event.ctrlKey || event.metaKey || event.altKey) return
-  // Sheets and dialogs handle their own keys.
-  if (settingsOpen.value || helpOpen.value || (panelOpen.value && !docked.value)) return
 
   const onControl = Boolean(target?.closest('button, a'))
   const actions: Record<string, () => void> = {
@@ -794,6 +950,7 @@ function onKey(event: KeyboardEvent) {
     's': () => togglePanel('notes'),
     '/': () => openPanel('search'),
     'b': toggleBookmark,
+    'l': toggleListening,
     'f': () => { if (canFullscreen.value) toggleFullscreen() },
     '+': increaseFont,
     '=': increaseFont,
@@ -840,7 +997,7 @@ useEventListener(window, 'resize', () => {
   lastWidth = window.innerWidth
   relayout()
 })
-watch(dockWidth, () => { layout.refresh() }, { flush: 'post' })
+watch([dockWidth, playerHeight], () => { layout.refresh() }, { flush: 'post' })
 watch(settings, (value) => {
   applyReaderSettings(value)
   layout.refresh()
@@ -867,12 +1024,14 @@ useEventListener(window, 'popstate', () => { fromHistory = true })
 useEventListener(window, 'pagehide', saveMoves)
 useEventListener(document, 'visibilitychange', () => {
   if (document.visibilityState === 'hidden') saveMoves()
+  else readSoon()
 })
 onBeforeRouteLeave(() => { saveMoves() })
 
 onMounted(() => {
   applyReaderSettings(settings.value)
   reading.ensureLoaded()
+  reading.loadCompletions(bookSlug)
   lastWidth = window.innerWidth
 
   if (reading.loaded.value) openBook()
@@ -899,11 +1058,16 @@ onMounted(() => {
 function openBook() {
   const asked = typeof route.query.pos === 'string' ? Number(route.query.pos) : Number.NaN
   const saved = reading.progressFor(bookSlug)
-  const resuming = !Number.isFinite(asked) && saved?.chapterSlug === chapter.value.slug && saved.position > 0
-  openText(Number.isFinite(asked) ? { position: asked } : resuming ? { position: saved.position } : { at: 'start' }, 0)
+  // It is being read aloud already: open at those words.
+  const along = !Number.isFinite(asked) && voiceHere.value
+  const resuming = !Number.isFinite(asked) && !along && saved?.chapterSlug === chapter.value.slug && saved.position > 0
+  reading.resumeChapter(chapter.value)
+  away.value = listening.value && !along
+  openText(Number.isFinite(asked) ? { position: asked } : along ? { position: narration.position.value } : resuming ? { position: saved.position } : { at: 'start' }, 0)
   showReader()
   lastScrollY = window.scrollY
   ready.value = true
+  readSoon()
   if (chosen || Number.isFinite(asked)) saveNow()
   else saveFirstPlace()
 
@@ -916,6 +1080,7 @@ onBeforeUnmount(() => {
   gone = true
   clearTimeout(toastTimer)
   clearTimeout(idleTimer)
+  clearTimeout(readTimer)
   cancelAnimationFrame(frame)
   document.fonts?.removeEventListener('loadingdone', relayout)
   clearPaint()
@@ -1002,6 +1167,17 @@ useSeo({
         <Icon name="mdi:format-list-bulleted" aria-hidden="true" />
       </button>
       <button
+        v-if="chapter.narration"
+        type="button"
+        class="reader-icon-btn"
+        :aria-pressed="voiceReads"
+        :aria-label="voiceReads ? 'Tạm dừng nghe' : 'Nghe từ trang này'"
+        :title="voiceReads ? 'Tạm dừng nghe (L)' : 'Nghe từ trang này (L)'"
+        @click="toggleListening"
+      >
+        <Icon name="mdi:headphones" aria-hidden="true" />
+      </button>
+      <button
         type="button"
         class="reader-icon-btn reader-only-large"
         aria-label="Sổ tay"
@@ -1069,12 +1245,24 @@ useSeo({
             <p class="reader-head__meta">
               Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Khoảng {{ chapter.minutes }} phút đọc
             </p>
+            <p v-if="chapter.narration" class="reader-listen">
+              <button type="button" class="reader-chip" @click="listenToChapter">
+                <Icon :name="voiceHere && voiceReads ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
+                {{ !voiceHere ? 'Nghe chương này' : voiceReads ? 'Tạm dừng' : 'Nghe tiếp' }}
+              </button>
+              <span>{{ Math.max(1, Math.round(chapter.narration.seconds / 60)) }} phút · giọng đọc AI</span>
+            </p>
           </header>
 
           <!-- eslint-disable-next-line vue/no-v-html -- built and cleaned at build time (build/library/html.ts) -->
           <div ref="contentEl" class="reader-content" v-html="chapter.html" />
 
           <footer ref="endingEl" class="reader-end">
+            <button type="button" class="reader-chip reader-done" :aria-pressed="chapterDone" @click="toggleDone">
+              <Icon :name="chapterDone ? 'mdi:check-circle' : 'mdi:check-circle-outline'" aria-hidden="true" />
+              {{ chapterDone ? 'Đã xong chương này' : 'Đánh dấu đã xong chương này' }}
+            </button>
+
             <section v-if="materials.length" class="reader-materials" aria-labelledby="hoc-them">
               <h2 id="hoc-them" class="reader-materials__title">
                 Học thêm bài này
@@ -1126,6 +1314,7 @@ useSeo({
       :page-count="pageCount"
       @seek="(slug, at) => jumpTo(slug, { position: at })"
     />
+    <LibraryPlayer v-if="playerHeight" in-reader :here="listening" :away="away || !voiceHere" @return="goToVoice" />
 
     <LibrarySheet :open="panelOpen && !isLarge" title="Trong sách này" side="left" @update:open="panelOpen = $event">
       <LibraryReaderPanel ref="panel" v-bind="panelProps" v-on="panelEvents" />
@@ -1148,6 +1337,8 @@ useSeo({
       :color="choice.highlight?.color"
       :note="choice.highlight?.note"
       :writing="writing"
+      :listenable="Boolean(chapter.narration)"
+      @listen="listenToChoice"
       @color="highlightChoice"
       @write="writeNote"
       @save="saveNote"

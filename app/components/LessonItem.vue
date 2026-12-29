@@ -6,6 +6,7 @@ const props = defineProps<{
   lesson: Lesson
   courseSlug: string
   index: number
+  completed?: boolean
 }>()
 
 const { formatDuration, getLessonDuration } = useCourses()
@@ -33,8 +34,8 @@ const lessonDuration = computed(() => getLessonDuration(props.lesson))
     :aria-label="`Bài học ${index + 1}: ${lesson.title}`"
   >
     <div class="shrink-0 w-11 h-11 rounded-xl flex items-center justify-center bg-brand-primary/10">
-      <span v-if="lesson.completed" class="text-semantic-success text-[1.4rem] flex">
-        <Icon name="mdi:check-circle" />
+      <span v-if="completed" class="text-semantic-success text-[1.4rem] flex">
+        <Icon name="mdi:check-circle" role="img" aria-label="Đã học xong" />
       </span>
       <span v-else class="text-sm font-bold text-brand-accent">{{ String(index + 1).padStart(2, '0') }}</span>
     </div>

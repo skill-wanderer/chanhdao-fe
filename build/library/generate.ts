@@ -42,6 +42,7 @@ import { getCoursePath, getLessonPath } from '../../app/utils/course-paths'
 import { checkLibraryCatalog, formatCredits, resolveBookCatalog, type LibraryCatalog } from './catalog'
 import { writeSmallCover } from './covers'
 import { cleanChapterHtml } from './html'
+import { listenMinutes, readNarrationList, unusedNarration, type NarrationList } from './narration'
 
 /** Reading speed for Vietnamese text, in words (syllables) per minute. */
 const WORDS_PER_MINUTE = 200
@@ -51,13 +52,16 @@ interface Logger {
   warn: (message: string) => void
 }
 
-export interface GenerateLibraryOptions {
+export interface ReadLibraryOptions {
   rootDir: string
   srcDir: string
+  logger?: Logger
+}
+
+export interface GenerateLibraryOptions extends ReadLibraryOptions {
   /** Where the site's own files are, such as the covers. */
   publicDir: string
   outDir: string
-  logger?: Logger
 }
 
 export interface GenerateLibraryResult {
@@ -114,7 +118,7 @@ async function writeJson(path: string, data: unknown): Promise<void> {
   await writeFile(path, JSON.stringify(data), 'utf8')
 }
 
-function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCatalog, logger?: Logger) {
+function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCatalog, audio: NarrationList, logger?: Logger) {
   const { categories, authors, warnings } = resolveBookCatalog(config, catalog)
   for (const warning of warnings) logger?.warn(warning)
 
@@ -157,6 +161,14 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
     logger?.warn(`Thư viện: "${course.slug}" has ${skipped.length} lesson(s) without text, left out of the book: ${skipped.join(', ')}`)
   }
 
+  const refs = drafts.map(({ ref }): LibraryChapterRef => {
+    const narration = audio[course.slug]?.[ref.slug]
+    return narration ? { ...ref, narration } : ref
+  })
+  const unused = unusedNarration(audio, course.slug, usedSlugs)
+  if (unused) logger?.warn(unused)
+  const listening = listenMinutes(refs)
+
   const words = drafts.reduce((sum, draft) => sum + draft.ref.words, 0)
   const updatedAt = [course.updatedAt, course.createdAt, ...drafts.map(draft => draft.lesson.updatedAt ?? '')]
     .filter(Boolean)
@@ -178,13 +190,14 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
     chapterCount: drafts.length,
     words,
     minutes: minutesFor(words),
+    ...(listening ? { listenMinutes: listening } : {}),
     firstChapter: drafts[0]?.ref.slug ?? '',
     addedAt: course.createdAt,
     updatedAt,
     ...(hasCoursePage ? { coursePath: getCoursePath(course.slug) } : {}),
   }
 
-  const book: LibraryBook = { ...summary, parts, chapters: drafts.map(draft => draft.ref) }
+  const book: LibraryBook = { ...summary, parts, chapters: refs }
 
   let wordsBefore = 0
   const chapters: LibraryChapter[] = drafts.map((draft, index) => {
@@ -210,6 +223,7 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
       prev: prev ? { slug: prev.ref.slug, title: prev.ref.title } : null,
       next: next ? { slug: next.ref.slug, title: next.ref.title } : null,
       materials: materialsOf(draft.lesson),
+      ...(refs[index]!.narration ? { narration: refs[index]!.narration } : {}),
       ...(hasCoursePage ? { lessonPath: getLessonPath(course.slug, draft.lesson.slug) } : {}),
       updatedAt: draft.lesson.updatedAt || course.updatedAt || course.createdAt,
     }
@@ -223,8 +237,11 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
   return { summary, book, chapters, search }
 }
 
-export async function generateLibrary(options: GenerateLibraryOptions): Promise<GenerateLibraryResult> {
-  const { rootDir, srcDir, publicDir, outDir, logger } = options
+/**
+ * Reads the library from the course data: the catalog, and then its books one
+ * at a time, in shelf order. Also used by scripts/export-library-text.mjs.
+ */
+export async function readLibrary({ rootDir, srcDir, logger }: ReadLibraryOptions) {
   const jiti = createJiti(import.meta.url, {
     alias: { '~': srcDir, '@': srcDir, '~~': rootDir, '@@': rootDir },
     moduleCache: false,
@@ -239,11 +256,37 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
 
   const catalog: LibraryCatalog = { categories: libraryCategories ?? [], authors: libraryAuthors ?? {} }
   checkLibraryCatalog(catalog)
+  const audio = await readNarrationList(srcDir)
   for (const config of libraryBooks) {
     if (LIBRARY_RESERVED_SLUGS.includes(config.course)) {
       throw new Error(`Thư viện: a book cannot have the slug "${config.course}" (app/data/library.ts): ${LIBRARY_BASE_PATH}/${config.course} is a page of its own.`)
     }
   }
+
+  async function* books() {
+    for (const config of libraryBooks) {
+      const course = await jiti.import<Course>(join(srcDir, 'data', 'courses', config.course, 'index.ts'), { default: true })
+        .catch((error: Error) => {
+          throw new Error(`Thư viện: cannot load course "${config.course}" listed in app/data/library.ts: ${error.message}`)
+        })
+
+      if (course.status === 'draft') {
+        logger?.warn(`Thư viện: course "${config.course}" is a draft, so it is not in the library.`)
+        continue
+      }
+
+      const book = buildBook(config, course, catalog, audio, logger)
+      if (book.chapters.length) yield book
+      else logger?.warn(`Thư viện: course "${config.course}" has no lesson text yet, so it is not in the library.`)
+    }
+  }
+
+  return { catalog, audio, books: books() }
+}
+
+export async function generateLibrary(options: GenerateLibraryOptions): Promise<GenerateLibraryResult> {
+  const { publicDir, outDir, logger } = options
+  const { catalog, audio, books } = await readLibrary(options)
 
   await rm(outDir, { recursive: true, force: true })
   await mkdir(outDir, { recursive: true })
@@ -252,23 +295,7 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
   const index: LibraryIndex = { generatedAt: new Date().toISOString(), books: [] }
   let chapterTotal = 0
 
-  for (const config of libraryBooks) {
-    const course = await jiti.import<Course>(join(srcDir, 'data', 'courses', config.course, 'index.ts'), { default: true })
-      .catch((error: Error) => {
-        throw new Error(`Thư viện: cannot load course "${config.course}" listed in app/data/library.ts: ${error.message}`)
-      })
-
-    if (course.status === 'draft') {
-      logger?.warn(`Thư viện: course "${config.course}" is a draft, so it is not in the library.`)
-      continue
-    }
-
-    const { summary, book, chapters, search } = buildBook(config, course, catalog, logger)
-    if (!chapters.length) {
-      logger?.warn(`Thư viện: course "${config.course}" has no lesson text yet, so it is not in the library.`)
-      continue
-    }
-
+  for await (const { summary, book, chapters, search } of books) {
     const thumb = await writeSmallCover(summary.cover, publicDir, join(outDir, 'covers', `${book.slug}.webp`))
     if (thumb.written) summary.thumb = libraryThumbUrl(book.slug)
     if (thumb.problem) logger?.warn(`Thư viện: "${book.slug}" has no small cover, so phones load the full one. ${thumb.problem}`)
@@ -297,6 +324,9 @@ export async function generateLibrary(options: GenerateLibraryOptions): Promise<
   )
 
   await writeJson(join(outDir, 'index.json'), index)
+  for (const slug of Object.keys(audio)) {
+    if (!index.books.some(book => book.slug === slug)) logger?.warn(`Thư viện: there is audio for "${slug}", which is not a book in the library.`)
+  }
   logger?.info(`Thư viện: ${index.books.length} book(s), ${chapterTotal} chapter(s), ${index.categories.length} categories and ${credited.size} author(s) written to ${outDir}`)
 
   return { routes, books: index.books.length, chapters: chapterTotal, index }

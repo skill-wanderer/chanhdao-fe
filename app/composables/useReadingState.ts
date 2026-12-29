@@ -1,5 +1,6 @@
 /**
- * Reading progress, bookmarks, highlights and notes for the Thư viện reader.
+ * Reading progress, finished chapters, bookmarks, highlights and notes for the
+ * Thư viện reader.
  *
  * Everything is kept in localStorage first, so the reader works offline and
  * for guests. For signed-in readers (Keycloak) the data is also synced with
@@ -9,6 +10,8 @@
  * - the server copy is pulled on load and then at most once a minute;
  * - progress only ever adds up: the furthest reading wins, on every device (see
  *   utils/reading-progress). For highlights, the most recent edit wins;
+ * - a chapter is finished once they have been through all of it, by reading,
+ *   listening or some of each, or when they mark it themselves;
  * - what a guest read on this device moves into their account when they
  *   sign in.
  *
@@ -17,7 +20,7 @@
  */
 import type { HighlightColor } from './useReaderHighlights'
 import type { RemoteBookmark, RemoteHighlight, RemoteReadingProgress } from './useLibraryApi'
-import { isFurther } from '~/utils/reading-progress'
+import { extendReach, isFinished, isFurther, reachFromProgress } from '~/utils/reading-progress'
 
 export interface ReadingProgress {
   bookSlug: string
@@ -64,6 +67,14 @@ export const HIGHLIGHT_TEXT_LIMIT = 4000
 /** Longest note that can be typed. Joined highlights can add up to twice that. */
 export const NOTE_LIMIT = 5000
 
+/** A chapter, and which part of its book it is. */
+export interface ChapterInBook {
+  book: string
+  slug: string
+  bookStart: number
+  bookShare: number
+}
+
 export type ReadingSyncStatus = 'local' | 'idle' | 'syncing' | 'synced' | 'offline' | 'error'
 
 /** 2: progress only adds up. Before, the most recent place won, even if it was further back. */
@@ -74,12 +85,19 @@ interface StoreData {
   progress: Record<string, ReadingProgress>
   bookmarks: ReadingBookmark[]
   highlights: ReadingHighlight[]
+  /** Slugs of the finished chapters, per book. */
+  completed: Record<string, string[]>
+  /** Per book: how far they have been through chapters that are not finished, 0–1. Stays on this device. */
+  reached: Record<string, Record<string, number>>
   pendingProgress: string[]
   pendingProgressDeletes: string[]
   pendingBookmarks: string[]
   pendingBookmarkDeletes: string[]
   pendingHighlights: string[]
   pendingHighlightDeletes: string[]
+  /** "book/chapter" */
+  pendingCompleted: string[]
+  pendingCompletedDeletes: string[]
 }
 
 const STORAGE_PREFIX = 'cd-library:'
@@ -93,12 +111,16 @@ function emptyData(): StoreData {
     progress: {},
     bookmarks: [],
     highlights: [],
+    completed: {},
+    reached: {},
     pendingProgress: [],
     pendingProgressDeletes: [],
     pendingBookmarks: [],
     pendingBookmarkDeletes: [],
     pendingHighlights: [],
     pendingHighlightDeletes: [],
+    pendingCompleted: [],
+    pendingCompletedDeletes: [],
   }
 }
 
@@ -136,6 +158,12 @@ function addUnique(list: string[], value: string): void {
 function removeValue(list: string[], value: string): void {
   const index = list.indexOf(value)
   if (index !== -1) list.splice(index, 1)
+}
+
+/** The entry at `key`, made first when there is none. With `??=` Vue would not see what is put in a new one. */
+function entryOf<T>(entries: Record<string, T>, key: string, empty: T): T {
+  if (entries[key] === undefined) entries[key] = empty
+  return entries[key]!
 }
 
 function clamp01(value: number): number {
@@ -237,6 +265,9 @@ let syncTimer: ReturnType<typeof setTimeout> | null = null
 let syncInFlight: Promise<void> | null = null
 let syncQueued = false
 let lastPulledAt = 0
+/** The book on screen, whose finished chapters are pulled, and when that was last done per book. */
+let shownBook = ''
+let completionsPulledAt: Record<string, number> = {}
 let listenersReady = false
 
 type ReadingStateApi = ReturnType<typeof createReadingState>
@@ -286,7 +317,8 @@ function createReadingState() {
   function adoptGuestData(): void {
     const guest = readData(GUEST_OWNER)
     const guestProgress = Object.values(guest.progress)
-    if (!guestProgress.length && !guest.bookmarks.length && !guest.highlights.length) return
+    const guestCompleted = Object.entries(guest.completed)
+    if (!guestProgress.length && !guest.bookmarks.length && !guest.highlights.length && !guestCompleted.length) return
 
     for (const entry of guestProgress) {
       const mine = state.data.progress[entry.bookSlug]
@@ -306,6 +338,16 @@ function createReadingState() {
         state.data.highlights.push(highlight)
         addUnique(state.data.pendingHighlights, highlight.id)
       }
+    }
+    for (const [bookSlug, chapters] of guestCompleted) {
+      for (const chapterSlug of chapters) {
+        addUnique(entryOf(state.data.completed, bookSlug, []), chapterSlug)
+        addUnique(state.data.pendingCompleted, `${bookSlug}/${chapterSlug}`)
+      }
+    }
+    for (const [bookSlug, chapters] of Object.entries(guest.reached)) {
+      const mine = entryOf(state.data.reached, bookSlug, {})
+      for (const [chapterSlug, reached] of Object.entries(chapters)) mine[chapterSlug] = Math.max(mine[chapterSlug] ?? 0, reached)
     }
 
     persist()
@@ -352,6 +394,7 @@ function createReadingState() {
     state.owner = next
     state.data = readData(next)
     lastPulledAt = 0
+    completionsPulledAt = {}
     state.status = next === GUEST_OWNER ? 'local' : 'idle'
     state.settled = next === GUEST_OWNER
     setupListeners()
@@ -450,6 +493,15 @@ function createReadingState() {
     for (const id of [...data.pendingHighlightDeletes]) {
       if (await sendQueued(id, () => api.deleteHighlight(id))) removeValue(data.pendingHighlightDeletes, id)
     }
+
+    for (const id of [...data.pendingCompletedDeletes]) {
+      const [bookSlug = '', chapterSlug = ''] = id.split('/')
+      if (await sendQueued(`completed:${id}`, () => api.deleteCompletion(bookSlug, chapterSlug))) removeValue(data.pendingCompletedDeletes, id)
+    }
+    for (const id of [...data.pendingCompleted]) {
+      const [bookSlug = '', chapterSlug = ''] = id.split('/')
+      if (await sendQueued(`completed:${id}`, () => api.saveCompletion(bookSlug, chapterSlug))) removeValue(data.pendingCompleted, id)
+    }
   }
 
   /** The server's items, except that changes still queued here win. */
@@ -481,6 +533,19 @@ function createReadingState() {
     data.highlights = mergeItems(remoteHighlights.map(fromRemoteHighlight), data.highlights, data.pendingHighlights, data.pendingHighlightDeletes)
   }
 
+  /** Pulls which chapters of the book on screen are finished, at most once a minute. */
+  async function pullCompletions(data: StoreData): Promise<void> {
+    const bookSlug = shownBook
+    if (!bookSlug || Date.now() - (completionsPulledAt[bookSlug] ?? 0) < PULL_INTERVAL_MS) return
+    const { completedLessons } = await api.listCompletions(bookSlug)
+    completionsPulledAt[bookSlug] = Date.now()
+    const id = (chapterSlug: string) => `${bookSlug}/${chapterSlug}`
+    data.completed[bookSlug] = [...new Set([
+      ...completedLessons.map(lesson => lesson.lessonSlug).filter(chapterSlug => !data.pendingCompletedDeletes.includes(id(chapterSlug))),
+      ...(data.completed[bookSlug] ?? []).filter(chapterSlug => data.pendingCompleted.includes(id(chapterSlug))),
+    ])]
+  }
+
   /** Sends queued changes and, at most once a minute, pulls the server copy. */
   async function syncNow(): Promise<void> {
     ensureLoaded()
@@ -505,6 +570,7 @@ function createReadingState() {
           await pull(data)
           lastPulledAt = Date.now()
         }
+        await pullCompletions(data)
         if (state.owner === owner) {
           state.status = 'synced'
           state.lastSyncedAt = Date.now()
@@ -551,10 +617,78 @@ function createReadingState() {
   function removeProgress(bookSlug: string): void {
     ensureLoaded()
     delete state.data.progress[bookSlug]
+    delete state.data.reached[bookSlug]
     removeValue(state.data.pendingProgress, bookSlug)
     if (isSignedIn.value) addUnique(state.data.pendingProgressDeletes, bookSlug)
     persist()
     scheduleSync(0)
+  }
+
+  // ---- Finished chapters ----
+
+  /** A page shows this book: have its finished chapters from the reader's other devices too. */
+  function loadCompletions(bookSlug: string): void {
+    shownBook = bookSlug
+    ensureLoaded()
+    if (Date.now() - (completionsPulledAt[bookSlug] ?? 0) > PULL_INTERVAL_MS) scheduleSync(0)
+  }
+
+  function completedChapters(bookSlug: string): string[] {
+    return state.data.completed[bookSlug] ?? []
+  }
+
+  function isCompleted(bookSlug: string, chapterSlug: string): boolean {
+    return completedChapters(bookSlug).includes(chapterSlug)
+  }
+
+  /** Marks a chapter as finished, or not. `saved`: the server knows already. */
+  function setCompleted(bookSlug: string, chapterSlug: string, completed: boolean, { saved = false } = {}): void {
+    ensureLoaded()
+    if (!state.owner) return
+    const id = `${bookSlug}/${chapterSlug}`
+    const { data } = state
+    if (completed) {
+      addUnique(entryOf(data.completed, bookSlug, []), chapterSlug)
+      if (data.reached[bookSlug]) delete data.reached[bookSlug][chapterSlug]
+    }
+    else {
+      removeValue(entryOf(data.completed, bookSlug, []), chapterSlug)
+      // To finish it again they go through it again.
+      entryOf(data.reached, bookSlug, {})[chapterSlug] = 0
+    }
+    removeValue(data.pendingCompleted, id)
+    removeValue(data.pendingCompletedDeletes, id)
+    if (isSignedIn.value && !saved) addUnique(completed ? data.pendingCompleted : data.pendingCompletedDeletes, id)
+    persist()
+    scheduleSync(0)
+  }
+
+  /** They go on in a chapter they started before, on another device or before finished chapters were kept. */
+  function resumeChapter(chapter: ChapterInBook): void {
+    ensureLoaded()
+    const { reached, progress } = state.data
+    if (!state.owner || reached[chapter.book]?.[chapter.slug] !== undefined) return
+    const before = reachFromProgress(progress[chapter.book], chapter)
+    if (before) entryOf(reached, chapter.book, {})[chapter.slug] = before
+  }
+
+  /**
+   * They read or listened to a chapter from `from` to `to` (0–1 of its text).
+   * Finishes the chapter once that adds up to all of it. `slack` is how much
+   * they can have passed over since the last time.
+   */
+  function readThrough(bookSlug: string, chapterSlug: string, from: number, to: number, slack?: number): void {
+    ensureLoaded()
+    if (!state.owner || isCompleted(bookSlug, chapterSlug)) return
+    const before = state.data.reached[bookSlug]?.[chapterSlug] ?? 0
+    const reached = extendReach(before, from, to, slack)
+    if (reached === before) return
+    if (isFinished(reached)) {
+      setCompleted(bookSlug, chapterSlug, true)
+      return
+    }
+    entryOf(state.data.reached, bookSlug, {})[chapterSlug] = rounded(reached)
+    persist()
   }
 
   function addBookmark(input: Omit<ReadingBookmark, 'id' | 'createdAt'>): ReadingBookmark {
@@ -661,6 +795,12 @@ function createReadingState() {
     recentProgress,
     recordProgress,
     removeProgress,
+    loadCompletions,
+    completedChapters,
+    isCompleted,
+    setCompleted,
+    resumeChapter,
+    readThrough,
     bookmarksFor,
     recentBookmarks,
     addBookmark,

@@ -61,7 +61,6 @@ export interface Lesson {
   coverImage?: string
   content?: string
   videoUrl?: string
-  completed?: boolean
   order: number
   durationMinutes?: number
   hideCompletion?: boolean

@@ -9,6 +9,7 @@ const shortcuts = [
   { keys: ['S'], does: 'Sổ tay: tô sáng, ghi chú, dấu trang' },
   { keys: ['Ctrl + F', '/'], does: 'Tìm trong sách' },
   { keys: ['B'], does: 'Đánh dấu trang này' },
+  { keys: ['L'], does: 'Nghe từ trang này, tạm dừng nghe' },
   { keys: ['+', '−'], does: 'Chữ lớn hơn, nhỏ hơn' },
   { keys: ['F'], does: 'Toàn màn hình' },
   { keys: ['?'], does: 'Bảng phím tắt này' },

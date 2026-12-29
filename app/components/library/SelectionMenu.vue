@@ -4,8 +4,9 @@ import { HIGHLIGHT_COLORS } from '~/composables/useReaderHighlights'
 import { NOTE_LIMIT } from '~/composables/useReadingState'
 
 /**
- * Menu beside chosen words: colour them, write a note, copy, or search the
- * book for them. Also opens on an existing highlight, to change or delete it.
+ * Menu beside chosen words: colour them, write a note, listen from there, copy,
+ * or search the book for them. Also opens on an existing highlight, to change or
+ * delete it.
  */
 const props = defineProps<{
   /** Box around the words, in window coordinates. */
@@ -17,11 +18,14 @@ const props = defineProps<{
   writing: boolean
   /** Chosen by touch: stay clear of the system's own selection menu. */
   touch: boolean
+  /** The chapter can be read aloud. */
+  listenable?: boolean
 }>()
 
 const emit = defineEmits<{
   color: [color: HighlightColor]
   write: []
+  listen: []
   save: [note: string]
   cancel: []
   copy: []
@@ -117,6 +121,9 @@ onMounted(place)
       <div class="reader-menu__actions">
         <button type="button" @click="emit('write')">
           <Icon name="mdi:note-edit-outline" aria-hidden="true" /> {{ note ? 'Sửa ghi chú' : 'Ghi chú' }}
+        </button>
+        <button v-if="listenable" type="button" title="Nghe từ đây" @click="emit('listen')">
+          <Icon name="mdi:headphones" aria-hidden="true" /> Nghe
         </button>
         <button type="button" @click="emit('copy')">
           <Icon name="mdi:content-copy" aria-hidden="true" /> Chép

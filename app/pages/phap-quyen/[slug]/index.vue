@@ -33,8 +33,14 @@ const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').rep
 const allLessons = computed(() => getAllLessons(course))
 const availableLessons = computed(() => allLessons.value.filter(isPublishedLesson))
 
+// Finished lessons, also those read or listened to in Thư viện. Known in the browser only.
+const reading = useReadingState()
+const isMounted = useMounted()
+const completedLessons = computed(() => isMounted.value && reading.loaded.value ? reading.completedChapters(slug) : [])
+onMounted(() => { reading.loadCompletions(slug) })
+
 const completedCount = computed(() =>
-  availableLessons.value.filter(l => l.completed).length
+  availableLessons.value.filter(l => completedLessons.value.includes(l.slug)).length
 )
 const progressPercent = computed(() =>
   availableLessons.value.length
@@ -241,6 +247,7 @@ useSchemaOrg([{
             :lesson="lesson"
             :course-slug="course.slug"
             :index="allLessons.indexOf(lesson)"
+            :completed="completedLessons.includes(lesson.slug)"
           />
         </div>
       </div>

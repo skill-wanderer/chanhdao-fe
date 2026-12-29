@@ -311,6 +311,13 @@ export function formatVolumeCount(work: LibraryWork): string {
   return `${found} ${work.total} ${volumeUnit(work)}`
 }
 
+/** "Có bản nghe", or "Có bản nghe 3 quyển" when only some volumes are read aloud. '' without any. */
+export function formatListening(work: LibraryWork): string {
+  const heard = work.books.filter(book => book.listenMinutes).length
+  if (!heard) return ''
+  return heard < work.books.length ? `Có bản nghe ${heard} ${volumeUnit(work)}` : 'Có bản nghe'
+}
+
 /** "32 đầu sách · 68 cuốn"; without the second number when every work is one book. */
 export function formatShelfSize(works: LibraryWork[]): string {
   const books = works.reduce((sum, work) => sum + work.books.length, 0)

@@ -13,12 +13,21 @@ export interface LibraryMaterials {
   quiz?: boolean
 }
 
+/** A chapter read aloud (see build/library/narration.ts and docs/audiobooks-workflow.md). */
+export interface LibraryNarration {
+  /** Says which version of the audio it is, in its address: new audio gets a new address. */
+  file: string
+  seconds: number
+}
+
 export interface LibraryChapterRef {
   slug: string
   title: string
   minutes: number
   /** Word count; gives each chapter its share of the whole-book progress bar. */
   words: number
+  /** Only in the book's `chapters`, not in its table of contents. Omitted when there is no audio. */
+  narration?: LibraryNarration
 }
 
 export type LibraryTocEntry =
@@ -70,6 +79,8 @@ export interface LibraryBookSummary {
   chapterCount: number
   words: number
   minutes: number
+  /** Minutes of audio, when chapters of the book can be listened to. */
+  listenMinutes?: number
   firstChapter: string
   /** When the book's course was created, for "Mới thêm" (newest first). */
   addedAt?: string
@@ -119,6 +130,8 @@ export interface LibraryChapter {
   prev: LibraryChapterLink | null
   next: LibraryChapterLink | null
   materials: LibraryMaterials
+  /** The chapter read aloud. Omitted when there is no audio. */
+  narration?: LibraryNarration
   /** The course lesson this chapter comes from. Omitted for reading-only books hidden from Pháp tập. */
   lessonPath?: string
   updatedAt: string
@@ -180,4 +193,9 @@ export function librarySearchDataUrl(book: string): string {
 
 export function libraryThumbUrl(book: string): string {
   return `${LIBRARY_DATA_PATH}/covers/${book}.webp`
+}
+
+/** The audio of a chapter ("mp3"), or its sentences with their times ("json"), under the audio host. */
+export function libraryNarrationPath(book: string, chapter: string, narration: LibraryNarration, type: 'mp3' | 'json'): string {
+  return `/${book}/${chapter}.${narration.file}.${type}`
 }

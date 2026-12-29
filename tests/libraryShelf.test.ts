@@ -230,6 +230,19 @@ test('calls the volumes what the books call them', () => {
   assert.equal(shelf.formatVolumeCount(shelf.libraryShelfWorks(inTap)[0]!), 'Bộ 2 tập')
 })
 
+test('says which works can be listened to', () => {
+  const work = (...minutes: (number | undefined)[]) => ({
+    key: 'bo',
+    title: 'Bộ',
+    total: 5,
+    books: minutes.map((listenMinutes, index) => book(`bo-${index}`, { volume: `Tập ${index + 1}`, listenMinutes })),
+  })
+  assert.equal(shelf.formatListening(work(76)), 'Có bản nghe')
+  assert.equal(shelf.formatListening(work(76, 80)), 'Có bản nghe')
+  assert.equal(shelf.formatListening(work(76, undefined, 80)), 'Có bản nghe 2 tập')
+  assert.equal(shelf.formatListening(work(undefined)), '')
+})
+
 test('sorts a work by all its volumes: total length, newest one, series name', () => {
   const list = [
     book('dai-nhat', { title: 'Bản Dài Nhất', minutes: 500, addedAt: '2026-12-10' }),

@@ -2,7 +2,7 @@
 import type { LibraryBookMarks } from '~/types/library'
 import { libraryBookPath } from '~/types/library'
 import type { LibraryWork } from '~/utils/library-shelf'
-import { formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
+import { formatListening, formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
 
 /**
  * A work as a cover card, on screens wider than a phone. It leads to the book.
@@ -118,6 +118,10 @@ const minutes = computed(() => {
         <span class="inline-flex items-center gap-1">
           <Icon name="mdi:clock-outline" aria-hidden="true" />
           Khoảng {{ formatReadingTime(minutes) }} đọc
+        </span>
+        <span v-if="formatListening(work)" class="inline-flex items-center gap-1 font-semibold text-brand-accent">
+          <Icon name="mdi:headphones" aria-hidden="true" />
+          {{ formatListening(work) }}
         </span>
       </p>
       <LibraryBookProgress :work="work" :marks="marks" class="mt-3" />

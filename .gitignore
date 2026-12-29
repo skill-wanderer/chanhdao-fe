@@ -30,3 +30,6 @@ logs
 .venv-tts/
 audio/
 audio-test/
+
+# Python cache
+__pycache__/
