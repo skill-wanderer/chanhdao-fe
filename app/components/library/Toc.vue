@@ -3,8 +3,8 @@ import type { LibraryBook } from '~/types/library'
 import { libraryChapterPath } from '~/types/library'
 
 /**
- * Table of contents of a book, on the book page and in the reader. In the
- * reader it also lists the headings of the chapter being read, and tells the
+ * Table of contents of a book, on the book page and in the reader. On the book
+ * page each chapter with audio has a button to listen to it. In the reader it also lists the headings of the chapter being read, and tells the
  * reader what to open instead of following links.
  */
 const props = defineProps<{
@@ -22,7 +22,11 @@ const props = defineProps<{
   inReader?: boolean
 }>()
 
-const emit = defineEmits<{ open: [chapter: string], heading: [offset: number] }>()
+const emit = defineEmits<{ open: [chapter: string], heading: [offset: number], listen: [chapter: string] }>()
+
+/** Slugs of the chapters to listen to from here. The reader has its own button for that. */
+const listenable = computed(() => new Set(props.inReader ? [] : props.book.chapters.filter(chapter => chapter.narration).map(chapter => chapter.slug)))
+
 const list = ref<HTMLElement | null>(null)
 
 function onChapter(event: MouseEvent, slug: string) {
@@ -57,7 +61,7 @@ watch(() => props.current, () => { if (props.inReader) nextTick(revealCurrent) }
           <li v-if="entry.type === 'heading'" class="lib-toc__heading">
             {{ entry.title }}
           </li>
-          <li v-else>
+          <li v-else :class="{ 'lib-toc__row': listenable.has(entry.slug) }">
             <NuxtLink
               :to="libraryChapterPath(book.slug, entry.slug)"
               prefetch-on="interaction"
@@ -73,6 +77,17 @@ watch(() => props.current, () => { if (props.inReader) nextTick(revealCurrent) }
                 {{ entry.minutes }} phút
               </span>
             </NuxtLink>
+            <button
+              v-if="listenable.has(entry.slug)"
+              type="button"
+              class="lib-toc__listen"
+              :class="{ 'is-playing': entry.slug === playing }"
+              :aria-label="`${entry.slug === playing ? 'Tạm dừng' : 'Nghe chương'}: ${entry.title}`"
+              :title="entry.slug === playing ? 'Tạm dừng' : 'Nghe chương này'"
+              @click="emit('listen', entry.slug)"
+            >
+              <Icon :name="entry.slug === playing ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
+            </button>
             <ol v-if="entry.slug === current && headings?.length" class="lib-toc__list lib-toc__inner">
               <li v-for="(heading, index) in headings" :key="heading.offset">
                 <button
@@ -148,6 +163,48 @@ watch(() => props.current, () => { if (props.inReader) nextTick(revealCurrent) }
   background: var(--r-accent-soft, rgba(212, 175, 55, 0.12));
   box-shadow: inset 3px 0 0 var(--r-accent, #B8860B);
   font-weight: 600;
+}
+
+.lib-toc__row {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.lib-toc__row .lib-toc__link { flex: 1; min-width: 0; }
+
+.lib-toc__listen {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  /* The circle is smaller than the area that takes the tap. */
+  border: 4px solid transparent;
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.16) padding-box;
+  color: #8A6309;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.lib-toc__listen.is-playing {
+  background-color: #3E2F1B;
+  color: #FFF3CF;
+}
+
+@media (hover: hover) {
+  .lib-toc__listen:hover {
+    background-color: #3E2F1B;
+    color: #FFF3CF;
+  }
+}
+
+.lib-toc__listen:focus-visible {
+  outline: 2px solid #B8860B;
+  outline-offset: 2px;
 }
 
 .lib-toc__time {

@@ -1,7 +1,7 @@
 /**
- * Search, category, author and sort of the Thư viện shelf.
+ * Search, category, author, "Có bản nghe" and sort of the Thư viện shelf.
  *
- * They are kept in the address (/thu-vien?q=…&the-loai=…&tac-gia=…&sap-xep=…)
+ * They are kept in the address (/thu-vien?q=…&the-loai=…&tac-gia=…&nghe=1&sap-xep=…)
  * so a filtered shelf can be shared, and Back from a book returns to it.
  * The shelf page is prerendered without a filter, so the address is read
  * only once the page is mounted: filtering while hydrating would not match
@@ -34,7 +34,7 @@ export function useLibraryShelf(books: Ref<LibraryBookSummary[]>, knownCategorie
 
   const works = computed(() => libraryShelfWorks(books.value, filter))
   const counts = computed(() => libraryShelfCounts(books.value, filter))
-  const isFiltered = computed(() => Boolean(filter.query.trim() || filter.category || filter.author))
+  const isFiltered = computed(() => Boolean(filter.query.trim() || filter.category || filter.author || filter.listen))
   /**
    * The list on phones goes by teacher in the suggested order. Not for a
    * search, which puts the best matches first, nor for one person's works.
@@ -61,6 +61,7 @@ export function useLibraryShelf(books: Ref<LibraryBookSummary[]>, knownCategorie
     // A link to a category or person with no book on the shelf (any more) shows the whole shelf.
     if (!categories.value.some(category => category.slug === wanted.category)) wanted.category = ''
     if (!authors.value.some(person => person.slug === wanted.author)) wanted.author = ''
+    if (!books.value.some(book => book.listenMinutes)) wanted.listen = false
     Object.assign(filter, wanted)
   }
 
@@ -81,7 +82,7 @@ export function useLibraryShelf(books: Ref<LibraryBookSummary[]>, knownCategorie
     searchTimer = setTimeout(writeAddress, SEARCH_TO_ADDRESS_DELAY)
   }
 
-  watch([() => filter.category, () => filter.author, () => filter.sort], writeAddress)
+  watch([() => filter.category, () => filter.author, () => filter.listen, () => filter.sort], writeAddress)
   watch(() => filter.query, writeSearchSoon)
   // A link to the shelf from the shelf itself, such as the menu's "Thư viện", sets the filter it carries.
   watch(() => route.query, (query) => {
@@ -91,9 +92,9 @@ export function useLibraryShelf(books: Ref<LibraryBookSummary[]>, knownCategorie
   onMounted(readAddress)
   onBeforeUnmount(() => clearTimeout(searchTimer))
 
-  /** Clears the search, category and author; the sort order stays. */
+  /** Clears everything but the sort order. */
   function clear(): void {
-    Object.assign(filter, { query: '', category: '', author: '' })
+    Object.assign(filter, { query: '', category: '', author: '', listen: false })
   }
 
   return {

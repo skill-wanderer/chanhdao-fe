@@ -6,6 +6,8 @@ interface Props {
   ctaPrimary?: { label: string; to: string }
   ctaSecondary?: { label: string; to?: string; href?: string }
   ctaTertiary?: { label: string; to?: string; href?: string }
+  /** Leads to something to listen to. */
+  ctaListen?: { label: string; to: string }
   stats?: { label: string; value: string }[]
 }
 
@@ -27,6 +29,10 @@ defineProps<Props>()
         <NuxtLink v-if="ctaTertiary?.to" :to="ctaTertiary.to" class="btn btn-primary">
           {{ ctaTertiary.label }}
           <Icon name="mdi:arrow-right" />
+        </NuxtLink>
+        <NuxtLink v-if="ctaListen" :to="ctaListen.to" class="btn btn-listen">
+          <Icon name="mdi:headphones" class="text-xl" aria-hidden="true" />
+          {{ ctaListen.label }}
         </NuxtLink>
         <a v-if="ctaSecondary?.href" :href="ctaSecondary.href" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
           {{ ctaSecondary.label }}

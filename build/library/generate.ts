@@ -42,7 +42,7 @@ import { getCoursePath, getLessonPath } from '../../app/utils/course-paths'
 import { checkLibraryCatalog, formatCredits, resolveBookCatalog, type LibraryCatalog } from './catalog'
 import { writeSmallCover } from './covers'
 import { cleanChapterHtml } from './html'
-import { listenMinutes, readNarrationList, unusedNarration, type NarrationList } from './narration'
+import { listenFirst, listenMinutes, readNarrationList, unusedNarration, type NarrationList } from './narration'
 
 /** Reading speed for Vietnamese text, in words (syllables) per minute. */
 const WORDS_PER_MINUTE = 200
@@ -190,7 +190,7 @@ function buildBook(config: LibraryBookConfig, course: Course, catalog: LibraryCa
     chapterCount: drafts.length,
     words,
     minutes: minutesFor(words),
-    ...(listening ? { listenMinutes: listening } : {}),
+    ...(listening ? { listenMinutes: listening, listenFirst: listenFirst(refs) } : {}),
     firstChapter: drafts[0]?.ref.slug ?? '',
     addedAt: course.createdAt,
     updatedAt,

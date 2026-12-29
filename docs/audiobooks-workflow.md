@@ -16,7 +16,10 @@ sections are for when something else is asked, or something is wrong.
    R2, served at `https://audio.chanhdao.vn`, and writes it in the list
    `app/data/library-audio.json`. That small file is all that git and the site build see.
 3. **The site** offers audio for the chapters on that list, once the list is committed and
-   pushed to `main`. Every push to `main` deploys chanhdao.vn.
+   pushed to `main`. Every push to `main` deploys chanhdao.vn. A new audiobook then shows by
+   itself wherever books can be listened to: in the "Sách nói" band on the home page and in
+   the library, under the "Có bản nghe" button of the shelf, with headphones on its cover, and
+   with "Nghe sách" on its own page. Nothing has to be added by hand.
 
 Both scripts can be run again at any time. They skip what is done and carry on where
 they stopped, so after an interruption the answer is always: run the same command again.
@@ -276,6 +279,8 @@ node --test "tests/*.test.ts"
 | `app/composables/useNarration.ts` | The player: sound, connection problems, next chapter, sleep timer |
 | `app/utils/narration.ts` | Finds the words being read in the text of the page |
 | `app/components/library/Player.vue` | What the player looks like |
+| `app/composables/useBookListening.ts` | What "Nghe sách" does outside the reader: start, go on where they stopped, pause |
+| `app/components/library/ListenShelf.vue` | The "Sách nói" band on the home page and in the library |
 | `app/composables/useReadingState.ts` | Finished chapters: reading and listening count the same |
 
 Cloudflare: the bucket is `chanhdao-audio`, with the domain `audio.chanhdao.vn`. Files never

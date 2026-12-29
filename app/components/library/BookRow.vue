@@ -25,12 +25,11 @@ const several = computed(() => props.work.books.length > 1)
 const book = computed(() => props.work.books[0]!)
 const unit = computed(() => volumeUnit(props.work))
 
-/** "Bộ 19 quyển · Cẩn dịch: Vọng Tây Cư Sĩ", "11 chương · Có bản nghe · Việt dịch: Thích Tuệ Nhuận". */
+/** "Bộ 19 quyển · Cẩn dịch: Vọng Tây Cư Sĩ", "11 chương · Việt dịch: Thích Tuệ Nhuận". */
 const details = computed(() => {
   const credits = book.value.author?.split(' · ') ?? []
   return [
     several.value ? formatVolumeCount(props.work) : `${book.value.chapterCount} chương`,
-    formatListening(props.work),
     ...(props.underName ? credits.slice(1) : credits),
   ].filter(Boolean).join(' · ')
 })
@@ -51,6 +50,10 @@ const details = computed(() => {
       <span class="min-w-0 flex-1">
         <span class="block font-serif text-[1.05rem] font-bold leading-snug">{{ work.title }}</span>
         <span class="mt-0.5 text-sm leading-snug text-text-secondary" :class="underName ? 'block truncate' : 'line-clamp-2'">{{ details }}</span>
+        <span v-if="formatListening(work)" class="mt-1 flex items-center gap-1 text-sm font-semibold leading-snug text-brand-accent">
+          <Icon name="mdi:headphones" class="shrink-0 text-base" aria-hidden="true" />
+          {{ formatListening(work) }}
+        </span>
         <span v-if="several" class="btn my-1.5 !flex h-9 w-fit !gap-1 !py-0 !pl-3.5 !pr-2 !text-sm !transition-shadow" :class="open ? 'btn-outline !border-solid' : 'btn-primary'">
           {{ open ? `Ẩn các ${unit}` : `Chọn ${unit} để đọc` }}
           <Icon name="mdi:chevron-down" class="text-lg transition-transform duration-200" :class="{ 'rotate-180': open }" aria-hidden="true" />

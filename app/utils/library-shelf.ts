@@ -1,12 +1,14 @@
 /**
  * Finding books on the Thư viện shelf: search, category and author filters,
- * sort orders, the works a list shows (the volumes of a series are one work),
- * and the shelf's address (/thu-vien?q=…&the-loai=…&tac-gia=…&sap-xep=…).
+ * books to listen to, sort orders, the works a list shows (the volumes of a
+ * series are one work), and the shelf's address
+ * (/thu-vien?q=…&the-loai=…&tac-gia=…&nghe=1&sap-xep=…).
  *
  * Plain functions, so the shelf, the author and category pages and the site
  * search find books the same way, and tests can run them without Nuxt.
  */
 import type { LibraryBookMarks, LibraryBookSummary, LibraryCategory } from '~/types/library'
+import { LIBRARY_BASE_PATH } from '../types/library'
 import { foldSearchText } from './reader-text'
 
 export type LibrarySortKey = 'de-xuat' | 'moi-them' | 'ten' | 'ngan' | 'dai'
@@ -26,10 +28,12 @@ export interface LibraryShelfFilter {
   category: string
   /** Slug of someone on the credit line, whatever they did: author, translator, editor…; '' for everyone. */
   author: string
+  /** Only books that can be listened to. */
+  listen: boolean
   sort: LibrarySortKey
 }
 
-export const EMPTY_LIBRARY_SHELF_FILTER: Readonly<LibraryShelfFilter> = { query: '', category: '', author: '', sort: 'de-xuat' }
+export const EMPTY_LIBRARY_SHELF_FILTER: Readonly<LibraryShelfFilter> = { query: '', category: '', author: '', listen: false, sort: 'de-xuat' }
 
 /**
  * One entry in a list of books: a book, or all the volumes of a series
@@ -69,6 +73,8 @@ export interface LibraryShelfCounts {
   categories: Map<string, number>
   /** Per author slug: works that credit them and pass the search and category filter. */
   authors: Map<string, number>
+  /** Works that can be listened to and pass the search, category and author filter. */
+  listen: number
 }
 
 /** Whether a credit names a translation: "Việt dịch", "Biên dịch", "Cẩn dịch". */
@@ -78,7 +84,10 @@ export function isLibraryTranslatorRole(role: string | undefined): boolean {
 
 // ---- The shelf's address ----
 
-const PARAMS = { query: 'q', category: 'the-loai', author: 'tac-gia', sort: 'sap-xep' } as const
+const PARAMS = { query: 'q', category: 'the-loai', author: 'tac-gia', listen: 'nghe', sort: 'sap-xep' } as const
+
+/** The shelf with only the books that can be listened to, for links from other pages. */
+export const LIBRARY_LISTEN_PATH = `${LIBRARY_BASE_PATH}?${PARAMS.listen}=1#tu-sach`
 
 /** For a few days in December 2026 translators had a filter of their own. Links from then still work. */
 const OLD_TRANSLATOR_PARAM = 'dich-gia'
@@ -102,6 +111,7 @@ export function parseLibraryShelfQuery(query: Record<string, unknown>): LibraryS
     query: firstValue(query[PARAMS.query]),
     category: firstValue(query[PARAMS.category]),
     author: firstValue(query[PARAMS.author]) || firstValue(query[OLD_TRANSLATOR_PARAM]),
+    listen: firstValue(query[PARAMS.listen]) === '1',
     sort: isSortKey(sort) ? sort : EMPTY_LIBRARY_SHELF_FILTER.sort,
   }
 }
@@ -113,6 +123,7 @@ export function libraryShelfQuery(filter: Partial<LibraryShelfFilter>): Record<s
   if (text) query[PARAMS.query] = text
   if (filter.category) query[PARAMS.category] = filter.category
   if (filter.author) query[PARAMS.author] = filter.author
+  if (filter.listen) query[PARAMS.listen] = '1'
   if (filter.sort && filter.sort !== EMPTY_LIBRARY_SHELF_FILTER.sort) query[PARAMS.sort] = filter.sort
   return query
 }
@@ -195,10 +206,11 @@ function authorSlugs(book: LibraryBookSummary): string[] {
   return book.authors?.map(person => person.slug) ?? []
 }
 
-/** Whether a book passes the category and author filters, leaving out `skip`. */
+/** Whether a book passes the filters other than the search, leaving out `skip`. */
 function passesFacets(book: LibraryBookSummary, filter: Partial<LibraryShelfFilter>, skip?: 'category' | 'author'): boolean {
   if (skip !== 'category' && filter.category && !hasLibraryCategory(book, filter.category)) return false
   if (skip !== 'author' && filter.author && !hasLibraryAuthor(book, filter.author)) return false
+  if (filter.listen && !book.listenMinutes) return false
   return true
 }
 
@@ -345,6 +357,7 @@ export function libraryShelfCounts(books: LibraryBookSummary[], filter: Partial<
     all: new Set(inAnyCategory.map(workKey)).size,
     categories: countWorks(inAnyCategory, categorySlugs),
     authors: countWorks(byAnyone, authorSlugs),
+    listen: libraryShelfWorks(books, { ...filter, listen: true }).length,
   }
 }
 

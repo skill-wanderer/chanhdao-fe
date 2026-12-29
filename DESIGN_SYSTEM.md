@@ -85,6 +85,10 @@ Dong bo voi `tailwind.config.ts` va `app/assets/css/main.css`.
 - Outline:
 	- Border nhe theo `brand.primary`
 	- Hover: nen vang rat nhe
+- Listen (`.btn-listen`):
+	- Chi dung cho nut nghe sach, luon co icon `mdi:headphones`
+	- Nen nau dam, chu kem: dung canh nut Primary ma khong bi nham
+	- Tren nen toi: them `.btn-listen--on-dark` (nen vang, chu nau dam)
 
 ### 4.2 Card
 

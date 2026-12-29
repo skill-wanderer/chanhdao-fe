@@ -8,7 +8,7 @@ const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').rep
 
 useSeo({
   title: 'Chánh Đạo | Số hóa kinh điển | Mở đường tuệ giác.',
-  description: 'Chánh Đạo giúp người Việt học Phật: pháp tập miễn phí và Thư viện đọc trọn bộ kinh sách kể cả khi không có mạng.',
+  description: 'Chánh Đạo giúp người Việt học Phật: pháp tập miễn phí và Thư viện để đọc trọn bộ kinh sách, nghe sách nói, kể cả khi không có mạng.',
   url: '/',
   keywords: [
     'Chánh Đạo',
@@ -18,6 +18,8 @@ useSeo({
     'pháp tập miễn phí',
     'đọc kinh sách online',
     'thư viện kinh sách Phật giáo',
+    'nghe kinh sách',
+    'sách nói Phật giáo',
     'đọc kinh Phật offline',
     'AI hỗ trợ học Phật',
   ],
@@ -84,8 +86,8 @@ const features = [
   },
   {
     icon: 'mdi:bookshelf',
-    title: 'Thư viện đọc như sách giấy',
-    description: 'Đọc trọn bộ kinh sách trên điện thoại, máy tính bảng hay máy tính: lật trang, tô sáng, ghi chú, đọc cả khi không có mạng.',
+    title: 'Thư viện để đọc và nghe',
+    description: 'Đọc trọn bộ kinh sách trên điện thoại, máy tính bảng hay máy tính: lật trang, tô sáng, ghi chú, đọc cả khi không có mạng; hoặc bật sách nói lên nghe.',
   },
   {
     icon: 'mdi:robot-outline',
@@ -115,6 +117,7 @@ const shelfPreview = computed(() => {
     })
     .slice(0, 6)
 })
+const canListen = computed(() => shelf.value.some(book => book.listenMinutes))
 const firstChapterPath = computed(() => {
   const book = shelf.value[0]
   return book?.firstChapter ? libraryChapterPath(book.slug, book.firstChapter) : undefined
@@ -170,9 +173,10 @@ const readingFeatures = [
     <TheHero
       title="Học Phật học vững vàng với trợ lực AI"
       subtitle="Chào mừng đến với Chánh Đạo"
-      description="Nền tảng mở dành cho người Việt học Phật giáo, với pháp tập và kinh sách miễn phí, kết hợp công nghệ AI mới để soạn nội dung học tập."
+      description="Nền tảng mở dành cho người Việt học Phật giáo, với pháp tập và kinh sách miễn phí để đọc và nghe, kết hợp công nghệ AI mới để soạn nội dung học tập."
       :cta-primary="{ label: 'Xem pháp tập', to: '/phap-quyen' }"
       :cta-tertiary="{ label: 'Đọc kinh sách', to: '/thu-vien' }"
+      :cta-listen="canListen ? { label: 'Nghe sách nói', to: '#sach-noi' } : undefined"
       :cta-secondary="{ label: 'Xem Pháp Lộ', to: '/phap-lo' }"
       :stats="[
         { value: String(allPaths.length), label: 'Pháp Lộ' },
@@ -190,6 +194,8 @@ const readingFeatures = [
         <LibraryContinueShelf :books="shelf" />
       </ClientOnly>
 
+      <LibraryListenShelf :books="shelf" heading-id="sach-noi" class="mb-8" />
+
       <div class="rounded-card border border-brand-primary/30 bg-gradient-to-br from-[#FFFDF5] via-[#FDF7E6] to-[#F8EBC8] p-6 shadow-brand sm:p-8 lg:p-12">
         <div class="grid items-center gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:gap-14">
           <div>
@@ -198,7 +204,7 @@ const readingFeatures = [
               Thư viện · Số hóa kinh điển
             </p>
             <h2 id="thu-vien-heading" class="font-serif text-3xl font-bold leading-tight text-text-primary md:text-4xl">
-              Đọc trọn bộ kinh sách như đọc sách giấy
+              Đọc như sách giấy, hoặc bật lên nghe
             </h2>
             <p class="mt-4 text-[1.05rem] leading-[1.8] text-text-secondary">
               {{ bookCount }} bộ kinh sách Phật học, dàn trang cẩn thận để dễ đọc lâu trên điện thoại, máy tính bảng hay máy tính.
@@ -234,11 +240,12 @@ const readingFeatures = [
               <li v-for="(book, index) in shelfPreview" :key="book.slug" :class="{ 'max-sm:hidden': index >= 3 }">
                 <NuxtLink
                   :to="libraryBookPath(book.slug)"
-                  :title="book.title"
+                  :title="book.listenMinutes ? `${book.title} (có bản nghe)` : book.title"
                   prefetch-on="interaction"
-                  class="block rounded-[10px] transition-transform duration-300 hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-accent"
+                  class="relative block rounded-[10px] transition-transform duration-300 hover:-translate-y-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-accent"
                 >
                   <LibraryBookCover :title="book.title" :cover="book.cover" sizes="120px sm:170px" />
+                  <LibraryListenBadge v-if="book.listenMinutes" />
                 </NuxtLink>
               </li>
             </ul>

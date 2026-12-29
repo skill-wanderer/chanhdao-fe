@@ -1169,13 +1169,14 @@ useSeo({
       <button
         v-if="chapter.narration"
         type="button"
-        class="reader-icon-btn"
+        class="reader-icon-btn reader-voice"
         :aria-pressed="voiceReads"
         :aria-label="voiceReads ? 'Tạm dừng nghe' : 'Nghe từ trang này'"
         :title="voiceReads ? 'Tạm dừng nghe (L)' : 'Nghe từ trang này (L)'"
         @click="toggleListening"
       >
-        <Icon name="mdi:headphones" aria-hidden="true" />
+        <Icon :name="voiceReads ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
+        <span class="reader-voice__label" aria-hidden="true">Nghe</span>
       </button>
       <button
         type="button"
@@ -1246,7 +1247,7 @@ useSeo({
               Chương {{ chapter.index + 1 }}/{{ chapter.total }} · Khoảng {{ chapter.minutes }} phút đọc
             </p>
             <p v-if="chapter.narration" class="reader-listen">
-              <button type="button" class="reader-chip" @click="listenToChapter">
+              <button type="button" class="reader-chip reader-listen__button" @click="listenToChapter">
                 <Icon :name="voiceHere && voiceReads ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
                 {{ !voiceHere ? 'Nghe chương này' : voiceReads ? 'Tạm dừng' : 'Nghe tiếp' }}
               </button>

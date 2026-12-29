@@ -17,6 +17,8 @@ const book = computed(() => props.work.books[0]!)
 const behind = computed(() => props.work.books.slice(1, 3))
 const label = computed(() => (behind.value.length ? `Bộ ${props.work.total} ${volumeUnit(props.work)}` : book.value.volume))
 
+const canListen = computed(() => props.work.books.some(volume => volume.listenMinutes))
+
 /** Right, then left. The thumbnail has little room beside it. */
 const fan = computed(() => (props.small
   ? ['translate-x-[4%] rotate-[6deg]', '-translate-x-[4%] -rotate-[6deg]']
@@ -46,5 +48,6 @@ const fan = computed(() => (props.small
       :small="small"
       :class="behind.length && ['!ring-white', small ? '!ring-1' : '!ring-2']"
     />
+    <LibraryListenBadge v-if="canListen" :small="small" />
   </div>
 </template>

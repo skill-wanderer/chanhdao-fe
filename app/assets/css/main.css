@@ -77,6 +77,27 @@
     @apply bg-brand-primary/10 border-brand-primary text-brand-accent;
   }
 
+  /* Listening to a book. Dark, so that it stands beside the gold "read" button without being taken for it. */
+  .btn-listen {
+    @apply shadow-brand;
+    background: linear-gradient(135deg, #5A4526, #3A2B18);
+    color: #FFF3CF;
+  }
+
+  .btn-listen:hover {
+    @apply -translate-y-0.5 shadow-brand-lg;
+    color: #FFFFFF;
+  }
+
+  .btn-listen--on-dark {
+    background: linear-gradient(135deg, #F3DA8C, #DDB548);
+    color: #2B2117;
+  }
+
+  .btn-listen--on-dark:hover {
+    color: #2B2117;
+  }
+
   .btn-sm {
     @apply py-2.5 px-5 text-[0.95rem];
   }

@@ -26,31 +26,7 @@ const readPath = computed(() => libraryChapterPath(bookSlug, progress.value?.cha
 const finishedChapters = computed(() => reading.loaded.value ? reading.completedChapters(bookSlug) : [])
 onMounted(() => { reading.loadCompletions(bookSlug) })
 
-// ---- Listening ----
-// It starts right here, and the player at the bottom of the page leads to the words being read.
-
-const { track, playing, start, toggle } = useNarration()
-const listening = computed(() => track.value?.book === bookSlug)
-
-/** Where to listen from: the place they left, or the next chapter once they were through that one. */
-const listenAt = computed(() => {
-  const { chapters } = book.value!
-  const saved = progress.value
-  const here = chapters.findIndex(chapter => chapter.slug === saved?.chapterSlug)
-  if (saved && saved.position < 0.99 && chapters[here]?.narration) return { chapter: chapters[here], position: saved.position }
-  const chapter = chapters.slice(here + 1).find(item => item.narration) ?? chapters.find(item => item.narration)
-  return chapter ? { chapter, position: 0 } : undefined
-})
-
-function listen() {
-  if (listening.value) {
-    toggle()
-    return
-  }
-  const { chapter, position } = listenAt.value ?? {}
-  if (!chapter?.narration) return
-  start({ book: bookSlug, bookTitle: book.value!.title, chapter: chapter.slug, title: chapter.title, narration: chapter.narration }, position)
-}
+const { track, speaking, goesOn, listen, listenTo } = useBookListening(() => book.value!)
 
 const updatedLabel = computed(() => book.value?.updatedAt
   ? new Date(book.value.updatedAt).toLocaleDateString('vi-VN')
@@ -78,8 +54,8 @@ function creditSchema(): Record<string, unknown> {
 }
 
 useSeo({
-  title: () => `${book.value!.title} | Thư viện Chánh Đạo`,
-  description: () => `Đọc trọn ${book.value!.title}${book.value!.author ? ` của ${book.value!.author}` : ''}: ${book.value!.description}`,
+  title: () => `${book.value!.title}${book.value!.listenMinutes ? ' | Đọc và nghe' : ''} | Thư viện Chánh Đạo`,
+  description: () => `${book.value!.listenMinutes ? 'Đọc và nghe' : 'Đọc'} trọn ${book.value!.title}${book.value!.author ? ` của ${book.value!.author}` : ''}: ${book.value!.description}`,
   url: libraryBookPath(bookSlug),
   image: () => book.value!.cover,
   pageType: 'WebPage',
@@ -89,6 +65,7 @@ useSeo({
     ...(people.value.length ? people.value.map(author => author.name) : [book.value!.author ?? '']),
     ...categories.value.map(category => category.name),
     'đọc sách Phật giáo',
+    ...(book.value!.listenMinutes ? ['sách nói Phật giáo', `nghe ${book.value!.title}`] : []),
     'thư viện Phật học',
   ],
   dateModified: () => book.value!.updatedAt,
@@ -121,8 +98,9 @@ useSeo({
 
     <section class="section !pt-6 md:!pt-8">
       <div class="grid gap-8 md:grid-cols-[220px_1fr] md:gap-12 lg:grid-cols-[260px_1fr]">
-        <div class="mx-auto w-44 sm:w-52 md:mx-0 md:w-full">
+        <div class="relative mx-auto w-40 self-start sm:w-52 md:mx-0 md:w-full">
           <LibraryBookCover :title="book.title" :cover="book.cover" :volume="book.volume" sizes="208px md:260px" eager />
+          <LibraryListenBadge v-if="book.listenMinutes" />
         </div>
 
         <div class="min-w-0">
@@ -145,7 +123,41 @@ useSeo({
           <p v-else-if="book.author" class="mt-2 text-lg text-text-secondary">
             {{ book.author }}
           </p>
-          <p class="mt-4 max-w-2xl leading-[1.8] text-text-secondary">
+          <ClientOnly>
+            <div v-if="progress" class="mt-6 max-w-md">
+              <p class="mb-2 text-sm text-text-secondary">
+                Đang đọc: <strong class="text-text-primary">{{ progress.chapterTitle }}</strong>
+              </p>
+              <div class="progress-bar" role="progressbar" :aria-valuenow="progress.percent" aria-valuemin="0" aria-valuemax="100" :aria-label="`Đã đọc ${progress.percent}%`">
+                <div class="progress-bar-fill" :style="{ width: `${Math.max(progress.percent, 2)}%` }" />
+              </div>
+              <p class="mt-1 text-xs font-semibold text-brand-accent">
+                Đã đọc {{ progress.percent }}%<template v-if="finishedChapters.length">
+                  · Đã xong {{ finishedChapters.length }}/{{ book.chapterCount }} chương
+                </template>
+              </p>
+            </div>
+          </ClientOnly>
+
+          <!-- Reading and listening side by side, and before everything else: on a phone both are on the first screen. -->
+          <div class="mt-6 grid gap-3 sm:flex sm:flex-wrap" :class="{ 'grid-cols-2': book.listenMinutes }">
+            <NuxtLink :to="readPath" class="btn btn-primary justify-center !px-3 !py-3 sm:!px-7">
+              <Icon name="mdi:book-open-page-variant" class="shrink-0 text-2xl" aria-hidden="true" />
+              <span class="text-left">
+                <span class="block leading-tight">{{ progress ? 'Đọc tiếp' : 'Bắt đầu đọc' }}</span>
+                <span class="mt-1 block text-[0.8rem] font-medium leading-tight">{{ formatReadingTime(book.minutes) }}</span>
+              </span>
+            </NuxtLink>
+            <button v-if="book.listenMinutes" type="button" class="btn btn-listen justify-center !px-3 !py-3 sm:!px-7" @click="listen">
+              <Icon :name="speaking ? 'mdi:pause' : 'mdi:headphones'" class="shrink-0 text-2xl" aria-hidden="true" />
+              <span class="text-left">
+                <span class="block leading-tight">{{ speaking ? 'Tạm dừng' : goesOn ? 'Nghe tiếp' : 'Nghe sách' }}</span>
+                <span class="mt-1 block text-[0.8rem] font-medium leading-tight">{{ formatReadingTime(book.listenMinutes) }}</span>
+              </span>
+            </button>
+          </div>
+
+          <p class="mt-6 max-w-2xl leading-[1.8] text-text-secondary">
             {{ book.description }}
           </p>
 
@@ -164,40 +176,14 @@ useSeo({
           <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-text-muted">
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:format-list-bulleted" aria-hidden="true" /> {{ book.chapterCount }} chương</span>
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:clock-outline" aria-hidden="true" /> Khoảng {{ formatReadingTime(book.minutes) }} đọc</span>
-            <span v-if="book.listenMinutes" class="inline-flex items-center gap-1.5"><Icon name="mdi:headphones" aria-hidden="true" /> {{ formatReadingTime(book.listenMinutes) }} nghe (giọng đọc AI)</span>
+            <span v-if="book.listenMinutes" class="inline-flex items-center gap-1.5"><Icon name="mdi:headphones" aria-hidden="true" /> {{ formatReadingTime(book.listenMinutes) }} nghe, giọng đọc AI</span>
             <span v-if="updatedLabel" class="inline-flex items-center gap-1.5"><Icon name="mdi:update" aria-hidden="true" /> Cập nhật {{ updatedLabel }}</span>
           </p>
 
-          <ClientOnly>
-            <div v-if="progress" class="mt-6 max-w-md">
-              <p class="mb-2 text-sm text-text-secondary">
-                Đang đọc: <strong class="text-text-primary">{{ progress.chapterTitle }}</strong>
-              </p>
-              <div class="progress-bar" role="progressbar" :aria-valuenow="progress.percent" aria-valuemin="0" aria-valuemax="100" :aria-label="`Đã đọc ${progress.percent}%`">
-                <div class="progress-bar-fill" :style="{ width: `${Math.max(progress.percent, 2)}%` }" />
-              </div>
-              <p class="mt-1 text-xs font-semibold text-brand-accent">
-                Đã đọc {{ progress.percent }}%<template v-if="finishedChapters.length">
-                  · Đã xong {{ finishedChapters.length }}/{{ book.chapterCount }} chương
-                </template>
-              </p>
-            </div>
-          </ClientOnly>
-
-          <div class="mt-6 flex flex-wrap items-center gap-3">
-            <NuxtLink :to="readPath" class="btn btn-primary">
-              <Icon name="mdi:book-open-page-variant" aria-hidden="true" />
-              {{ progress ? 'Đọc tiếp' : 'Bắt đầu đọc' }}
-            </NuxtLink>
-            <button v-if="listenAt" type="button" class="btn btn-outline !border-solid" @click="listen">
-              <Icon :name="listening && playing ? 'mdi:pause' : 'mdi:headphones'" aria-hidden="true" />
-              {{ listening && playing ? 'Tạm dừng nghe' : listening || progress ? 'Nghe tiếp' : 'Nghe sách' }}
-            </button>
-            <NuxtLink v-if="book.coursePath" :to="book.coursePath" :prefetch="false" class="btn btn-outline btn-sm">
-              Học theo pháp tập: video, audio, câu hỏi
-              <Icon name="mdi:arrow-right" aria-hidden="true" />
-            </NuxtLink>
-          </div>
+          <NuxtLink v-if="book.coursePath" :to="book.coursePath" :prefetch="false" class="btn btn-outline btn-sm mt-5">
+            Học theo pháp tập: video, audio, câu hỏi
+            <Icon name="mdi:arrow-right" aria-hidden="true" />
+          </NuxtLink>
 
           <div class="mt-4 flex flex-col gap-3">
             <LibraryOfflineButton :book="book" />
@@ -216,7 +202,8 @@ useSeo({
               :book="book"
               :current="progress?.chapterSlug"
               :completed="finishedChapters"
-              :playing="listening && playing ? track?.chapter : undefined"
+              :playing="speaking ? track?.chapter : undefined"
+              @listen="listenTo"
             />
           </div>
         </section>

@@ -4,7 +4,7 @@ import { test } from 'node:test'
 import { alignNarration, formatPlayTime, offsetAtTime, parseNarrationTimes, sentenceAtTime, timeAtOffset } from '../app/utils/narration.ts'
 import type { NarrationPiece } from '../app/utils/narration.ts'
 import { ALMOST_FINISHED, extendReach, isFinished, PAGE_REST_MS, reachFromProgress, restAtTheEnd } from '../app/utils/reading-progress.ts'
-import { listenMinutes, parseNarrationList, unusedNarration } from '../build/library/narration.ts'
+import { listenFirst, listenMinutes, parseNarrationList, unusedNarration } from '../build/library/narration.ts'
 
 /** Sentences of two seconds with a pause of half a second. */
 function read(...sentences: string[]) {
@@ -148,6 +148,13 @@ test('says which audio has lost its chapter', () => {
   assert.equal(unusedNarration(list, 'sach', ['a', 'cu']), null)
   assert.equal(unusedNarration(list, 'khac', ['a']), null)
   assert.match(unusedNarration(list, 'sach', ['a', 'b'])!, /1 chapter\(s\).*: cu\./)
+})
+
+test('starts a book at its first chapter with audio', () => {
+  const narration = { file: 'bc2591f2', seconds: 328 }
+  const chapters = [{ slug: 'loi-tua', title: 'Lời tựa', minutes: 2 }, { slug: 'mot', title: 'Một', minutes: 5, narration }, { slug: 'hai', title: 'Hai', minutes: 5, narration }]
+  assert.deepEqual(listenFirst(chapters), { slug: 'mot', title: 'Một', narration })
+  assert.equal(listenFirst(chapters.slice(0, 1)), undefined)
 })
 
 test('adds up the listening time of a book', () => {

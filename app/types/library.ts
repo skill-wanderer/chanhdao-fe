@@ -20,6 +20,13 @@ export interface LibraryNarration {
   seconds: number
 }
 
+/** Where listening to a book starts. */
+export interface LibraryListenStart {
+  slug: string
+  title: string
+  narration: LibraryNarration
+}
+
 export interface LibraryChapterRef {
   slug: string
   title: string
@@ -81,6 +88,8 @@ export interface LibraryBookSummary {
   minutes: number
   /** Minutes of audio, when chapters of the book can be listened to. */
   listenMinutes?: number
+  /** The first chapter with audio, so that a list of books can start it in the click. With `listenMinutes`. */
+  listenFirst?: LibraryListenStart
   firstChapter: string
   /** When the book's course was created, for "Mới thêm" (newest first). */
   addedAt?: string

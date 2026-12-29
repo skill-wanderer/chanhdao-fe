@@ -243,6 +243,25 @@ test('says which works can be listened to', () => {
   assert.equal(shelf.formatListening(work(undefined)), '')
 })
 
+test('finds the books that can be listened to', () => {
+  const list = [
+    ...books.map(item => (item.slug === 'kinh-a-di-da-yeu-giai' ? { ...item, listenMinutes: 80 } : item)),
+    ...volumes('Ấn Quang Văn Sao', 3, number => ({ categories: [kinhDien], ...(number > 1 ? { listenMinutes: 60 } : {}) })),
+  ]
+  const works = shelf.libraryShelfWorks(list, { listen: true })
+  assert.deepEqual(works.map(work => [work.title, work.books.length, work.total]), [['Kinh A Di Đà Yếu Giải', 1, 1], ['Ấn Quang Văn Sao', 2, 3]])
+  assert.equal(shelf.formatVolumeCount(works[1]!), '2 trong 3 quyển')
+
+  // The number on the button is the number of works it shows, whether it is on or not.
+  for (const filter of [{}, { listen: true }, { query: 'yeu giai' }, { category: 'kinh-dien' }, { author: 'thich-giac-khang' }]) {
+    const found = shelf.libraryShelfWorks(list, { ...filter, listen: true })
+    assert.equal(shelf.libraryShelfCounts(list, filter).listen, found.length, JSON.stringify(filter))
+  }
+  // The other filters only count books to listen to while it is on.
+  assert.deepEqual(Object.fromEntries(shelf.libraryShelfCounts(list, { listen: true }).categories), { 'kinh-dien': 2, 'tinh-do': 1 })
+  assert.deepEqual(shelf.parseLibraryShelfQuery(Object.fromEntries(new URL(shelf.LIBRARY_LISTEN_PATH, 'https://chanhdao.vn').searchParams)).listen, true)
+})
+
 test('sorts a work by all its volumes: total length, newest one, series name', () => {
   const list = [
     book('dai-nhat', { title: 'Bản Dài Nhất', minutes: 500, addedAt: '2026-12-10' }),
@@ -285,12 +304,14 @@ test('lists the categories that have books, in the index order', () => {
 test('reads and writes the shelf address', () => {
   assert.deepEqual(
     shelf.parseLibraryShelfQuery({ 'q': ' tịnh độ ', 'the-loai': ['tinh-do', 'kinh-dien'], 'sap-xep': 'bogus', 'utm_source': 'x' }),
-    { query: 'tịnh độ', category: 'tinh-do', author: '', sort: 'de-xuat' },
+    { query: 'tịnh độ', category: 'tinh-do', author: '', listen: false, sort: 'de-xuat' },
   )
-  assert.deepEqual(shelf.libraryShelfQuery({ query: '  ', category: '', author: '', sort: 'de-xuat' }), {})
+  assert.equal(shelf.parseLibraryShelfQuery({ nghe: '1' }).listen, true)
+  assert.equal(shelf.parseLibraryShelfQuery({ nghe: '0' }).listen, false)
+  assert.deepEqual(shelf.libraryShelfQuery({ query: '  ', category: '', author: '', listen: false, sort: 'de-xuat' }), {})
   assert.deepEqual(
-    shelf.libraryShelfQuery({ query: 'a di da ', category: 'tinh-do', author: 'ngau-ich-dai-su', sort: 'ten' }),
-    { 'q': 'a di da', 'the-loai': 'tinh-do', 'tac-gia': 'ngau-ich-dai-su', 'sap-xep': 'ten' },
+    shelf.libraryShelfQuery({ query: 'a di da ', category: 'tinh-do', author: 'ngau-ich-dai-su', listen: true, sort: 'ten' }),
+    { 'q': 'a di da', 'the-loai': 'tinh-do', 'tac-gia': 'ngau-ich-dai-su', 'nghe': '1', 'sap-xep': 'ten' },
   )
 })
 

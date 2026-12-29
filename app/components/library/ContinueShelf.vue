@@ -34,11 +34,14 @@ const items = computed(() => reading.recentProgress.value
             <div class="progress-bar" role="progressbar" :aria-valuenow="progress.percent" aria-valuemin="0" aria-valuemax="100" :aria-label="`Đã đọc ${progress.percent}%`">
               <div class="progress-bar-fill" :style="{ width: `${Math.max(progress.percent, 2)}%` }" />
             </div>
-            <div class="mt-2 flex items-center justify-between gap-2">
+            <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
               <span class="text-xs text-text-muted">{{ progress.percent }}% · {{ formatRelativeDate(progress.readAt) }}</span>
-              <NuxtLink :to="libraryChapterPath(book.slug, progress.chapterSlug)" class="btn btn-primary btn-sm !px-4 !py-2 text-sm">
-                Đọc tiếp
-              </NuxtLink>
+              <div class="flex flex-wrap gap-2">
+                <LibraryListenButton v-if="book.listenMinutes" :book="book" class="btn-sm !gap-1.5 !px-3.5 !py-2 text-sm" />
+                <NuxtLink :to="libraryChapterPath(book.slug, progress.chapterSlug)" class="btn btn-primary btn-sm !px-4 !py-2 text-sm">
+                  Đọc tiếp
+                </NuxtLink>
+              </div>
             </div>
           </div>
         </div>

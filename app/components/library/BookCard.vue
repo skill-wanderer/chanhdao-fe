@@ -41,6 +41,11 @@ const minutes = computed(() => {
   // Of several volumes, to the hour.
   return several.value && total > 60 ? Math.round(total / 60) * 60 : total
 })
+/** "Có bản nghe · 1 giờ 16 phút". */
+const listening = computed(() => {
+  const length = several.value ? 0 : book.value.listenMinutes
+  return [formatListening(props.work), length && formatReadingTime(length)].filter(Boolean).join(' · ')
+})
 </script>
 
 <template>
@@ -106,6 +111,10 @@ const minutes = computed(() => {
     </p>
 
     <div class="mt-auto pt-3">
+      <p v-if="listening" class="mb-2 flex items-center gap-1.5 text-sm font-semibold text-brand-accent">
+        <Icon name="mdi:headphones" class="shrink-0 text-lg" aria-hidden="true" />
+        {{ listening }}
+      </p>
       <p class="flex flex-wrap gap-x-3 gap-y-1 text-xs text-text-muted">
         <span v-if="several" class="inline-flex items-center gap-1">
           <Icon name="mdi:bookshelf" aria-hidden="true" />
@@ -118,10 +127,6 @@ const minutes = computed(() => {
         <span class="inline-flex items-center gap-1">
           <Icon name="mdi:clock-outline" aria-hidden="true" />
           Khoảng {{ formatReadingTime(minutes) }} đọc
-        </span>
-        <span v-if="formatListening(work)" class="inline-flex items-center gap-1 font-semibold text-brand-accent">
-          <Icon name="mdi:headphones" aria-hidden="true" />
-          {{ formatListening(work) }}
         </span>
       </p>
       <LibraryBookProgress :work="work" :marks="marks" class="mt-3" />

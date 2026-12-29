@@ -32,11 +32,11 @@ const config = useRuntimeConfig()
 const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').replace(/\/+$/, '')
 
 useSeo({
-  title: 'Thư viện | Đọc kinh sách Phật học trên mọi thiết bị | Chánh Đạo',
-  description: 'Thư viện Chánh Đạo: đọc trọn văn bản kinh sách Phật học như Phật học phổ thông trên điện thoại, máy tính bảng và máy tính. Lưu chỗ đang đọc, đánh dấu trang và đọc khi không có mạng.',
+  title: 'Thư viện | Đọc và nghe kinh sách Phật học trên mọi thiết bị | Chánh Đạo',
+  description: 'Thư viện Chánh Đạo: đọc trọn văn bản kinh sách Phật học và nghe sách nói trên điện thoại, máy tính bảng và máy tính. Lưu chỗ đang đọc, đánh dấu trang và đọc khi không có mạng.',
   url: '/thu-vien',
   pageType: 'CollectionPage',
-  keywords: ['thư viện Phật học', 'đọc sách Phật giáo', 'Phật học phổ thông', 'đọc kinh sách online', 'đọc offline'],
+  keywords: ['thư viện Phật học', 'đọc sách Phật giáo', 'Phật học phổ thông', 'đọc kinh sách online', 'nghe kinh sách', 'sách nói Phật giáo', 'đọc offline'],
   about: ['Phật học', 'Kinh sách Phật giáo', 'Thư viện số'],
   breadcrumbs: [
     { name: 'Trang chủ', url: '/' },
@@ -67,7 +67,7 @@ useSeo({
           Thư viện
         </p>
         <h1 class="gradient-text font-serif text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight">
-          Đọc kinh sách trên mọi thiết bị
+          Đọc và nghe kinh sách trên mọi thiết bị
         </h1>
         <!-- Left out on phones, where the search and the list come first. -->
         <p class="mt-4 hidden max-w-2xl text-[1.05rem] leading-[1.8] text-text-secondary sm:block">
@@ -99,16 +99,20 @@ useSeo({
       <ClientOnly>
         <LibraryContinueShelf v-if="!isFiltered" :books="books" />
       </ClientOnly>
+      <LibraryListenShelf v-if="!isFiltered" :books="books" heading-id="sach-noi" class="mb-10" />
 
       <section aria-labelledby="tu-sach">
         <LibraryShelfFilters
           v-model:category="filter.category"
+          v-model:listen="filter.listen"
           v-model:sort="filter.sort"
           heading-id="tu-sach"
           :categories="categoryOptions"
           :all-count="counts.all"
           :works="works"
           :total="books.length"
+          :listen-count="counts.listen"
+          :can-listen="books.some(book => book.listenMinutes)"
           :filtered="isFiltered"
           @clear="clear"
         />

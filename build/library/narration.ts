@@ -8,7 +8,7 @@
  */
 import { readFile } from 'node:fs/promises'
 import { join } from 'node:path'
-import type { LibraryNarration } from '../../app/types/library'
+import type { LibraryListenStart, LibraryNarration } from '../../app/types/library'
 
 /** Per book slug, then per chapter slug. */
 export type NarrationList = Record<string, Record<string, LibraryNarration>>
@@ -59,6 +59,13 @@ export function unusedNarration(list: NarrationList, book: string, chapters: Ite
   const unused = Object.keys(list[book] ?? {}).filter(chapter => !known.has(chapter))
   if (!unused.length) return null
   return `Thư viện: "${book}" has audio for ${unused.length} chapter(s) it does not have: ${unused.join(', ')}. Publish the book's audio again.`
+}
+
+/** The first chapter of a book that can be listened to, if any. */
+export function listenFirst(chapters: { slug: string, title: string, narration?: LibraryNarration }[]): LibraryListenStart | undefined {
+  for (const { slug, title, narration } of chapters) {
+    if (narration) return { slug, title, narration }
+  }
 }
 
 /** Minutes of audio in a book, or 0 when it has none. */
