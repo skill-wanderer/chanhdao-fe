@@ -1,7 +1,3 @@
-<script setup lang="ts">
-const route = useRoute()
-</script>
-
 <template>
   <div class="min-h-screen flex flex-col">
     <TheNavigation />
@@ -9,10 +5,6 @@ const route = useRoute()
       <slot />
     </main>
     <TheFooter />
-    <ClientOnly>
-      <AnLacVienChat v-if="!route.path.startsWith('/thu-vien')" />
-    </ClientOnly>
+    <!-- Thiện Thư (AnLacVienChat) is paused while the platform is reworked; /thien-thu explains it to readers. -->
   </div>
 </template>
-
-

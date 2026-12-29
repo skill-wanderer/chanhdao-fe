@@ -8,7 +8,7 @@ const siteUrl = ((config.public.siteUrl as string) || 'https://chanhdao.vn').rep
 
 useSeo({
   title: 'Chánh Đạo | Số hóa kinh điển | Mở đường tuệ giác.',
-  description: 'Chánh Đạo giúp người Việt học Phật: pháp tập miễn phí, Thư viện đọc trọn bộ kinh sách kể cả khi không có mạng, và trợ lực AI để tra cứu giáo lý.',
+  description: 'Chánh Đạo giúp người Việt học Phật: pháp tập miễn phí và Thư viện đọc trọn bộ kinh sách kể cả khi không có mạng.',
   url: '/',
   keywords: [
     'Chánh Đạo',
@@ -70,7 +70,7 @@ const features = [
   {
     icon: 'mdi:brain',
     title: 'Nền tảng sử dụng các nội dung AI để hỗ trợ học tập',
-    description: 'AI hỗ trợ soạn nội dung, tóm tắt ý chính, gợi ý câu hỏi và giúp đồng hữu truy cứu, tìm tòi nội dung Phật học nhanh hơn.',
+    description: 'AI hỗ trợ soạn nội dung, tóm tắt ý chính và gợi ý câu hỏi cho việc học.',
   },
   {
     icon: 'mdi:play-box-multiple-outline',
@@ -170,7 +170,7 @@ const readingFeatures = [
     <TheHero
       title="Học Phật học vững vàng với trợ lực AI"
       subtitle="Chào mừng đến với Chánh Đạo"
-      description="Nền tảng mở dành cho người Việt học Phật giáo, kết hợp công nghệ AI mới để soạn nội dung, hỗ trợ truy cứu giáo lý và tìm tòi chủ đề."
+      description="Nền tảng mở dành cho người Việt học Phật giáo, với pháp tập và kinh sách miễn phí, kết hợp công nghệ AI mới để soạn nội dung học tập."
       :cta-primary="{ label: 'Xem pháp tập', to: '/phap-quyen' }"
       :cta-tertiary="{ label: 'Đọc kinh sách', to: '/thu-vien' }"
       :cta-secondary="{ label: 'Xem Pháp Lộ', to: '/phap-lo' }"
@@ -244,6 +244,23 @@ const readingFeatures = [
             </ul>
             <p class="mt-5 text-center text-sm text-text-muted">
               {{ bookCount }} bộ kinh sách · {{ chapterCount }} chương · khoảng {{ readingHours }} giờ đọc
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thiện Thư is paused -->
+    <section class="section section-narrow pt-0" aria-labelledby="cai-to-heading">
+      <div class="glass-card p-6 md:p-8 border border-brand-primary/20">
+        <div class="flex items-start gap-3">
+          <Icon name="mdi:tune-vertical" class="text-brand-primary text-2xl mt-0.5 shrink-0" aria-hidden="true" />
+          <div>
+            <h2 id="cai-to-heading" class="text-xl md:text-2xl font-bold font-serif mb-3">Chánh Đạo đang cải tổ</h2>
+            <p class="text-text-secondary leading-relaxed">
+              Trợ lý AI Thiện Thư tạm ngưng trong giai đoạn này. Sau này sẽ có những cách để bạn dùng chính AI của mình
+              tiếp cận kho tư liệu rộng lớn của Chánh Đạo.
+              <NuxtLink to="/thien-thu" class="font-semibold text-brand-accent underline">Tìm hiểu thêm</NuxtLink>
             </p>
           </div>
         </div>

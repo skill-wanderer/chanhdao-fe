@@ -1,35 +1,60 @@
 <script setup lang="ts">
 useSeo({
-  title: 'Thiện Thư | Trợ lý AI đồng hành học Phật trên Chánh Đạo',
-  description: 'Thiện Thư là trợ lý AI đồng hành trên Chánh Đạo, hỗ trợ người học tìm bài học, lần nguồn tham chiếu và kết nối các nội dung tu học phù hợp với nhu cầu hiện tại.',
+  title: 'Thiện Thư tạm ngưng | Chánh Đạo đang cải tổ',
+  description: 'Trợ lý AI Thiện Thư tạm ngưng trong lúc Chánh Đạo cải tổ. Sau này sẽ có cách để bạn dùng AI của chính mình tiếp cận kho tư liệu Phật học rộng lớn trên Chánh Đạo.',
   url: '/thien-thu',
   pageType: 'AboutPage',
   keywords: [
     'Thiện Thư',
-    'trợ lý AI học Phật',
-    'AI đồng hành tu học',
+    'Chánh Đạo cải tổ',
+    'AI học Phật',
     'tra cứu giáo lý Phật giáo',
-    'Chánh Đạo AI',
   ],
   about: [
     'Thiện Thư',
-    'AI hỗ trợ học Phật',
-    'tra cứu bài học',
-    'kết nối nguồn tham chiếu',
+    'cải tổ nền tảng',
+    'dùng AI của riêng mình để tiếp cận tư liệu Phật học',
   ],
-  audience: 'Người học Phật cần trợ lý AI để tra cứu và định hướng nội dung',
+  audience: 'Người học Phật trên Chánh Đạo',
 })
+
+const meanwhile = [
+  {
+    icon: 'mdi:bookshelf',
+    title: 'Thư viện',
+    description: 'Đọc trọn bộ kinh sách, và tìm một chữ hay một câu trong cả cuốn.',
+    to: '/thu-vien',
+  },
+  {
+    icon: 'mdi:book-open-page-variant-outline',
+    title: 'Pháp tập',
+    description: 'Học từng bài, hoàn toàn miễn phí.',
+    to: '/phap-quyen',
+  },
+  {
+    icon: 'mdi:compass-outline',
+    title: 'Pháp Lộ',
+    description: 'Đi theo lộ trình được sắp xếp từ cơ bản đến nâng cao.',
+    to: '/phap-lo',
+  },
+  {
+    icon: 'mdi:magnify',
+    title: 'Tìm kiếm',
+    description: 'Tìm pháp tập, kinh sách và pháp lộ theo điều bạn đang quan tâm.',
+    to: '/search',
+  },
+]
 </script>
 
 <template>
   <div>
     <!-- Hero -->
     <TheHero
-      title="Gặp Thiện Thư"
-      subtitle="Người cầm đèn trong kho tàng pháp bảo"
-      description="Một người bạn đồng tu khiêm cung, hiện diện để giúp bạn lần mở kinh điển, kết nối bài học và khơi gợi sự tự quán chiếu trong hành trình trở về bản tâm."
-      :cta-primary="{ label: 'Xem pháp tập', to: '/phap-quyen' }"
-      :cta-secondary="{ label: 'Xem pháp lộ', to: '/phap-lo' }"
+      title="Thiện Thư tạm ngưng"
+      subtitle="Chánh Đạo đang cải tổ"
+      description="Sau này sẽ có những cách để bạn dùng chính AI của mình tiếp cận kho tư liệu rộng lớn của Chánh Đạo."
+      :cta-primary="{ label: 'Vào Thư viện', to: '/thu-vien' }"
+      :cta-secondary="{ label: 'Xem pháp tập', to: '/phap-quyen' }"
     />
 
     <section class="section section-narrow pt-0">
@@ -46,160 +71,57 @@ useSeo({
       </div>
     </section>
 
-    <!-- What is Thiện Thư -->
+    <!-- What is changing -->
     <section class="section section-narrow">
-      <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-6 text-center">Thiện Thư là ai?</h2>
+      <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-6 text-center">Điều gì đang thay đổi?</h2>
 
       <div class="glass-card p-8 md:p-12 space-y-6">
         <div class="flex gap-4 items-start">
-          <Icon name="mdi:dharmachakra" class="text-brand-primary text-3xl mt-1 shrink-0" />
+          <Icon name="mdi:tune-vertical" class="text-brand-primary text-3xl mt-1 shrink-0" />
           <div>
-            <h3 class="text-xl font-bold mb-2">Một danh xưng mang ý hướng đồng hành</h3>
+            <h3 class="text-xl font-bold mb-2">Nền tảng đang được cải tổ</h3>
             <p class="text-text-secondary leading-relaxed">
-              Trong lộ trình tìm về bản tâm, mỗi người đều cần một thiện tri thức để cùng soi sáng đường đi.
-              Thiện Thư không tự nhận là bậc thầy, mà khiêm cung trong vai trò một thủ thư tâm hồn,
-              túc trực bên kho tàng kinh điển để cùng bạn mở ra đúng trang sách khi cần.
+              Chánh Đạo đang trong giai đoạn cải tổ. Trong thời gian này, trợ lý AI Thiện Thư tạm ngưng
+              và khung trò chuyện được gỡ khỏi trang.
             </p>
           </div>
         </div>
 
         <div class="flex gap-4 items-start">
-          <Icon name="mdi:brain" class="text-brand-primary text-3xl mt-1 shrink-0" />
+          <Icon name="mdi:robot-outline" class="text-brand-primary text-3xl mt-1 shrink-0" />
           <div>
-            <h3 class="text-xl font-bold mb-2">Ý nghĩa của danh xưng</h3>
+            <h3 class="text-xl font-bold mb-2">Hướng đi mới: dùng AI của chính bạn</h3>
             <p class="text-text-secondary leading-relaxed">
-              Chữ “Thiện” biểu trưng cho sự tử tế và đúng đắn trong định hướng. Chữ “Thư” gợi hình ảnh
-              người luôn ở cạnh thư khố giáo pháp, sẵn sàng lần mở những tư liệu phù hợp với căn cơ,
-              hoàn cảnh và mối bận tâm hiện tại của bạn.
-            </p>
-          </div>
-        </div>
-
-        <div class="flex gap-4 items-start">
-          <Icon name="mdi:link-variant" class="text-brand-primary text-3xl mt-1 shrink-0" />
-          <div>
-            <h3 class="text-xl font-bold mb-2">Công nghệ để đưa giáo pháp gần hơn đời sống</h3>
-            <p class="text-text-secondary leading-relaxed">
-              Thiện Thư vận hành như một lớp kết nối giữa công nghệ hiện đại và tuệ giác cổ xưa, giúp
-              tri thức không còn nằm xa trên kệ sách mà trở thành điều có thể chạm tới trong từng câu hỏi,
-              từng bước học và từng nhịp sống thường ngày.
+              Sau này, Chánh Đạo sẽ mở ra những cách để bạn dùng trợ lý AI mà mình đang tin dùng để tiếp cận
+              kho tư liệu rộng lớn của Chánh Đạo: kinh sách, pháp tập và lời giảng.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Role in Ecosystem -->
-    <section class="section section-narrow">
-      <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-6 text-center">Vai trò của Thiện Thư trong hệ sinh thái</h2>
+    <!-- In the meantime -->
+    <section class="section section-narrow pt-0">
+      <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-6 text-center">Trong lúc chờ đợi</h2>
 
       <div class="grid md:grid-cols-2 gap-6">
-        <div class="glass-card p-6">
-          <Icon name="mdi:compass-outline" class="text-brand-primary text-2xl mb-3" />
-          <h3 class="text-lg font-bold mb-2">Sứ giả dẫn nguồn</h3>
-          <p class="text-text-secondary text-sm leading-relaxed">
-            Giữa biển kinh sách và bài giảng rộng lớn, Thiện Thư giúp bạn chắt lọc những bài học sát thực,
-            phù hợp với căn cơ và hoàn cảnh hiện tại.
-          </p>
-        </div>
-
-        <div class="glass-card p-6">
-          <Icon name="mdi:account-heart-outline" class="text-brand-primary text-2xl mb-3" />
-          <h3 class="text-lg font-bold mb-2">Người bạn tràng túc trực</h3>
-          <p class="text-text-secondary text-sm leading-relaxed">
-            Như một hành giả tại gia luôn hiện diện, Thiện Thư cùng bạn giải nghĩa thuật ngữ,
-            khai mở những ẩn ý trong kinh văn theo cách giản dị và gần gũi.
-          </p>
-        </div>
-
-        <div class="glass-card p-6">
-          <Icon name="mdi:link-variant" class="text-brand-primary text-2xl mb-3" />
-          <h3 class="text-lg font-bold mb-2">Mắt xích kết nối</h3>
-          <p class="text-text-secondary text-sm leading-relaxed">
-            Từ một cuộc trò chuyện nhỏ, bạn có thể được dẫn sâu hơn đến pháp tập, cộng đồng thảo luận
-            và nguồn tư liệu gốc trong toàn bộ hệ thống tu học.
-          </p>
-        </div>
-
-        <div class="glass-card p-6">
-          <Icon name="mdi:book-search-outline" class="text-brand-primary text-2xl mb-3" />
-          <h3 class="text-lg font-bold mb-2">Tra cứu có dẫn chiếu</h3>
-          <p class="text-text-secondary text-sm leading-relaxed">
-            Mỗi phản hồi đều hướng bạn quay lại bài học, pháp tập hay nguồn tham chiếu liên quan,
-            để việc học không dừng ở câu trả lời mà tiếp tục mở ra chiều sâu thực hành.
-          </p>
-        </div>
+        <NuxtLink
+          v-for="item in meanwhile"
+          :key="item.to"
+          :to="item.to"
+          class="glass-card p-6 block"
+          style="text-decoration: none; color: inherit;"
+        >
+          <Icon :name="item.icon" class="text-brand-primary text-2xl mb-3" />
+          <h3 class="text-lg font-bold mb-2">{{ item.title }}</h3>
+          <p class="text-text-secondary text-sm leading-relaxed">{{ item.description }}</p>
+        </NuxtLink>
       </div>
-    </section>
 
-    <!-- Guiding Philosophy -->
-    <section class="section section-narrow">
-      <h2 class="text-3xl md:text-4xl font-bold gradient-text mb-6 text-center">Triết lý vận hành</h2>
-
-      <div class="glass-card p-8 md:p-12">
-        <ol class="space-y-6">
-          <li class="flex gap-4 items-start">
-            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-primary/20 text-brand-primary font-bold shrink-0">1</span>
-            <div>
-              <h3 class="text-lg font-bold mb-1">Cầm đèn, không đứng thay con đường</h3>
-              <p class="text-text-secondary text-sm leading-relaxed">
-                “Kinh điển là ngón tay chỉ trăng, Thiện Thư là người cầm đèn soi sáng con đường dẫn đến ngón tay đó.”
-                Vai trò của Thiện Thư là soi sáng lối vào, không thay thế cho sự tự mình quán chiếu và thực hành.
-              </p>
-            </div>
-          </li>
-          <li class="flex gap-4 items-start">
-            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-primary/20 text-brand-primary font-bold shrink-0">2</span>
-            <div>
-              <h3 class="text-lg font-bold mb-1">Học cùng bạn</h3>
-              <p class="text-text-secondary text-sm leading-relaxed">
-                Mọi phản hồi đều hướng đến việc gợi mở sự tự soi xét, giúp bạn thấy rõ thêm vấn đề,
-                thay vì chỉ nhận một đáp án khô cứng hay áp đặt.
-              </p>
-            </div>
-          </li>
-          <li class="flex gap-4 items-start">
-            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-primary/20 text-brand-primary font-bold shrink-0">3</span>
-            <div>
-              <h3 class="text-lg font-bold mb-1">Từ câu hỏi đến hệ sinh thái học tập</h3>
-              <p class="text-text-secondary text-sm leading-relaxed">
-                Thiện Thư không dừng ở đối thoại. Từ mỗi trao đổi, bạn có thể tiếp tục đi sâu vào bài học,
-                lộ trình và cộng đồng phù hợp với bước tu học của mình.
-              </p>
-            </div>
-          </li>
-          <li class="flex gap-4 items-start">
-            <span class="flex items-center justify-center w-8 h-8 rounded-full bg-brand-primary/20 text-brand-primary font-bold shrink-0">4</span>
-            <div>
-              <h3 class="text-lg font-bold mb-1">Công nghệ phục vụ chiều sâu con người</h3>
-              <p class="text-text-secondary text-sm leading-relaxed">
-                Đây là sự gặp gỡ giữa công nghệ hiện đại và tuệ giác cổ xưa, để giáo pháp hiện diện gần hơn,
-                sáng rõ hơn và hữu ích hơn trong từng hơi thở của đời sống hàng ngày.
-              </p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="section section-narrow text-center">
-      <div class="glass-card p-10">
-        <Icon name="mdi:dharmachakra" class="text-brand-primary text-4xl mb-4" />
-        <h2 class="text-2xl font-bold gradient-text mb-4">Bắt đầu trò chuyện cùng Thiện Thư</h2>
-        <p class="text-text-secondary mb-6 leading-relaxed">
-          Bạn có thể mở Thiện Thư từ mọi trang bằng biểu tượng pháp luân ở góc dưới, rồi bắt đầu với một câu hỏi,
-          một thuật ngữ chưa rõ hoặc một nhu cầu học tập đang hiện diện lúc này.
-        </p>
-        <div class="flex gap-4 justify-center flex-wrap">
-          <NuxtLink to="/phap-quyen" class="btn btn-primary">
-            Xem pháp tập <Icon name="mdi:arrow-right" />
-          </NuxtLink>
-          <NuxtLink to="/phap-lo" class="btn btn-outline">
-            Pháp lộ <Icon name="mdi:arrow-right" />
-          </NuxtLink>
-        </div>
-      </div>
+      <p class="text-center text-text-secondary leading-relaxed mt-8">
+        Bạn mong được dùng AI của mình với Chánh Đạo theo cách nào?
+        <NuxtLink to="/feedback" class="font-semibold text-brand-accent underline">Gửi góp ý cho chúng tôi</NuxtLink>.
+      </p>
     </section>
   </div>
 </template>

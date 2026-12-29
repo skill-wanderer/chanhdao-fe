@@ -112,6 +112,11 @@ const projectRepositories: ProjectRepository[] = [
             mở rộng câu hỏi, đối chiếu các ý niệm và giúp quá trình tìm tòi diễn ra thuận tiện hơn.
           </p>
           <p>
+            Chánh Đạo hiện đang cải tổ nên trợ lý Thiện Thư tạm ngưng. Sau này sẽ có những cách để bạn dùng chính AI
+            của mình tiếp cận kho tư liệu rộng lớn của Chánh Đạo.
+            <NuxtLink to="/thien-thu" class="font-semibold text-brand-accent underline">Tìm hiểu thêm</NuxtLink>
+          </p>
+          <p>
             Song song với đó, nền tảng hướng đến việc phát triển nhiều hình thức học tập như video, slide, podcast đọc, quiz và các mô thức tương tác khác,
             để việc học không chỉ dừng ở đọc văn bản mà có thể hỗ trợ tu tập một cách toàn diện hơn.
           </p>
