@@ -1,0 +1,25 @@
+export default {
+  slug: 'phap-gioi-cua-duyen-giac',
+  title: 'Pháp giới của Duyên Giác',
+  content: `
+<p class="text-center">Duyên Giác Thánh hiền<br>
+Cô phong độc miên<br>
+Xuân hoa thu tạ<br>
+Thập nhị liên hoàn.</p>
+<p>Tạm dịch :</p>
+<p class="text-center">Duyên Giác Thánh hiền<br>
+Ngủ trên đỉnh cao<br>
+Xuân hoa thu tàn<br>
+Mười hai nhân duyên.</p>
+<p>Tại sao tôi hỏi các bạn nhiều vấn đề ? Vì bậc Duyên Giác thì chẳng thích có vấn đề. Các bậc ấy thích cô độc, không muốn tụ hội chung với ai. Cho nên hôm nay chúng ta cùng nhau nghiên cứu vấn đề, mọi người cùng tụ hội lại, đừng làm giống như bậc Duyên Giác. Khi có Phật ra đời thì gọi là Duyên Giác, nếu không có Phật ra đời thì gọi là Độc Giác, tự mình khai ngộ. Bậc ấy thích gì ? "Cô phong độc miên", ngủ một mình trên đỉnh cao. Cho nên nói "Duyên Giác Thánh Hiền, ngủ trên đỉnh cao, xuân hoa thu tàn, mười hai nhân duyên". Đó là nói về bậc Duyên Giác. Nói đến Duyên Giác, thì chúng ta tự mình cũng phải "Duyên Giác", giác ngộ nhân duyên. Các bậc ấy tu mười hai nhân duyên, còn chúng ta thì mười hai nhân duyên tu.</p>
+<p>Mười hai nhân duyên, thứ nhất là "vô minh". Bậc ấy quán sát vô minh, vô minh từ đâu đến ? Rất quái lạ, làm sao có vô minh ? Bậc ấy quán sát : Vô minh duyên hành, có vô minh rồi, thì có hành vi, tức có "hành" rồi, thì có sở biểu hiện. Có sở biểu hiện thì có "thức". Thức tức là phân biệt, hành tức là pháp hữu vi. Khi vô minh thì chẳng thể nói là vô vi, cũng chẳng thể nói là hữu vi, lúc đó thì ở giữa hữu vi và vô vi, sau đó có sự phân biệt. Tại sao có sự phân biệt ? Vì có pháp hữu vi. Có pháp hữu vi rồi, thì sau đó có tâm phân biệt. Có tâm phân biệt, thì sau đó sẽ có phiền não ! Phiền não tức là "Danh sắc". Có danh sắc rồi, một khi có danh, thì có phiền não về danh; một khi có sắc rồi, thì có phiền não về sắc. Danh sắc tức là phiền não, phiền não tức là danh sắc. Vấn đề này nếu nói ra, thì càng phiền não, không nói thì chẳng có phiền não, một khi nói ra thì phiền não sẽ đến. Có người nói: "Sao danh sắc là phiền não ? Tôi không hiểu"! Bạn không hiểu thì bạn phiền não nhiều một chút. Vì bạn có phiền não không hiểu, khi tôi không nói thì bạn chẳng có phiền não không hiểu, phải chăng ?</p>
+<p>Khi tôi không nói gì, thì bạn vốn không biết, bạn cũng chẳng có nhiều phiền não. Khi tôi nói ra, thì bạn không hiểu, có phiền não không hiểu, thì nghĩ muốn hiểu. Đó tức là có "Lục nhập". Bạn thấy không, lục nhập tức là nghĩ muốn hiểu, nghĩ muốn minh bạch. Đã nghe qua chưa ? Chẳng có ai nói Pháp này ! Bây giờ đã có rồi ! Đó là nghĩ muốn hiểu.</p>
+<p>Lục nhập tức là nghĩ muốn minh bạch, mới có lục nhập. Nghĩ muốn minh bạch, do đó sinh ra căn mắt, căn tai, căn mũi, căn lưỡi, căn thân, căn ý, lục nhập. Tại sao lục nhập này phải sinh ra ? Vì muốn minh bạch. Ai không biết càng nghĩ muốn biết, thì càng hồ đồ, càng hồ đồ thì càng không biết, đó tức là lục nhập, đã nhập vào. Bạn xem ! Không minh bạch thì sau đó cứ muốn chọi. Chọi tức là "xúc", đi chọi khắp nơi, chọi đông, chọi tây, chọi nam, chọi bắc, chọi trên, chọi dưới, giống như con nhặng (ruồi xanh), chọi vào tường khắp nơi. Tại sao phải chọi vào tường ? Vì muốn minh bạch.</p>
+<p>Xúc tức là chọi, chọi vào tường khắp nơi. Khắp nơi đều muốn hiểu biết. Khi chọi thì không biết đau, là vì muốn hiểu biết. Chọi rồi thì có "thọ". "Chao ôi ! Đau quá", hay là "Ôi ! Tôi rất là tự tại"; hiện tại ta không chọi tường, thì hiện tại ta rất thoải mái, một khi chọi tường thì cảm thấy không thoải mái.</p>
+<p>Không có ai nói ta không tốt, thì ta cảm thấy rất vui vẻ; khi có người nói ta không tốt, thì ta cảm thấy không vui. Đó là thọ, đều ở tại chỗ này, chẳng phải ở bên ngoài, đừng có đi tìm bên ngoài.</p>
+<p>Có sự cảm thọ thì sinh ra một thứ "ái trước". Đối với cảnh thuận, thì tham ái chấp trước; còn đối với cảnh nghịch thì sinh ra chán ghét. Chán ghét tức là không thích ! Tại sao có sự không thích ? Vì có thương, có ghét. Ghét tức là không muốn, chán ghét, cho nên phiền não càng ngày càng nhiều.</p>
+<p>"Duyên Giác Thánh Hiền, ngủ trên đỉnh cao, xuân hoa thu tàn, mười hai nhân duyên". Mùa xuân thì vạn vật nảy nở, bậc Thánh nhân Duyên Giác "Mùa xuân ngắm trăm hoa nở, mùa thu xem lá vàng rơi". Các bậc ấy đã giác ngộ được tất cả sự vật, đều sinh diệt tự nhiên. Cho nên quán "mười hai nhân duyên" này.</p>
+<p>Tại sao chúng ta có sự cảm giác không bình an ? Vì có ái (thương). Có ái thì có ghét, tức cũng có chán ghét. Nếu vật gì bạn mến thích (ái), thì sinh ra "thủ". Thế nào là thủ ? Tức là muốn được, muốn chiếm được. Vì bạn mến thích (ái), cho nên muốn đắc được. Khi bạn đắc được rồi thì thỏa mãn dục vọng của mình. Tại sao phải thỏa mãn dục vọng của mình ? Vì muốn giữ nó, cho nên thủ duyên hữu (có). Vì có cái ‘có’, cho nên bạn muốn thuộc về chính bạn. Khi thuộc về chính bạn thì có sinh. Có sinh thì có lão tử (già chết). Đó là mười hai nhân duyên sở tu của bậc Duyên Giác.</p>
+<figure class="text-center"><img src="/images/books/chu-dai-bi-giang-giai-tuyen-hoa/phap-gioi-duyen-giac.jpg" alt="Pháp giới của Duyên Giác" width="420" height="221"></figure>
+`,
+}

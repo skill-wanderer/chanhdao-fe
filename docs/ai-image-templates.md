@@ -13,6 +13,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Quán Thế Âm and Đại Thế Chí Viên Thông (with Lược Giảng), Tịnh Nghiệp Tam Phước, Gia Ngôn Lục, Địa Tạng Giảng Ký, Quán Kinh Sớ Sao Diễn Nghĩa, Liễu Phàm Tứ Huấn, Nhận Thức Phật Giáo (Tịnh Không) | art added |
 | Pháp Môn Tịnh Độ, Tập 1–3 (Thích Giác Khang) | distinct art for all three volumes |
 | Kinh Vô Lượng Thọ Giảng Giải, Quyển 1–19 (Tịnh Không) | one shared cover for all nineteen volumes |
+| Bát Nhã Tâm Kinh Lược Giảng, Chứng Đạo Ca Thiển Thích, Kinh Địa Tạng Thiển Thích, Quê Hương Cực Lạc (Tuyên Hóa) | art added |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -553,3 +554,64 @@ logos or watermarks.
 Typeset the gold lettering separately in Times New Roman. Use “KINH” and
 “VÔ LƯỢNG THỌ” in bold, “Giảng Giải” in italics and “Lão Pháp Sư Tịnh Không”
 beneath the lotus.
+
+## Bát Nhã Tâm Kinh Lược Giảng – Tuyên Hóa
+
+`public/images/courses/bat-nha-tam-kinh-luoc-giang-tuyen-hoa.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep warm brown background (#2b2117 to #5a4526), soft light, calm,
+generous empty space.
+Subject: Avalokiteshvara Bodhisattva seated in deep meditation above still water,
+five faint shapes of mist around the figure dissolving into clear light.
+Text, exactly, elegant serif, gold: at the top "BÁT NHÃ TÂM KINH" and below it
+"Lược Giảng"; at the bottom "Hòa thượng Tuyên Hóa".
+No other people, no watermark, no logo, no other text.
+```
+
+## Chứng Đạo Ca Thiển Thích – Tuyên Hóa
+
+`public/images/courses/chung-dao-ca-thien-thich-tuyen-hoa.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep warm brown background (#2b2117 to #5a4526), soft light, calm,
+generous empty space.
+Subject: a lone monk with a staff walking a mountain path among old pines, a full
+moon above him and its reflection on the river below.
+Text, exactly, elegant serif, gold: at the top "CHỨNG ĐẠO CA" and below it
+"Thiển Thích"; at the bottom "Hòa thượng Tuyên Hóa".
+No other people, no watermark, no logo, no other text.
+```
+
+## Kinh Địa Tạng Bồ Tát Bổn Nguyện Thiển Thích – Tuyên Hóa
+
+`public/images/courses/kinh-dia-tang-thien-thich-tuyen-hoa.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep warm brown background (#2b2117 to #5a4526), soft light, calm,
+generous empty space.
+Subject: Kshitigarbha Bodhisattva standing in monk's robes, a ringed pilgrim
+staff in one hand and a glowing wish-fulfilling pearl in the other, lotuses
+opening under each step as the light parts dark clouds below.
+Text, exactly, elegant serif, gold: at the top "KINH ĐỊA TẠNG BỒ TÁT BỔN NGUYỆN"
+and below it "Thiển Thích"; at the bottom "Hòa thượng Tuyên Hóa".
+No other people, no watermark, no logo, no other text.
+```
+
+## Quê Hương Cực Lạc – Tuyên Hóa
+
+`public/images/courses/que-huong-cuc-lac.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep warm brown background (#2b2117 to #5a4526), soft light, calm,
+generous empty space.
+Subject: the Western Pure Land, a pond of lotuses in bud and in bloom, jewelled
+trees and golden pavilions beyond it, warm light falling from the west.
+Text, exactly, elegant serif, gold: at the top "QUÊ HƯƠNG CỰC LẠC"; at the bottom
+"Hòa thượng Tuyên Hóa".
+No people, no watermark, no logo, no other text.
+```

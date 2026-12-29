@@ -305,10 +305,10 @@ export function volumeUnit(work: LibraryWork): string {
   return unit.toLocaleLowerCase('vi')
 }
 
-/** "19 quyển", or "2 trong 19 quyển" when the filter leaves some out. */
+/** "Bộ 19 quyển", or "2 trong 19 quyển" when the filter leaves some out. */
 export function formatVolumeCount(work: LibraryWork): string {
-  const count = work.books.length < work.total ? `${work.books.length} trong ${work.total}` : work.total
-  return `${count} ${volumeUnit(work)}`
+  const found = work.books.length < work.total ? `${work.books.length} trong` : 'Bộ'
+  return `${found} ${work.total} ${volumeUnit(work)}`
 }
 
 /** "32 đầu sách · 68 cuốn"; without the second number when every work is one book. */

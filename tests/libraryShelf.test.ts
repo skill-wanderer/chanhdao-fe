@@ -217,7 +217,7 @@ test('a work shows the volumes a search finds, and says how many there are', () 
     description: number > 10 ? 'Luận Đại thừa khởi tín' : 'Kinh Viên Giác',
   }))
   const formats = (query: string) => shelf.libraryShelfWorks(list, { query }).map(work => [work.title, shelf.formatVolumeCount(work)])
-  assert.deepEqual(formats('pho thong'), [['Phật học phổ thông', '12 quyển']])
+  assert.deepEqual(formats('pho thong'), [['Phật học phổ thông', 'Bộ 12 quyển']])
   assert.deepEqual(formats('khoi tin'), [['Phật học phổ thông', '2 trong 12 quyển']])
   // One volume found: the volume itself.
   assert.deepEqual(formats('quyen 7').map(([title]) => title), ['Phật học phổ thông – Quyển 7'])
@@ -227,7 +227,7 @@ test('a work shows the volumes a search finds, and says how many there are', () 
 
 test('calls the volumes what the books call them', () => {
   const inTap = [1, 2].map(number => book(`tap-${number}`, { series: 'Giảng Ký', volume: `Tập ${number}`.normalize('NFD') }))
-  assert.equal(shelf.formatVolumeCount(shelf.libraryShelfWorks(inTap)[0]!), '2 tập')
+  assert.equal(shelf.formatVolumeCount(shelf.libraryShelfWorks(inTap)[0]!), 'Bộ 2 tập')
 })
 
 test('sorts a work by all its volumes: total length, newest one, series name', () => {

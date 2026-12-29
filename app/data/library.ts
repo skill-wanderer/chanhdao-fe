@@ -112,6 +112,10 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'lien-hai': { name: 'Liên Hải' },
   'nhom-dieu-am': { name: 'Nhóm Diệu Âm' },
   'nhu-thuan': { name: 'Nhu Thuận' },
+  'thich-hang-dat': { name: 'Tỳ kheo Thích Hằng Đạt' },
+  'thich-nhuan-nghi': { name: 'Tỳ kheo Thích Nhuận Nghi' },
+  'vinh-gia-huyen-giac': { name: 'Đại sư Vĩnh Gia Huyền Giác' },
+  'truc-thien': { name: 'Cư sĩ Trúc Thiên' },
 }
 
 /**
@@ -450,6 +454,55 @@ export const libraryBooks: LibraryBookConfig[] = [
     categories: ['kinh-dien'],
     authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-minh-dinh', role: 'Việt dịch' }],
   })),
+  {
+    course: 'kinh-a-di-da-giang-giai-tuyen-hoa',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }],
+  },
+  {
+    course: 'kinh-dia-tang-thien-thich-tuyen-hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Thiển thích' }],
+  },
+  {
+    course: 'kinh-di-giao-giang-giai-tuyen-hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }],
+  },
+  {
+    course: 'bat-nha-tam-kinh-luoc-giang-tuyen-hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Lược giảng' }, { author: 'thich-hang-dat', role: 'Việt dịch' }],
+  },
+  {
+    course: 'chu-dai-bi-giang-giai-tuyen-hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-minh-dinh', role: 'Việt dịch' }],
+  },
+  {
+    course: 'chu-lang-nghiem-ke-va-giang-giai-tuyen-hoa',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'tuyen-hoa', role: 'Giảng giải' }, { author: 'thich-minh-dinh', role: 'Việt dịch' }],
+  },
+  {
+    course: 'chung-dao-ca-thien-thich-tuyen-hoa',
+    categories: ['luan', 'khai-thi'],
+    authors: [
+      { author: 'tuyen-hoa', role: 'Thiển thích' },
+      { author: 'vinh-gia-huyen-giac', role: 'Nguyên tác' },
+      { author: 'truc-thien', role: 'Dịch thơ' },
+    ],
+  },
+  {
+    course: 'nhan-sinh-yeu-nghia',
+    categories: ['khai-thi', 'phat-hoc-can-ban'],
+    authors: ['tuyen-hoa', { author: 'thich-minh-dinh', role: 'Việt dịch' }],
+  },
+  {
+    course: 'que-huong-cuc-lac',
+    categories: ['tinh-do', 'khai-thi'],
+    authors: ['tuyen-hoa', { author: 'thich-nhuan-nghi', role: 'Việt dịch' }],
+  },
 ]
 
 export function isLibraryCourse(courseSlug: string): boolean {

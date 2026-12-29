@@ -5,8 +5,9 @@ import type { LibraryWork } from '~/utils/library-shelf'
 import { formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
 
 /**
- * A work as a cover card, on screens wider than a phone. It leads to the book,
- * or for a work in several volumes, shows and hides them.
+ * A work as a cover card, on screens wider than a phone. It leads to the book.
+ * For a work in several volumes it links to the first few, and its button
+ * shows and hides all of them.
  */
 const props = defineProps<{
   work: LibraryWork
@@ -20,9 +21,18 @@ const props = defineProps<{
 
 const emit = defineEmits<{ 'update:open': [open: boolean] }>()
 
+/** How many of its volumes a card has room to name on one line. */
+const NAMED_VOLUMES = 4
+
 const several = computed(() => props.work.books.length > 1)
 const book = computed(() => props.work.books[0]!)
 const unit = computed(() => volumeUnit(props.work))
+/** The volumes the card names, leaving room to say how many more there are. */
+const named = computed(() => {
+  const { books } = props.work
+  return books.length > NAMED_VOLUMES ? books.slice(0, NAMED_VOLUMES - 1) : books
+})
+const unnamed = computed(() => props.work.books.length - named.value.length)
 /** The series, unless that is the title; or else the main category. */
 const label = computed(() => (several.value ? undefined : book.value.series) ?? book.value.categories?.[0]?.name)
 const chapters = computed(() => props.work.books.reduce((sum, volume) => sum + volume.chapterCount, 0))
@@ -31,9 +41,6 @@ const minutes = computed(() => {
   // Of several volumes, to the hour.
   return several.value && total > 60 ? Math.round(total / 60) * 60 : total
 })
-
-/** The title takes clicks for the whole card. */
-const titleClass = 'text-left text-inherit no-underline outline-none after:absolute after:inset-0 after:rounded-card hover:text-inherit focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-brand-accent'
 </script>
 
 <template>
@@ -41,32 +48,59 @@ const titleClass = 'text-left text-inherit no-underline outline-none after:absol
     class="group relative flex flex-col rounded-card border bg-white p-5 text-text-primary shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-brand"
     :class="open ? 'border-brand-accent' : 'border-brand-primary/15 hover:border-brand-primary/35'"
   >
-    <div class="relative mx-auto mb-5 w-40">
-      <template v-if="several">
-        <span class="absolute inset-0 -translate-y-2 translate-x-2.5 rounded-[10px] bg-[#d9cba6] ring-1 ring-black/5" aria-hidden="true" />
-        <span class="absolute inset-0 -translate-y-1 translate-x-[5px] rounded-[10px] bg-[#ebe0c2] ring-1 ring-black/5" aria-hidden="true" />
-      </template>
-      <LibraryBookCover :title="work.title" :cover="book.cover" :volume="several ? `${work.books.length} ${unit}` : book.volume" />
-    </div>
+    <LibraryWorkCover :work="work" class="mx-auto mb-5 w-40" />
 
     <p v-if="label" class="mb-1 text-xs font-semibold uppercase tracking-wider text-brand-accent">
       {{ label }}
     </p>
     <h3 class="font-serif text-xl font-bold leading-snug transition-colors group-hover:text-brand-accent">
-      <button v-if="several" type="button" :class="titleClass" :aria-expanded="open" :aria-controls="open ? volumesId : undefined" @click="emit('update:open', !open)">
+      <template v-if="several">
         {{ work.title }}
-      </button>
-      <NuxtLink v-else :to="libraryBookPath(book.slug)" prefetch-on="interaction" :class="titleClass">
+      </template>
+      <!-- Takes clicks for the whole card. -->
+      <NuxtLink
+        v-else
+        :to="libraryBookPath(book.slug)"
+        prefetch-on="interaction"
+        class="text-inherit no-underline outline-none after:absolute after:inset-0 after:rounded-card hover:text-inherit focus-visible:after:outline focus-visible:after:outline-2 focus-visible:after:outline-offset-2 focus-visible:after:outline-brand-accent"
+      >
         {{ work.title }}
       </NuxtLink>
     </h3>
     <p v-if="book.author" class="mt-1 text-sm text-text-secondary">
       {{ book.author }}
     </p>
-    <p v-if="several" class="mt-3 inline-flex items-center gap-1 self-start rounded-full border border-brand-primary/40 px-3.5 py-1.5 text-sm font-semibold text-brand-accent" aria-hidden="true">
-      {{ open ? `Ẩn các ${unit}` : `Chọn ${unit} để đọc` }}
-      <Icon name="mdi:chevron-down" class="text-lg transition-transform duration-200" :class="{ 'rotate-180': open }" />
-    </p>
+    <template v-if="several">
+      <ul class="mt-3 grid auto-cols-[1fr] grid-flow-col gap-1.5 text-center text-[0.8rem] font-semibold leading-9 xl:text-[0.875rem]" :aria-label="`Các ${unit} của ${work.title}`">
+        <li v-for="volume in named" :key="volume.slug">
+          <NuxtLink
+            :to="libraryBookPath(volume.slug)"
+            prefetch-on="interaction"
+            class="relative z-[1] block whitespace-nowrap rounded-lg border border-brand-primary/40 bg-surface-bg text-text-primary no-underline transition-colors hover:border-brand-accent hover:bg-brand-primary/15 hover:text-text-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
+          >
+            {{ volume.volume }}
+          </NuxtLink>
+        </li>
+        <li v-if="unnamed" class="whitespace-nowrap py-px text-text-secondary">
+          +{{ unnamed }} {{ unit }}
+        </li>
+      </ul>
+      <!--
+        Takes clicks for the whole card too. No transform on the button itself, not even on hover:
+        its "after" layer would then cover the button instead of the card.
+      -->
+      <button
+        type="button"
+        class="btn mt-3 h-12 w-full justify-center !gap-1.5 !px-3 !text-base !transition-shadow after:absolute after:inset-0 after:rounded-card hover:!transform-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-accent"
+        :class="open ? 'btn-outline !border-solid' : 'btn-primary'"
+        :aria-expanded="open"
+        :aria-controls="open ? volumesId : undefined"
+        @click="emit('update:open', !open)"
+      >
+        <span>{{ open ? `Ẩn các ${unit}` : `Chọn ${unit} để đọc` }}<span class="sr-only">: {{ work.title }}</span></span>
+        <Icon name="mdi:chevron-down" class="text-2xl transition-transform duration-200" :class="{ 'rotate-180': open }" aria-hidden="true" />
+      </button>
+    </template>
     <p v-else class="mt-2 line-clamp-3 text-sm leading-relaxed text-text-muted">
       {{ book.description }}
     </p>

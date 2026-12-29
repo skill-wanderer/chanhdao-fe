@@ -1,0 +1,10 @@
+export default {
+  slug: 'tri-tuc-thuong-lac',
+  title: 'Tri Túc Thường Lạc',
+  content: `
+<p class="text-right"><em>Giảng tại Chùa Kim Phật ngày 05/6/88</em></p>
+<p>Người xưa vọng tưởng ít, dục niệm cũng ít, cho nên tai nạn của họ cũng ít. Người hiện nay vọng tưởng quá nhiều, dục niệm cũng nhiều cho nên tai nạn cũng nhiều. Tai nạn từ đâu đến ? Vì người có tâm tham, có tâm không biết đủ. Nếu có tâm tham, tâm không biết đủ thì bất cứ thứ gì cũng đều cảm thấy không đủ. Một khi tham lam nhiều, thì tai họa phát sinh, không phải mao bệnh này phát sinh, thì mao bệnh khác phát sinh ; không phải khốn nạn này phát sinh, thì khốn nạn kia phát sinh. Tóm lại là rất nhiều phiền não khốn nạn đến nhiễu loạn.</p>
+<p>Vốn đời sống rất thanh bình, nhưng chuyên tìm những sự rắc rối, rắc rối càng nhiều thì bám chặt càng cứng. Muốn mở thoát cũng không thể mở thoát đặng, như bị sức mạnh keo bám chặt, bám chặt tay chân không thể động, chỉ còn đợi một sát na đến cuối cùng đó là tử vong. Tử vong đến còn không biết mao bệnh, phiền não từ đâu đến ? đợi đến sát na này mà còn chưa giác ngộ. Xã hội ngày nay người người hỗ tương tranh giành, lường gạt. Ai có thủ đoạn lường gạt cao minh thì người đó thắng. Ai có thủ đoạn thấp hơn thì người đó thất bại. Thế giới này là như thế. Người người sinh tồn trong phiền não tham dục, trên cảnh giới vọng tưởng lăng xăng. Cho nên tiêu hao vô lượng tinh thần của chính mình, cuối cùng thì cái gì cũng chẳng có. Đợi đến sát na cuối cùng mới hiểu rằng :"Ôi ! Ta muốn sớm biết như thế mà lại ngu si đến thế, ta hà tất sao lại như thế !" Như vậy tính không sai, có đến khi chết không ngộ, buông chẳng đặng, mang theo cũng chẳng được. Thật khổ quá. Biết dừng lại thì không nhục, biết đủ thì không nguy, biết đủ thường lạc, nhẫn nại thì an.</p>
+<p>Bất cứ người nào học Phật, trước hết phải học nhẫn nhục Ba La Mật, nhìn hết thảy đều hư vọng không thật, không chấp trước bất cứ cái gì, khoái lạc tức là giải thoát, trí huệ liền hiện tiền. Hy vọng mọi người trí huệ đều hiện tiền.</p>
+`,
+}

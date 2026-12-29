@@ -1,0 +1,12 @@
+export default {
+  slug: 'khai-quang-thanh-tuong-bo-tat',
+  title: 'Khai Quang Thánh Tượng Bồ Tát',
+  content: `
+<p class="text-right"><em>Giảng tại Chùa Kim Phật ngày 10/5/1987</em></p>
+<p>Các vị thiện tri thức ! Hôm nay là ngày rất cát tường. Chúng ta cùng tham gia lễ khai quang Bồ Tát Văn Thù và Bồ Tát Phổ Hiền, thật là may mắn. Người học Phật phải lão lão thực thực mà học tập, chớ tạo tội nghiệp trong Phật giáo. Tại sao người không thành Phật ? Vì làm các việc thiện, việc ác hỗn tạp, có lúc nghĩ muốn làm việc thiện, nhưng bên trong lại xen một chút ác, có lúc trong ác lại có thiện, cho nên thị phi hỗn tạp, thị phi không rõ ràng.</p>
+<p>Chúng ta làm việc trong Phật giáo phải phân minh, nhân quả thiện ác rõ ràng. Nếu biết mà cố phạm tội thì tăng gấp ba. Trên thế giới vì sao có những người mới sinh ra mà mắt đã mù, tai điếc, không tai, không chân, hoặc sinh ra rất ám độn ? Là vì họ làm Phật giáo đồ thì thiện ác không phân biệt rõ ràng, không rõ nhân quả, cho nên làm nhiều việc sai lầm. Tuy nhiên Phật từ bi cũng không cách chi cứu họ được, cho nên đừng phỉ báng Phật pháp Tăng Tam bảo trong Phật giáo, nếu không tương lai sẽ đọa địa ngục, không thể thoát ra được. Nếu có ngày ra thì khi thọ quả báo trong địa ngục rồi, sẽ đầu thai làm ngựa, trâu, dê, gà, chó, heo .v.v., thọ khổ trong đường súc sinh rồi mới có thể tái sinh làm người. Tuy làm người nhưng sáu căn không đủ, mắt, tai, mũi, lưỡi, thân, ý đều không linh thông, ngu si đến cực điểm. Những kẻ điếc, mù, câm trên thế giới đều là những kẻ trong quá khứ phỉ báng Tam Bảo. Cho nên chúng ta ở trong Phật giáo nhất định phải :</p>
+<p class="text-center">"<em>Đừng làm các điều ác,</em><br>
+<em>Hãy làm các việc lành</em>".</p>
+<p>Đó mới là chân chánh Phật giáo đồ. Nếu không thể "chư ác mạc tác, chúng thiện phụng hành", tuy nhiên tin Phật, nhưng còn nhiều tâm tham, tâm sân, tâm cầu, tâm ích kỷ, tâm tự lợi, tâm lường gạt, sẽ không có cảm ứng với đạo. Chúng ta hôm nay tham gia lễ khai quang của Bồ Tát Văn Thù và Bồ Tát Phổ Hiền. Từ nay đem những thói hư tật xấu từ trước đốt sạch hết, sau này tiếp tục làm những việc thiện, bỏ những điều ác. Những người tham gia lễ khai quang phải khai mở tâm quang minh, hiện tại phải quang minh, từ trước hồ đồ, hiện tại không hồ đồ nữa. Nếu hiểu nhân quả thị phi thì có trí huệ. Nếu bạn có trí huệ thì làm người mới đem nhân cách kiến lập lại. Sau cùng, hy vọng những người tham gia điển lễ, hết thảy đều cát tường như ý, thân thể kiện khang, vạn sự toại tâm, tinh thần vui vẻ.</p>
+`,
+}
