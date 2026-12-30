@@ -23,7 +23,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 AUDIO_DIR = Path(os.environ.get("AUDIOBOOK_DIR") or REPO_ROOT / "audio")
 DEFAULT_BITRATE = "48k"
-DEFAULT_MAX_CHARS = 280
+DEFAULT_MAX_CHARS = 140
 
 # What belongs to the batch itself starts with an underscore; every other folder is a book.
 TEXT_FILE = "_text.json"

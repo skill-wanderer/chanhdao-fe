@@ -39,6 +39,11 @@ class Vieneu:
             time.sleep(600)
         if "hỏng" in text:
             raise RuntimeError("cannot read this")
-        seconds = 0.01 if "ngắn" in text and first_time("short") else 0.3 * len(text.split())
+        if "lặp" in text and len(text) >= 60:
+            seconds = 24.0
+        elif "ngắn" in text and first_time("short"):
+            seconds = 0.01
+        else:
+            seconds = 0.3 * len(text.split())
         # Louder than an MP3 can hold, as the real voice sometimes is.
         return 1.2 * np.sin(np.arange(round(seconds * self.sample_rate)) / 30, dtype=np.float32)

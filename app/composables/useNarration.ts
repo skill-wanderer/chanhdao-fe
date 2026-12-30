@@ -277,6 +277,7 @@ function createNarration() {
       if (looking === null) element.muted = false
     })
     element.addEventListener('playing', () => {
+      clearTimeout(retryTimer)
       movedAt = performance.now()
       if (wanted) status.value = 'playing'
       tellPosition()
@@ -296,8 +297,17 @@ function createNarration() {
 
     setInterval(() => {
       if (!wanted) return
-      if (status.value === 'offline' && navigator.onLine) goOnAgain()
-      else if (status.value !== 'offline' && performance.now() - movedAt > STUCK_AFTER_MS) recover()
+      if (status.value === 'offline' && navigator.onLine) {
+        goOnAgain()
+        return
+      }
+      if (status.value === 'offline') return
+      if (sound && !sound.paused && sound.currentTime !== lastSeen) {
+        lastSeen = sound.currentTime
+        movedAt = performance.now()
+        return
+      }
+      if (performance.now() - movedAt > STUCK_AFTER_MS) recover()
     }, 5000)
     window.addEventListener('online', () => {
       goOnAgain()
@@ -338,6 +348,7 @@ function createNarration() {
     time.value = at
     if (!wanted) return
     if (goesOn && !sound.paused) {
+      clearTimeout(retryTimer)
       status.value = 'playing'
       tries = 0
     }

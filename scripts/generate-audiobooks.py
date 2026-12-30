@@ -62,6 +62,7 @@ from audiobook_text import (  # noqa: E402
     load_library,
     refresh_text,
     size_fits,
+    split_long_block,
     text_hash,
     use_utf8_output,
 )
@@ -83,16 +84,54 @@ WORDS_PER_MINUTE = 165
 # ---- One chapter, in a worker process ----
 
 
+# VieNeu v3 Turbo caps each chunk at max_new_frames=300 (300 * 0.08s = 24.0s).
+FRAME_CAP_SECONDS = 23.6
+
+
+def _number_syllables(digits: str) -> float:
+    n = len(digits)
+    if n == 1:
+        return 1.0
+    if n == 2:
+        return 2.0 if digits.endswith("0") else 2.5
+    nz = digits.rstrip("0")
+    if len(nz) <= 2 and n - len(nz) >= 2:
+        return (1.0 if len(nz) == 1 else 2.5) + 1.0
+    return n * 1.5
+
+
+def expected_seconds(text: str) -> float:
+    """Expected speaking duration for Thiền Tâm Đức (~0.29 s/syllable + punctuation pauses)."""
+    clean = re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", text)
+    words = len(re.findall(r"[^\W\d_]+", clean))
+    num_syl = sum(_number_syllables(m) for m in re.findall(r"\d+", clean))
+    romans = len(re.findall(r"\b(?:II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI|XVII|XVIII|XIX|XX)\b", clean))
+    foreign_extra = sum(
+        max(1.0, len(w) / 2.5 - 1.0)
+        for w in re.findall(r"[A-Za-z]+", clean)
+        if len(w) >= 7 or any(ch in w.lower() for ch in "fjwz")
+    )
+    punct = len(re.findall(r"[,.;:?!()–—]", clean[:-1]))
+    eff_syl = words + num_syl + 1.5 * romans + foreign_extra
+    return 0.289 * eff_syl + 0.131 * punct + 0.33
+
+
 def odd_length(text: str, seconds: float) -> float:
     """How far a sentence is from a believable length, in seconds; 0 when it is fine.
 
-    The voice sometimes swallows a sentence or runs on. Across the first 4,000 sentences
-    a word took 0.27 to 0.8 seconds. Web addresses are spelled out, so they are let be.
+    Catches repetition loops and 24 s frame-cap cutoffs (too long) as well as
+    swallowed/skipped clauses (too short). Web addresses are spelled out, so
+    they are let be.
     """
     if re.search(r"https?:|www\.|@", text):
         return 0.0
-    words = len(re.findall(r"[^\W\d_]+|\d", text))
-    shortest, longest = 0.2 * words, 2.0 + 0.75 * words
+    if seconds >= FRAME_CAP_SECONDS:
+        return seconds - (FRAME_CAP_SECONDS - 0.1)
+    exp = expected_seconds(text)
+    hi_margin = max(1.3, 0.09 * exp + 0.5)
+    lo_margin = max(1.4, 0.10 * exp + 0.5)
+    shortest = max(0.25, exp - lo_margin)
+    longest = exp + hi_margin
     return max(0.0, shortest - seconds, seconds - longest)
 
 
@@ -207,26 +246,66 @@ class Reader:
         self.voice = Vieneu(mode="v3turbo", precision=settings["precision"], threads=settings["threads"])
         self.sample_rate = int(getattr(self.voice, "sample_rate", 48000))
 
-    def say(self, text: str):
-        """One sentence. Said again when its length cannot be right, keeping the best."""
+    def _infer_once(self, text: str, max_chars: int):
         import numpy as np
 
+        sound = self.voice.infer(
+            text=text,
+            voice=self.settings["voice"],
+            max_chars=max_chars,
+            silence_p=0.15,
+        )
+        sound = np.asarray(sound, dtype=np.float32).reshape(-1)
+        if not len(sound) or not np.isfinite(sound).all() or abs(sound).max() < 0.005:
+            return None
+        return sound
+
+    def _say_direct(self, text: str, max_chars: int, tries: int):
         best, best_off = None, float("inf")
-        for _ in range(3):
-            sound = self.voice.infer(
-                text=text,
-                voice=self.settings["voice"],
-                max_chars=self.settings["max_chars"],
-                silence_p=0.15,
-            )
-            sound = np.asarray(sound, dtype=np.float32).reshape(-1)
-            if not len(sound) or not np.isfinite(sound).all() or abs(sound).max() < 0.005:
+        for _ in range(tries):
+            sound = self._infer_once(text, max_chars)
+            if sound is None:
                 continue
             off = odd_length(text, len(sound) / self.sample_rate)
             if off < best_off:
                 best, best_off = sound, off
             if not off:
                 break
+        return best, best_off
+
+    def say(self, text: str):
+        """One sentence. Retries when its length cannot be right, splitting long text on fallback."""
+        import numpy as np
+
+        max_chars = self.settings["max_chars"]
+        best, best_off = self._say_direct(text, max_chars, tries=2)
+        if best is not None and not best_off:
+            return best, 0.0
+
+        # Long/repetitive chunks often keep looping on the same prompt; split smaller on fallback.
+        parts = split_long_block(text, max(45, len(text) // 2 + 10)) if len(text) >= 60 else [text]
+        if len(parts) > 1:
+            joined: list = []
+            part_offs: list[float] = []
+            pause = np.zeros(round(0.25 * self.sample_rate), dtype=np.float32)
+            for idx, part in enumerate(parts):
+                p_sound, p_off = self._say_direct(part, max_chars, tries=2)
+                if p_sound is None:
+                    joined = []
+                    break
+                if idx:
+                    joined.append(pause)
+                joined.append(p_sound)
+                part_offs.append(p_off)
+            if joined:
+                combined_off = sum(part_offs)
+                if combined_off < best_off:
+                    return np.concatenate(joined), combined_off
+        else:
+            extra, extra_off = self._say_direct(text, max_chars, tries=1)
+            if extra is not None and extra_off < best_off:
+                best, best_off = extra, extra_off
+
         if best is None:
             raise RuntimeError(f"the voice made no sound for {text[:60]!r}")
         return best, best_off

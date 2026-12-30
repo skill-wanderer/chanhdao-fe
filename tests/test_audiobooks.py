@@ -117,6 +117,10 @@ class Words(unittest.TestCase):
         self.assertGreater(generator.odd_length(sentence, 0.5), 0)
         self.assertGreater(generator.odd_length(sentence, 30), 0)
         self.assertEqual(generator.odd_length("Website: https://www.example.com.", 8), 0)
+        self.assertGreater(generator.odd_length(" ".join(["chữ"] * 50), 24.0), 0)
+        self.assertGreater(generator.odd_length(" ".join(["chữ"] * 35), 13.5), 0)
+        self.assertGreater(generator.odd_length(" ".join(["chữ"] * 40), 9.0), 0)
+        self.assertEqual(generator.odd_length("Có 1000 năm chánh pháp và 10.000 năm mạt pháp.", 4.0), 0)
 
     def test_signature_examples_from_amazon(self) -> None:
         when = datetime(2013, 5, 24, tzinfo=timezone.utc)
@@ -214,6 +218,82 @@ class Reading(Folder):
         self.batch()
         self.assertEqual(self.states(), {"mot/a": "ready"})
         self.assertEqual(self.said()[before:], sentences[before - 1 :])
+
+    def test_long_repeating_chunk_splits_on_retry(self) -> None:
+        long_line = "Đây là một câu dài có chữ lặp lại rất nhiều lần, nên cần phải chia đôi để đọc."
+        self.assertGreaterEqual(len(long_line), 60)
+        self.write_library({"mot/a": f"<p>{long_line}</p>"})
+        output = self.batch()
+        self.assertEqual(self.states(), {"mot/a": text.READY})
+        self.assertNotIn("LISTEN", output)
+        said = self.said()
+        self.assertEqual(said.count(long_line), 2)
+        self.assertGreater(len(said), 2)
+
+    def test_surgical_repair_only_resynthesizes_bad_chunk(self) -> None:
+        import numpy as np
+
+        repair = load_script("repair-audiobooks")
+        middle = (
+            "Đây là câu ở giữa rất dài để thử nghiệm việc sửa chữa từng đoạn cũ trong sách nói, "
+            "và khi sửa xong thì nó sẽ được cắt nhỏ ra cho gọn gàng, không làm ảnh hưởng hai đoạn kia."
+        )
+        self.assertGreater(len(middle), 140)
+        self.write_library({"mot/a": f"<p>Đoạn một ngắn gọn.</p><p>{middle}</p><p>Đoạn ba kết thúc.</p>"})
+        self.batch("--max-chars", "280")
+        self.assertEqual(self.states(), {"mot/a": text.READY})
+
+        mp3 = self.audio / "mot" / "a.mp3"
+        times_path = self.audio / "mot" / "a.timestamps.json"
+        times = text.read_times(times_path)
+        self.assertEqual(len(times["chunks"]), 3)
+        sr = times["sample_rate"]
+        ffmpeg = text.find_ffmpeg()
+        pcm = np.frombuffer(
+            subprocess.check_output([ffmpeg, "-v", "error", "-i", str(mp3), "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"]),
+            dtype=np.float32,
+        )
+        c1, c2 = times["chunks"][1], times["chunks"][2]
+        s0, s1 = round(c1["start"] * sr), round(c2["start"] * sr)
+        bad_len = round(24.0 * sr)
+        pause_n = round(0.55 * sr)
+        bad_wave = (0.3 * np.sin(np.arange(bad_len) / 30)).astype(np.float32)
+        corrupt = np.concatenate([pcm[:s0], bad_wave, np.zeros(pause_n, dtype=np.float32), pcm[s1:]])
+        tmp_f32 = self.folder / "corrupt.f32"
+        tmp_f32.write_bytes(corrupt.tobytes())
+        subprocess.run(
+            [ffmpeg, "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", str(tmp_f32), "-ac", "1", "-b:a", "48k", str(mp3)],
+            check=True,
+        )
+        shift = (bad_len + pause_n - (s1 - s0)) / sr
+        c1["end"] = round(c1["start"] + 24.0, 3)
+        c2["start"] = round(c2["start"] + shift, 3)
+        c2["end"] = round(c2["end"] + shift, 3)
+        times["duration"] = round(len(corrupt) / sr, 3)
+        times_path.write_text(json.dumps(times, ensure_ascii=False, indent=2), encoding="utf-8")
+
+        said_path = self.folder / "said.txt"
+        said_path.unlink(missing_ok=True)
+        output = self.run_script("repair-audiobooks.py", "--workers", "1")
+        self.assertIn("REPAIRED mot/a: 1 chunk(s)", output)
+        said = self.said()
+        self.assertGreaterEqual(len(said), 2)
+        self.assertNotIn("Đoạn một ngắn gọn.", said)
+        self.assertNotIn("Đoạn ba kết thúc.", said)
+        self.assertEqual(self.states(), {"mot/a": text.READY})
+
+        repaired = text.read_times(times_path)
+        self.assertGreaterEqual(len(repaired["chunks"]), 4)
+        self.assertLess(repaired["duration"], times["duration"] - 5.0)
+        for prev, curr in zip(repaired["chunks"], repaired["chunks"][1:]):
+            self.assertGreaterEqual(curr["start"], prev["end"])
+        for chunk in repaired["chunks"]:
+            self.assertFalse(repair.needs_repair(chunk)[0], chunk)
+
+        # Idempotent: running repair again does not re-synthesize anything.
+        before = len(self.said())
+        self.assertIn("No chunks need repair.", self.run_script("repair-audiobooks.py", "--workers", "1"))
+        self.assertEqual(len(self.said()), before)
 
     def test_without_a_voice_it_says_so_and_ends(self) -> None:
         (self.folder / "no-voice").touch()

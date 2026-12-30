@@ -21,7 +21,7 @@ const navLinks = [
   { label: 'Pháp tập', to: '/phap-quyen' },
   { label: 'Thư viện', to: '/thu-vien' },
   { label: 'Pháp Lộ', to: '/phap-lo' },
-  { label: 'Thiện Thư', to: '/thien-thu' },
+  { label: 'Tri ân', to: '/tri-an' },
   { label: 'Giới thiệu', to: '/gioi-thieu' },
   { label: 'Góp ý', to: '/feedback' },
   { label: 'Liên hệ', to: '/lien-he' },
