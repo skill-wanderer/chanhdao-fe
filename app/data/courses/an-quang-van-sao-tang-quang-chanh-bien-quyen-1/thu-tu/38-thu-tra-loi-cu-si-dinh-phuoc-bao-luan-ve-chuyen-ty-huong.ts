@@ -1,0 +1,12 @@
+export default {
+  slug: '38-thu-tra-loi-cu-si-dinh-phuoc-bao-luan-ve-chuyen-ty-huong',
+  title: '38. Thư trả lời cư sĩ Đinh Phước Bảo luận về chuyện tý hương',
+  content: `
+<p>Tý hương là đốt hương trên cánh tay. Linh Phong lão nhân (tổ Ngẫu Ích) mỗi ngày trì hai kinh Lăng-nghiêm và Phạm Võng, vì thế từng đốt hương nhiều lần. Ấy là vì hết thảy chúng sanh không ai chẳng yêu tiếc thân mình, quý báu gìn giữ thân mình, lại giết thân kẻ khác, ăn thịt, tâm càng vui sướng. Đối với chính mình, muỗi đốt, gai đâm liền cảm thấy khó thể chịu đựng được. Trong các kinh Đại thừa như Pháp Hoa, Lăng-nghiêm, Phạm Võng... đức Như Lai xưng tán khổ hạnh, dạy đốt thân, đốt cánh tay hay ngón tay cúng dường chư Phật nhằm đối trị tâm tham và tâm yêu tiếc bảo trọng tự thân. Trong sáu ba-la-mật, cách này thuộc về bố thí độ, vì bố thí có nội ngoại bất đồng, ngoại là quốc thành, vợ con; nội là đầu, mắt, tủy, não.</p>
+<p>Thắp hương đốt thân đều gọi là xả, cần phải chí thành, khẩn thiết, ngưỡng mong tam bảo gia bị, chỉ mong mình lẫn người nghiệp tiêu tuệ rạng, tội diệt phước tăng (nói “mình lẫn người” nghĩa là dù thật sự vì mình, nhưng lại nên đem công đức này hồi hướng pháp giới chúng sanh, nên nói là mình lẫn người). Tâm trọn chẳng mảy may vì cầu tiếng tăm và cầu phước lạc nhân thiên thế gian, chỉ vì thượng cầu Phật đạo, hạ hóa chúng sanh mà hành thì công đức vô lượng vô biên chẳng thể nghĩ bàn. Ấy gọi là “tam luân thể không, tứ hoằng phổ nhiếp”<sup>(1)</sup>. Công đức do tâm nguyện nên rộng lớn, quả báo do tâm nguyện nên nhanh chóng đạt được. Nếu vì tâm chuộng hư danh, hoặc mong cầu chấp trước rồi bắt chước thực hiện cái hạnh trừ chấp trước thì đừng nói là đốt tý hương, dẫu có đốt sạch toàn thân cũng chỉ là khổ hạnh vô ích!</p>
+<p>Do tâm chấp trước, ý niệm cầu danh dự nên đã không hiểu nổi ý chỉ tam luân thể không, mà cũng chẳng có cái tâm tứ hoằng phổ nhiếp. Biến pháp phá trừ thân kiến của Như Lai thành tăng thân kiến<sup>(2)</sup> thêm kiên cố. Tội phước do tâm phân định, quả báo do tâm mà khác. Vì thế, kinh Hoa Nghiêm nói: <em>“Ngưu ẩm thủy thành nhũ, xà ẩm thủy thành độc. Trí học chứng Niết-bàn, ngu học tăng sanh tử”</em> (Bò uống nước thành sữa, rắn uống nước thành nọc. Trí học chứng Niết-bàn, ngu học thêm sanh tử).</p>
+<hr>
+<p><sup>(1)</sup> Tam luân thể không, tứ hoằng phổ nhiếp: Tam luân thể không là người thí, người nhận, vật được thí thể đều không; tứ hoằng phổ nhiếp là bao gồm trọn vẹn bốn hoằng thệ nguyện.</p>
+<p><sup>(2)</sup> Thân kiến: chấp thân này thật có.</p>
+`,
+}

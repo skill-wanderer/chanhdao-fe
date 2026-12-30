@@ -1,0 +1,8 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-trieu-tri-van-thu-thu-nhat',
+  title: 'Thư trả lời cư sĩ Triệu Trí Vân (thư thứ nhất)',
+  content: `
+<p>Trước hôm ông gởi thư đến ba ngày, bảo trưởng và hương lão đã gởi thư đến, cho biết họ đã dẹp Thánh Lượng Hội, 200 đồng dùng làm quỹ cho trường học, ba gian phòng ngoài cửa đã giao cho từ đường. Chuyện này nếu không có ông đến, sẽ vĩnh viễn là chốn công sở để uống rượu ăn thịt! Lòng người quá xấu, đến nỗi tai họa liên tiếp. Nay ruộng lúa mạch không mong thu hoạch được, vẫn cần mọi người cùng niệm Nam-mô Quán Thế Âm Bồ-tát để cầu mưa ngọt mau tuôn xuống. Nếu không, nước ao đã không có, nước giếng cũng giảm, sẽ chết khát. Nếu thật sự chí thành thì sẽ có mưa để mong sớm gieo trồng vụ mùa thu, vẫn chưa đến nỗi vụ mùa thu chẳng trông mong được. Nếu không, đã hai năm mất mùa, người ta dựa vào đâu để sống sót?</p>
+<p>Trong ngày 13, tôi đã bảo Hoằng Hóa Xã gởi mười gói Văn Sao. Mỗi gói gồm hai bộ, vẫn chưa đủ một bưu kiện, do vậy kèm thêm một quyển Liễu Phàm Tứ Huấn. Sách ấy văn lẫn lý viên mãn tột bậc chu đáo, là sách mà hết thảy mọi người đều nên đọc kỹ. Hôm trước Trí Tuấn cũng gởi thư đến, nói cha ông ta từng tu tập theo ngoại đạo, trước kia ông ta cũng học theo. Về sau đọc các kinh sách do tôi gởi, bèn chẳng học pháp ấy nữa, nhưng hãy còn qua lại, hãy nên dần dần xa lìa. Hiện thời giá giấy đắt tột bậc, giấy in sách báo lúc rẻ nhất là 2 đồng 3 cắc một xấp (một xấp gồm 506 tờ), nay đã hơn 5 đồng, mà giá mỗi ngày một tăng vọt lên. Hãy nên quý trọng gìn giữ kinh sách. Nếu không, mai sau sợ chẳng đủ sức có được nữa. Đối với người được tặng sách, hãy nên nói lời này, lại cần phải cung kính chớ nên khinh nhờn!</p>
+`,
+}

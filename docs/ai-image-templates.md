@@ -15,6 +15,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Kinh Vô Lượng Thọ Giảng Giải, Quyển 1–19 (Tịnh Không) | one shared cover for all nineteen volumes |
 | Bát Nhã Tâm Kinh Lược Giảng, Chứng Đạo Ca Thiển Thích, Kinh Địa Tạng Thiển Thích, Quê Hương Cực Lạc (Tuyên Hóa) | art added |
 | Tịnh Độ Đại Kinh Giải Diễn Nghĩa (both translations), A Di Đà Kinh Sớ Sao Diễn Nghĩa, Cảm Ứng Thiên, Thập Thiện (80 tập), Khai Thị Kinh Kim Cang, Vấn Đáp Học Phật, Tuyển Chọn Vấn Đáp, Kinh Vô Lượng Thọ (Singapore and Tinh Hoa), Địa Tạng Huyền Nghĩa, Bát Nhã Tâm Kinh, Tịnh Tông Nhập Môn, Bài Văn Sám Hối (Tịnh Không) | plain stand-ins, to be replaced |
+| Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | plain stand-ins, to be replaced |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -854,5 +855,91 @@ clearing behind them into a faint round halo of light.
 Text, exactly, elegant serif, gold: at the top "BÀI VĂN PHÁT NGUYỆN SÁM HỐI" and below it
 "Với tất cả oan gia trái chủ"; at the bottom
 "Pháp sư Tịnh Không".
+No people, no watermark, no logo, no other text.
+```
+
+## Ấn Quang Pháp Sư Văn Sao Tăng Quảng Chánh Biên – Quyển 1 to 4 – Ấn Quang Đại Sư
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/an-quang-van-sao-tang-quang-chanh-bien.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep cinnabar silk (#38100e to #68221a) background, soft light, calm, generous empty space.
+Subject: a writing brush and an ink stone beside a stack of letters tied with
+silk cord, one lotus rising behind them.
+Text, exactly, elegant serif, gold: at the top "ẤN QUANG VĂN SAO" and below it "Tăng Quảng Chánh Biên"; below the picture, above the empty bottom band,
+"Ấn Quang Đại Sư".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text. The letters carry no writing.
+```
+
+## Ấn Quang Pháp Sư Văn Sao Tục Biên – Quyển 1 to 3 – Ấn Quang Đại Sư
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/an-quang-van-sao-tuc-bien.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep pine green (#16221b to #2a3e2e) background, soft light, calm, generous empty space.
+Subject: a small island hermitage by the sea at dusk, one window lit, a pine
+branch in the foreground.
+Text, exactly, elegant serif, gold: at the top "ẤN QUANG VĂN SAO" and below it "Tục Biên"; below the picture, above the empty bottom band,
+"Ấn Quang Đại Sư".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text.
+```
+
+## Ấn Quang Pháp Sư Văn Sao Tam Biên – Quyển 1 to 5 – Ấn Quang Đại Sư
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/an-quang-van-sao-tam-bien.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep night blue (#141a2a to #26304a) background, soft light, calm, generous empty space.
+Subject: sheets of letter paper drifting down like lotus petals over a calm
+lake under a full moon.
+Text, exactly, elegant serif, gold: at the top "ẤN QUANG VĂN SAO" and below it "Tam Biên"; below the picture, above the empty bottom band,
+"Ấn Quang Đại Sư".
+Keep the bottom 280 px calm and free of text and detail: the site prints the
+volume number there.
+No people, no watermark, no logo, no other text. The paper carries no writing.
+```
+
+## Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ – Ấn Quang Đại Sư
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/an-quang-van-sao-tam-bien-bo.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep teal (#0e2124 to #1c3e42) background, soft light, calm, generous empty space.
+Subject: loose letters being gathered into one thread-bound volume, a white
+magnolia branch beside it.
+Text, exactly, elegant serif, gold: at the top "ẤN QUANG VĂN SAO" and below it "Tam Biên Bổ"; at the bottom
+"Ấn Quang Đại Sư".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Dạy Tốt Con Cái – Ấn Quang Đại Sư
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/day-tot-con-cai.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art, fine gold line
+work on a deep plum (#261424 to #462642) background, soft light, calm, generous empty space.
+Subject: an opened lotus and a small bud on neighbouring stems above calm
+water, a warm oil lamp beside them.
+Text, exactly, elegant serif, gold: at the top "DẠY TỐT CON CÁI" and below it "Giáo dục trong gia đình"; at the bottom
+"Ấn Quang Đại Sư".
 No people, no watermark, no logo, no other text.
 ```

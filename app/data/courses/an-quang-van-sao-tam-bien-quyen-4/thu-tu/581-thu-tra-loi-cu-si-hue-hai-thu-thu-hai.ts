@@ -1,0 +1,8 @@
+export default {
+  slug: '581-thu-tra-loi-cu-si-hue-hai-thu-thu-hai',
+  title: '581. Thư trả lời cư sĩ Huệ Hải (thư thứ hai)',
+  content: `
+<p>Nhận được thư đầy đủ. Ông nói đến bệnh cũ, chắc đã lành hẳn rồi. Đã nhận được hối phiếu, đừng lo. Sự vãng sanh của Không Tam tuy kỳ lạ, nhưng thật ra hết sức bình thường, chẳng có mảy may lạ lùng đặc biệt gì, như người trở về nhà, hễ muốn đi liền đi. Nếu trước hết chẳng quét dọn tâm địa cho sạch sẽ thì sẽ bị nghiệp lôi kéo, chính mình cũng chẳng thể làm chủ được mảy may nào, chỉ đành theo nó đi. Chuyện ấy nếu là thật thì ngài Đế Nhàn và sư Đàm Hư sẽ tự ghi chép để làm rạng rỡ môn đình, chẳng cần đến ông và tôi nhọc lòng lo thay cho họ.</p>
+<p>Còn đối với chuyện cưới gả của con cái hiện thời thì một khi nó đã tự quyết định, chỉ đành thuận theo nó. Nếu không, sau này bọn chúng chắc sẽ buông lời oán trách. Tuy nói là “không thốt ra lời oán trách nào”, nhưng một mai tình yêu gần cạn thì những kẻ ly hôn, đi lấy người khác chẳng biết số đến bao nhiêu! Nước nhà sắp hưng thịnh thì luân thường, kỷ cương ắt sẽ chấn hưng; nước nhà sắp suy bại ắt luân thường, kỷ cương sẽ lỏng lẻo, bỏ phế. Đã chẳng nói gì đến luân thường, kỷ cương thì còn nói gì đến gia giáo nữa? Gia giáo (giáo dục trong gia đình) đã không có thì đất nước há có người hiền được ư? Đấy là một điều đại bất hạnh cho nước ta. Nếu chuyện con cái đã xong xuôi rồi thì hãy để mặc cho chúng nó tự chủ trương nhằm chống đỡ thể diện theo kiểu mới của bọn chúng, còn chúng ta hãy chuyên tâm niệm Phật để tu pháp môn cũ kỹ của chúng ta thì đôi bên đều được thoải mái, ngõ hầu chẳng đến nỗi phải lo lắng quá sức về chuyện con cái để rồi đại sự sanh tử của chính mình xôi hỏng bỏng không!</p>
+`,
+}

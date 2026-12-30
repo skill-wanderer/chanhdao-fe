@@ -1,0 +1,12 @@
+export default {
+  slug: 'phu-luc',
+  title: 'Phụ lục',
+  content: `
+<p>Cổ nhân nói: “Bá Di, Thúc Tề<sup>(1)</sup> tuy hiền, nhưng do được Phu tử nhắc đến mà thêm nổi tiếng; Nhan Uyên tuy chăm học, nhưng do bám vào đuôi ngựa ký<sup>(2)</sup> mà hạnh thêm rạng.” Đức Sâm khổ não khôn xiết, hạnh lẫn học đều thiếu, nếu không được lão nhân Ấn nhiếp thọ, nâng đỡ, quả thật chẳng biết sẽ đặt chân nơi đâu, huống là bàn đến những chuyện chi khác! Mà cũng là nhờ các vị tăng tục để lọt mắt xanh<sup>(3)</sup> thương xót, chứ nào phải chỉ riêng mình lão nhân gia bị mà được như thế! Ngẫu nhiên có ghi chép, viết lách thì quê kệch, không ra hồn, lời lẽ thiếu thứ tự, nào kham lưu truyền trong cõi đời kẻo gai mắt nhã của người khác. Nhưng do cư sĩ Tra Tân Thần gởi thư thuật tình huống sanh Tây của cư sĩ Hứa Chỉ Tịnh, lão nhân liền gởi thư bảo Đức Sâm ghi thuật chuyện ấy để đính kèm vào cuối bộ Văn Sao Tục Biên. Do vậy tuân theo mạng lệnh ấy, ghi lại đôi lời về những sự thật, tình hình rõ ràng liên quan đến pháp yếu để tạo thành phần Phụ Lục, rồi trình lên lão nhân giám định, đã được ngài chấp thuận mới dám bám vào đuôi ngựa ký để nhờ đó được lưu truyền rộng rãi. Nếu nói muốn nối gót lão nhân hoằng tuyên pháp đạo thì tôi chẳng dám, chỉ là nương từ quang của lão nhân ngõ hầu những sự thực được ghi chép sẽ truyền bá xa gần khiến cho người ta tin ngay chẳng ngờ mà thôi!</p>
+<p class="text-right"><em>Khổ não tỳ-kheo Đức Sâm kính cẩn viết</em></p>
+<hr>
+<p><sup>(1)</sup> Bá Di và Thúc Tề đều là con vua nước Cô Trúc (nay thuộc thành phố Đường Sơn, tỉnh Hà Bắc) cuối đời Thương. Bá Di là con cả, Thúc Tề là con trai thứ ba. Lúc vua Cô Trúc còn sống, tính truyền ngôi cho Thúc Tề. Sau khi cha chết, Thúc Tề lại nhường ngôi cho anh, Bá Di không chịu, bỏ nước trốn đi. Thúc Tề cũng không chịu làm vua, trốn theo anh sang đất nhà Chu dưỡng lão. Khi Chu Vũ Vương (Cơ Phát) hưng binh diệt Trụ, Bá Di và Thúc Tề ra cản đầu ngựa để khuyên can, nhưng Vũ Vương không nghe. Sau khi Trụ Vương tự vẫn, Bá Di lẫn Thúc Tề thề không ăn gạo thóc của nhà Chu, sống ẩn dật trong núi Thủ Dương, hái rau rừng để ăn. Sau có người bảo rau rừng mọc trên đất Chu thì cũng là tài sản của nhà Chu, họ liền nhịn đói đến chết.</p>
+<p><sup>(2)</sup> Ký là thiên lý mã, tức giống ngựa theo truyền thuyết một ngày đi được ngàn dặm.</p>
+<p><sup>(3)</sup> Theo Tấn Thư, Nguyễn Tịch có cặp mắt đặc biệt, khi nể trọng ai thì nhìn bằng cặp mắt xanh, khi khinh rẻ ai thì nhìn bằng cặp mắt trắng. Do đó cổ văn thường dùng chữ “thùy thanh” (để lọt mắt xanh) với ngụ ý đặc biệt tôn trọng.</p>
+`,
+}

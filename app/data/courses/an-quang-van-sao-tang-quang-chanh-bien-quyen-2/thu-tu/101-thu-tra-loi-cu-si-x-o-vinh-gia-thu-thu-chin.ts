@@ -1,0 +1,8 @@
+export default {
+  slug: '101-thu-tra-loi-cu-si-x-o-vinh-gia-thu-thu-chin',
+  title: '101. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ chín)',
+  content: `
+<p>Trong thư gởi đến, những điều ông viết đều từ sự suy xét những tập khí nơi thân tâm của chính mình, khôn ngăn mừng rỡ, cảm động. Nhưng ở địa vị phàm phu, tuy không thể không có bệnh, nhưng cũng chẳng nên mặc kệ không trị. Cách chữa trị ít tốn sức nhất lại được lợi nhiều là lấy ngay bệnh làm thuốc, lấy ngay bệnh làm thuốc thì bệnh chẳng làm phiền rộn mình được. Như cái bệnh yêu thương con cái quyết chẳng thể đoạn được thì chẳng ngại gì lấy ngay lòng yêu thương đó làm gốc, muốn cho con cái lúc sống làm người chân chánh, lúc chết sanh về Tịnh độ. Yêu thương như vậy chính là dùng phàm tình thế gian để thành tựu thánh quả xuất thế gian. Nếu chẳng khéo dùng lòng yêu thương, mặc lòng dung dưỡng thói kiêu căng còn hơn giết con trăm ngàn vạn ức vô lượng vô biên lần. Đất nước diệt vong, nhân dân điêu đứng đều vì những bậc cha mẹ chẳng hiểu sự việc này ấp ủ thành. Chẳng đáng buồn ư?</p>
+<p>Công khóa mỗi ngày hồi hướng mỗi mỗi đều vì pháp giới chúng sanh. Nếu làm công khóa này vì chuyện này, công khóa kia vì chuyện kia, tuy không phải là không được, nhưng cần phải có cái nguyện hồi hướng rộng khắp thì mới tương ứng với ba thứ hồi hướng. Ba thứ hồi hướng thì một là hồi hướng chân như thật tế, tâm tâm khế hợp; hai là hồi hướng Phật Quả Bồ-đề, niệm niệm viên mãn; ba là hồi hướng pháp giới chúng sanh cùng sanh Tịnh độ. Mỗi người ai nấy có chí, ai nấy có nghiệp (nghiệp là thức nghiệp), cứ tùy duyên tùy phận là được rồi, bất tất mọi người đều phải giống nhau.</p>
+`,
+}

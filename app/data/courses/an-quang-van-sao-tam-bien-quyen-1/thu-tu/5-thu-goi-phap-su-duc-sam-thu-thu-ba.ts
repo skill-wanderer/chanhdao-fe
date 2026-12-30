@@ -1,0 +1,8 @@
+export default {
+  slug: '5-thu-goi-phap-su-duc-sam-thu-thu-ba',
+  title: '5. Thư gởi pháp sư Đức Sâm (thư thứ ba)',
+  content: `
+<p>Lúc này dường như chẳng mệt mỏi giống như lúc sáng sớm, chắc là chưa đến nỗi chết ngay, nhưng cố nhiên không thể tránh khỏi cái chết được. Hãy nên bảo những người quen biết: “Quang chết rồi thì vẫn vì chính mình mà niệm Phật như thường lệ, chẳng cần phải niệm cho Quang!” Vì sao vậy? Do nếu vẫn chẳng vì chính mình mà niệm, cứ niệm cho Quang thì cũng chẳng giúp được gì. Nếu thật sự vì chính mình mà niệm, chẳng niệm cho Quang, hóa ra Quang lại được lợi ích lớn lao. Vì thế, bất luận người nào, chuyện nào, đều phải sốt sắng thực hiện nơi chỗ có lợi ích lớn lao thì hết thảy những chuyện sáo rỗng, những thứ giả vờ bên ngoài đều trở thành công đức chân thật; người chân thật mới là đệ tử Phật. Quang thấy một vị đại lão chết đi, một người viết bài tán dương di ảnh như sau: “Bậc đại hùng cao cả xuất hiện trong thế gian.” Lại có một đệ tử viết tiểu sử cho thầy là Ngọc Trụ có câu: “Hạnh ngài bằng với hạnh của ngài Vĩnh Minh, há chẳng phải là hậu thân của Vĩnh Minh ư?” Quang phê rằng: “Đem phàm lạm thánh, tội chẳng thể tha!”</p>
+<p>Sư Ngọc Trụ tuy tốt đẹp, nhưng sao lại có thể tán dương như vậy được? Nếu sư Ngọc Trụ biết, chắc sẽ đau lòng ứa lệ! Phật pháp tốt đẹp bị thói “ham danh ghét thật” làm hư hỏng hết. Chúng ta chẳng thể uốn nắn thói tệ đương thời, nào dám theo mọi người góp phần náo nhiệt gom lấy đống phân, khiến cho hết thảy mọi người vì mình mà gom góp cho thật nhiều ư? Những tưởng để tiếng thơm trăm đời, nào ngờ quả thật đã để lại tiếng xấu muôn năm! Quang không có thật đức, nếu ca tụng, tán dương Quang tức là đã gom đống phân lớn đắp lên đầu Quang, mong hãy nói với hết thảy những người hữu duyên vậy.</p>
+`,
+}

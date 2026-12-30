@@ -1,0 +1,10 @@
+export default {
+  slug: '686-thu-tra-loi-cu-si-trac-tri-lap-thu-thu-ba',
+  title: '686. Thư trả lời cư sĩ Trác Trí Lập (thư thứ ba)',
+  content: `
+<p>Nhận được thư, biết ông lại mất một đứa con, đau lòng thở dài sườn sượt! Tuy nhiên, người hiểu lý quyết chẳng vì cảnh ngộ của chính mình mà bảo “đạo trời vô tri, Phật pháp chẳng linh!” Chúng ta từ vô lượng kiếp đến nay đã tạo đủ thứ ác nghiệp, làm sao kết liễu được? Cái quả xưa kia đã chín, cái nhân ngày nay còn chưa chín, há nên vì con cái lần lượt chết mà bảo là “không có nhân quả”.</p>
+<p>Hơn nữa, ông là phàm phu sát đất mong được liễu sanh thoát tử ngay trong đời này, nếu chẳng có cảnh khổ bức bách sẽ rất khó thành tựu cái tâm “ưa tịnh, chán uế” chân thật! Sanh, già, bệnh, chết, yêu thương phải chia lìa, oán ghét mà cứ phải gặp gỡ, mong cầu chẳng được toại nguyện, ngũ ấm lừng lẫy, tám nỗi khổ ấy cùng nung nấu, những ai có chí khí quyết chẳng sanh tâm tham luyến ràng buộc thế giới này.</p>
+<p>Nhưng đã làm người trong thế gian, cũng quyết chớ nên vứt bỏ những chuyện mình đáng nên làm, cứ một mực mang quan niệm yếm thế. Chẳng do chuyện này mà tấn đức tu nghiệp, lại ngược ngạo sanh lòng oán hận, tức là cái tâm vẫn còn có ý niệm kiêu căng. Ngay từ chuyện này, đủ thấy rằng ông là kẻ khí lượng hẹp nhỏ, chưa thể gánh vác đạo “hành xử thuận theo địa vị” của thánh nhân thế gian, huống là vô thượng đại đạo muốn phổ độ hết thảy chúng sanh cùng sanh về Tây Phương liễu sanh thoát tử ư? Bởi lẽ, kiến thức ấy hoàn toàn là kiến thức của kẻ chưa hề nghe tới đại đạo thế gian xuất thế gian vậy.</p>
+<p>Qua tướng trạng lúc chết của cháu Chuẩn, dường như nó sẵn có túc căn. Ông hãy nên vì chuyện này mà hiểu sâu xa rằng “nhân quả quyết chẳng luống uổng”. Nếu ông không biết niệm Phật, làm sao Hiền Chuẩn có được tướng tốt lành khi lâm chung ấy? Cũng như chẳng biết: Nếu không có nỗi đau đớn này để đâm một nhát vào cái tâm thương yêu đắm đuối con cái của vợ chồng ông thì làm sao mong thành tựu được cái tâm chán lìa Sa-bà hòng đạt được đại lợi ích quyết định vãng sanh?</p>
+`,
+}

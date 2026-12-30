@@ -1,0 +1,10 @@
+export default {
+  slug: '3-van-so-dung-trong-phat-that-nham-gieo-phuoc-tang-tho',
+  title: '3. Văn sớ dùng trong Phật thất nhằm gieo phước, tăng thọ',
+  content: `
+<p>Nép trông: Phật, trời che chở khắp, chỉ cần hễ cảm đều liền thông, biển pháp vô biên, chỉ có cạn lòng thành thì mới được lợi ích. Kính cẩn kêu cầu bậc sẵn lòng từ mênh mông rủ lòng soi xét.</p>
+<p>Nay có chùa… tại danh sơn… ở huyện… tỉnh… thuộc Nam Thiệm Bộ Châu trong tứ thiên hạ, phụng hành di giáo của đức Thích-ca Như Lai, chủ tu pháp sự công đức là sa-môn… nay do tín nam (tín nữ) cư trụ tại xóm… làng… huyện... tỉnh… thờ Phật tu nhân mà thiết lập đạo tràng Phật thất nhằm gieo phước, tăng thọ. Tín nam (tín nữ)… vốn sanh nhằm giờ… ngày… tháng… năm…, nay tròn… tuổi, ngày hôm nay đã suất lãnh toàn thể gia quyến tốt lành, rửa tay thắp hương, nhất tâm quy mạng trước các tòa sen vàng báu của Giáo chủ Sa-bà Thích-ca Văn Phật, Giáo chủ Cực Lạc Vô Lượng Thọ Phật, thập phương tam thế vô tận tam bảo. Nguyện dõi mắt sen, xét soi tấm lòng tha thiết ngưỡng vọng.</p>
+<p>Tha thiết nghĩ: Đệ tử lạm sanh nhằm thời hưng thịnh, thẹn dự vào loài người, thiện căn nhỏ yếu, chưa biết phương hướng xuất thế. Lỗi cũ quá nhiều, nẻo tu nhân mê muội đã lâu. Lại còn được trời che, đất chở, thầy dạy, cha mẹ sanh thành, chịu ân lớn vượt trỗi hư không, báo ân ít còn hơn mảy giọt. Nếu chẳng gieo lòng thành nơi tam bảo, làm cách nào báo khắp bốn ân? Do vậy, kính cẩn ngay trong hôm nay, cung kính về chùa… mở đạo tràng niệm Phật nhằm gieo phước, tăng thọ trong suốt bảy ngày, cậy nhờ sư tăng giới đức xưng dương thánh hiệu Vô Lượng Thọ Phật, dâng cỗ chay sáu vị thơm tho cúng dường thường trụ tam bảo.</p>
+<p>Sáu thời ức niệm, bảy ngày tu ròng, nhóm họp công đức chuyên cầu núi tội sụp đổ, biển nghiệp khô ran, thọ ngày càng tăng, phước tự trời ban xuống. Quyến thuộc hiện tại đều hưởng ngũ phước để vun bồi nhân thù thắng, họ hàng, thân thuộc trong quá khứ đều nương theo lòng từ của Phật để sanh về Tịnh độ. Báo trọn bốn ân, giúp khắp ba cõi. Pháp giới hữu tình cùng viên mãn chủng trí <em>(phần dưới lược đi)</em>.</p>
+`,
+}

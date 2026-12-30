@@ -1,0 +1,10 @@
+export default {
+  slug: '121-thu-goi-ban',
+  title: '121. Thư gởi bạn',
+  content: `
+<p>Phàm là thiện tri thức, nhất cử nhất động đều có liên quan đến huệ mạng của Như Lai và thiện căn của chúng sanh, chứ không phải chỉ lên tòa thuyết pháp mới là hoằng pháp lợi sanh mà thôi. Tôi đọc bộ Tục Truyền Đăng Lục<sup>(1)</sup>, thấy thiền sư Đầu Tử Ngung có đại trí tuệ, có đại bản lãnh, lên tòa đoái nhìn chung quanh khiến cho Phú Trịnh Công ngay khi đó biết chỗ chỉ quy, từ ấy tận lực tham cứu, thành tựu nhanh chóng. Nhưng do thiền sư có đến hơn mười người gánh theo hành lý khiến cho quan Tư Mã Ôn Công<sup>(2)</sup> muốn đến gặp thiền sư nhưng nửa đường dừng lại, rốt cuộc cả đời làm kẻ đứng ngoài cửa đối với đại pháp của Như Lai và bổn tánh của chính mình. Nếu như thiền sư Ngung một trượng, một bát, chưa chắc Ôn Công đã kém Trịnh Công, nhưng Ôn Công lo thổi lông tìm vết, tự đánh mất lợi ích lớn lao. Thiền sư Ngung dùng đồ vật quá nhiều, tổn phước điền của đại chúng, có trách nhiệm với pháp đạo, xin hãy coi gương ấy.</p>
+<hr>
+<p><sup>(1)</sup> Gồm 36 quyển, do ngài Viên Cực Cư Đảnh soạn vào đời Minh để tiếp theo bộ Cảnh Đức Truyền Đăng Lục, chép phổ hệ truyền thừa của nhà Thiền từ môn nhân đời thứ 10 của tổ Huệ Năng đến đời thứ 20, chú trọng ghi lại những câu thoại đầu, chỉ chép sơ sài sự tích, tổng cộng gồm 1.203 vị. Sự tích các vị này lấy từ các sách Ngũ Đăng Hội Nguyên, Phật Tổ Huệ Mạng, Tăng Bảo Truyện, Thiền Môn Tông Phái Đồ, Chư Tổ Ngữ Lục v.v..</p>
+<p><sup>(2)</sup> Phú Trịnh Công là thừa tướng Phú Bật đời Tống, Tư Mã Ôn Công chính là Tư Mã Quang, ông này cũng từng làm tể tướng thời Tống, từng chống đối Vương An Thạch.</p>
+`,
+}

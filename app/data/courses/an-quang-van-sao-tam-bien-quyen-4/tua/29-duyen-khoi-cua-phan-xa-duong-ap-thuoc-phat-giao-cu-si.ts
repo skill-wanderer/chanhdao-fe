@@ -1,0 +1,9 @@
+export default {
+  slug: '29-duyen-khoi-cua-phan-xa-duong-ap-thuoc-phat-giao-cu-si',
+  title: '29. Duyên khởi của phân xã Đường Áp thuộc Phật giáo Cư sĩ lâm Nam Thông',
+  content: `
+<p>Đức Đại Giác Thế Tôn… <em>(cho đến)</em> Đấy là đại ý vì sao các xứ lập Tịnh nghiệp xã <em>(Hoàn toàn giống với bài duyên khởi của Phật giáo Tịnh nghiệp xã Lạc Thanh)</em>. Giang Tô là nơi Phật pháp được khởi xướng đầu tiên ở phương Nam. Nam Thông rất gần Tô Châu, vốn xưa kia là chỗ “nhà nhà Quán Thế Âm, chốn chốn Di-đà Phật”. Cuối đời Thanh, vận nước ngày một suy, pháp vận cũng suy theo, đến nỗi tiếng tụng kinh, giọng niệm Phật hiệu gần như im bặt. Gần đây cõi đời loạn lạc đến cùng cực, dân không lẽ sống, những ai có lòng đều đề xướng Phật học, nơi nơi đều lập ra Cư sĩ lâm, Tịnh nghiệp xã v.v. được lập ra đông đảo như rừng.</p>
+<p>Cư sĩ Trần Huệ Cung nhóm họp mấy chục người cùng chí hướng thành lập Cư sĩ lâm tại Đường Áp, mỗi Chủ Nhật hằng tháng phàm những lâm hữu đã gia nhập hội và những thiện tín tùy hỷ đều cùng đến niệm Phật một lượt. Hễ rảnh rang thì bèn thừa dịp thuận tiện diễn nói phương pháp tu trì và lợi ích của pháp môn Tịnh độ, cũng như nhân quả ba đời, lục đạo luân hồi, tam cương, ngũ thường, thập thiện, bát đức, để hết thảy chúng sanh đều cùng biết đạo dẹp loạn nhằm đạt bình trị và pháp siêu phàm nhập thánh, ngõ hầu chẳng đến nỗi uổng sẵn đủ Phật tánh có thể làm Phật mà vĩnh viễn luân hồi trong tam đồ lục đạo suốt kiếp, chẳng thể hưởng dùng được. Các lâm hữu xin chỉ dạy cương yếu, do vậy tôi lược thuật những nét chánh yếu trong pháp môn Tịnh độ và duyên khởi thành lập Cư sĩ lâm. Nguyện người thấy nghe đều cùng chú ý, được như vậy thì sẽ chẳng uổng cuộc sống này, chẳng phí dịp gặp gỡ này, sẽ noi dấu các bậc thánh đời trước trọn chẳng áy náy gì.</p>
+<p class="text-right"><em>(Đầu hạ năm Giáp Tuất - 1934)</em></p>
+`,
+}

@@ -1,0 +1,12 @@
+export default {
+  slug: '7-diep-thinh-va-van-so-cho-phap-hoi-pho-loi-thuy-luc',
+  title: '7. Điệp thỉnh và văn sớ cho pháp hội Phổ Lợi Thủy Lục',
+  content: `
+<p>Nép trông: Đại Giác Thế Tôn quả thật là nơi nương tựa cho chúng sanh, diệu pháp linh văn chính là thuyền bè trong biển khổ. Kính cẩn kêu cầu bậc sẵn lòng từ mênh mông rủ lòng soi xét.</p>
+<p>Nay có chùa… tại núi… ở huyện… tỉnh… nước… thuộc Nam Thiệm Bộ Châu trong tứ thiên hạ, vâng hành theo di giáo của Thích-ca Như Lai, chủ tu pháp sự công đức là sa-môn… nay do tín nam (tín nữ)… cư trụ tại xóm… làng… huyện... tỉnh… tuổi… bổn mạng sanh nhằm cung… giờ… ngày… tháng… thờ Phật, sắp đặt cỗ chay hòng gieo phước, tăng thọ. Ngày hôm nay, nhất tâm quy mạng Giáo chủ Sa-bà Thích-ca Thế Tôn, thập phương tam thế vô tận tam bảo, nguyện rộng phóng từ quang, xét soi tấc lòng tha thiết trông ngóng.</p>
+<p>Trộm nghĩ: Đệ tử và các chúng sanh từ vô thủy đến nay luân hồi trong sáu nẻo, mê tâm, chấp cảnh, trái giác hiệp trần, trong chân thường lầm thấy vô thường, nơi Cực Lạc biến thành cực khổ. Chẳng gặp duyên lành, sẽ không có cách nào diệt tội, tăng phước. Chẳng tu pháp thù thắng, sẽ chẳng có cách nào cầu siêu cho người thân, cởi gỡ oan khiên. Gặp dịp chùa… nhóm họp mọi điều lành, lập hội Vạn Niên Phổ Lợi Thủy Lục, cũng góp sức một phần, cầu mong nhận hưởng điều phước, sự lành, nhằm đền ân, giúp đỡ chúng sanh trong ba cõi. Mỗi năm vào ngày… tháng… liền khai đàn đến ngày… viên mãn.</p>
+<p>Trong pháp hội này, chúng con nhất tâm phụng thỉnh mười phương pháp giới tứ thánh lục phàm, vạn đức, vạn linh, quang giáng pháp diên để chúng con được cúng dường. Nhờ vào đại chúng thanh tịnh phúng tụng… Nhóm họp công đức như trên, ngưỡng mong tam tôn rủ lòng chứng giám, vạn thánh phóng quang. Khơi rộng cửa dẹp khổ, mở toang đạo ban vui. Bốn ân, ba cõi, pháp giới chúng sanh đều mau thoát khỏi chốn khổ, sanh ngay sang cõi vui. Đệ tử dự hội sống thì phước thọ tăng cao, mất về Liên Bang.</p>
+<p>Đàn tràng này ngoài việc tuân theo khoa nghi để lo liệu, sắp đặt, mỗi người tham dự đều được cấp một tờ điệp văn để người ấy đeo, giữ tùy thân, nhằm khi mãn báo thân trăm tuổi, nhờ vào điệp văn này liền sanh về Tịnh độ. Do vậy, soạn điệp văn để cấp cho những người cần lãnh điệp văn, giao cho tín nam (tín nữ)… tham dự tu tập, vun bồi cái nhân để cầm theo tùy thân.</p>
+<p>Nhằm ngày… tháng… năm... công nguyên, chủ tu pháp sự công đức sa-môn… cấp điệp.</p>
+`,
+}

@@ -1,0 +1,7 @@
+export default {
+  slug: '5-so-quyen-mo-tu-bo-dai-dien-va-lieu-phong-tai-cac-vien',
+  title: '5. Sớ quyên mộ tu bổ đại điện và liêu phòng tại các viện trong Nam Thiên Trúc Diễn Phước Tự, Hàng Châu',
+  content: `
+<p>Quán Thế Âm Bồ-tát <em>(cho đến)</em> trùng hưng đạo tràng Tịnh độ hoành siêu <em>(phần trên đây đã đăng trong Văn Sao Tục Biên)</em>. Mùa hạ năm nay lại được các vị cư sĩ lân cận mở mang đường hai bên và xây cửa chùa, tu bổ am tranh. Các cư sĩ thuộc hội Phật học cũng bằng lòng tán trợ chuyện xây cất đại điện. Do vậy cậy Quang viết sớ, quyên mộ khắp các đàn tín để mong cho đạo tràng hơn ngàn năm của Bồ-tát lại được trùng hưng, ngõ hầu đạo thích hợp khắp ba căn, pháp liễu thoát ngay trong đời này sẽ được lưu truyền rộng rãi. Khẩn cầu mười phương quan viên cao quý, bậc đại thân sĩ, thương gia giàu có, hết thảy thiện tín đều cùng phát tâm Bồ-đề, hành phương tiện sự, mở toang bảo tạng, vun bồi ruộng phước, chở vàng tải gạo, xoay vần khuyên bảo, quyên mộ lẫn nhau, ngõ hầu điện báu thênh thang sớm có ngày xây dựng thành công, mãn nguyệt kim dung thường trụ trải kiếp, liên xã mở mang, tông phong chấn hưng, Phật pháp hưng thịnh, thiên hạ thái bình. Sẽ thấy Phật, trời che chở như mây nhóm, tốt lành, mừng vui đua nhau đưa đến, giàu, thọ, khỏe mạnh, bình yên, thân hiện tại được hưởng ngũ phước như Cơ Tử đã luận, tước vị trâm anh, hậu duệ nhận lãnh trăm điều tốt lành như đã nói trong bài giáo huấn của Y Doãn. Chỉ mong ai nấy đều chẳng tiếc nuối, cùng ghi danh thơm.</p>
+`,
+}

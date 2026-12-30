@@ -1,0 +1,11 @@
+export default {
+  slug: '78-thu-goi-cu-si-nhiep-van-dai',
+  title: '78. Thư gởi cư sĩ Nhiếp Vân Đài',
+  content: `
+<p>Nhận được lời của ngài khôn ngăn khâm phục, các hạ đã tiếp thừa được tâm pháp của Văn Chánh Công<sup>(1)</sup>, vì thế có thể thoát ly tập khí phú quý, vui theo cái thiên chân của chính mình, chẳng bị vật chuyển. Còn như cuốn sách của ông X… nọ quả thật là diệu pháp để chấn hưng tình thế suy đồi, chỉ e ông X… nọ không có chí hướng ấy thì trọn chẳng có ích lợi gì. Nhưng phổ biến cho mọi người xem, ắt có người chịu hành theo. Trộm nghĩ nếu thúc đẩy nhân duyên đến cùng cực ắt có thể làm thánh, làm hiền, sẽ là bài văn chí lý để cứu thế; do sách ấy sẽ biết được đạo nhân quả thật sâu, thật xa.</p>
+<p>Ông ta cho nhân quả là quyền tiệm Tiểu thừa, toàn là nghe lỏm nói mò đó thôi. Quang thường nói: “Nhân quả là phương tiện lớn lao để bậc thánh nhân thế gian lẫn xuất thế gian bình trị thiên hạ, độ thoát chúng sanh. Trong thời thế hiện tại, nếu chẳng đề xướng nhân quả, báo ứng, dẫu Phật Bồ-tát, thánh hiền cùng xuất hiện trong đời cũng chẳng làm gì được!” Lại nói: “Khéo dạy con cái là cái gốc để bình trị thiên hạ, nhưng dạy con gái là quan trọng nhất.” Lại nói: “Quyền trị quốc bình thiên hạ, hàng nữ nhân chiếm quá nửa.” Đời ít hiền nhân là vì thế gian thiếu hiền nữ! Có hiền nữ ắt có hiền thê, hiền mẫu vậy; có hiền thê, hiền mẫu mà chồng, con người ấy chẳng hiền cũng hiếm hoi lắm.</p>
+<p>Trường học đề xướng nam nữ bình quyền, thật là chẳng biết thời thế. Phải biết, nam có nam quyền, nữ có nữ quyền, giúp chồng dạy con chính là thiên chức của người nữ, quyền ấy cực lớn. Chẳng thấu hiểu điều đó, cứ đề xướng phụ nữ tham dự chánh trị là bình quyền, đúng là không phân đen, trắng, tạo thành mối loạn. Ngu kiến của Quang là như vậy đó, không biết các hạ có chấp nhận hay không? Nếu không quá sai lầm, trái nghịch, dám mong các hạ hãy ra sức phát huy rộng rãi điều này, cũng là một phương cách hỗ trợ cho thế đạo chưa hẳn là không thể vãn hồi được.</p>
+<hr>
+<p><sup>(1)</sup> Văn Chánh Công là thụy hiệu của danh thần Tăng Quốc Phiên đời Thanh. Nhiếp Vân Đài chính là cháu ngoại của Tăng Quốc Phiên. Ông Tăng học rộng, văn chương tinh áo, có tài chính trị, cùng với Lý Hồng Chương, ông đã tích cực dẹp yên nội loạn dưới thời vua Quang Tự. Những trước tác của ông được tập hợp thành bộ Tăng Văn Chánh Công Toàn Tập rất nổi tiếng.</p>
+`,
+}

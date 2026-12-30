@@ -1,0 +1,8 @@
+export default {
+  slug: '649-thu-tra-loi-cu-si-dinh-phuoc-bao-thu-thu-bay',
+  title: '649. Thư trả lời cư sĩ Đinh Phước Bảo (thư thứ bảy)',
+  content: `
+<p>Lá thư tôi dâng trình lần trước chắc ông đã nhận được rồi. Ngày hôm qua, ông Bao Ngọc Đường đến thăm, cầm theo thư của các hạ và một gói Phật Học Toát Yếu. Sách này từ chỗ cạn tiến vào sâu, giảng giải nhân quả sự tích, luân hồi báo ứng cũng như sự vãng sanh Tây Phương, liễu sanh thoát tử, đúng là đã trao cho người ở trong nhà tối một ngọn đèn khiến cho tu nhân kết quả nơi thân trước, thân sau đều có thể quyết đoán sẵn được. Vì thế, kẻ có tín tâm đều cùng yêu thích, chẳng tiếc tiền tài để lưu thông.</p>
+<p>Các hạ gạt bỏ lời ông Ngũ nói thì cũng là chuyện hay lắm. Phàm muốn đoạn nghi, khơi gợi lòng tin, chớ nên dùng những lời lẽ nửa tin nửa ngờ, cũng như trích dẫn những lời lẽ giảng giải nghĩa lý nhưng chẳng nương theo thật lý. Bởi lẽ, những lời nói ấy có thể khơi gợi tín tâm cho người khác mà cũng có thể khơi gọi lòng nghi ngờ của kẻ khác vậy! Có lẽ nên đưa chương thứ tám ra phía sau thì thể tài của cuốn sách sẽ hợp lý hơn, mà cũng có thể khiến cho người khác biết có những loại sách ấy để thỉnh về đọc. Những điều nào nên cắt bỏ hoặc nên thêm vào, xin ông hãy tự cân nhắc. Quang gần đây bận bịu đa đoan, hằng ngày không rảnh rỗi, xin ông hãy rủ lòng thông cảm. Khi ông Bao đến, Quang đã khuyên ông ta hãy tu tại gia, tu chân ngay trong cõi tục, không cần phải xuất gia. Sợ rằng sau khi xuất gia do hằng ngày ở chung với bọn tăng lười nhác biếng trễ, lâu ngày chầy tháng sẽ chỉ trở thành một gã ăn bám cửa Phật. Chẳng biết ông ta có chịu nghe theo hay không?</p>
+`,
+}

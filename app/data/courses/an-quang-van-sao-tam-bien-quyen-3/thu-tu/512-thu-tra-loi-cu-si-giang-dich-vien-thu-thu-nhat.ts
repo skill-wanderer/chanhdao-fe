@@ -1,0 +1,9 @@
+export default {
+  slug: '512-thu-tra-loi-cu-si-giang-dich-vien-thu-thu-nhat',
+  title: '512. Thư trả lời cư sĩ Giang Dịch Viên (thư thứ nhất)',
+  content: `
+<p>Nhận được thư, biết các hạ thường viết nhiều bài đề xướng sự lợi ích Tịnh độ, vui mừng an ủi tột bậc. Sẽ gởi cho Tịnh nghiệp xã Thượng Hải để họ đăng tải trong nguyệt san, ngõ hầu độc giả đều cùng sanh lòng tin. Ông nói khí lực, thể lực hết sức suy yếu, tợ hồ có lẽ nên chuyển lòng đau buồn thương xót thành niệm Phật cho mẹ để người mất lẫn kẻ còn đều được lợi ích lớn lao, cần gì cứ phải khăng khăng giữ lòng buồn đau, tiều tụy mới là hiếu!</p>
+<p>Ngày 25 tháng 3, Quang đến chùa Thái Bình ở Thượng Hải, vào ngày 26 thì khoản tiền 200 đồng từ Nam Thông chuyển tới. Thoạt đầu do bận bịu đến nỗi quên báo cho thư cục, sau đấy bảo họ gởi chừng đó sách, chẳng biết họ đã gởi hay chưa? Nay lại từ Phổ Đà gởi tới cho ông một gói nữa, xin hãy xem qua. Đợi khi sách được in ra vào lần thứ hai, lần thứ ba, sẽ gởi thêm nữa; 100 đồng sẽ thỉnh được 300 bộ, dẫu các hạ không gởi tiền thì Quang cũng cần phải gởi ngần ấy bộ để mong ai nấy đều biết đến ân đức từ bi của Đại sĩ. Hiện thời đã có người đảm nhiệm in đến bảy vạn bộ. Do năm ngoái có chiến tranh, chưa đưa giấy ra khỏi núi được; năm nay lại bị hạn hán đến nỗi lần khân tới tháng 4.</p>
+<p>Phật Quang Xã được các hạ đề xướng nào có thiếu sót gì mà cần Quang phải góp lời, người tu tịnh nghiệp chớ nên dính vào chút điểm xảo thuật nào. Nếu vẫn thích những chuyện kỳ lạ, không ưa chuyện bình thường, ắt sẽ biến khéo thành vụng. Do điều này, người thông Tông thông Giáo thường chẳng bằng ngu phu ngu phụ thật thà niệm Phật lại được ích lợi thật sự. Nếu chịu giữ nề nếp bình thường, đạm bạc, chất phác, thật thà thì sanh về Cực Lạc sẽ là điều có thể dự đoán chắc chắn được. Nếu không, chẳng sanh về Cực Lạc cũng là điều có thể đoán chắc được. Xin hãy thiết thực khuyên xã hữu tin tưởng như thế, hành như thế thì lợi ích lớn lao thay!</p>
+`,
+}

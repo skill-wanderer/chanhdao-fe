@@ -1,0 +1,10 @@
+export default {
+  slug: '2-van-so-cau-sieu-vong-linh-vang-sanh-tay-phuong-trong-phat',
+  title: '2. Văn sớ cầu siêu vong linh vãng sanh Tây Phương trong Phật thất',
+  content: `
+<p>Nép trông: Phật quang chiếu khắp như mặt trời rực rỡ giữa trời, pháp hóa lưu hành như cam lộ nhuần thấm mọi vật. Có chuyện mong cầu đều ứng, không nguyện nào chẳng tròn. Kính cẩn kêu cầu bậc sẵn lòng từ mênh mông rủ lòng soi xét.</p>
+<p>Nay có chùa… tại danh sơn… ở huyện… tỉnh… thuộc Nam Thiệm Bộ Châu trong tứ thiên hạ, vâng phụng hành di giáo của Thích-ca Như Lai, chủ tu pháp sự công đức là sa-môn… nay do tín chủ cư trụ tại xóm… làng… huyện... tỉnh… thờ Phật tu nhân mà thiết lập đạo tràng Phật thất cầu siêu cho người đã khuất vãng sanh Tây Phương. Ngày hôm nay tín chủ… đã suất lãnh toàn thể gia quyến tốt lành, rửa tay thắp hương, nhất tâm quy mạng trước các tòa sen vàng báu của Giáo chủ Sa-bà Thích-ca Văn Phật, Giáo chủ Cực Lạc A-di-đà Phật, thập phương tam thế vô tận tam bảo. Nguyện dõi mắt sen, xét soi tấm lòng tha thiết mong ngóng.</p>
+<p>Chúng con tha thiết đau đáu nghĩ tới vong linh… sanh nhằm giờ… ngày… tháng… năm… mất nhằm giờ… ngày… tháng… năm… Nghĩ vong linh khuất bóng đã lâu, hình dung, giọng nói vĩnh viễn xa lìa, chưa tu niệm Phật tam-muội, khó khỏi theo nghiệp thăng trầm. Tam đồ cố nhiên là nơi đau đớn khổ sở, cõi nhân thiên cũng chẳng yên vui. Nếu chẳng vãng sanh Tây Phương, quyết khó được thân tâm tự tại. Do vậy, cung kính về chùa… mở đạo tràng niệm Phật suốt bảy ngày để cầu siêu cho vong linh vãng sanh Tây Phương, nương cậy sư tăng giới đức xưng dương thánh hiệu Di-đà, dâng cỗ chay sáu vị thơm tho cúng dường thường trụ tam bảo. Sáu thời ức niệm, bảy ngày tu ròng, nhóm họp công đức chuyên cầu vong linh… thần siêu cõi Tịnh, nghiệp trả lại trần lao, sen chín phẩm nở hoa, trong một đời được Phật thọ ký. Lại cầu tổ tông các đời đều về Cực Lạc; quyến thuộc hiện tại đều được tốt lành. Bốn loài, chín cõi đều quy hướng pháp môn Tịnh độ; tám nạn, tam đồ cùng vào biển nguyện của Phật Di-đà. Cung kính cầu tam bảo từ bi chứng minh nhiếp thọ!</p>
+<p>Kính cẩn dâng sớ tâu trình mọi lẽ vào ngày… tháng… năm…</p>
+`,
+}

@@ -1,0 +1,8 @@
+export default {
+  slug: '124-thu-tra-loi-cu-si-chuong-di-thuyen-thu-thu-hai',
+  title: '124. Thư trả lời cư sĩ Chương Dĩ Thuyên (thư thứ hai)',
+  content: `
+<p>Nhận được thư đầy đủ. Ở nhà rảnh rỗi thì hãy nên sốt sắng đem pháp môn Tịnh độ giảng nói cho song thân để họ sanh lòng chánh tín hòng được vãng sanh thì công đức lớn lắm. Tuy đọc kinh điển Đại thừa, vẫn phải lấy niệm Phật làm chánh hạnh. Nếu một dạ nghiên cứu ý nghĩa của kinh, vứt niệm Phật ra sau ót thì có thể trở thành gần giống như một bậc đại thông gia, chứ siêu phàm nhập thánh ngay trong đời này e rằng sẽ nhường cho ngu phu ngu phụ, còn chính mình trọn chẳng có phần đâu! Cần biết rằng, pháp môn niệm Phật là pháp môn đặc biệt trong giáo; trừ pháp này ra, đừng nói phàm phu chẳng thể liễu ngay trong đời này, ngay cả bậc thánh nhân đã chứng Sơ quả, Nhị quả cũng chẳng thể liễu trong đời này được. Tâm đừng chuộng cao, cho rằng “hiểu rõ ý nghĩa kinh Phật sẽ được đại lợi ích”. Nếu nghĩ như vậy, sẽ chẳng khác gì kẻ giữ sổ sách nơi tiệm buôn! Tuy nói có mấy ngàn, mấy vạn, mấy chục vạn qua tay ta lo liệu, nhưng rốt cuộc đâu phải của chính mình, tới khi xong chuyện, chính mình chỉ được chút phần tiền lương mà thôi. Quang già rồi, mục lực lẫn tinh thần đều chẳng đủ, từ nay đừng gởi thư đến nữa. Có ai muốn quy y, hãy bảo họ quy y với vị tăng nơi ấy, hoặc quy y với vị nào dựng cao tràng pháp. Còn như Quang, quả thật chẳng có mục lực lẫn tinh thần để thù tiếp. Pháp danh của ba người ghi trong tờ giấy khác, gởi kèm cho họ Một Lá Thư Trả Lời Khắp để làm khai thị.</p>
+<p class="text-right"><em>(Ngày mồng 2 tháng 2 năm Dân Quốc 28 - 1939)</em></p>
+`,
+}

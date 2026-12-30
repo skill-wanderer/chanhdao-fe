@@ -1,0 +1,10 @@
+export default {
+  slug: '354-thu-tra-loi-cu-si-nghiem-ba-phong-thu-thu-hai',
+  title: '354. Thư trả lời cư sĩ Nghiêm Bá Phóng (thư thứ hai)',
+  content: `
+<p>Hôm trước nhận được thư ông, biết ông được cậu chăm sóc, vun quén, nên mới có được ngày nay, gởi khoản tiền 50 đồng để mong báo ân mẹ, ân cậu, ân mẹ kế và siêu độ em gái. Gởi thư cho đương gia chùa Linh Nham thưa bày những chuyện cực trọng yếu này, phần ký tên chỉ ghi là “cẩn ngôn” (kính thưa), một chữ nhún mình cũng chẳng chịu viết; còn thư gởi cho Quang viết là “quỳ bẩm”. Nếu ông không có những chuyện quan trọng phải cầu cạnh người khác, chẳng biết sẽ dùng chữ như thế nào! Làm phận con, là đứa cháu chịu ơn sâu nặng mà viết như thế đó; sao chẳng biết lễ nghi thế gian đến mức như vậy, huống là lễ nghi trong Phật pháp ư?</p>
+<p>Quang sáng tối hồi hướng cho cha mẹ ông, vẫn cần lễ Phật. Đại chúng Linh Nham gần một trăm vị, tán lễ, niệm Phật hiệu cho người thân của ông. Mỗi khóa lễ ai nấy lạy 24 lạy, mà ông cầu xin họ rẻ rúng như thế, dẫu các sư thành khẩn cũng khó đạt được cảm ứng thù thắng. Ông đừng nói: “Quang muốn được người khác cung kính!” Thật ra Quang thương ông vô tri, chẳng dễ cảm tam bảo rủ lòng từ gia bị. Hãy nên đối trước Phật khẩn thiết sám hối, ngõ hầu mẹ, cậu ông, mẹ kế, em gái của ông đều được Phật từ bi tiếp dẫn vãng sanh, cũng như tổ tông quá khứ, quyến thuộc hiện tại ai nấy đều được tam bảo gia bị, lìa khổ được vui. Ông coi Quang là thầy, nếu chẳng nói chuyện này thì Quang đã mất tư cách làm thầy. Nếu ông chẳng nghĩ như thế là đúng, ông cũng đã mất tư cách làm con, làm cháu, làm anh, làm đồ đệ. Từ nay coi nhau như người ngoài đường, chẳng cần phải xưng là đệ tử nữa!</p>
+<p>Quang suốt đời chẳng khởi ý tưởng điên đảo giống như thế tục, cái gì mà tám mươi với lại chẳng tám mươi? Có ai bàn chuyện chúc thọ cho Quang, chẳng những Quang không nhận lãnh tình cảm ấy mà còn ghét cay ghét đắng, hoàn toàn cho đấy là chuyện nhục nhã lớn lao. Xin đừng đem chuyện này nói với Quang! Nếu ai nói chuyện chúc thọ với Quang tức là đã coi Quang là hạng phàm tục vậy!</p>
+<p class="text-right"><em>(Tái bút)</em></p>
+`,
+}

@@ -1,0 +1,8 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-trinh-vien-o-phong-kinh',
+  title: 'Thư trả lời cư sĩ Trình Viên ở Phong Kính',
+  content: `
+<p>Xem thư gởi đến, biết ông coi chuyện học Phật như học vấn, trọn chẳng chú trọng liễu sanh tử. Nếu hời hợt nghiên cứu các tông, dẫu đối với mỗi tông đều lãnh hội ý chỉ, nhưng sanh tử xảy đến vẫn phải theo nghiệp duyên mà đi. Tu hành cậy vào tự lực, chưa đoạn sạch làu phiền hoặc trong tam giới, quyết chẳng có phần liễu sanh tử, khó khăn như lên trời. Nếu ông là bậc thánh nhân đã đoạn hoặc, chẳng cần phải cưỡng ép ông chuyên tu pháp môn Tịnh độ. Nếu muốn tiến cao hơn, vẫn cần phải phát tâm đại Bồ-đề, cầu sanh Tây Phương. Nếu ông là phàm phu đầy dẫy triền phược, chưa đoạn mảy may phiền hoặc, tuổi tác đã cao mà vẫn cứ muốn hời hợt, phù phiếm, đàm huyền thuyết diệu, sợ một khi Diêm-la lão tử đến mời, ông có thể thị hiện thật tướng chân không, khiến cho ông ta chẳng thấy thân hình của ông hay chăng?</p>
+<p>Người đời mỗi khi thấy ngu phu ngu phụ niệm Phật cầu sanh Tây Phương thì liền miệt thị pháp môn Tịnh độ. Chẳng biết bậc Bồ-tát đã chứng pháp thân như Thập trụ, Thập hạnh, Thập hồi hướng, Thập địa, cùng với Đẳng giác vẫn cần phải dùng công đức của mười đại nguyện vương để hồi hướng vãng sanh thế giới Tây Phương Cực Lạc hòng viên mãn Phật quả. Ngu phu ngu phụ có thể niệm Phật thì có thể liễu sanh tử ngay trong đời này. Người đại thông minh, đại trí tuệ mà chẳng chịu niệm Phật, đến nỗi đời sau mê muội, tạo ác nghiệp, đọa ác đạo, bị ngu phu ngu phụ đã vãng sanh thương xót, muốn cứu giúp nhưng kẻ nghiệp chướng chẳng có cách nào thoát khổ quá nhiều!</p>
+`,
+}

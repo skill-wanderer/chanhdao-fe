@@ -1,0 +1,10 @@
+export default {
+  slug: '676-thu-tra-loi-cu-si-thoi-ich-vinh-thu-thu-nhat',
+  title: '676. Thư trả lời cư sĩ Thôi Ích Vinh (thư thứ nhất)',
+  content: `
+<p>Nhận được thư, biết tâm ông mộ đạo khá chân thật, thiết tha, ý muốn quy y, nhưng Quang là một ông tăng tầm thường chỉ biết cơm cháo, quả thật chẳng đáng làm thầy một ai. Nhưng nếu có thể chuyên chí tu trì, y theo những lời Quang đã nói để hành thì cố nhiên chẳng có chuyện gì ông không được mãn nguyện. Ví như kẻ không chân ngồi ở ngã ba đường, có người hỏi nẻo về nhà liền chỉ thẳng nên đi theo đường nào. Quyết đừng vì kẻ ấy không thể đi được mà chẳng chịu nghe lời để rồi tự mình lạc mất lối về. Nay đặt pháp danh cho ông là Tông Tịnh, tông là chủ, tịnh là hiện thời tu tập pháp môn Tịnh độ, trong tương lai sẽ vãng sanh Tịnh độ Cực Lạc.</p>
+<p>Pháp môn Tịnh độ là pháp rộng lớn hết sức giản tiện, hết sức sâu xa trong Phật pháp. Nếu nương theo các pháp khác để tu trì thì ai có thể liễu sanh thoát tử, siêu phàm nhập thánh ngay trong đời này? Nếu y theo pháp môn Tịnh độ, chỉ cần có đủ lòng tin chân thật, nguyện thiết tha, không một ai chẳng được vãng sanh. Đấy chính là nghĩa lý lớn lao phải nên chuyên chú nơi pháp môn Tịnh độ vậy.</p>
+<p>Hơn nữa, phàm muốn học Phật thì tâm địa phải thanh tịnh. Phàm hết thảy những tâm bất thiện đều là cấu nhiễm, ắt phải dọn trừ sạch sành sanh. Phàm hết thảy thiện tâm ắt phải mở rộng ra, tức là: đừng làm các điều ác, vâng làm các điều lành, kiêng giết, bảo vệ sanh mạng, ăn chay, niệm Phật, tự hành như thế mà dạy người khác cũng như thế. Đối với người trong cõi đời còn nên khuyên bảo rộng khắp, huống là cha mẹ, vợ con v.v., há chẳng làm cho họ được thấm gội Phật ân, vẫn luân hồi y như cũ, lỗi đạo làm con, làm cha, làm chồng lắm thay!</p>
+<p>Thế đạo hiện thời đã loạn đến cùng cực, nguồn cội đều do con cái từ thuở bé chẳng được cha mẹ khéo dạy dỗ về nhân quả báo ứng, cũng như “lợi người chính là lợi mình, hại người chính là hại mình”. Hãy nên nói tường tận lợi hại với vợ để cô ta sẽ tận tụy giáo huấn con cái, đừng mặc cho chúng quen thói khiến tật xấu trở thành tánh đến nỗi gây hại cho gia đình, cho đất nước, cho thiên hạ vậy.</p>
+`,
+}

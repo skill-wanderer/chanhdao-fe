@@ -1,0 +1,9 @@
+export default {
+  slug: '9-thu-tra-loi-dai-su-ung-thoat-thu-thu-nhat',
+  title: '9. Thư trả lời đại sư Ứng Thoát (thư thứ nhất)',
+  content: `
+<p>Ông tuổi mới vừa nhược quan (hai mươi) hãy nên tham học trước, chớ nên bày thói lạ, lộ vẻ kỳ, ra dáng hành hạnh đầu-đà. Có lẽ nên đến chùa Quốc Thanh núi Thiên Thai thân cận pháp sư Tĩnh Quyền, hiện thời giảng sư có khá nhiều vị, nhưng Quang chỉ biết mỗi vị này, nên mới nói như thế; những vị khác Quang không biết nên chẳng dám bảo bừa ông đến thân cận họ. Pháp danh của bà nội và mẹ ông đã đính kèm trong thư gởi đến, mong ông hãy khuyên họ nhất tâm niệm Phật cầu sanh Tây Phương thì sẽ phù hợp với pháp danh Đức Thuần và Đức Nhất vậy. Từ rày chớ nên gởi thư đến nữa, gởi đến quyết không trả lời, cũng đừng đến đất Tô vì đã không thể ở chùa Báo Quốc được thì đất Tô sẽ không có chùa nào ở được đâu! Huống chi mười tám món đồ<sup>(1)</sup> của ông khá cồng kềnh, tới lui chẳng dễ dàng. Học giáo ở chùa Quốc Thanh núi Thiên Thai dẫu chẳng thể trở thành bậc đại thông gia thì quyết cũng chẳng đến nỗi nhiễm theo thói đời bây giờ. Vì thế, kẻ mới phát tâm hãy nên suy xét cẩn thận rồi mới làm vậy.</p>
+<hr>
+<p><sup>(1)</sup> Đây là mười tám món vật tùy thân của tăng sĩ hành hạnh Đầu Đà thường mang theo bên mình: Nhành dương (để chà răng cho miệng thơm sạch, tương ứng bàn chải đánh răng hiện thời), tháo đậu (những loại bột đậu có chất nhờn nhẹ hòa với đất sét để kỳ cọ chất bẩn trên thân khi tắm gội, rửa ráy, giống như xà-phòng), ba áo ca-sa, bình đựng nước, bát, ngọa cụ (đồ trải để nằm hay ngồi), tích trượng, lò hương, đãy lọc nước, khăn tay, dao (để cạo tóc, cắt móng tay, cắt y v.v.), đá lửa và bùi nhùi (để đánh lửa khi cần dùng), nhíp nhổ lông mũi, giường do những sợi dây bện thành (không phải võng), quyển kinh, giới bổn, tượng Phật, tượng Bồ-tát.</p>
+`,
+}

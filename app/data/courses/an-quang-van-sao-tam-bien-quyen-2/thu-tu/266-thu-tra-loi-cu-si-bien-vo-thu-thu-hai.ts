@@ -1,0 +1,12 @@
+export default {
+  slug: '266-thu-tra-loi-cu-si-bien-vo-thu-thu-hai',
+  title: '266. Thư trả lời cư sĩ Biên Vô (thư thứ hai)',
+  content: `
+<p>Thư nhận được đầy đủ, kinh chú Ma-lợi-chi Thiên do ông gởi trước đây, Quang chẳng truyền cho người khác, vì sao vậy? Đang trong lúc phải đương đầu với đại kiếp này, hãy nên dùng pháp dễ dàng nhất, linh cảm nhất để dạy người khác. Ma-lợi-chi Thiên tuy từ bi, vẫn chẳng thể vượt trỗi ngài Quán Thế Âm được! Thánh hiệu của Bồ-tát chỉ có bảy chữ, dẫu đứa trẻ lên ba cũng có thể niệm được; người niệm được kinh chú Ma-lợi-chi Thiên trong trăm người chẳng được mấy người. Vì thế chẳng muốn dùng cách khó niệm để dạy cho hết thảy những ai mong mỏi được cứu vớt. Bài Tán Chú Kinh ông gởi đến lần trước thứ lớp chẳng rõ ràng, khiến cho người ngoài không cách nào theo dõi được. Nếu không có người chỉ dạy, rất khó thể hiểu rõ. Phàm in kinh chú, ắt phải mắt và lông mày rõ ràng<sup>(1)</sup>, chú thích chủ - bạn rõ rệt khiến cho người phát tâm đọc tụng vừa xem liền hiểu rõ.</p>
+<p>Nghi thức tụng niệm chớ nên quá rắc rối khiến cho người trì tụng dễ sanh chán, tiếc rằng lệnh sư Không Công và hành giả Bát-nhã chưa nói rõ ràng. Chữ niệm (念) không thể thêm chữ khẩu; thêm chữ khẩu (口) vào sẽ mất ý nghĩa<sup>(2)</sup>. Ông muốn quy y, nay đặt pháp danh cho ông là Huệ Thông, do đã không có bờ mé thì trí tuệ ấy không gì chẳng thông. Đối với pháp môn niệm Phật cầu sanh Tây Phương, dường như ông chưa hiểu rõ nguồn cội. Đối với đạo để cứu đời, cứu nước, từ bước thực hiện ban đầu cho đến thành công cuối cùng, đều phải lấy việc mọi người đề xướng nhân quả làm phương cách để trị cả gốc lẫn ngọn. Trong Văn Sao đã nói tường tận, xin hãy chú tâm đọc kỹ, chắc ông đã sớm có sách này rồi. Nếu đường bưu điện không bị trở ngại, sẽ gởi cho ông một bộ và mấy thứ nữa cho đủ một bưu kiện để làm căn cứ tự lợi lợi người. Nếu chẳng thể gởi được thì đợi sau khi yên ổn rồi và nếu Quang chưa chết thì vẫn còn có thể gởi được.</p>
+<p class="text-right"><em>(Mồng 6 tháng 7 năm Dân Quốc 28 - 1939)</em></p>
+<hr>
+<p><sup>(1)</sup> Ý nói phần chánh văn, phần chú thích phải in bằng những khổ chữ khác nhau, theo thứ tự lớp lang khiến người đọc biết đâu là đoạn kinh văn cần phải đọc, phần nào là lời hướng dẫn.</p>
+<p><sup>(2)</sup> Chữ Niệm (念) thêm bộ khẩu thành 唸 sẽ có hai cách đọc:<br>1. Điếm: rên rỉ.<br>2. Đọc với âm niệm, nghĩa là hai mươi.<br>Do cả hai nghĩa này đều không liên quan đến ý nghĩa chữ niệm (念) nên tổ mới bảo “thêm chữ khẩu vào sẽ mất ý nghĩa”.</p>
+`,
+}

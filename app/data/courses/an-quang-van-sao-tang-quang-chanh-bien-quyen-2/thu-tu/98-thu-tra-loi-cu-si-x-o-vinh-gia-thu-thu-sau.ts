@@ -1,0 +1,7 @@
+export default {
+  slug: '98-thu-tra-loi-cu-si-x-o-vinh-gia-thu-thu-sau',
+  title: '98. Thư trả lời cư sĩ X… ở Vĩnh Gia (thư thứ sáu)',
+  content: `
+<p>Thế giới Sa-bà là một lò luyện lớn, ai chịu được chưng luyện sẽ không còn là người trong thế gian nữa, ai không chịu nổi sự chưng luyện thì lò luyện lớn lao bèn thành món đồ độc hại, thành món đồ gây khổ não, ấy là do tùy mỗi người mà tự được lợi ích. Người cùng một nhà nên trong lúc nhàn hạ vô sự, nhẹ nhàng, uyển chuyển, trình bày, mở mang những lý tột cùng khiến cho họ biết có những chuyện đúng sai, nên hay không nên thì tâm thức họ sẽ bất tri bất giác dần dần bị ảnh hưởng rồi chuyển biến. Nếu gặp lúc tánh tình ngu bướng, ngạo mạn của kẻ ấy lộ ra, nếu như đối trị được thì hãy dùng những câu danh ngôn chí lý, hòa dịu bình tâm để đối trị. Nếu không, cứ để mặc đó, nhất loạt không bận tâm đến nữa, đợi khi nào hết nóng, lại dùng tâm bình khí hòa bàn luận đến đầu đến đũa, lâu ngày kẻ ấy sẽ được cảm hóa. Nếu dùng thủ đoạn mạnh bạo, nặng nề để trói buộc thì hoàn toàn không thích hợp, do kẻ ấy có chỗ dựa dẫm (chỗ dựa dẫm chính là con cái người ấy) cũng như đánh mất pháp tắc giáo huấn con cái. Niệm Phật phải luôn nghĩ mình sắp chết, sắp bị đọa địa ngục thì không khẩn thiết cũng sẽ tự khẩn thiết, không tương ứng cũng tự tương ứng; vì cái tâm sợ khổ mà niệm Phật chính là diệu pháp bậc nhất để thoát khổ, cũng là diệu pháp bậc nhất để tùy duyên tiêu nghiệp.</p>
+`,
+}

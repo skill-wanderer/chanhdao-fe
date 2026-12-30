@@ -1,0 +1,7 @@
+export default {
+  slug: '122-thu-tra-loi-cu-si-nhac-tien-kieu',
+  title: '122. Thư trả lời cư sĩ Nhạc Tiên Kiệu',
+  content: `
+<p>Nếu muốn tự được lợi ích thật sự trong đời này, hãy nên nương vào pháp môn Tịnh độ, tín nguyện niệm Phật cầu sanh Tây Phương sẽ quyết định liễu sanh thoát tử. Nếu chẳng nương vào pháp môn niệm Phật, đừng nói chi kẻ chưa đắc chân truyền của Phật giáo chẳng thể liễu, ngay cả người đắc rồi cũng chẳng thể liễu. Vì sao vậy? Vì được chân truyền chỉ là bậc đại triệt đại ngộ, chưa phải là thật chứng; có chứng mới liễu được, còn ngộ thì chưa thể liễu. Tu các pháp môn khác đều phải đoạn hoặc chứng chân mới có thể liễu sanh tử. Pháp môn Tịnh độ chỉ cần đầy đủ lòng tin chân thành, nguyện thiết tha trì danh hiệu Phật, đừng làm các điều ác, vâng làm các điều lành, hành cả chánh hạnh lẫn trợ hạnh thì chẳng những quyết định vãng sanh mà phẩm vị còn ưu thắng. Không riêng gì kẻ tinh ròng, thuần thành, sốt sắng quyết định được vãng sanh, ngay cả phường ngũ nghịch thập ác lúc lâm chung nếu có thể sanh lòng hổ thẹn lớn lao, sanh lòng lo sợ lớn lao, chí tâm niệm Phật mấy tiếng, ngay khi đó bèn mạng chung, cũng quyết định được vãng sanh. Do lòng từ của Phật rộng lớn, chuyên chăm chú độ sanh, nhất niệm hồi quang liền được Phật nhiếp thọ, đấy gọi là “cậy vào từ lực của Phật, mang nghiệp vãng sanh”. Chúng sanh đời mạt chẳng y vào Tịnh độ, tu các pháp môn khác, chỉ được phước báo trời người và thành nhân duyên đắc độ trong tương lai mà thôi. Do không có sức đoạn hoặc, nên cội rễ sanh tử vẫn còn, sao không nảy mầm sanh tử cho được?</p>
+`,
+}

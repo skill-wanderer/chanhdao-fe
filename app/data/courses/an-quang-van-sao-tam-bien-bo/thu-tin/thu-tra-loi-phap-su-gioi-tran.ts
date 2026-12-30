@@ -1,0 +1,7 @@
+export default {
+  slug: 'thu-tra-loi-phap-su-gioi-tran',
+  title: 'Thư trả lời pháp sư Giới Trần',
+  content: `
+<p>Nhận được thư, khôn ngăn đau lòng than thở. Phật giáo bị diệt đều do người có chức trách với pháp đạo tham danh lợi, chuộng quyến thuộc đông đảo. Toàn thể những chuyện hoằng pháp đều là nền tảng ngấm ngầm khiến cho pháp bị diệt. Như cho xuống tóc tràn lan, truyền giới tràn lan, cho nhập chúng tu học tràn lan. Họ cho rằng ba chuyện đó là hành đạo, là hoằng pháp, chẳng biết đều là lạm dụng, đến nỗi chân tăng ngày càng ít, tăng sĩ bại hoại ngày càng đông. Hiện thời những loại tăng sĩ hổ mang, phường hạ lưu, không ai chẳng là tỳ-kheo đã thọ đại giới. Huống hồ Phật pháp ở Hà Nam chỉ có chùa miếu và kẻ nam người nữ trọc đầu. Vì thế, hạng người như thế mắc phải ương họa bất ngờ ấy cũng là do tình thế khiến thành ra như vậy. Bài văn của Thượng Phùng thật là thiết thực, xác đáng, hãy đem gởi qua bưu điện. Dẫu họ chẳng nghe theo thì cũng có thể biểu lộ cái tâm hộ pháp của các vị. Không chỉ Hà Nam là như thế, mà Hoàng Nham, Vĩnh Khang và huyện X… cũng như tại Thái Thuận của tỉnh Chiết Giang, chánh quyền đã nhất trí tổ chức tiến hành tịch thu tăng sản, phá hủy thần tượng. Hơn mười ngày trước, thầy Thâm Nghi tại chùa Tam Phong thuộc thành Thái Thuận đã sao lục các công văn của họ đem gởi tới. Quang cho là đại kiếp đã xảy đến, không có cách nào, đem các công văn của họ gởi trả lại. Nếu như các vị thâm tâm hộ pháp, thì chẳng ngại đem thư này trình lên chánh phủ.</p>
+`,
+}

@@ -1,0 +1,20 @@
+export default {
+  slug: 'ke-tung-tan-duong-de-tu-34-36',
+  title: 'Kệ tụng, tán dương, đề từ (34 – 36)',
+  content: `
+<h3>34. Đề từ cho bộ Dương Phục Trai Thi Kệ Tục Tập<sup>(1)</sup></h3>
+<p>Mười mấy năm qua, cư sĩ Dịch Viên chuyên tu tịnh nghiệp, là bậc hướng dẫn tốt lành trong một làng. Hễ gặp cảnh chạm duyên, liền tùy cơ thù tiếp, thường dùng thi ca, thường khiến cho người khác được mở rộng tâm mục đều phát tín tâm. Năm ngoái, ông ta đã từng lo liệu ấn hành. Năm nay lại có một cuốn Tục Tập, lại muốn ấn tống, gởi cho Quang duyệt, khôn ngăn hoan hỷ, cảm thán tột bậc. Tiếc cho Quang tinh thần lẫn mục lực chẳng đủ, chẳng thể giảo đối thay cho ông ta được, không lúc nào chẳng nuối tiếc, bèn viết dăm lời quê mùa để tỏ tấm lòng tôi.</p>
+<p>Thơ của Dịch Viên đúng là lời, phụ nữ, trẻ con nghe kinh ngạc, dung nhiếp ý Phật lẫn ý tổ, quan trọng nhất là sanh cõi Tịnh. Thơ của Dịch Viên đúng là vẽ, tâm cảnh, tánh địa phô cặn kẽ. Độ ách khiến cho ngũ uẩn không, quy mạng Nguyện Vương khuyên kính lễ. Thơ của Dịch Viên đúng là quẻ, cát hung họa phước phô rành rành, khiến thoát trọn vẹn cửa ải họa phước, tịnh niệm tiếp nối cầu về Tây. Nếu ai thường đọc thơ Dịch Viên, thân - khẩu - ý đều không tỳ vết, khi sống trọn thành bậc thánh hiền, lâm chung chắc về ao bảy báu. Tôi: sư tầm thường, rành cơm cháo, trừ niệm Phật, trăm sự bất tài, nguyện các hiền triết khắp pháp giới, đều kết bạn lành nơi hải hội.</p>
+<h3>35. Đề từ cho bài tường thuật đại lược hành trạng ông Quách Tử Cố và người phối ngẫu đức hạnh là bà nhụ nhân Phùng ở huyện Định Tây, tỉnh Cam Túc<sup>(2)</sup></h3>
+<p>Làm phận con nên lấy đạo “siêu phàm nhập thánh, liễu sanh thoát tử” để khuyên cha mẹ, khiến cho ngay trong đời này, cha mẹ được cao dự Liên Trì hải hội, thân cận Di-đà Thế Tôn, cùng có thọ lượng, quang minh giống như Di-đà Thế Tôn. Hiếu như vậy mới là chân hiếu! Còn truyền bá hành trạng của cha mẹ tuy là một trong những hạnh hiếu, nhưng tự hành, dạy người, làm cho khắp những ai thấy nghe đều cùng tu tịnh nghiệp, cùng sanh Tịnh độ, cùng chứng Vô sanh, cho đến cùng thành giác đạo chẳng phải là tốt hơn hay chăng? Vợ chồng ông Quách tận lực phụng dưỡng, chôn cất, dẫu xét theo lòng hiếu thế tục cũng chẳng dễ dàng cho lắm. Nay nhờ chuyện này để xoay chuyển lòng người, tôi đặc biệt viết 28 chữ như sau:</p>
+<p><em>“Nêu hạnh đẹp trong làng, trọn vẹn cả đôi bề, khiến khắp kẻ thấy nghe, đều được hưởng chân thuần, vợ chồng nhà ông Quách, đức đẹp đáng khâm phục.”</em></p>
+<h3>36. Đề từ kỷ niệm chuyện pháp sư Trần Không sáng lập liên xã</h3>
+<p>Thật thà niệm Phật!</p>
+<p>Để kỷ niệm chuyện pháp sư Trần Không từ đất Tô đến đất Kiềm (Quý Châu), sáng lập liên xã, xin khích lệ những người cùng chí hướng bằng mấy lời như sau:</p>
+<p>Xót thương chúng sanh trong cõi đời, căn độn, nghiệp nặng, chỉ có niệm Phật thì mới chắc chắn mong thoát được sanh tử. Hãy nên quán tưởng như tù nhân bị dắt ra chợ để hành hình, mỗi bước càng gần với cái chết hơn! Phàm những vị có cùng chí hướng niệm Phật với tôi, ắt đều phải niệm niệm trừ sạch các duyên, quyết muốn giữ lòng tin chân thật, nguyện thiết tha. Hãy nên tu chánh hạnh niệm phật, dùng tín nguyện dẫn đường, lấy niệm Phật làm chánh hạnh. Ba pháp tín nguyện hạnh chính là tông yếu của pháp môn niệm Phật. Do bốn chữ hồng danh chẳng rời niệm, tiếng niệm Phật chẳng ngừng, tâm và Phật tự nhiên khế hợp, tam-muội sẽ tự thành.</p>
+<p class="text-right"><em>(Ngày 22 tháng Giêng)</em></p>
+<hr>
+<p><sup>(1)</sup> Dương Phục Trai là tên thư phòng của Giang Dịch Viên.</p>
+<p><sup>(2)</sup> Thoạt đầu, nhụ nhân (孺人) là danh xưng để gọi vợ các quan đại phu (thiên Khúc Lễ sách Lễ Ký ghi: “Phi tần của thiên tử gọi là <em>hậu</em>, vợ của chư hầu gọi là <em>phu nhân</em>, vợ của đại phu gọi là <em>nhụ nhân</em>. Vợ của quan lại cấp nhỏ gọi là <em>phụ nhân</em>, vợ của dân thường gọi là <em>thê</em>”). Thời Đường, danh từ này chỉ dành riêng để gọi vợ các vị có tước vương, đến đời Tống lại dùng để gọi chung mẹ hoặc vợ các quan. Đến thời Thanh, chỉ vợ hoặc mẹ các quan từ thất phẩm trở lên mới được gọi là nhụ nhân. Tuy vậy đến cuối đời Thanh, nhụ nhân thường được dùng như một mỹ từ để gọi vợ của người khác trong văn chương.</p>
+`,
+}

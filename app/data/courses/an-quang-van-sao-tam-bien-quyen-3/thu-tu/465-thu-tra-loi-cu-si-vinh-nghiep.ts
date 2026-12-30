@@ -1,0 +1,8 @@
+export default {
+  slug: '465-thu-tra-loi-cu-si-vinh-nghiep',
+  title: '465. Thư trả lời cư sĩ Vĩnh Nghiệp',
+  content: `
+<p>Trong cõi đời gần đây, bọn thiếu niên do tình dục quá nặng, nên buông lung chơi bời, hoặc mê mệt thê thiếp, hoặc do ý chuyên nghĩ đến điều dâm mà tinh thần ngầm bị tổn thương, hoặc thủ dâm để rò rỉ, phung phí thứ quý báu nhất. Do vậy thân yếu, tâm hèn, chưa già đã suy, học vấn sự nghiệp đều chẳng thành tựu. Thậm chí con cái sanh ra đều bấy bớt hoặc khó khôn lớn, thành người được. Mà thọ mạng của chính mình cũng khó thể dài lâu như trong số mạng đã định, chẳng đáng buồn ư? Ta sợ con cũng phạm những bệnh trên đây! Hễ có nên sửa đổi, không có thì cố gắng. Đã có thể trì danh hiệu Bồ-tát lâu dài ắt cần phải khẩn thiết, chí thành, mọi mong muốn sẽ được toại nguyện. Nếu vẫn hờ hững hời hợt thì cũng chỉ được cảm ứng hờ hững hời hợt, quyết chẳng thể “ắt được như nguyện”. Quang bận bịu quá sức, chẳng thể đáp ứng mong cầu thêm được nữa. Hiện thời phải lo toan chuyện in sách, đến mùa thu xong xuôi sẽ diệt tung tích, ẩn náu lâu dài; bởi lẽ tinh thần ngày một giảm, chuyện thù tiếp ngày một nhiều, không có sức để chống đỡ được.</p>
+<p>Muốn học Phật pháp, ắt phải giữ vẹn luân thường, trọn hết bổn phận, dứt lòng tà, giữ lòng thành, đánh đổ những ham muốn xằng bậy để khôi phục lễ nghĩa, đừng làm các điều ác, vâng giữ các điều lành, kiêng giết, bảo vệ loài vật, dứt bỏ rượu thịt, tín nguyện niệm Phật, cầu sanh Tây Phương. Dùng những điều ấy để tự hành, lại còn dùng những điều ấy để dạy người hòng trong là cha mẹ, anh em, vợ con, quyến thuộc, ngoài là xóm giềng, làng nước, thân thích, bằng hữu đều được gội ân Phật giáo hóa, cùng tu tịnh nghiệp, thì sống sẽ dự vào bậc thánh hiền, chết đi sẽ về cõi Cực Lạc. Mong con hãy thận trọng!</p>
+`,
+}

@@ -1,0 +1,13 @@
+export default {
+  slug: '8-van-so-le-bai-kinh-dai-phuong-quang-phat-hoa-nghiem',
+  title: '8. Văn sớ lễ bái kinh Đại Phương Quảng Phật Hoa Nghiêm',
+  content: `
+<p>Nép trông: Đại Giác Thế Tôn quả thật là nơi nương tựa cho chúng sanh, kinh mầu nhiệm Hoa Nghiêm chính là thuyền bè trong biển khổ. Có mong cầu đều ứng, không cảm nào chẳng thông! Kính cẩn kêu cầu bậc sẵn lòng từ mênh mông rủ lòng soi xét.</p>
+<p>Nay có chùa… tại danh sơn… ở huyện… tỉnh… nước… thuộc Nam Thiệm Bộ Châu trong tứ thiên hạ, vâng hành theo di giáo của Thích-ca Như Lai, chủ tu pháp sự công đức là sa-môn… Nay có tín nam (hay tín nữ)… cư trụ tại khu… đường… thành phố... tuổi…, bổn mạng sanh nhằm giờ… ngày… tháng... cung… thờ Phật, tu nhân gieo phước, tăng thọ. Ngày hôm nay xông ướp, tắm gội thắp hương, nhất tâm quy mạng dưới các tòa sen vàng báu của Giáo chủ Sa-bà Thích-ca Văn Phật, Đạo sư Cực Lạc A-di-đà Phật, Tiêu Tai Diên Thọ Dược Sư Như Lai, Đại Phương Quảng Phật Hoa Nghiêm Tôn Kinh, hiện tọa đạo tràng Đại sĩ Quán Âm, thập phương tam thế vô tận tam bảo. Nguyện dõi mắt xanh biếc, phóng từ quang, xét soi tấm lòng ngu thành tha thiết mong ngóng.</p>
+<p>Trộm nghĩ: Đệ tử từ vô thủy tới nay luân hồi sáu nẻo, mê tâm, chấp cảnh, trái giác, hiệp trần, buông lung thân miệng ý, tạo giết trộm dâm, cùng các chúng sanh tàn hại lẫn nhau. Nơi chân thường lầm thấy sanh diệt, trong Cực Lạc biến thành hứng chịu khổ độc! Chẳng gặp duyên lành, sao diệt tội tăng phước? Chẳng tu pháp thù thắng, không cách nào báo ân, cởi gỡ oán thù. Do vậy, đặc biệt phát lòng thành kiền thỉnh vị tăng giới đức là đại sư… thuộc chùa… cứ mỗi chữ một lạy, chí thành đảnh lễ một bộ kinh Đại Phương Quảng Phật Hoa Nghiêm tám mươi mốt quyển.</p>
+<p>Nay gặp lúc công đức viên mãn, Phật sự hoàn mãn tốt đẹp, ngưỡng mong tam tôn gia bị, vạn thánh phóng quang khiến cho bản thân đệ tử và quyến thuộc cả nhà đều tai chướng băng tiêu, tốt lành như mây nhóm tới, phước trạch sâu tựa biển Đông, thọ lượng cao tầy non Nam. Những vị đã khuất trong các đời đều được hưởng pháp lợi cùng sanh về Cực Lạc, dằng dặc truyền mãi tới hậu duệ, gội ân Phật đều hưởng yên vui, khỏe mạnh. Báo trọn bốn ân, giúp khắp ba cõi, pháp giới hữu tình đều viên mãn chủng trí. Ngưỡng mong tam bảo từ bi, chứng minh nhiếp thọ. Do vậy, đàn này bèn cấp một tờ điệp văn để những người ấy cầm giữ nơi thân, hòng khi mãn báo thân trăm tuổi, sẽ cậy vào công đức này vãng sanh Tịnh độ. Nay cấp điệp.</p>
+<p>Điệp văn trên đây cấp cho tín nam (tín nữ)… tu nhân cầu quả gieo phước tăng thọ thu nhận nhằm ngày… tháng… năm… dương lịch.</p>
+<p>Chủ tu sa-môn… kính soạn.</p>
+<p>Bái kinh tỳ-kheo… cung kính ký tên.</p>
+`,
+}

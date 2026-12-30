@@ -1,0 +1,9 @@
+export default {
+  slug: '341-thu-tra-loi-cu-si-ly-thinh-dao-thu-thu-nhat',
+  title: '341. Thư trả lời cư sĩ Lý Thính Đào (thư thứ nhất)',
+  content: `
+<p>Nhận được thư, biết đứa con thứ của ông bị chết yểu. Khi gặp tình cảnh ấy, lòng người thường khởi lên oán hận, sanh biếng nhác. Hãy nên biết rằng: “Đời người nhân quả phức tạp, hễ có nhân, ắt có quả; hễ có quả, quyết chẳng thể không có nhân!” Biết “nhân trước quả sau” sẽ chẳng sanh oán hận, biết “đức cảm được trời” ắt chẳng đến nỗi gặp nghịch cảnh nhỏ nhoi bèn biếng nhác tu tâm. Ví như trời lúc thoạt đầu thì nóng, chợt đột nhiên mát rượi; hoặc thoạt đầu đang mát, chợt lại nóng hừng hực. Đấy chính là biến động tạm thời, chứ không phải lúc nào cũng thường như thế. Chỉ tận hết tấm lòng ta để tu, chẳng cần bận tâm ta gặp phải nghịch cảnh hay thuận cảnh. Người làm được như thế, ắt sẽ vĩnh viễn hưởng nhiều phước. Nếu do gặp chuyện nhỏ chẳng vừa ý bèn nói “tu trì vô ích”, đấy chính là tri kiến của kẻ vô tri vô thức. Dẫu cho cả đời không gặp chuyện gì trái ý, cũng khó thể đạt đến địa vị “trọn hết bổn phận, vui theo mạng trời”.</p>
+<p>Nếu có thể tu trì không lười, ắt sẽ sanh được đứa con tốt lành sống lâu, đức hạnh. Nếu chẳng cần biết tốt xấu, chỉ cốt sao nó không chết yểu, lỡ nó vơ vét mỡ màng của trăm họ để cất giữ trong ngân hàng ngoại quốc, cũng như gặp phải đứa giết cha giết mẹ; có đứa con yêu chẳng bị chết yểu kiểu đó có bao giờ là may mắn đâu! Thứ con cái không ra gì ấy nếu chết yểu chính là do đức lớn cảm thành, bởi nó không chết yểu sẽ khiến cho nhân dân cả nước lầm than. Nếu trong lúc đó những đứa con thuộc loại ấy chết yểu hết sạch thì nước ta đâu đến nỗi hết thuốc chữa chỉ còn đợi chết ư? Chỉ nên lắng lòng niệm Phật để tiêu nghiệp hòng chiêu cảm tốt lành.</p>
+<p class="text-right"><em>(tháng 9 năm Quý Dậu - 1933)</em></p>
+`,
+}

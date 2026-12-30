@@ -1,0 +1,7 @@
+export default {
+  slug: '29-bai-van-cung-thinh-phap-su-tinh-quyen-giang-di-da-so-sao',
+  title: '29. Bài văn cung thỉnh pháp sư Tịnh Quyền giảng Di-đà Sớ Sao (viết thay trụ trì chùa Pháp Vũ)',
+  content: `
+<p>Cúi mình trộm nghĩ: Viên giác diệu tâm hữu tình ai nấy đều có, nhưng tu trì để chứng đắc mấy ai biết phải nên như thế nào. Kính nghĩ: Tịnh công đại pháp sư xưa đã nhận lãnh lời Phật phó chúc thừa nguyện tái lai, khai tri kiến Như Lai, nối tiếp đạo pháp của tông Thiên Thai. Đế quán viên dung, thiền tịnh nhất trí, dắt tam thừa cùng chứng chín phẩm, dẫn ngũ tánh cùng chứng duy tâm. Vãn bối ngưỡng mộ cao phong đã lâu, nhưng thật ít dịp được thân cận. Hổ thẹn làm người giữ gìn môn đình chùa Pháp Vũ, trọn chẳng có trí lực để hoằng dương pháp đạo. Xét kỹ thời tiết, cơ nghi đời hiện tại, chỉ có Tịnh độ là thích hợp căn cơ nhất. Nghĩ rằng giảng Di-đà Sớ Sao, ngoài ngài ra ắt không ai có thể đáp ứng lòng mong mỏi của đại chúng được! Khẩn cầu ngài chẳng trái bổn thệ, rủ lòng thuận theo hạ tình, đến tháng Bảy năm sau chống tích trượng vào núi hoang, khiến cho tứ chúng trăm ngàn người được gởi lòng nơi bí tạng. Dùng biện tài huyền diệu cuồn cuộn như dòng sông để phô trọn bản hoài của đức Như Lai, khiến cho bản kinh không ai hỏi tự nói này, lời sớ phô rõ cả lý lẫn sự này đều được sáng tỏ thì chẳng những chốn núi hoang được may mắn sâu xa mà pháp môn cũng may mắn sâu xa thay! Chỉ xin ngài từ bi lặng yên chấp thuận. Thưa lên cùng ngài, hết sức tha thiết, mong mỏi đến cùng cực vậy!</p>
+`,
+}

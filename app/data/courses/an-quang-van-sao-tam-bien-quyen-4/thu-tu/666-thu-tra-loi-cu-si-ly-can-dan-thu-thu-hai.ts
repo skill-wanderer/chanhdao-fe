@@ -1,0 +1,8 @@
+export default {
+  slug: '666-thu-tra-loi-cu-si-ly-can-dan-thu-thu-hai',
+  title: '666. Thư trả lời cư sĩ Lý Cận Đan (thư thứ hai)',
+  content: `
+<p>Nhận được thư, biết cư sĩ tự đảm nhiệm và quyên mộ người khác đảm nhiệm in Đại Sĩ Tụng, lấy hai ngàn bộ làm chuẩn, khôn ngăn vui mừng an ủi. Cư sĩ cảm khái vì lòng người chẳng bằng thuở trước, biếu tặng thiện thư rất ít đạt hiệu quả, nhưng người trong nước ta gần đến năm vạn vạn người! Trước đây, Quang đã cho khắc ván An Sĩ Toàn Thư, sau đấy lại bảo Trung Hoa Thư Cục sắp chữ ấn hành, quyên mộ chỉ được bốn vạn cuốn. Trung Hoa Thư Cục in kèm và in riêng tổng cộng được một vạn hai ngàn bộ. Nếu luận về hiệu quả thì cũng chỉ được một hai phần. Ấy là vì con người chưa suy xét kỹ, đa số không biết. Quan Quýnh Chi tin tưởng Phật pháp là do bản khắc ván của An Sĩ Toàn Thư phát khởi; Chí Viên giảng thuyết cho ông ta nên từ đấy bèn sanh lòng chánh tín. Nếu đất Hỗ (Thượng Hải) không có Quýnh Chi thì sợ rằng cảnh tượng nơi đất Hỗ sẽ kém xa hiện thời.</p>
+<p>Chúng ta chỉ cần phát khởi cái tâm làm lành cho người khác, còn người ta có phụng hành hay không thì tùy họ. Ấn Quang sanh lòng tin đối với pháp môn Tịnh độ là nhờ quyển hạ của Long Thư Tịnh Độ Văn, đủ biết sách ấy có ích cho con người vừa sâu vừa xa vậy! Quán Thế Âm là chỗ nương tựa cho pháp giới chúng sanh, nếu ai nấy đều biết, sẽ có đông đảo người do vậy mà cầu mong tiêu tai thoát họa cho đến liễu sanh thoát tử. Tiếc cho cõi đời chưa có một bản sưu tập đến nỗi những kẻ chẳng tu tập Phật pháp đều chẳng được biết. Đấy chính là nguyên do vì sao Quang thỉnh ông Hứa Chỉ Tịnh soạn sách Đại Sĩ Tụng này vậy.</p>
+`,
+}

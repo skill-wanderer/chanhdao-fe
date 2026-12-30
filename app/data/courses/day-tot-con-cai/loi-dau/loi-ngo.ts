@@ -1,0 +1,10 @@
+export default {
+  slug: 'loi-ngo',
+  title: 'Lời ngỏ',
+  content: `
+<p>Thế kỷ 21, đương cơ thời đại, làm người cần có hai lối sống: Một là lối sống thiên mệnh theo đạo luật gia đình; hai là lối sống nhân mệnh theo đạo luật xã hội. Trong đó lối sống thiên mệnh đạo luật gia đình là nền tảng đầu tiên, sau mở rộng ra đến xã hội, quốc gia, thế giới. Thiên mệnh gia đình trọn gìn, an ngôi thứ lớp bổn phận; nhân mệnh xã hội tiến hóa công bằng bình đẳng như nhau, sống theo hiến pháp, luật pháp, đạo pháp. Trong ngoài hòa hợp hai lối sống như thế, không thiên không lệch bên nào, <em>“gia hòa vạn sự hưng, gia hưng quốc gia thạnh”</em> vậy!</p>
+<p><em>Ấn Quang Đại Sư Gia Đình Giáo Dục Pháp Ngữ</em> là quyển sách tổng hợp những lời pháp ngữ của Ấn Quang Đại Sư về sự giáo dục trong gia đình. Nội dung của quyển sách này là các phần trích lục những đoạn khai thị của Ấn Quang Đại Sư về vấn đề giáo dục trong gia đình. Phần lớn nội dung sách thường có tính chất nhắc đi nhắc lại các luận điểm giáo dục gia đình và nhân quả báo ứng. Mặc dù có sự giống nhau về nội dung ở một số phần trích lục nhưng chúng tôi vẫn giữ lại mà không lược đi. Vì sao? Vì trong một đoạn khai thị ngắn, Tổ Ấn Quang có nói: <em>“...nhưng về chuyện dạy dỗ con cái lại phải bàn đi luận lại, bởi lẽ nếu chỉ nhắc đến một lần, e rằng ông chẳng biết chọn lấy điều thân - sơ, rất có thể bị tổn hại!”</em> Thế nên mặc dù có sự lặp đi lặp lại bằng cách này hoặc bằng cách khác ở các phần của quyển sách này, việc ấy không hề gây trở ngại cho độc giả, mà còn khiến cho độc giả có cơ hội ôn đi ôn lại nhiều lần những lời pháp vàng ngọc, thấm được tâm “giác thế cứu đời” của Tổ Ấn Quang, để từ đó mới có thể hiểu thấu đáo sự-lý cũng như tầm quan trọng của việc giáo dục trong gia đình. Khổng Phu Tử nói: <em>“Học nhi thời tập chi, bất diệc duyệt hồ!”</em> (Học mà mỗi buổi ôn tập, chẳng phải là vui thích lắm sao!) Vậy nay, khi chúng ta đọc quyển sách này, chẳng phải là vui thích lắm sao!</p>
+<p>Trong quá trình biên soạn chỉnh lý ắt không tránh khỏi những sai sót không nên có. Rất mong quý vị lượng thứ và bổ cứu cho.</p>
+<p class="text-right"><strong><em>Xin chân thành cảm ơn!</em></strong></p>
+`,
+}

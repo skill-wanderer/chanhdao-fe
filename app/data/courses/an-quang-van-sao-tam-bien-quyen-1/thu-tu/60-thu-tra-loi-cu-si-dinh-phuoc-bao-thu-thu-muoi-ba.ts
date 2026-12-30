@@ -1,0 +1,9 @@
+export default {
+  slug: '60-thu-tra-loi-cu-si-dinh-phuoc-bao-thu-thu-muoi-ba',
+  title: '60. Thư trả lời cư sĩ Đinh Phước Bảo (thư thứ mười ba)',
+  content: `
+<p>Vừa nhận được thư, ông khiêm tốn, khen ngợi Quang quá đáng, khiến Quang hổ thẹn không chốn nương thân. Những điều Quang đã đọc chỉ là những chỗ bàn luận thêm của Thượng Biên và Hạ Biên, những chỗ khác đều chưa đọc tới. Những điểm nêu ra chỉ là những điều Quang đã đọc được. Lời nói chẳng thành văn, nào đáng khắc vào đầu quyển? Nếu chẳng chê bỏ, xin hãy đợi Quang thong thả đọc kỹ Hạ Biên một lượt, rồi sẽ sửa sai, nêu riêng từng điều một để mọi người thương lượng. Nếu chịu nghe theo, Quang sẽ nhân lúc được rảnh rang mà rườm lời mấy câu nhằm làm lời bạt cho ngọn đuốc lớn. Còn như những lời lẽ nhờ cậy Quang chỉ bày để sửa sai trọn chẳng cần phải nhắc tới nữa. Nhưng mắt Quang quả thật chẳng kham sử dụng được, sẽ phải mất mấy chục ngày nữa mới có thể phúc đáp được.</p>
+<p class="text-right"><em>(Ngày mồng 7 tháng 2 năm Dân Quốc thứ bảy - 1918)</em></p>
+<p>Nếu cả bộ sách được sửa chữa thì xin hãy bảo tòa báo đăng trọn vẹn bộ sách ấy. Do trước kia trong sách ấy có nhiều chỗ chẳng thích hợp lắm, sợ gây hiểu lầm cho người khác nên bảo họ chỉ đăng những phần bàn luận thêm thuộc hai cuốn Thượng Biên và Hạ Biên mà thôi. Nay được thấy mấy phen nhã ý của các hạ, chắc là đã nghe theo ngu kiến của Quang. Trước hết hãy nên nêu đại ý sách ấy, chẳng ngại gì cùng mọi người cân nhắc. Nhưng Quang do tâm mục suy đồi, gần đây lại bận bịu đủ mọi chuyện, khắc hơn một ngàn trang sách thì đối với hơn một nửa số trang đã khắc xong đều chưa giảo duyệt được. Lại do phải trao đổi thư từ thuận theo tình cảm, chẳng thể chuyên tâm làm việc ấy được, cho nên phải chậm trễ. Tôi sẽ sang Dương Châu vào khoảng tháng 5 hay tháng 6, đến đấy liền sửa đổi bản khắc chữ để cho in ra biếu tặng. Lại còn những sách được tái bản, phải đợi tới sang năm mới lo liệu được. <em>(tái bút)</em></p>
+`,
+}

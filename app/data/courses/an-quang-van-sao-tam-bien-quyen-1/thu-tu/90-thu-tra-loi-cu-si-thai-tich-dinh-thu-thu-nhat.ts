@@ -1,0 +1,8 @@
+export default {
+  slug: '90-thu-tra-loi-cu-si-thai-tich-dinh-thu-thu-nhat',
+  title: '90. Thư trả lời cư sĩ Thái Tích Đỉnh (thư thứ nhất)',
+  content: `
+<p>Mẹ ông đã 67 tuổi, tháng ngày không còn nhiều, hãy nên tận lực khuyên cụ sanh lòng tin phát nguyện, nhất tâm niệm Phật cầu sanh Tây Phương, đấy là hành hiếu chân thật. Nay đặt pháp danh cho mẹ ông là Đức Thành, nghĩa là dùng lòng thành niệm Phật, ắt được Phật từ tiếp dẫn. Vợ ông là Kim Địa đã chịu ăn chay, sao chẳng chịu niệm Phật? Niệm Phật mà mắc cỡ thì đáng gọi là “chẳng biết tốt xấu đến cùng cực”. Nay đặt pháp danh cho bà ta là Đức Thanh, nghĩa là có thể nhất tâm niệm Phật thì nghiệp lực tiêu trừ, thiện căn tăng trưởng, tự biết tốt xấu. Dẫu đối trước muôn người vẫn chẳng sợ hãi mà niệm rõ ràng, khiến cho những người nghe tiếng niệm Phật ấy đều cùng gieo thiện căn, cùng được thanh tịnh tam nghiệp vãng sanh Tây Phương. Ngộ Hạnh pháp danh là Đức Ý, Học Hạnh pháp danh Đức Thục. Hai đứa con gái này đều ăn chay từ trong thai, chính là người tu hành trong đời trước, sao không dạy chúng niệm Phật? Đấy chính là vì ông không hiểu sự việc. Đã có túc căn, lại chẳng dạy niệm Phật, ví như ruộng tốt lại không cày cấy, gieo trồng, cũng chẳng gặt hái được gì, tuy có túc căn tốt đẹp mà chẳng được lợi ích tốt đẹp thật sự. Hiện nay đàn cầu cơ của ngoại đạo lập ra ở các nơi nhiều như rừng, đã quy y tam bảo chớ nên vẫn tu theo công phu của ngoại đạo, tham gia cầu cơ. Pháp danh của bà Trần Chiếu Tây nhà họ Từ và con dâu là Vân Hà được viết trong một tờ giấy khác, xin hãy giao lại cho họ. Những điều khác đã được nói tường tận trong bức thư dài (tức Một Bức Thư Trả Lời Khắp), ở đây không viết chi tiết nữa.</p>
+<p class="text-right"><em>(Ngày mồng 9 tháng 11)</em></p>
+`,
+}

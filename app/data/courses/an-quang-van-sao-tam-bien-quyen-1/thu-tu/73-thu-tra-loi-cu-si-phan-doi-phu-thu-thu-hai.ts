@@ -1,0 +1,8 @@
+export default {
+  slug: '73-thu-tra-loi-cu-si-phan-doi-phu-thu-thu-hai',
+  title: '73. Thư trả lời cư sĩ Phan Đối Phù (thư thứ hai)',
+  content: `
+<p>Năm ngoái cư sĩ X… mất, trước đấy ông ta đã phát đại tâm sai lầm, muốn ở trong thế gian này độ người [chứ không cầu vãng sanh]. Năm Dân Quốc thứ chín (1920), ông ta lên núi bị Quang quở trách, dường như đã xoay chuyển ý niệm. Sau này, con ông ta gởi cáo phó đến nói ông ta ngủ suốt ba ngày, chẳng ăn, chẳng nói gì rồi qua đời. Xem tình trạng đó, đúng là tướng trạng chưa được vãng sanh. Do vậy, muốn cầu vãng sanh phải buông thế gian này xuống và buông vọng tâm quá phận xuống (Chẳng hạn như muốn được giống như Bồ-tát ở trong sanh tử độ thoát chúng sanh. Điều này thì chính mình phải là Bồ-tát mới được. Nếu chính mình vẫn là phàm phu mà muốn gánh vác chuyện này thì chẳng những không thể độ người mà còn chẳng thể tự độ. Bao nhiêu thiện tri thức trong thế gian đều mắc phải bệnh này, mà vẫn nói là mình có tâm đại Bồ-đề. Cần biết rằng đã có tâm ấy trước hết phải cầu vãng sanh thì mới hữu ích. Nếu sẵn có tâm này mà chẳng cầu vãng sanh thì phải là bậc Bồ-tát mới được. Nếu không, sẽ mắc hại chẳng cạn!) Tâm cuồng vọng quá phận là chướng ngại lớn nhất cho người tu hành thật sự, chẳng thể không biết điều này.</p>
+<p>Hơn nữa, cư sĩ X… là người quá hiếu danh, vì thế những sách do ông ta soạn ra đều phỏng theo giọng điệu kinh Phật, mắc lỗi đem phàm lạm thánh thật chẳng nông cạn. Vì thế, dốc công hoằng pháp mà chẳng được lợi ích thật sự. Thân thế trăm năm, chớp mắt liền qua đời, chỉ mong chuyên tâm dốc chí nơi niệm Phật cầu vãng sanh. Vị cư sĩ X… ấy chính là một tấm gương răn nhắc lớn lao vậy!</p>
+`,
+}

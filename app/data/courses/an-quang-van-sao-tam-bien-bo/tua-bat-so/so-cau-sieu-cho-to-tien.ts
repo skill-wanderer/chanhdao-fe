@@ -1,0 +1,10 @@
+export default {
+  slug: 'so-cau-sieu-cho-to-tien',
+  title: 'Sớ cầu siêu cho tổ tiên',
+  content: `
+<p>Đầu lá sớ của cư sĩ Dương X… đề tên chính mình, hướng dẫn con là Đạt Quyền thưa rằng: - Trộm nghĩ đệ tử… đời trước đã gieo nhân lành, được sanh tại Trung Hoa, gần độ tuổi cổ hy (bảy mươi), lại được nghe Phật pháp. Tuy thuở trẻ vâng theo gia phong tứ tri<sup>(1)</sup>, tuổi già thọ khuôn phép tam quy, càng sợ thiếu sót phản tỉnh, tự xét, chẳng bớt tội khiên. Huống nay đã bảy mươi, phụng dưỡng mẹ chưa tròn, nào dám chẳng dốc cạn tấc lòng thành cầu siêu tổ tiên. Do vậy, kính cẩn trong ngày hôm nay, tại núi Linh Nham thỉnh sư tăng giới đức bao nhiêu vị, xưng niệm vạn đức hồng danh Nam-mô A-di-đà Phật suốt một ngày, dùng công đức này, ngưỡng mong Phật quang chiếu trọn khắp, khiến cho pháp giới đều được thọ ân, khiến cho tiên khảo, tiên tỷ<sup>(2)</sup> tiêu trừ ác nghiệp từ vô thỉ, tăng trưởng thiện căn thù thắng, liền được đức Phật từ bi, rủ lòng đích thân tiếp dẫn lên thượng phẩm nơi chín phẩm sen, được Phật thọ ký ngay trong một đời. Lại nguyện ông X… và thân quyến, thân tâm an lạc, các duyên thuận lợi vừa ý, hiện thời đồng tu tịnh nghiệp, tương lai cùng sanh về Tịnh độ, báo chung bốn ân, giúp khắp ba cõi, pháp giới chúng sanh cùng viên thành chủng trí. Cung kính xin đức Bổn sư hai cõi và mười phương vô tận tam bảo chứng minh nhiếp thọ. Đại lược là như thế, hãy nên châm chước để sử dụng.</p>
+<hr>
+<p><sup>(1)</sup> Tứ tri là câu nói nổi tiếng của Dương Chấn được chép trong Hậu Hán Thư. Theo đó, khi Dương Chấn làm quận thú, đã tiến cử Vương Mật ở Kinh Châu làm ấp lệnh Xương Ấp. Về sau, Dương Chấn có chuyện đi qua Xương Ấp, Vương Mật đang đêm tìm đến yết kiến, đem ngàn vàng dâng biếu hòng tạ ơn. Dương Chấn quở trách, Vương Mật cứ nài nỉ, lại nói: “Đêm khuya không ai hay biết!” Dương Chấn quở: “Trời biết, đất biết, tôi biết, ông biết, sao lại nói là không ai hay biết.” Do vậy, “gia phong tứ tri” là từ ngữ để ca ngợi người liêm khiết, chánh trực, không làm chuyện gì đáng phải hổ thẹn.</p>
+<p><sup>(2)</sup> Tiên khảo, tiên tỷ (先考先妣) là từ ngữ kính xưng để con cái nói về cha mẹ đã mất.</p>
+`,
+}

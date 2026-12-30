@@ -1,0 +1,7 @@
+export default {
+  slug: '42-thu-goi-cu-si-quan-quynh-chi-thu-thu-nhat',
+  title: '42. Thư gởi cư sĩ Quan Quýnh Chi (thư thứ nhất)',
+  content: `
+<p>Quang vô tri vô thức, được ông lầm để lọt mắt xanh, khôn ngăn cảm kích, xấu hổ. Hôm trước đã tặng một trăm đồng để in bộ Văn Sao, quả thật là nhiệm vụ cấp bách. Một người bạn Quang tên là Hoàng Ấu Hy cả nhà đều thuần thiện, nhưng bị chướng duyên đời trước trói buộc, khốn khổ vì vừa nghèo vừa bệnh. Trước đây, Quang từng đến đó, thương ông ta gặp cảnh khổ sở, biếu ông ta hai khúc vải Tây do ông Tôn Tam Nguyệt đã biếu cho Quang. Đêm Mười Chín khi nghỉ tại Tịnh nghiệp xã, nghe cư sĩ Giang Vị Nông nói ông ta đã bị bệnh thật ngặt nghèo, nay đã có chuyển biến; nếu từ rày lành bệnh thì cũng cần phải dưỡng sức hai ba tháng mới có thể lành lặn để làm việc tại xưởng in. Ông ta đi làm ăn lương mà còn khó thể trang trải, huống chi mấy tháng ngồi không, biết phải làm sao đây, mong mọi người giúp đỡ. Quang nghe xong xót xa, cũng muốn đề xướng, bèn giao mười đồng cho ông Vị Nông. Nay tính đem món tiền một trăm đồng của các hạ dùng làm khoản tiền cứu giúp kẻ ngặt; ông ta có được món tiền một trăm đồng này sẽ chống chọi được một tháng. Lợi ích ấy tuy chẳng lớn lao bằng in Văn Sao, nhưng ân đức sâu đậm hơn in Văn Sao nhiều lắm; vì chuyện ấy còn có thể để thong thả được, chứ cảnh này hết sức nguy cấp. Quang vốn biết các hạ đại từ ban vui, đại bi cứu khổ, nên chẳng thưa trình trước mà đã đem khoản tiền ấy biếu tặng rồi!</p>
+`,
+}

@@ -1,0 +1,9 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-ly-hue-that-thu-thu-ba',
+  title: 'Thư trả lời cư sĩ Lý Huệ Thật (thư thứ ba)',
+  content: `
+<p>Thư ông và hối phiếu 30 đồng đều đã nhận được, đừng lo! Sơ Cơ Học Phật Trích Yếu nay đã sắp xếp xong, chẳng lâu sau sẽ ấn hành, sách in xong sẽ gởi đến. Bản này dùng phông chữ số ba<sup>(1)</sup> để sắp chữ. Tôi lại muốn sắp chữ bộ Học Phật Thiển Thuyết theo phông chữ số ba, trong tương lai sẽ ghép thành một bộ. Sách Văn Sao chẳng còn mấy (tôi đã sớm bảo Công ty ấn loát Chiết Giang ở Hàng Châu in ra, nhưng họ do có nhiều chuyện vụn vặt, tuy bản kẽm đã đúc xong từ lâu nhưng tới nay vẫn chưa thể in). An Sĩ Toàn Thư đã chẳng còn, Gia Ngôn Lục chưa in ra. Nay tôi gởi Quán Âm Tụng, Thọ Khang Bảo Giám, Cảm Ứng Thiên Trực Giảng, Di-đà Kinh Bạch Thoại Giải, Sơ Cơ Tịnh Nghiệp Chỉ Nam, Tam Thánh Kinh (Tịnh Độ Tam Kinh), Giới Sát Phóng Sanh Bạch Thoại Văn, Long Thư Tịnh Độ Văn, Nhìn Thấu Suốt Thế Giới, Niệm Phật Trực Chỉ Phật v.v. bao nhiêu bộ đó. Ngày mai ông chủ Hoàng sẽ đến, nếu có thể chuyên chở thì sẽ thừa dịp gởi nhiều hơn một chút để làm tài liệu cho chỗ duyệt kinh và tùy duyên thí tặng. Các anh họ của ông như Liên Phủ v.v. muốn quy y, tôi sẽ đặt pháp danh cho mỗi người, mong hãy chuyển lời đến họ. Liên Phủ pháp danh là Huệ Triệt (慧徹 ), Hoạn Tử Ngọc pháp danh là Huệ Ôn (慧溫), vợ ông Trần Huệ Thành pháp danh là Huệ Cung (慧恭), chị dâu của ông ta là bà Mã có pháp danh là Huệ Thục (慧淑), Lục Bí Thị pháp danh là Huệ Chương (慧章). Hãy nên nói với họ: Ai nấy đều phải giữ vẹn luân thường, trọn hết bổn phận, dứt lòng tà, giữ lòng thành, đừng làm các điều ác, vâng làm các điều lành thì mới là đệ tử thật sự của đức Phật. Các điều khác được nói tường tận trong Văn Sao, chẳng cần phải viết cặn kẽ ở đây!</p>
+<hr>
+<p><sup>(1)</sup> Nguyên văn “tam hiệu tự”, tương đương với font size 16 trong Microsoft Word.</p>
+`,
+}

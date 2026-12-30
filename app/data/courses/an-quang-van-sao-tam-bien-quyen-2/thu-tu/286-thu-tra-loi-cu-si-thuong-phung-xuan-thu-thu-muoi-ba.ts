@@ -1,0 +1,9 @@
+export default {
+  slug: '286-thu-tra-loi-cu-si-thuong-phung-xuan-thu-thu-muoi-ba',
+  title: '286. Thư trả lời cư sĩ Thường Phùng Xuân (thư thứ mười ba)',
+  content: `
+<p>Thư nhận được đầy đủ, cảnh tượng lâm chung của nhóm bốn người Thường Khai Tường cho thấy họ đều được vãng sanh. Khai Tường lầm lẫn cố chấp Lý học, nếu không được ông tích cực khuyên dạy cũng như do thời cuộc nguy hiểm, sợ rằng sẽ vẫn cứ chấp mê chẳng ngộ, làm một kẻ sống uổng chết phí. [Bài tường thuật chuyện vãng sanh của] bốn người ấy nên tóm gọn lời văn, gởi cho Thượng Hải Phật Học Thư Cục để họ đăng trên bán nguyệt san. Mồng 10 tháng 10 năm Dân Quốc 26 (1937), Quang lánh sang Linh Nham. Tới ngày 17, 18, Tô Châu bị vây hãm, chánh phủ vốn muốn bỏ mặc Tô Châu không giao tranh, vì thế tai nạn ở Tô Châu so ra nhẹ hơn các huyện phụ cận như Côn Sơn, Thường Thục…</p>
+<p>Hiện thời, đường thủy, đường bộ đều bị bế tắc, các thứ hàng hóa chẳng thể chở tới, giấy đắt gấp năm, gấp sáu trước kia, sợ sau này còn đắt đỏ gấp nhiều lần hơn nữa. Chuyện Hoằng Hóa Xã quả thật đã hết cách lo liệu, hiện thời Quang không hỏi đến nữa, chỉ chờ chết ở Linh Nham mà thôi. Quý xứ liên tiếp gặp phải lụt lội, hạn hán, sao lại gởi tiền hương kính? Từ rày nếu không có chuyện gì quan trọng, đừng gởi thư đến. Một là vì đường sá có thổ phỉ, binh lính ngăn trở, hai là vì Quang sáng chẳng đảm bảo được tối, chỉ tích cực niệm Phật là được rồi, cố nhiên chẳng cần phải quy y với Quang. Chỉ cần chịu vâng theo lời Phật dạy tu trì thì đều được Phật tiếp dẫn vãng sanh Tây Phương. Bốn pháp danh viết trong một tờ giấy khác. Lam Điền pháp danh là Huệ Thực, sẽ kế tục chí hướng của cha, trồng sâu thiện căn ngõ hầu chẳng phụ cái tên tốt đẹp này. Xin hãy nói với những người cùng chí hướng thì may mắn thay!</p>
+<p class="text-right"><em>(Ngày 13 tháng 9)</em></p>
+`,
+}

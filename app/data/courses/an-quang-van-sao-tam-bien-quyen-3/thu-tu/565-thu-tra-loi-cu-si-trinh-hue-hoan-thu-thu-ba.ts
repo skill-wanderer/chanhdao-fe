@@ -1,0 +1,9 @@
+export default {
+  slug: '565-thu-tra-loi-cu-si-trinh-hue-hoan-thu-thu-ba',
+  title: '565. Thư trả lời cư sĩ Trịnh Huệ Hoàn (thư thứ ba)',
+  content: `
+<p>Nhận được thư (ước chừng cuối tháng 10, Quang sẽ về núi, sau này việc gởi sách sẽ do thầy Minh Đạo lo liệu thay) và món tiền 180 đồng cùng với 20 đồng lần trước, tổng cộng là 200 đồng, không sai lạc. Gia Ngôn Lục vẫn chưa in (ước chừng tháng 11, 12 mới có thể gởi tới được). Di-đà Kinh Chú vẫn chưa đóng bìa xong, đợi khi hoàn thành sẽ theo đúng thời lần lượt gởi đến. Nay gởi cho ông 500 cuốn Học Phật Thiển Thuyết, 500 cuốn Thọ Khang Bảo Giám, giá sách lẫn bưu phí đều ghi thành một tờ riêng, xin hãy xem xét. Văn Sao hiện thời chẳng còn nhiều, chỉ gởi bốn gói, tổng cộng là 12 bộ. Lại gởi một gói Cảm Ứng Thiên Trực Giảng (lại gởi thêm năm gói Học Phật Thiển Thuyết để những người nghèo cùng được xem đọc. Đấy cũng là sách để kết duyên, chẳng tính vào tiền thỉnh sách). Năm gói này chẳng tính chi phí.</p>
+<p>Lời lệnh hữu đã nói trước đây vốn là biện pháp in theo lối khắc ván, nhưng Quang không nghĩ như vậy là đúng. Do sắp chữ in mỗi lần một vạn cuốn, nếu ngay từ đầu đã in kèm tên người ấn tống vào đấy thì với số lượng nhỏ cũng chẳng phải là không làm được. Chứ nếu sau này mới đưa vào thì không cách gì thực hiện được! Nhưng người làm công đức chỉ cần có ích cho đời, cho người, cần gì phải so đo là có đề tên hay không? Dẫu có tên đi nữa thì chắc gì người ta đều biết rõ người đứng bỏ tiền ấn tống là ai? Nếu có ích cho người thì trời đất quỷ thần đều biết. Các hạ tính kế cho dân nghèo cũng đáng gọi là “đại từ che chở khắp”, nhưng cần phải nói với họ về nhân quả, tội phước, để họ đều cùng chẳng phải hổ thẹn vì đã thiếu sót đạo làm người, tương lai thành gia lập nghiệp, chắc chắn sẽ cùng con cái đều thành hiền thiện thì sự cứu vớt ấy cũng lớn lao thay!</p>
+<p class="text-right"><em>(Ngày 11 tháng 10, viết dưới đèn)</em></p>
+`,
+}

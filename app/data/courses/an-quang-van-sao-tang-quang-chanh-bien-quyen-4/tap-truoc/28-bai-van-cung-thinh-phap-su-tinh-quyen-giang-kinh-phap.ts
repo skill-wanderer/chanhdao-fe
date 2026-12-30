@@ -1,0 +1,8 @@
+export default {
+  slug: '28-bai-van-cung-thinh-phap-su-tinh-quyen-giang-kinh-phap',
+  title: '28. Bài văn cung thỉnh pháp sư Tịnh Quyền giảng kinh Pháp Hoa (viết thay giám viện chùa Pháp Vũ)',
+  content: `
+<p>Cúi mình trộm nghĩ: Tri kiến của Như Lai ẩn náu trong tâm chúng sanh, nếu chẳng do đức Phật nói ra, ai có thể tự ngộ được? Hết thảy các kinh được nói trong cả một đời đức Thích-ca, chỉ có mình kinh Pháp Hoa bàn thông suốt nghĩa ấy. Giơ tay, cúi đầu đều thành Phật đạo; xử sự, nói năng đều thuận chánh pháp. Chỉ minh châu trong chéo áo, thoát khỏi hiểm nạn nhà lửa. Đứa con ăn mày nghèo cùng côi cút lênh đênh là con đích thật của ông trưởng giả. Từ đất dày vô minh, đạt được suối ngọt pháp tánh, từ ngay tâm của chúng sanh chỉ ra Như Lai Tạng. Những điều ấy nếu chẳng được giảng diễn, ai hòng biết được?</p>
+<p>Kính nghĩ: Tịnh công đại pháp sư xưa đã lãnh nhận lời Phật phó chúc làm sứ giả của Như Lai thường hoằng đại giáo, lợi lạc khắp muôn loài. Dùng đại trí tuệ phát đại biện tài khiến cho đá tảng cũng phải gật đầu, hoa trời rơi đầy đất. Vãn bối ngưỡng mộ phong cách đức hạnh đã lâu, chưa được một lần gặp gỡ. Duyên kém, chướng dày, thẹn thùng chi xiết! Do vậy, chủ nhân tệ tự tính trong mấy tháng mùa hạ năm sau thỉnh ngài giảng diễn kinh Pháp Hoa. Vốn biết tọa hạ vận lòng bi đồng thể, khởi lòng từ vô duyên, nên mới mạo muội khẩn cầu, chỉ mong ngài lặng im chấp nhận, ắt hội Linh Sơn khi xưa sẽ lại được thấy, ai nấy đều cùng chiêm ngưỡng. Vào dịp ấy ai ai cũng đều vào được Phổ Môn của đức Quán Âm. Cúi mong ngài rủ lòng từ bi thì pháp môn may mắn lắm mà chúng sanh cũng may mắn lắm. Thưa lên cùng ngài, hết sức khẩn cầu mong mỏi đến cùng cực vậy!</p>
+`,
+}

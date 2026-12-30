@@ -1,0 +1,8 @@
+export default {
+  slug: '4-thu-goi-phap-su-duc-sam-thu-thu-hai',
+  title: '4. Thư gởi pháp sư Đức Sâm (thư thứ hai)',
+  content: `
+<p>Phàm tất cả những khoản tiền ở Thượng Hải đều dùng để in Văn Sao, không cần phải báo rõ từng khoản. Nói chung, Quang chẳng còn sống lâu nữa đâu, vì thế chuyện gì đã xong thì cho xong luôn, chuyện gì chưa xong cũng coi như xong. Quang chết rồi, quyết chẳng được tổ chức tang lễ giống như những vị tăng hiện thời, bày vẽ mù quáng, gởi cáo phó, thiết lễ phúng điếu, cầu danh nhân viết lời đề bạt, đắp cả đống phân lên đầu coi là vinh dự. Dù sau này Quang chưa chết, bên ngoài có gởi thư đến, sư cũng chẳng cần phải gởi [tới tận nơi bế quan cho Quang] nữa. Thư gởi đến nếu sư bằng lòng kết duyên thì tùy ý phúc đáp. Nếu không, cứ để nguyên thư gởi lại, không cần phải viết thư sang Ngũ Đài nữa đâu! Hòa thượng Pháp Độ vẫn chẳng nghĩ như vậy là đúng, có viết cũng tự chuốc lấy phiền não, hãy để mặc cho ông ta minh tâm kiến tánh đi!</p>
+<p>Kinh Dược Sư hôm nay đã gởi đi, từ rày sư nên thương lượng với ông ta, Quang chẳng hỏi đến nữa. Từ năm Dân Quốc thứ sáu (1917) trở đi, Quang ngày càng bận hơn, bận không thể tưởng tượng được, chỉ bận bịu vì người khác chứ công phu của chính mình hoàn toàn bê trễ. Nếu được A-di-đà Phật rủ lòng từ tiếp dẫn thì là ngàn muôn phần trọn đủ rồi, còn chuyện viết tiểu sử, soạn bài minh, soạn lời tán dương, điếu văn, câu đối, sư hãy bảo họ ngàn vạn phần đừng gom cả khối phân lớn chất lên đầu Quang tức là đã ban tặng cho Quang nhiều lắm rồi, xin hãy sáng suốt soi xét. Suốt 19 năm sư vất vả giúp đỡ Quang, khôn ngăn cảm tạ! Quang chết rồi, sư cũng không cần phải lên núi để khỏi bị đau lòng!</p>
+`,
+}

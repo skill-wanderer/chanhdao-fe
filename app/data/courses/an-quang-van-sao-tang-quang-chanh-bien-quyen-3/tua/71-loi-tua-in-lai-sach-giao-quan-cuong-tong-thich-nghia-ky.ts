@@ -1,0 +1,11 @@
+export default {
+  slug: '71-loi-tua-in-lai-sach-giao-quan-cuong-tong-thich-nghia-ky',
+  title: '71. Lời tựa in lại sách Giáo Quán Cương Tông Thích Nghĩa Kỷ',
+  content: `
+<p>Biển giáo mênh mông, rộng sâu chẳng thể lường, nếu chẳng có gì để chỉ quy sẽ mịt mờ không biết hướng về đâu. Do vậy, đại sư Trí Giả vào đời Trần - Tùy dùng <em>ngũ thời bát giáo</em> để phán định những pháp đã nói trong suốt cả một đời của đức Như Lai, hiển lộ bản hoài xuất thế của Như Lai. Phật chỉ muốn cho hết thảy chúng sanh cùng thành giác đạo, nhưng do căn cơ, khí lượng bất nhất, nên lại tùy thuận cơ nghi, dần dần khuyến dụ khéo léo, vì thật lập ra quyền để tiếp dẫn. Đợi đến khi họ đã được lợi ích nơi quyền, bèn khai quyền hiển thật cùng quy vào bí tạng, mới biết nguyên do “tâm - Phật - chúng sanh, ba thứ không sai biệt; Phật như, chúng sanh như, nhất như, vô nhị như”. Có thể nói là giương Phật nhật trong không trung chiếu khắp cõi đất, trao quả giác cho đứa con nghèo cùng, sai nó nối ngôi đấng Pháp Vương.</p>
+<p>Nhưng do văn từ quá nhiều chẳng thuận tiện cho kẻ sơ cơ, nên đại sư Ngẫu Ích mới thâu tóm những nghĩa trọng yếu, soạn ra sách Cương Tông. Những chỗ nào ý nghĩa bị ẩn kín bèn giải thích đại lược để người học biết hết ý nghĩa Như Lai thuyết giáo và pháp nương theo giáo để tu quán. Có chỗ giống như chỉ dẫn đi về núi báu, trao thẳng bảo châu ma-ni cho. Từ đấy hiểu rõ: Không chỉ đệ nhất nghĩa đế “viên diệu bất sanh bất diệt, chẳng phải có, chẳng phải không” là tâm ấn của Như Lai, mà ngay cả những pháp thiên - nhân - quyền - tiểu v.v. và những lời lẽ xử sự trong đời, những nghề nghiệp để kiếm sống v.v. không gì chẳng phải là đệ nhất nghĩa đế, đều là tâm ấn của Như Lai. Ví như vẽ rồng điểm mắt, rồng lập tức bay lên. Do pháp không có tự tánh, chuyển biến do tâm, người căn cơ viên mãn thọ pháp, không pháp nào chẳng viên.</p>
+<p>Pháp sư Mặc Am dùng cách thích nghĩa (giải thích ý nghĩa) để chú thích dưới mỗi phần, lại còn soạn phần Kỷ<sup>(1)</sup> để mong người đọc vừa đọc đến liền hiểu rõ. Người học có được bộ sách này đỡ tốn tâm lực, lại dễ lãnh hội, may mắn chi bằng? Trưởng lão Pháp Dụ chùa Bảo Luân tại Duy Dương muốn in lại để truyền bá rộng rãi, sai Quang giảo chánh những chỗ sai lầm và trần thuật duyên khởi vậy.</p>
+<hr>
+<p><sup>(1)</sup> Tức phần tóm tắt những ý chính trong một chương.</p>
+`,
+}

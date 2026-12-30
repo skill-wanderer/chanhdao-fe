@@ -1,0 +1,11 @@
+export default {
+  slug: '89-loi-tua-cho-sach-anh-minh-tap-cua-cu-si-sai-ba-luan',
+  title: '89. Lời tựa cho sách Anh Minh Tập của cư sĩ Sái Bá Luân',
+  content: `
+<p>Con người sống trong thế gian ai nấy phải tận hết luân thường. Nếu không, tuy mang danh là người, nhưng quả thật có khác biệt gì với loài thú đi ngang đâu? Mạnh tử nói: “Ai cũng có thể là Nghiêu Thuấn.” Kinh Phật dạy: “Hết thảy chúng sanh đều có Phật tánh, đều kham làm Phật.” Điều cốt yếu để làm Nghiêu Thuấn, để làm Phật nằm ở chỗ tận lực thực hành hiếu đễ cũng như bỏ vọng theo chân mà thôi! Cái giúp cho chuyện này được thành tựu từ lúc ban đầu cho đến khi cuối cùng chính là khắc kỷ giữ lễ, dứt lòng tà, giữ lòng thành, đừng làm các điều ác, vâng làm các điều thiện mà thôi! Gần đây, phái tân học trong thế gian tranh nhau học theo phong cách Âu Tây, phế bỏ kinh điển, trái nghịch luân thường, đến nỗi công khai đề xướng chống đối đạo hiếu, chung vợ, lõa thể v.v., chỉ muốn cho con người chẳng khác gì cầm thú. Điên cuồng mất trí quá sức vậy!</p>
+<p>Cư sĩ Bá Luân sống gởi ở Đài Loan đã ba đời, đến tuổi nhược quan muốn trở về tổ quốc, do bà mẹ chẳng muốn đi xa, nên gắng lưu lại chốn xa xôi, làm việc nhiều năm. Đến khi mẹ mất bèn ung dung trở về. Có thể nói là bậc đứng riêng, đi một mình, giữ vẹn luân thường, trọn hết bổn phận vậy. Ông sống tạm nơi đất Hỗ (Thượng Hải), sống bằng nghề xem tướng. Phàm những ai đến xem bói, bất luận tướng mạo thiện hay ác đều khuyên nên gắng tu đức tích thiện, ngõ hầu thiện càng thêm thiện, bất thiện cũng trở thành thiện, phù hợp sâu xa nghĩa lý “mạng do ta lập, phước do ta cầu”, cũng như “có tâm không tướng, tướng tùy tâm sanh; có tướng không tâm, tướng theo tâm diệt”. Nhưng trong lúc bàn luận luôn ra rả nhắc đến báo ứng nhân quả ba đời và pháp môn Tịnh độ hoành siêu, khiến cho hết thảy mọi người do đến coi bói đều được dự vào cõi hiền thánh cũng như vãng sanh nước Cực Lạc, cũng có công vãn hồi thế đạo nhân tâm rất lớn.</p>
+<p>Do đây biết người có tâm cứu đời giúp người dẫu chẳng có địa vị để thực hành việc cai trị [theo đúng đạo nghĩa] cũng vẫn có thể thi hành vậy. Nhân đấy bèn đổi tên là Bá Luân, chẳng biết ý của cư sĩ Bắc Luân<sup>(1)</sup> có cho như vậy là đúng hay không?</p>
+<hr>
+<p><sup>(1)</sup> Vị cư sĩ này vốn có tên là Bắc Luân 北崙, sau đổi tên thành Bá Luân 伯倫 .</p>
+`,
+}

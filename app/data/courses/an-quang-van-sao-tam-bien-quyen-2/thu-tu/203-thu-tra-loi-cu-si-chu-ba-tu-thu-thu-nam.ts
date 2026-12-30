@@ -1,0 +1,10 @@
+export default {
+  slug: '203-thu-tra-loi-cu-si-chu-ba-tu-thu-thu-nam',
+  title: '203. Thư trả lời cư sĩ Chu Bá Tù (thư thứ năm)',
+  content: `
+<p>Hai lượt thư gởi đến tôi đều nhận được đầy đủ. Lệnh tổ đáng gọi là người đọc sách thật sự, chẳng phụ sở học. Người đời nay đọc sách thánh hiền nhưng làm chuyện cầm thú nhiều khôn xiết, đấy đáng gọi là thái độ của kép hát, đáng xót, đáng than! Tờ truyền đơn khuyên mến tiếc kính trọng sách vở hay giấy viết chữ nên đưa tặng những người có nhiệt tâm thông hiểu văn lý để họ sẽ thúc đẩy, khuyên chỉ người khác. Văn Sao, Thọ Khang Bảo Giám nay đã gởi đến rồi. Đêm 24 tháng Chạp năm ngoái, công ty ấn loát bị chập điện, đồ đạc, phòng ốc thuộc căn nhà chánh ở phía trước đều cháy sạch trơn, sổ sách đều chưa thể đem ra được, may là không có ai bị thương. Quang bị tổn thất đến hơn 2.000 đồng do họ ôm lòng gian dối, chỉ in 5.000 cuốn (ấn định một vạn) Văn Sao, 2.000 cuốn Bảo Giám (ấn định ba ngàn), nhưng họ nói đã in hết cho Quang rồi, đã giao được một nửa. Giá thành lớn quá, phải trả thêm tiền, đợi cho tiền vào tay họ rồi mới gởi hóa đơn tới, họ chỉ giao ra ba ngàn mấy cuốn Văn Sao, một vạn ba ngàn mấy cuốn Bảo Giám<sup>(1)</sup>. Tiền đã xài hơn một ngàn mấy, họ nói mùa xuân năm sau sẽ in. Nào ngờ thiên địa quỷ thần chẳng dung, hôm trước họ gởi hóa đơn tới, hôm sau liền bị hỏa tai.</p>
+<p>Chuyện này phó mặc cho lương tâm của họ. Sách của Quang có cuốn để ở chỗ đóng bìa, có cuốn được cất trong căn nhà nhỏ ở phía sau, đều không bị cháy, nhưng bọn họ ôm lòng gian trá, há không thể nào chẳng mượn cớ bị tai nạn để lươn lẹo, chỉ đành mặc cho họ làm sao thì làm. Trong tháng nhuận, tôi sẽ qua Thượng Hải tiếp tục in. Phàm những ai đã bỏ tiền in sẽ chiếu theo số tiền mà giao đủ, chẳng thiếu một đồng nào. Chuyện kết duyên chỉ đành giảm bớt khả năng mà thôi! Xin hãy khuyên mẹ và vợ ông phải sốt sắng niệm Phật cầu sanh Tây Phương ngõ hầu “thoát được thế giới khổ sở này, trở thành con người tự tại”.</p>
+<hr>
+<p><sup>(1)</sup> Có lẽ ở đây người sao chép viết nhầm, vì phần trên tổ nói chỉ ước định in ba ngàn cuốn Bảo Giám. Chẳng lẽ ấn quán lại in đến một vạn ba ngàn cuốn Bảo Giám.</p>
+`,
+}

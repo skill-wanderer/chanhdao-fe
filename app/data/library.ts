@@ -139,6 +139,12 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'vien-dat': { name: 'Viên Đạt Cư Sĩ' },
   'dieu-hien': { name: 'Phật tử Diệu Hiền' },
   'tich-minh': { name: 'Tịch Minh' },
+  'la-hong-dao': { name: 'Cư sĩ La Hồng Đào' },
+  'hue-trang': { name: 'Huệ Trang' },
+  'duc-phong': { name: 'Đức Phong' },
+  'chuc-bao': { name: 'Chúc Bảo' },
+  'lien-huong': { name: 'Liên Hương' },
+  'thien-tuong-khuyen': { name: 'Thiện Tương Khuyến' },
 }
 
 /**
@@ -321,6 +327,64 @@ export const libraryBooks: LibraryBookConfig[] = [
     authors: ['an-quang-dai-su', { author: 'ly-vien-tinh', role: 'Kết tập' }, { author: 'nhu-hoa', role: 'Việt dịch' }],
     description: 'Tuyển tập lời dạy cốt yếu của Ấn Quang Đại Sư về pháp môn Tịnh Độ, gồm lời tựa, duyên khởi tái bản, sáu phần giáo huấn và phần Tăng Bổ.',
     cover: '/images/courses/an-quang-dai-su-gia-ngon-luc.jpg',
+  },
+  ...Array.from({ length: 4 }, (_, i): LibraryBookConfig => ({
+    course: `an-quang-van-sao-tang-quang-chanh-bien-quyen-${i + 1}`,
+    series: 'Ấn Quang Pháp Sư Văn Sao Tăng Quảng Chánh Biên',
+    volume: `Quyển ${i + 1}`,
+    categories: ['khai-thi', 'tinh-do'],
+    authors: [
+      'an-quang-dai-su',
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+      { author: 'minh-tien', role: 'Giảo chánh' },
+      { author: 'hue-trang', role: 'Giảo chánh' },
+    ],
+  })),
+  ...Array.from({ length: 3 }, (_, i): LibraryBookConfig => ({
+    course: `an-quang-van-sao-tuc-bien-quyen-${i + 1}`,
+    series: 'Ấn Quang Pháp Sư Văn Sao Tục Biên',
+    volume: `Quyển ${i + 1}`,
+    categories: ['khai-thi', 'tinh-do'],
+    authors: [
+      'an-quang-dai-su',
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+      { author: 'minh-tien', role: 'Giảo chánh' },
+      { author: 'hue-trang', role: 'Giảo chánh' },
+    ],
+  })),
+  ...Array.from({ length: 5 }, (_, i): LibraryBookConfig => ({
+    course: `an-quang-van-sao-tam-bien-quyen-${i + 1}`,
+    series: 'Ấn Quang Pháp Sư Văn Sao Tam Biên',
+    volume: `Quyển ${i + 1}`,
+    categories: ['khai-thi', 'tinh-do'],
+    authors: [
+      'an-quang-dai-su',
+      { author: 'la-hong-dao', role: 'Biên tập' },
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+      { author: 'minh-tien', role: 'Giảo chánh' },
+      { author: 'hue-trang', role: 'Giảo chánh' },
+    ],
+  })),
+  {
+    course: 'an-quang-van-sao-tam-bien-bo',
+    categories: ['khai-thi', 'tinh-do'],
+    authors: [
+      'an-quang-dai-su',
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+      { author: 'duc-phong', role: 'Giảo chánh' },
+      { author: 'hue-trang', role: 'Giảo chánh' },
+      { author: 'chuc-bao', role: 'Giảo chánh' },
+    ],
+  },
+  {
+    course: 'day-tot-con-cai',
+    categories: ['khai-thi'],
+    authors: [
+      'an-quang-dai-su',
+      { author: 'thien-tuong-khuyen', role: 'Biên tập' },
+      { author: 'nhu-hoa', role: 'Việt dịch' },
+      { author: 'lien-huong', role: 'Việt dịch' },
+    ],
   },
   {
     course: '7-cau-hoi-ve-phap-mon-tinh-do',

@@ -1,0 +1,9 @@
+export default {
+  slug: 'thu-goi-dai-su-dieu-chan-thu-thu-sau',
+  title: 'Thư gởi đại sư Diệu Chân (thư thứ sáu)',
+  content: `
+<p>Chữ <em>kiến</em> tức là chọn lựa người thật sự có đạo tâm chừng mười vị, hoặc hai mươi vị, chỉ ở một chỗ, niệm thánh hiệu Quán Âm suốt ba ngày. Chính mình ắt phải thường lo liệu để tránh sơ sót. Cha ông Đậu Tồn Ngã chính là một người quật cường, chẳng hiểu việc đời. Do bọn con cháu thấy Tồn Ngã đối với họ khá tiếc tiền, nhưng làm công đức thì lại chẳng tiếc tiền, kẻ tiểu nhân bèn thừa dịp ấy xúi giục (chị dâu của Tồn Ngã khá thông minh, nhưng xấu nết). Cha ông ta tuổi cao, quyết ý muốn chia tách nhà để tự lo liệu, nhưng lại chẳng hiểu chuyện, lại không hiểu thói đời. Hễ ông cụ quản lý, sau này chắc đến nỗi cả nhà mắc họa. Tám chín năm trước, Tồn Ngã đã bỏ tiền in sách hai ba ngàn đồng. Chi phí ở chỗ thầy Minh Đạo, Linh Nham và Hoằng Hóa Xã rất lớn.</p>
+<p>Trong lúc chẳng có cách nào giải quyết như thế này, chỉ đành cầu Bồ-tát gia bị, khiến cho cha ông ta một khi tỉnh ngộ, vẫn giao cho Tồn Ngã [quản trị gia nghiệp] thì còn có thể cứu vãn. Nếu không, chẳng phải chỉ một nhà không yên ổn! Khoản tiền ấy sẽ quy về Quang bỏ ra, chớ cùng người khác nói nguyên do, chỉ khuyên ông ta phát tâm báo ân, cầu Đại sĩ gia bị là được rồi. Sáng nay Hải Lan tới, nói cặn kẽ tình hình chung, hai giờ chiều ông ta rời đi. Ba giờ chiều thì Tồn Ngã đến, biết ông ta trọn chẳng có cách nào, tôi bảo ông ta niệm Quán Âm, và ông ta cũng hứa tự mình sẽ giúp đỡ Linh Nham.</p>
+<p>Lại nữa, cha ông ta hoàn toàn chẳng hiểu việc đời, vì thế đã 76 tuổi, vẫn vì yêu thương cháu mà cho họ tách ra, lại còn thu hồi sổ sách (một bà vợ bé trước đó đã trốn đi. Nếu bà ta chẳng tốt cho lắm sẽ cuỗm tiền bạc mang theo). Một mai ông cụ mạng chung, sự nương cậy của cả nhà sẽ bị kẻ xấu trộm mất, liền trở thành kẻ nghèo hèn không nơi nương tựa, đáng sợ tột bậc.</p>
+`,
+}

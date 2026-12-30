@@ -1,0 +1,7 @@
+export default {
+  slug: '36-thu-goi-cu-si-cao-hac-nien-thu-thu-tu',
+  title: '36. Thư gởi cư sĩ Cao Hạc Niên (thư thứ tư)',
+  content: `
+<p>Hôm qua nhận được thư vui mừng, an ủi khôn sánh! Quang cho rằng giữa đường gặp chuyện trở ngại, nhưng cư sĩ một mực mong mỏi, dũng mãnh tiến thẳng lên trước, trọn chẳng vướng mắc gì. Một đằng là tâm lực chẳng thể nghĩ bàn, một đằng là người lành được trời giúp sẽ tự được không chuyện gì chẳng thuận lợi, hâm mộ lắm. Cư sĩ Nhậm Tâm Bạch cũng gởi thư đến, nói sau một tháng rưỡi nữa chắc chắn sách sẽ xin xong. Ở chỗ Quang là 120 bộ, cũng đủ dùng rồi, không cần phải tiếp tục thỉnh nữa. Tôi sẽ sang Dương Châu vào trung tuần tháng 7 vì tập sách nêu duyên khởi khắc in Đại tạng kinh vẫn chưa được khắc xong; hễ cuốn sách này khắc xong liền có thể qua đấy lo liệu ấn loát. Cuốn sách này chỉ gồm năm mươi mấy trang, thuộc loại sách biên soạn vào đời Minh, tập hợp những bài tựa nêu duyên khởi quyên mộ khắc in Đại tạng kinh. Nguyên văn chỉ gồm mười tám bài, Quang lại cho khắc thêm bài tựa phát khởi đầu tiên của đại sư Tử Bách vào ấy, gồm hai thiên nữa. Vì sao trong nguyên văn không có bài tựa phát khởi đầu tiên? Đấy là do trong bài văn ấy có những câu nói đến chuyện thế đạo biến loạn, sợ chánh quyền căm ghét, nên người biên tập chẳng sao lục vào đấy. Nay đã cách biệt thời ấy, trọn chẳng trở ngại gì. Thiên Thai là đạo tràng hoằng pháp của ngài Trí Giả, núi ấy thường có La-hán cư ngụ, Quang do sức khỏe mòn mỏi chẳng thể đến lễ bái được, hổ thẹn khôn cùng. Biên nhận Văn Sao đã nhận được rồi, đừng lo!</p>
+`,
+}

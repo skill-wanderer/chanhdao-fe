@@ -1,0 +1,8 @@
+export default {
+  slug: '23-loi-tua-sach-tinh-nghiep-luong-dao',
+  title: '23. Lời tựa sách Tịnh Nghiệp Lương Đạo',
+  content: `
+<p>Sa-bà là đường hiểm sanh tử, Cực Lạc là quê nhà thường trụ. Chúng sanh do một niệm bất giác, đi vào trong đường hiểm không thể thoát ra được, dù có muốn lìa đường hiểm này trở về quê nhà, nhưng chúng sanh không có con mắt huệ chẳng biết hướng về đâu. Nếu không có người hướng dẫn tốt lành, chẳng những đi nhầm vào đường rẽ, rốt cục thành đi sai đường, lại còn phải lo sa hầm sụp hố, táng thân mất mạng nữa. Tịnh độ ba kinh, một luận cũng như hết thảy kinh luận Đại thừa đều là đạo sư (người dẫn đường). Nhưng do văn sâu xa, nghĩa uyên áo, kẻ sơ cơ chẳng dễ lãnh hội. Tuy là vô biên diệu nghĩa, đầy đủ không sót gì, nhưng do tâm thức ám độn nên thường nghi ngờ chẳng thể quyết đoán được, tuy có lòng tin nhưng chẳng thể phát sanh. Do vậy, cổ đức các đời đều lưu lại ngôn giáo hòng thích hợp thời tiết, căn cơ, vì thế pháp được lưu truyền, không úng tắc, mọi căn cơ đều được lợi lạc, cứu tế.</p>
+<p>Cư sĩ Vô Danh tuy chưa tự độ, nhưng chí thiết tha độ người, vì thế bèn sao lục những câu thích hợp thời cơ trong Lạc Bang Văn Loại và văn tập của các vị Liên Trì, Tử Bách, Hám Sơn, Ngẫu Ích được hơn mấy mươi thiên, hòng thích ứng cho những người vừa mới nhập pháp môn. Đợi đến khi đã hiểu được đường lối, sẽ đọc toàn bộ những tác phẩm gốc, ắt biết vị của một giọt nước và vị của biển cả không hai, không khác. Đại sự nhân duyên xuất thế của đức Như Lai chỉ có một pháp Tịnh độ mới có thể rốt ráo tỏ bày bổn hoài của Phật. Cư sĩ Vô Danh khiêm tốn, chẳng dám tự chuyên, bảo Quang giám định. Do đó, tôi bèn đặt tựa đề là Tịnh Nghiệp Lương Đạo (hướng dẫn tốt lành cho tịnh nghiệp).</p>
+`,
+}

@@ -1,0 +1,11 @@
+export default {
+  slug: 'so-le-niem-quan-the-am-bo-tat-cau-con',
+  title: 'Sớ lễ niệm Quán Thế Âm Bồ-tát cầu con',
+  content: `
+<p class="text-center"><strong>Ấn Quang Đại Sư</strong></p>
+<p>Ngưỡng vọng Đại sĩ Quán Âm thệ nguyện sâu xa mênh mông, bình đẳng nhiếp thọ pháp giới hữu tình, khiến cho kẻ chưa gieo thiện căn, chưa chín muồi, chưa độ thoát sẽ liền gieo, liền chín muồi, liền độ thoát, nên dùng thân nào để độ được bèn hiện thân ấy thuyết pháp. Ấy là vì Đại sĩ vô tâm dùng tâm của chúng sanh để làm tâm, Đại sĩ vô niệm, dùng niệm của chúng sanh làm niệm. Vì thế, khởi lòng từ vô duyên, vận lòng bi đồng thể, như vầng trăng vằng vặc in bóng khắp ngàn sông, như ánh nắng xuân khiến cho khắp muôn loài cỏ cây sanh sôi, khắp các cõi nước nhiều như bụi trần cảm thì ngài sẽ ứng trong khắp các cõi nước nhiều như bụi trần. Không điều mong cầu nào chẳng được toại ý, có nguyện gì đều được vừa lòng.</p>
+<p>Đệ tử… và vợ là… đau xót trước cảnh thế đạo nguy ngập, thương cho lòng người chìm đắm ngày càng thêm xuống dốc, trọn chẳng ngưng dứt. Ngưỡng mong Đại sĩ ban cho chúng con một đứa con phước đức trí tuệ để trong tương lai nếu nó nghèo cùng thì sẽ riêng mình nó thiện hòng xướng suất, hướng dẫn một làng; hễ hiển đạt thì khiến cho người khác cũng được tốt lành, đẩy lùi con sóng cuồng nghiêng ngửa.</p>
+<p>Riêng lập ra ba điều ước định để làm điều kiện tiên khởi. Thứ nhất là giữ thân tiết dục; thứ hai là giữ vẹn luân thường, tích đức; thứ ba là khéo dạy từ lúc còn nằm trong thai và khi còn thơ ấu. Gắng sức hành ba điều này để mong khỏi phụ tấm lòng từ mênh mông của Đại sĩ. Lại mong hết thảy đồng nhân trong ngoài bốn biển đều dứt ác tâm, đều phát thiện niệm, đều sanh con phước đức trí tuệ, đều thấu hiểu lòng nhân che khắp chở đều, coi nước láng giềng như chân tay, xem thiên hạ như một nhà, duy trì lẫn nhau, chẳng xâm lăng, ngược đãi nhau để mong trên là an ủi được ơn lớn mênh mông của cha trời mẹ đất, dưới xứng danh con người cùng với trời đất xưng là Tam tài, chuyển đại loạn thành đại trị, khắp nơi cùng vui sướng, sự giáo hóa của đức Phật được tỏ suốt hai nơi, muôn nước đều yên ổn. Kính nguyện Bồ-tát phổ thí sự không sợ hãi, thương xót tấm lòng ngu thành của con, cho con được mãn nguyện.</p>
+<p>Ngày… tháng… năm… đệ tử… trăm lạy trình lên.</p>
+`,
+}

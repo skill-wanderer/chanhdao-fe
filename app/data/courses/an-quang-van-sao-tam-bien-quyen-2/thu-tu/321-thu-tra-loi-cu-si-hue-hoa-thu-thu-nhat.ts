@@ -1,0 +1,9 @@
+export default {
+  slug: '321-thu-tra-loi-cu-si-hue-hoa-thu-thu-nhat',
+  title: '321. Thư trả lời cư sĩ Huệ Hoa (thư thứ nhất)',
+  content: `
+<p>Thư nhận được đầy đủ. Hiện thời loạn trong giặc ngoài, dân không lẽ sống, nếu có thể giữ tấm lòng thành trừ bạo an dân, gìn giữ địa phương thì chính là “dùng quân sự để làm Phật sự”. Đối với mình lẫn người đều có lợi ích lớn lao. Lại còn phải nên đem ý này răn nhắc, cổ vũ binh sĩ để ai nấy đều coi người khác như chính mình, mong sao họ được an lạc, thấy người khốn khổ lênh đênh như chính mình đang khốn khổ lênh đênh, xem cha mẹ người khác như cha mẹ của chính mình, muốn cho họ được yên vui; xem vợ con của người khác như vợ con của chính mình, chẳng dấy lên tà niệm. Con người sống trong thế gian chỉ mấy chục năm mà thôi, nếu buông lung làm càn, sẽ bao kiếp chẳng thể lại được mang thân người.</p>
+<p>Thêm nữa, hãy thường niệm thánh hiệu Quán Thế Âm Bồ-tát để mong ngầm được ngài che chở. Quân nhân nếu thường giữ tấm lòng lành, chẳng làm những chuyện ác như cướp bóc, gian dâm v.v., lại thường niệm Quán Âm, dẫu trong chốn rừng súng mưa đạn, cũng chẳng đến nỗi gặp nguy hiểm lớn lao. Nếu cứ làm càn những chuyện cướp đoạt, gian dâm v.v. sẽ khó thể nào được Bồ-tát gia bị. Xin hãy nói với hết thảy anh em binh sĩ về những điều này.</p>
+<p>Nay tôi gởi cho ông một gói Tịnh Độ Thập Yếu, tổng cộng là ba bộ; một bộ tự giữ, hai bộ tặng cho người có tín tâm, thông hiểu văn lý, có lòng cung kính. Sách này chính là sách quan trọng nhất trong Tịnh tông, đọc lời tựa của Quang sẽ tự biết. Phật Học Cứu Kiếp Biên ba gói, Gia Ngôn Lục, Chánh Tín Lục, Một Lá Thư Trả Lời Khắp gộp thành một gói, tổng cộng là năm gói, xin hãy thu nhận. Vận nước nguy ngập, lòng người hoang mang, chẳng lấy nhân quả ba đời, lục đạo luân hồi của Phật và tín nguyện niệm Phật cầu sanh Tây Phương để làm pháp duy trì thì con người sẽ chẳng khác gì cầm thú ăn nuốt lẫn nhau.</p>
+`,
+}

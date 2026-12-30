@@ -1,0 +1,7 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-giang-dich-vien-thu-thu-ba',
+  title: 'Thư trả lời cư sĩ Giang Dịch Viên (thư thứ ba)',
+  content: `
+<p>Ngày 20 nhận được thư, không ngăn cảm kích và hổ thẹn. Lệnh phu nhân túc căn sâu dày, lại còn chí tâm niệm Phật, lại được cả nhà các hạ niệm Phật cho bà ta, cho nên có các thứ thụy tướng có thể chứng tỏ đã vãng sanh. Trong ngày viên mãn Phật thất tại Pháp Vũ, có bằng hữu nằm mộng thấy tướng tốt lành chính là do lòng thành của lệnh từ và cả nhà các hạ cảm vời tam bảo gia bị nên được thấy tướng lành ấy, quả thật là do lòng chí thành của cả nhà các hạ cảm ứng. Nếu cả nhà các hạ chẳng có lòng thành ấy, dẫu tăng chúng Pháp Vũ chí thành tột bậc cũng khó thể có thụy tướng ấy. Vì sao? Do cội gốc chẳng lành thì làm sao cành nhánh sum suê cho được? Tất cả các thụy tướng trùng điệp đều có thể chứng minh vãng sanh, chẳng cần phải cầu kim luân để quyết đoán. Đối với pháp kim luân, Quang chẳng nghĩ là đúng cho lắm, vì nó khá giống với cách cầu cơ. Chẳng phải là không có chân tiên, nhưng [cầu cơ hay hỏi han bằng pháp kim luân], phần nhiều là linh quỷ giáng đàn. Người hiểu rõ lý phải nên suy xét theo lý, dùng kinh để chứng thực, có chuyện gì mà chẳng quyết đoán được, huống hồ toan quyết đoán chuyện này ư? Lịch Sử Cảm Ứng Lục thích hợp nhất cho học đường, bởi toàn là chuyện được biên chép trong sử sách. Nếu có thể khiến cho ai nấy đều nhận lãnh một quyển, hằng ngày xem đọc, sẽ bất tri bất giác tự sanh lòng dè dặt, gắng sức, so với các thứ thiện thư khác còn đạt được lợi ích nhiều hơn.</p>
+`,
+}

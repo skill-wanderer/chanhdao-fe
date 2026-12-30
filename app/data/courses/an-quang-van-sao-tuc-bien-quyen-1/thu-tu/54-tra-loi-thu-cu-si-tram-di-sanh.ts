@@ -1,0 +1,11 @@
+export default {
+  slug: '54-tra-loi-thu-cu-si-tram-di-sanh',
+  title: '54. Trả lời thư cư sĩ Trầm Di Sanh',
+  content: `
+<p class="text-right"><em>(Năm Dân Quốc 20 - 1931)</em></p>
+<p>Nói đến chuyện làm câu đối để treo hai bên chữ “Phật” lớn, nay tôi soạn một cặp liễn, không biết có dùng được hay không? <em>“Mê ngộ tình không chứng tự tánh. Thánh phàm kiến tận hiển duy tâm”</em> (Mê, ngộ, tình không, chứng tự tánh, thánh phàm kiến<sup>(1)</sup> hết tỏ duy tâm). Nếu viết theo lối tám chữ thì là “mê ngộ tình không, viên minh tự tánh; thánh phàm kiến tận, triệt chứng duy tâm”. Lối văn tám chữ ý nghĩa cũng hay, tùy ý sử dụng. Phàm phu đang mê, tam thừa tuy ngộ, nhưng chưa đạt đến địa vị “mê lẫn ngộ đều mất” cho nên chưa thể chứng tự tánh rốt ráo viên mãn. Phàm phu có tình kiến phàm phu, thánh nhân có tình kiến thánh nhân, chỉ có đức Phật không có cả hai thứ kiến ấy. Do vậy đức Phật triệt để tỏ lộ lý thể duy tâm.</p>
+<p>Niệm Phật nhắm mắt dễ bị hôn trầm, nếu không khéo dụng tâm rất có thể gặp cảnh ma. Chỉ buông hờ mí mắt (tức là như mắt các tượng Phật vậy) thì tâm sẽ lặng xuống, chẳng sôi động, cũng chẳng bị hỏa bốc lên đầu. Nếu ông niệm Phật mà trên đầu dường như có vật gì rờ đụng, hoặc lôi kéo v.v. là vì suy tưởng trong lúc niệm Phật khiến cho sóng tâm thức dâng trào đến nỗi tâm hỏa bốc lên. Nếu buông rủ mí mắt và hướng tâm suy tưởng xuống phía dưới thì tâm hỏa chẳng bốc lên, bệnh ấy sẽ mất đi. Chớ nên lầm tưởng hiện tượng ấy là công phu đã đạt đến mức, cũng đừng sợ đấy là ma cảnh, chỉ chí thành nhiếp tâm mà niệm và tưởng bản thân đang ngồi hoặc đứng trên hoa sen, nhất tâm tưởng ta đang ngồi hay đứng trên hoa sen thì hiện tượng ấy sẽ tự nhanh chóng biến mất (Nếu chẳng dám tưởng đang ngồi hay đứng trên hoa sen, sợ rằng có thể gặp ma sự, hãy chỉ nghĩ đến phía dưới bàn chân thì tâm hỏa lẫn hơi nóng trên đầu đều chẳng phát sanh nữa). Hiện nay tà ma ngoại đạo rất nhiều, chớ nên ôm lòng thăm dò, tu thử chút nào! Nếu có cái tâm ấy, ắt sẽ bị chúng dụ dỗ. Hễ lọt vào tròng của chúng, ắt sẽ đến nỗi mất trí phát cuồng. Nghe nói một vị pháp sư rất có tiếng tăm nay đã tự mình ăn thịt, dạy người khác ăn thịt, lại còn dạy người khác hủy hoại tượng Phật, ông ta đã hiện rõ tướng ma rồi đấy.</p>
+<hr>
+<p><sup>(1)</sup> Kiến ở đây là kiến hoặc.</p>
+`,
+}

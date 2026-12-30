@@ -58,7 +58,7 @@ function birthYear(slug: string): number {
 const peopleGroups = computed(() => ([
   { kind: 'teacher', title: 'Người giảng, người viết' },
   { kind: 'translator', title: 'Người dịch' },
-  { kind: 'editor', title: 'Người hội tập, biên soạn, ghi chép' },
+  { kind: 'editor', title: 'Người hội tập, biên soạn, ghi chép, giảo chánh' },
 ] as const).map(({ kind, title }) => ({
   kind,
   title,

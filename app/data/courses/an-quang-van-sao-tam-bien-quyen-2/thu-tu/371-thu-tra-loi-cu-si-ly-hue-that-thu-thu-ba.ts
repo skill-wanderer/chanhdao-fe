@@ -1,0 +1,8 @@
+export default {
+  slug: '371-thu-tra-loi-cu-si-ly-hue-that-thu-thu-ba',
+  title: '371. Thư trả lời cư sĩ Lý Huệ Thật (thư thứ ba)',
+  content: `
+<p>Đầu mùa đông năm ngoái tôi phải giảo chánh sách, đến ngày 21 lại bị bệnh hơn cả tuần, nay đã bình phục. Để thỏa nguyện cho ông bèn soạn một bài tựa. Dùng nguyên tên gọi và đăng ảnh chụp đều là cách để cầu danh chuốc nhục, đấy chính là điều Quang ghét cay ghét đắng. Xin ngàn muôn phần chớ bắt chước kiểu cách hời hợt hoa mỹ trong cõi đời mấy lúc gần đây. Mọi người hãy nên chú trọng thực hiện tiết kiệm, chất phác, chuyên chí tu trì sẽ có lợi ích lớn lao. Năm Dân Quốc thứ chín (1920) có mấy đệ tử ấn hành Văn Sao ở Thượng Hải (tháng Giêng năm Dân Quốc thứ mười in xong, chính là bản Văn Sao gồm hai cuốn), liền thỉnh ý Quang về chuyện đăng ảnh chụp, viết tiểu sử; Quang bảo nếu làm như thế sẽ nhất quyết không chấp nhận cho in Văn Sao, họ bèn thôi.</p>
+<p>Ông chẳng biết chuyện ấy, vì thế tôi nói với ông để ông khỏi xoay sở xin ảnh chụp rồi in bừa bãi. Dẫu Quang chẳng thể vãn hồi thói xấu hời hợt, hoa mỹ, xa xỉ, lòe loẹt trong cõi đời gần đây, nhưng quyết chẳng chịu theo sóng đuổi sóng để bắt chước làm như họ. Lời tựa gồm hơn 400 chữ, in thành một trang, ghi tên người làm công đức đằng sau; bài kệ hồi hướng chỉ dùng những câu văn trong kinh Hoa Nghiêm: <em>“Nguyện tương dĩ thử thắng công đức, hồi hướng pháp giới chư hữu tình, phổ nguyện trầm nịch chư chúng sanh, tốc vãng Vô Lượng Quang Phật sát”</em> (Nguyện đem công đức tuyệt vời này, hồi hướng hữu tình các pháp giới, nguyện khắp chúng sanh đang đắm chìm, mau sanh cõi Phật Vô Lượng Quang) là được rồi, chứ chẳng cần phải viết gì khác.</p>
+`,
+}

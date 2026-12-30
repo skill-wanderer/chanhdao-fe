@@ -1,0 +1,10 @@
+export default {
+  slug: '91-thu-tra-loi-cu-si-bao-huu-vu-thu-thu-nhat',
+  title: '91. Thư trả lời cư sĩ Bao Hữu Vũ (thư thứ nhất)',
+  content: `
+<p>Vừa nhận được thư, khôn ngăn cảm khái, thẹn thùng. Ấn Quang là một ông tăng chỉ biết đến cơm cháo, những chuyện trong pháp môn nhất loạt chẳng biết gì, chỉ có mỗi Tịnh độ là khá, muốn cho cả mình lẫn người cùng được vãng sanh. Bởi vậy, nếu có kẻ tăng, người tục hỏi đến, đều dùng chuyện này để phụng đáp. Cư sĩ Từ Úy Như cho rằng những phân tích rõ ràng giới hạn giữa Thiền và Tịnh, cũng như những nghị luận ngoài da về sự khó dễ, được mất giữa tự lực và Phật lực, cũng như việc trọng lòng kính, giữ lòng thành của tôi đều hơi có ích cho hàng sơ cơ cho nên tuy văn từ tệ vụng cũng chẳng vứt bỏ, ba bốn lượt ấn loát lưu thông, ngõ hầu những ai có chí liễu sanh tử đều cùng nhận lấy những lời nghị luận ngô nghê này<sup>(1)</sup> mà thôi. Nhưng đem cơm thừa canh cặn bày trước mặt người đã no ứ tiệc vua ắt sẽ nhớm gờm mắc ọe, nào còn dám chú giải kinh?</p>
+<p>Các hạ chẳng cho lời tôi là chua hôi, đáng vứt bỏ, nên kính tặng một bộ Văn Sao hủ bại. Bản này do ông Từ Úy Như yêu cầu Thương Vụ Ấn Thư Quán sắp chữ in riêng. Năm nay in ra, do Thư Quán sợ bán không được nên chỉ in hai ngàn bản. In sách xong, chưa kịp phát hành đã bán hết sạch. Tuy còn bản lưu, nhưng do Thư Quán ấy chú trọng những cuốn sách mới mang tính thời thượng cho nên đến nay vẫn chưa in lần thứ hai. Một hai năm nay, cũng có bạn bè quen biết khuyên Quang khắc in, Quang tính đợi cho Thương Vụ Ấn Thư Quán sắp xếp sách hoàn chỉnh rồi mới cho khắc ván để đỡ tốn tâm lực. Năm ngoái, miền Bắc mất mùa lớn, các thiện sĩ lập cách quyên mộ, Quang bèn đem hết số tiền dự định khắc kinh ra đóng góp cho công cuộc cứu trợ, làm như thế hai lần tổng cộng là năm trăm đồng. Nếu như sách này có ích cho hàng sơ cơ, hãy nên in ra, lưu truyền, chưa hề chẳng có lợi cho người khác vậy!</p>
+<hr>
+<p><sup>(1)</sup> Nguyên văn là “sô nghị” (lời nghị luận của kẻ tiều phu), ý nói chẳng phải là cao kiến gì nên tạm dịch là “lời nghị luận ngô nghê”.</p>
+`,
+}

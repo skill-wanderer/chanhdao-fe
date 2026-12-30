@@ -1,0 +1,7 @@
+export default {
+  slug: 'loi-tua-cho-phan-bo-sung-duyen-khoi-khac-in-dai-tang-kinh',
+  title: 'Lời tựa cho phần Bổ Sung Duyên Khởi Khắc In Đại Tạng Kinh',
+  content: `
+<p>Đại sư Tử Bách, húy Chân Khả, tên tự là Đạt Quán, hiệu Tử Bách, ngài mong pháp hóa rộng khắp, đề xướng khắc in Đại tạng kinh theo lối in sách như thế tục (tức lối Thư Sách, hay còn gọi là Phương Sách). Nhất thời, tể quan, cư sĩ và các bậc kỳ túc các phương đua nhau phụ họa, bèn được thành tựu nguyện ấy. Tới khi toàn bộ Đại tạng kinh khắc xong, bèn trích yếu các bài văn đề xướng khắc kinh, gồm 18 bài, đem khắc thành một quyển, đặt tựa đề là Khắc Tạng Duyên Khởi, ghép kèm theo Đại tạng để lưu thông hòng khiến cho mọi người biết nguyên do mà thấu hiểu lợi ích của Phật pháp. Nhưng do lời văn đề xướng lúc ban đầu của đại sư có những câu bàn đến thói đời biến đổi vô thường, cõi đời bình trị hay loạn lạc há có thể nghịch chuyển, an định được chăng v.v., sợ phạm đến điều kỵ húy của quốc gia cho nên chưa khắc. Lại nữa, tuy chuyện ấy đã xong, nhưng bài văn nêu rõ lợi ích do khắc Đại tạng của ngài Tử Bách, bài văn sai đại sư Huyễn Dư quyên mộ lý sâu chữ khéo, trọn chẳng có các lời lẽ phạm kỵ húy, chẳng biết do lẽ nào cũng chẳng được đăng tải, sao lục, rất đáng than thở! Vì thế chép lại hai bài ấy từ trong Tử Bách Tập, bổ sung vào phía sau, ngõ hầu đời sau đều biết, đều thấy một phen tâm huyết “vì pháp vì người” của đại sư.</p>
+`,
+}

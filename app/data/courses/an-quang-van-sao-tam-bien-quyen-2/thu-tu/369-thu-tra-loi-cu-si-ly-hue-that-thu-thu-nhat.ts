@@ -1,0 +1,9 @@
+export default {
+  slug: '369-thu-tra-loi-cu-si-ly-hue-that-thu-thu-nhat',
+  title: '369. Thư trả lời cư sĩ Lý Huệ Thật (thư thứ nhất)',
+  content: `
+<p>Tánh tình ông thường ưa nói những lời vô vị. Nhà ông chẳng dư dật, lại còn có mẹ già, sao lại nói “muốn tìm chỗ thanh tịnh để nhất tâm tu đạo?” Ông làm việc ở Cục điện lực, nếu xem kinh tham thiền thì công việc bận bịu vô cùng, thật khó thể dụng công. Nếu nói niệm Phật, chỉ sợ ông chẳng phát chân tâm. Nếu thật sự phát tâm liễu sanh tử thì tuy đông người cũng chẳng đến nỗi bị trở ngại, bởi lẽ niệm Phật chỉ có một câu, dẫu cho bận bịu cũng chẳng thể phiền rộn được. Nếu tâm ông chẳng chán ghét pháp niệm Phật thì cố nhiên chẳng chướng ngại cho lắm. Nếu ông sanh lòng chán, sẽ trở thành niệm Phật một khắc cũng thấy khó thể chịu đựng. Ông chẳng thể bỏ nhà để kiếm chốn yên tịnh niệm Phật, sao lại xin tôi quyết đoán, há chẳng phải là coi như chuyện đùa ư? Nếu ông có thể khuyên cha mẹ già, khuyên vợ con cùng tu tịnh nghiệp, há chẳng bằng ông ở riêng một chỗ vắng lặng để niệm Phật ư?</p>
+<p>Hơn nữa, đối với những chuyện thù tiếp thuộc về phương diện tình cảm giữa con người với nhau, nếu ông lấy cớ tu hành để giảm dần đi, ắt người ta chẳng đến nỗi trách móc. Hoặc khi bất đắc dĩ thì thù tiếp đại khái, chuyện gì bớt được thì bớt, có gì là không được? Sống trong cõi trần học đạo, nếu tu các pháp môn khác thật khó được lợi ích; chứ nếu tu niệm Phật thì thật là ổn thỏa, thích đáng tột bậc! Nhưng do ông không có chuyện gì cứ bới ra chuyện, vọng tưởng quá nhiều, đừng nói là “chưa có được chỗ yên tịnh sẽ khó được lợi ích”, ngay cả khi đã có được chỗ yên tịnh rồi, vẫn khó được lợi ích. Sao ông khổ sở dùng tinh thần hữu dụng để nói năng, so đo vô ích, tự phiền, rộn người? Hãy nên tận lực ngăn ngừa bệnh này, tùy phận dụng công; đọc kỹ Văn Sao thì sẽ tự có thể trong hết thảy chỗ đều tự tại yên vui vậy.</p>
+<p class="text-right"><em>(Mồng 8 tháng 4)</em></p>
+`,
+}

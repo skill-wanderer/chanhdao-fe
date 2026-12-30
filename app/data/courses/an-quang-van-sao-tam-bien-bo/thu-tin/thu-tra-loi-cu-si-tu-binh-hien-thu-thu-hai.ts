@@ -1,0 +1,8 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-tu-binh-hien-thu-thu-hai',
+  title: 'Thư trả lời cư sĩ Từ Bình Hiên (thư thứ hai)',
+  content: `
+<p>Đã lâu không gặp gỡ, trò chuyện, tôi rất nhớ. Ngày 20 tháng 8 Quang xuống núi, tới ngày mồng 6 tháng 10 mới trở về. Mồng 7 đến tiệm Cẩm Thái thấy thư ông gởi đến, hai hôm sau nhận được Di Huy Tập của lệnh từ, đọc xong khôn ngăn cảm phục. Như các hạ có thể nói là khéo phụng sự cha mẹ. Nhưng tôi do công việc bận bịu, chẳng thể ngay lập tức trút ra ý tứ khô cằn, tới hôm nay mới tom góp hơn một trăm chữ cho xong trách nhiệm. Những chữ trong bài đề từ thô mộc, càng khiến cho người khác xấu hổ chẳng ngơi. Tuy thế, phận làm con, chuyện thật sự khiến cho cha mẹ rạng mày nở mặt là ở chỗ “lập đức hành đạo”, khiến cho kẻ khác ngưỡng mộ cha mẹ mình. Nếu thật sự có thể lập đức hành đạo, người khác sẽ kính ngưỡng cha mẹ, sẽ được gọi là “hiền”. Nếu không, cha mẹ dẫu hiền, nhưng vì con cháu chẳng ra gì, đến nỗi thiên hạ ngờ vực cha mẹ đức hạnh khiếm khuyết. Cố nhiên các hạ có thể lập đức hành đạo, nhưng Quang vẫn dùng chuyện này để khuyến khích, do bắt chước đường lối bạn bè răn nhắc lẫn nhau của cổ nhân, chẳng như người hiện thời chỉ lo a dua, ca ngợi.</p>
+<p>Sách Quán Thế Âm Tụng đã cho sắp chữ, chắc trong năm nay có thể ra sách, nhưng Quang tính in trước hai ngàn bộ để những người góp công in thỏa lòng được xem trước. Năm sau sẽ in tiếp, in một lượt hơn một vạn bộ. Hiện thời người đặt in đã tới bốn vạn bộ, Quang mong mỏi in mấy chục vạn bộ để phân phát rộng khắp trong và ngoài nước, sợ rằng Quang chẳng thể cảm ứng được như thế. Hơn mười vạn bộ chắc là có thể làm được. Nay gởi kèm cho ông một trang thuyết minh, mong hãy tùy duyên khuyên người khác đứng ra in. Đó cũng là một cách giúp đỡ hoằng pháp lợi sanh.</p>
+`,
+}

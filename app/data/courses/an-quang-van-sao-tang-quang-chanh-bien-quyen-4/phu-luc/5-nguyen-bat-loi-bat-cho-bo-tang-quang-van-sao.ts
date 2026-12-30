@@ -1,0 +1,9 @@
+export default {
+  slug: '5-nguyen-bat-loi-bat-cho-bo-tang-quang-van-sao',
+  title: '5. Nguyên bạt (lời bạt cho bộ Tăng Quảng Văn Sao)',
+  content: `
+<p>Pháp sư Ấn Quang, pháp danh Thánh Lượng, biệt hiệu Thường Tàm (thường hổ thẹn), là người huyện Cáp Dương tỉnh Thiểm Tây, trụ tích tại lầu tàng kinh của chùa Pháp Vũ, Phổ Đà, đời hiếm người biết đến. Năm Giáp Dần (1914), cư sĩ Cao Hạc Niên đem mấy thiên trong Văn Sao của sư đăng tải trong Phật Học Tùng Báo, Úy tôi nhận lấy đọc, chắp tay hoan hỷ, than là chưa từng có! Đại pháp suy kém, lúc này là cùng cực, chẳng ngờ trong đời còn có bậc có đủ chánh tri chánh kiến như thầy tôi. Tiếp nối huệ mạng của Phật chính là đây. Văn của sư không một chữ nào không có lai lịch, sự thâm nhập được hiển lộ, phù hợp khéo léo với thời cơ, quả thật là thuốc tốt lành thích ứng căn bệnh trong đời mạt pháp vậy. Mùa xuân năm Mậu Ngọ (1918), suốt năm đã thu thập, dò hỏi được 22 thiên văn chương, bèn đem in ở kinh đô, đó là bộ Sơ Biên. Quay về yết kiến sư tại Phổ Đà, thu thập được khá nhiều bản cảo, lại được những người quen biết, bè bạn sao lại những thư của sư gởi cho xem. Mùa thu năm Kỷ Mùi (1919), lại đem những bản đã sao lục hay giữ được gồm 38 thiên in thành bộ Tục Biên. Mùa đông năm ấy, đi cứu tế trở về Nam, tăng tục miền Nam tìm đọc sách ấy càng nhiều, bèn thương lượng với Thương Vụ Ấn Thư Quán in lại để lưu truyền rộng rãi. Lại được ông Trương Vân Lôi ra sức thu góp rộng rãi, cùng với Úy tiếp tục thu thập bản cảo, tổng cộng tăng thêm 34 thiên. Do ba vị Chu Mạnh Do, Chu Xích Manh, Hoàng Ấu Hy kết hợp bộ Sơ Biên và Tục Biên, phân loại sắp xếp theo thứ tự, giảo duyệt cặn kẽ, so với hai lần in trước lại càng hoàn thiện hơn. Sách soạn thành, kính cẩn ghi lại duyên khởi như thế đó.</p>
+<p class="text-right"><em>Trọng Đông (giữa mùa Đông) năm Canh Thân (1920),</em></p>
+<p class="text-right"><em>Từ Văn Úy ở Chiết Tây kính đề.</em></p>
+`,
+}

@@ -1,0 +1,8 @@
+export default {
+  slug: '14-thu-tra-loi-cu-si-ngo-hue-te',
+  title: '14. Thư trả lời cư sĩ Ngô Huệ Tế',
+  content: `
+<p class="text-right"><em>(Năm Dân Quốc 20 - 1931)</em></p>
+<p>Không ai chẳng mong sanh ra con cái tốt lành, nhưng mười người hết tám chín người dạy con cái ngoan thành hư, về sau bại hoại tiếng tăm gia đình, phá tan tổ nghiệp, trở thành hạng tầm thường, bướng bỉnh, hoặc thành phường giặc cướp, tệ hại. Đặt sai căn bản, nói chung là do chẳng biết cách yêu thương con. Từ nhỏ mặc kệ cho nó quen thói thì lớn lên chuyện gì cũng tự tung tự tác, chẳng nghe răn dạy, đa phần cặp kè, gần gũi bọn xấu xa, gây hại cho xã hội. Thiên tai nhân họa hiện thời phần nhiều là do những người chẳng biết cách làm cha mẹ ươm thành. Nếu như những kẻ không được dạy dỗ đó, từ thuở ban đầu được cha mẹ hiền khéo dạy thì những kẻ làm hại cho xã hội đều là những người tạo lợi ích cho nước nhà, những kẻ chỉ vẽ điều ác đều thành những người khuyến thiện hết, cõi đời chẳng mong thái bình mà tự thái bình. Đấy chính là đạo căn bản trọng yếu để thất phu, thất phụ dự vào việc bồi đắp cho cõi đời bình yên vậy. Lúc ông đề xướng Phật pháp, hãy nên vì hết thảy những người hữu duyên nói kèm thêm nghĩa này cho tường tận, khiến cho bọn họ ai nấy đều tự trọn hết đạo làm cha mẹ thì lợi ích lớn lao lắm! Con gái càng quan hệ lớn hơn nữa, trọn chẳng được nuôi mà không dạy khiến cho hiện thời nó gây trở ngại cho gia đình nó (“không dạy” là để cho anh em, chị em đều chẳng tuân theo quy củ, mặc lòng phóng túng), tương lai quấy rối nhà chồng. Về sau dạy hư con cái, khiến cho con cháu nhiễm phải thói xấu ấy. Nghĩa lý này nhiều người coi thường chẳng xét đến. Muốn gia đạo tốt lành, con cháu tốt lành, đều phải tìm ở chỗ khéo dạy con cái.</p>
+`,
+}

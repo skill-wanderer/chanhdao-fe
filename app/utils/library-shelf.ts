@@ -85,8 +85,8 @@ export function isLibraryTranslatorRole(role: string | undefined): boolean {
 /** What someone did for the books: taught or wrote them, translated them, or compiled, edited and wrote them down. */
 export type LibraryPersonKind = 'teacher' | 'translator' | 'editor'
 
-/** "Biên tập", "Biên soạn", "Kết tập", "Hội tập", "Ghi chép", "Bút ký", "Chủ biên, hiệu đính". */
-const EDITOR_ROLE = /biên|tập|ghi chép|bút ký/iu
+/** "Biên tập", "Biên soạn", "Kết tập", "Hội tập", "Ghi chép", "Bút ký", "Chủ biên, hiệu đính", "Giảo chánh". */
+const EDITOR_ROLE = /biên|tập|ghi chép|bút ký|giảo|hiệu đính/iu
 
 /** The kind to list someone under, from their roles: teaching comes before translating, and translating before editing. */
 export function libraryPersonKind(roles: string[]): LibraryPersonKind {

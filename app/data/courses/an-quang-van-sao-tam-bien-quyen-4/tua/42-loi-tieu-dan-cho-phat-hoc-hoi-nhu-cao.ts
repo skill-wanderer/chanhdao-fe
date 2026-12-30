@@ -1,0 +1,8 @@
+export default {
+  slug: '42-loi-tieu-dan-cho-phat-hoc-hoi-nhu-cao',
+  title: '42. Lời tiểu dẫn cho Phật học hội Như Cao',
+  content: `
+<p>Chuyện thế gian hay xuất thế gian hễ nếu sẵn đủ nhiệt tâm và nghị lực thì nhất định không chuyện gì chẳng thành. Ông Đặng Tử Phác trước kia từng quyên mộ xây dựng đại điện chùa Pháp Vân ở Kim Lăng, lập ra sổ quyên mộ 48 nguyện, đề tựa là <em>“hữu nguyện tất thành”</em> (có nguyện ắt thành), lại còn trần thuật đại ý. Không lâu sau, quả nhiên những nguyện ấy được thỏa mãn. Cụ Lục Tây Lâm ở Tô Châu, tuổi ngoài tám mươi, tuy nhà cửa chẳng giàu có lắm, vẫn khẳng khái đảm nhiệm quyên tặng một nguyện, liền giao trọn số tiền ngay lập tức, quả thật đáng nêu gương để thành tựu thiện cử (hành vi tốt lành) vậy. Nay đọc chương trình của Phật học hội Mã Đường ở Như Cao và nghe nói những người lo toan như cư sĩ Châu Quý v.v. đều là những vị sốt sắng tu hành trong sạch, lại còn tận lực mong giữ đúng lễ tiết. Kinh phí cho mỗi năm chỉ cần 500 đồng.</p>
+<p>Hiện thời, tuy người nhập hội mới chỉ được mấy chục người, nhưng nếu kêu gọi rộng rãi hội viên thì mỗi người bỏ ra 2 đồng thì sẽ không còn phải lo âu gì. Huống chi nghe nói còn có những người đóng góp 8 đồng, 6 đồng, 4 đồng ư? Mỗi một nguyện xây dựng đại điện chùa Pháp Vân là 2.000 đồng mà còn được mãn nguyện ngay, huống chi là mấy đồng nhỏ nhoi này! Lại còn có sổ sách tổng kết, báo cáo cuối năm để tạo sự tin tưởng, ai chẳng thích nhập hội để mong đích thân được nhuần gội sự giáo hóa của đức Phật, trong đời hiện tại làm người lành ba nghiệp thanh tịnh, khi lâm chung sẽ là thánh chúng cao đăng chín phẩm. Có nguyện ắt thành, tôi dám bảo đảm với người sáng lập và tu trì vậy!</p>
+`,
+}

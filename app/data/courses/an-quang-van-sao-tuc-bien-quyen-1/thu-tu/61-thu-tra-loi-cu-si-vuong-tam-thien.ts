@@ -1,0 +1,8 @@
+export default {
+  slug: '61-thu-tra-loi-cu-si-vuong-tam-thien',
+  title: '61. Thư trả lời cư sĩ Vương Tâm Thiền',
+  content: `
+<p class="text-right"><em>(Năm Dân Quốc 20 - 1931)</em></p>
+<p>Mẹ ông đã có thể niệm Phật thì hãy nên bảo các cô con dâu cùng bầu bạn niệm Phật với mẹ. Lại nên khuyên cụ ăn chay trường để trợ thành đạo nghiệp cho mẹ, đó là hiếu. Nếu chỉ nghĩ “đừng niệm Phật, sợ nhọc nhằn tâm lực; đừng ăn chay, sợ rằng chẳng hợp phép dinh dưỡng” là hiếu thì lòng hiếu ấy giống như la-sát nữ yêu thương con người vậy. Lòng hiếu ấy phá hoại đạo nghiệp của mẹ, khiến cho cụ vốn có thể liễu sanh thoát tử lại đâm ra ở mãi trong sanh tử. Lòng hiếu ấy chính là lòng hiếu “đã xô xuống giếng, lại còn quăng đá”, khiến cho mẹ ông chẳng được siêu sanh, đọa lạc suốt kiếp. Hiếu thì có hiếu đấy, nhưng chẳng biết hiếu như vậy hóa ra là ngỗ nghịch. Ông đã làm công chức, về mặt hình tích chẳng cần phải thể hiện vẻ tu trì, nhưng trong tâm địa há chẳng thể thường ức niệm ư? Giống như ông nhớ mẹ, ai cấm ông trong tâm thường nhớ nghĩ mẹ? Ông nêu ra những sự trở ngại ấy, hoàn toàn là luận trên hình tích, chứ không phải luận trên tâm địa. Hiện nay thời cuộc nguy ngập như thế, nếu vẫn chẳng chịu thầm niệm Phật trong tâm, chuyện tương lai rốt cuộc chẳng biết giải quyết ra sao? Ông đọc Văn Sao, Gia Ngôn Lục, những gì nói trong ấy chẳng đủ để giải quyết mối nghi của ông, cứ cần phải có một lá thư vài trăm chữ mới thỏa lòng mong ngóng, đều là do thường ngày chẳng chịu thể hội, quán sát mà ra. Hãy nên dùng lòng chân hiếu để khuyên lơn các nàng dâu và thường xuyên tự hành mật niệm (niệm thầm) thì lợi ích lớn lắm!</p>
+`,
+}

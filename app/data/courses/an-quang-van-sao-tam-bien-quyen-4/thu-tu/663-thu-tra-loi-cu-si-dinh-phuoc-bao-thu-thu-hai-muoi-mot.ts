@@ -1,0 +1,12 @@
+export default {
+  slug: '663-thu-tra-loi-cu-si-dinh-phuoc-bao-thu-thu-hai-muoi-mot',
+  title: '663. Thư trả lời cư sĩ Đinh Phước Bảo (thư thứ hai mươi mốt)',
+  content: `
+<p>Nhận được thư và sách Tam Tạng Pháp Số<sup>(1)</sup>, khôn ngăn vui mừng. Nhưng Quang cứ một mực muốn in phần thư căn<sup>(2)</sup>, sau này hễ in sách, đều cần phải in chữ nơi phần thư căn để tiện kiểm tra phòng ngừa sách bị mất trang. Cách ấy chính là cách tốt đẹp để bảo tồn sách vở vậy. Cao Tăng Truyện còn phải đợi ba năm nữa mới khắc ván được, năm năm nữa mới in ra sách được. Sách ấy bị sai ngoa rất nhiều vì Dụ Muội Am nghề nghiệp bận bịu, cậy người khác biên soạn giùm, khi biên chép, trình bày đều không giảo duyệt tường tận. Ông ta lại đôi ba lần cậy Quang giảo chánh, nhưng Quang quả thật suốt ngày không có lúc rảnh rỗi. Hôm nay ông ta gởi thư đến nói: “Dù phải chậm trễ ba năm cũng không đáng lo ngại!” Nhưng các sách ông ta đã đọc phần nhiều đều là các tỉnh phủ huyện chí, những sách được liệt kê tuy không nhiều lắm, nhưng những sai sót trong ấy cố nhiên chẳng ít. Ông đáng gọi là bậc đọc rộng rãi các sách, phàm những điều nào không có trong các truyện về những bậc cổ đức lỗi lạc xin hãy đều sao ra, phán đoán thời đại của các vị ấy để lúc khắc ra sẽ tùy theo từng loại mà ghép vào phần trước hay phần sau bộ sách này.</p>
+<p>Hơn nữa, tập sách này không có lời bình luận, Quang tính thỉnh ông Hứa Chỉ Tịnh viết lời bình luận dưới mỗi truyện cho giống với thể tài của ba tập trước. Hơn nữa, ba tập cao tăng truyện các đời Lương - Đường - Tống đều có thiếu sót, nếu ông đọc các sách cổ thấy có vị cổ đức lỗi lạc nào mà trong Cao Tăng Truyện chưa có thì cũng nên sao ra để soạn thành phần bổ di<sup>(3)</sup> in kèm sau sách. Ông Hứa Chỉ Tịnh bút lực vượt trỗi vạn người, văn chương lừng lẫy một thuở, hiện đang biên soạn bộ Quán Âm Cảm Ứng Tụng cho Quang. Phần chánh văn đã biên soạn xong, Quang bảo ông ta viết thêm lời chú, sẽ hoàn tất vào tháng 3 năm sau thì ân trạch của Đại sĩ sẽ được thấm nhuần khắp hoàn vũ vậy.</p>
+<hr>
+<p><sup>(1)</sup> Tức cuốn Thông Kiểm Bản Tam Tạng Pháp Số do Đinh Phước Bảo soạn. Ông Đinh dựa theo Đại Minh Tam Tạng Pháp Số và Giáo Thừa Pháp Số chọn lọc lấy những danh từ Phật học thông dụng nhất để giải thích.</p>
+<p><sup>(2)</sup> Tức phần in tên sách, số quyển, số chương, số trang trong mỗi trang sách.</p>
+<p><sup>(3)</sup> Bổ di (補遺): Phần bổ sung nhằm bù đắp những chỗ thiếu sót trong phần sách chính.</p>
+`,
+}

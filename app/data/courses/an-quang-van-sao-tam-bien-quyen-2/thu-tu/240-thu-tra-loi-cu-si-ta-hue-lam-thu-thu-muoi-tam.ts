@@ -1,0 +1,9 @@
+export default {
+  slug: '240-thu-tra-loi-cu-si-ta-hue-lam-thu-thu-muoi-tam',
+  title: '240. Thư trả lời cư sĩ Tạ Huệ Lâm (thư thứ mười tám)',
+  content: `
+<p>Gần đây ông niệm Phật được tương ứng, tôi vui mừng, an ủi lắm. Ông Trần Hải Siêu từng quy y với tôi vào năm Dân Quốc thứ chín hay thứ mười (1920-1921) <em>(pháp danh là Chí Tịnh)</em>. Ông ta thích bàn luận về lý tánh là do tập khí thông minh mà ra, từng gởi thư bàn nhiều về lý tánh, Quang rất không cho như vậy là đúng, sau này ông ta không gởi thư nữa. Đến năm Dân Quốc 19 (hoặc mùa xuân năm Dân Quốc 20 - 1931, tôi không nhớ rõ), ông ta bảo một người bạn gởi cho tôi cuốn Nhất Niệm Thành Phật Pháp Môn, Quang đọc thấy những lời lẽ suy tôn trong lời tựa, cuối sách lại in sở hữu bản quyền. Hơn nữa, mỗi cuốn bán giá 3 đồng, do vậy đem cuốn sách ấy gởi lại cho người bạn, quở trách sâu xa ông ta đã đem phàm lạm thánh, mượn Phật pháp để cầu tài lợi. Sau đấy ông ta gởi thư xin lỗi. Chiến tranh nổ ra ở Thượng Hải, xưởng đã cháy tiêu thì bản sách ấy cũng đã thành tro. Nghĩ ông ta mang tâm lợi người tha thiết, chắc sẽ cho in lại. Loại sách ấy chỉ bậc thông gia đọc mới không bị bệnh, chứ kẻ hơi thông minh nhưng chưa thể hiểu rõ sự lý sẽ liền tưởng “hiểu rõ nhất niệm chính là đã về đến nhà”, như vậy thì chỗ gây lầm cho người ta lại nằm ngay ở chỗ muốn lợi lạc người khác.</p>
+<p>Trong thời buổi này, con người đều học theo lối sáo rỗng, chẳng nên đề xướng lối ăn nói cao siêu ấy thì mới đúng. Chẳng bao lâu sẽ gởi đến cho ông mười gói sách Kỹ Lộ Chỉ Quy. Vào khoảng tháng 8 hay tháng 9 sẽ gởi tới mười gói sách Vật Do Như Thử. Sách này chuyên ghi chép những đức hạnh cao đẹp của loài vật, tuy chẳng nói đến kiêng giết, phóng sanh, nhưng thật sự là sách đứng đầu về kiêng giết. Do vậy, tôi in ra sáu vạn cuốn như đã nói trong phần tựa nêu duyên khởi.</p>
+<p class="text-right"><em>(Ngày 19 tháng 6)</em></p>
+`,
+}

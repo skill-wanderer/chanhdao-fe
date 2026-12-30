@@ -1,0 +1,9 @@
+export default {
+  slug: '20-thu-tra-loi-hoa-thuong-binh-so',
+  title: '20. Thư trả lời hòa thượng Bỉnh Sơ',
+  content: `
+<p>Phật pháp pháp nào cũng viên thông, nếu dùng tâm chí thành thọ trì ắt sẽ có cảm ứng chẳng thể lường được! Chỉ có niệm Phật, niệm Quán Âm là dễ cảm thông nhất, những kẻ bình dân không ai chẳng biết đến sự cứu khổ cứu nạn của Đại sĩ Quán Âm. Hãy nên bảo Chí Thoát ăn chay trường, hằng ngày lễ niệm “Nam-mô A-di-đà Phật” và niệm thánh hiệu “Nam-mô Quán Thế Âm Bồ-tát” ắt sẽ có cảm ứng. Nay đặt pháp danh cho Chí Thoát là Thông Sướng, nghĩa là niệm thánh hiệu ngõ hầu túc nghiệp tiêu diệt, tâm địa thông đạt, lời lẽ thông suốt vậy. Sáng tối niệm Phật bao nhiêu đó câu, niệm Quán Âm cũng chừng đó. Ngoài ra thì từ sáng đến tối chuyên niệm Quán Âm (bất luận niệm ra tiếng, niệm thầm, đều phải dùng tai lắng nghe, hễ nghe thì công đức càng lớn. Đi, đứng, nằm, ngồi đều niệm được. Khi nằm và lúc áo mũ không chỉnh tề, chưa rửa tay, súc miệng thì đều nên niệm thầm).</p>
+<p>Trong kinh Lăng-nghiêm, đức Quán Âm nói: “Ta đắc tâm Phật, chứng nơi rốt ráo, có thể dùng trân bảo đủ mọi cách cúng dường mười phương Như Lai cùng với pháp giới lục đạo chúng sanh, cầu vợ được vợ (cầu vợ là cầu được người vợ hiền thiện), cầu con được con, cầu tam-muội được tam-muội, cầu trường thọ được trường thọ, như thế cho đến (từ ngữ “như thế cho đến” bao gồm hết thảy những điều mong cầu) cầu đại Niết-bàn đắc đại Niết-bàn.” Đại Niết-bàn là Phật quả rốt ráo mà còn có thể cầu được, huống là những chuyện nhỏ nhặt khác mà chẳng thể được sao? Hãy nên phát tâm tự lợi lợi tha, tùy theo lòng thành của người mong cầu và sự tinh thuần của hạnh ấy lớn hay nhỏ mà được cảm ứng lớn hay nhỏ. Nếu muốn làm chuyện ác mà cầu Bồ-tát thì chẳng những không được phước mà còn mắc họa lớn. Phàm hết thảy những bệnh thuốc men chẳng thể trị được đều dùng thuốc a-già-đà một vị này để chữa trị</p>
+<p class="text-right"><em>(Ngày mồng 5 tháng 8 năm Dân Quốc 29 - 1940)</em></p>
+`,
+}

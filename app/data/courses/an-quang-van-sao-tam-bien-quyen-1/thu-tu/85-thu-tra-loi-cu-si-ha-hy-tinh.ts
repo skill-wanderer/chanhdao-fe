@@ -1,0 +1,9 @@
+export default {
+  slug: '85-thu-tra-loi-cu-si-ha-hy-tinh',
+  title: '85. Thư trả lời cư sĩ Hà Hy Tịnh',
+  content: `
+<p>Người tu tịnh nghiệp lấy lòng tin chân thành, nguyện thiết tha làm gốc. Nếu niệm đến mức nhất tâm bất loạn thì rất tốt, chớ nên nghĩ rằng “chưa đạt được nhất tâm bất loạn sẽ chẳng thể vãng sanh”. Nếu thường giữ ý tưởng ấy, đắc nhất tâm thì được, nếu không đắc thì do thường giữ ý nghĩ “chẳng được vãng sanh” nên chẳng tương ứng với Phật (đây là căn bệnh lớn “biến khéo thành vụng”). Cầu siêu cho cha mẹ, chỉ mong cha mẹ được vãng sanh Tây Phương, sao lại hỏi “sẽ đọa lạc trong đường nào?” Ý ấy dường như tốt đẹp, nhưng quả thật đã gây ra chướng ngại, vì thần thức của con người bị nghiệp chuyển. Ông dùng tâm chí thành niệm Phật cho mẹ, do cậy vào Phật lực nên mẹ liền được vãng sanh. Hỏi chỗ đọa lạc tức là nghĩ mẹ chưa được vãng sanh. Ông đã đọc Văn Sao, Thập Yếu, cố nhiên chẳng cần xin Quang khai thị nữa. Con người hiện thời thường chuộng hư danh, chẳng tu thật hạnh, đấy là một chướng ngại lớn cho sự học đạo. Nếu chẳng làm giả thì mỗi một giọt mưa sẽ là một giọt thấm; hễ làm giả sẽ như ăn cơm trong mộng, vô ích cho cái bụng rỗng.</p>
+<p>Những sách ông muốn thỉnh hiện thời chẳng thể gởi được, do nhu cầu quân sự và dân bị nạn rất đông, bưu điện không nhận tất cả những bưu kiện, chẳng biết khi nào mới kết thúc. Hãy nên khuyên mọi người chí thành niệm Quán Thế Âm Bồ-tát để cầu chiến tranh sớm kết thúc và làm kế dự phòng. Hiện thời Quang không đủ trí nhớ, sau khi yên ổn hãy nên gởi thư khác để thỉnh thì được. Nếu không, Quang vừa xem qua mắt liền quên ngay trong bữa ấy, mong hãy sáng suốt soi xét! Hy Giác bệnh chưa lành, ông thường bị đau đầu, hãy đều nên niệm Quán Âm để làm phương cách chữa trị, chắc chắn mau được lành bệnh.</p>
+<p class="text-right"><em>(Ngày 23 tháng 7 năm Dân Quốc 26 - 1937)</em></p>
+`,
+}

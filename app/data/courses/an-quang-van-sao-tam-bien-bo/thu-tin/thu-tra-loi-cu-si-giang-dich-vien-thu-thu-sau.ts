@@ -1,0 +1,7 @@
+export default {
+  slug: 'thu-tra-loi-cu-si-giang-dich-vien-thu-thu-sau',
+  title: 'Thư trả lời cư sĩ Giang Dịch Viên (thư thứ sáu)',
+  content: `
+<p>Đã lâu chưa gởi thư, hết sức có lỗi! Năm ngoái ông gởi hai trăm đồng, do Tây Hồ quyên mộ tiền mua cá, tôi bảo thầy Chân Đạt thay ông giao cho họ, chắc là ông đã nhận được biên lai rồi. Hai trăm đồng ông gởi năm nay cùng với một trăm của Tào Thạch Như từ hồi năm ngoái đều dùng làm chi phí nuôi chó, chắc là biên lai cũng đều nhận được rồi. Chánh quyền thành phố Hàng Châu đem tất cả chó hoang giết sạch, vì thế hội Phật giáo thỉnh cầu họ hễ bắt được con chó hoang nào đều đưa sang hội Phật giáo. Hiện đã thu nhận gần hai ngàn con, [chó hoang trong thành phố Hàng Châu] vẫn chưa bắt xong. Thức ăn đạm bạc của hai ngàn con chó ấy, mỗi con mỗi ngày tốn 1 xu 5 chinh. Hai ngàn con chó mỗi ngày cần đến 30 đồng, lại cần phải có người chăm sóc, cho ăn, chi phí cho việc này rất lớn. Vì thế đem khoản tiền của các hạ chuyển sang dùng vào việc này. Tháng Chạp năm ngoái, công ty ấn loát ở Chiết Giang bị hỏa hoạn, đến nỗi các sách như Văn Sao v.v. chưa thể gởi nhiều được. Hiện thời cho in ở Thượng Hải, đến tháng 4 các sách in ra sẽ gởi cho ông chừng đó để kết tịnh duyên. Tiền đồ của Phật giáo rất nguy hiểm, Quang tính khi chuyện in sách năm nay hoàn tất, giao phó bộ Phổ Đà Sơn Chí xong, sẽ ẩn cư ở nơi chẳng có bưu cục cho tới hết tuổi thừa. Nếu không, suốt ngày bận bịu vì người khác, sanh tử xảy đến, tay chân rối loạn, chẳng biết làm như thế nào!</p>
+`,
+}

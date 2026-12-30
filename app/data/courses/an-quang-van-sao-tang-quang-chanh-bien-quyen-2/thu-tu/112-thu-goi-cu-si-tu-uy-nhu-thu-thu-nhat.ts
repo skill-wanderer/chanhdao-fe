@@ -1,0 +1,11 @@
+export default {
+  slug: '112-thu-goi-cu-si-tu-uy-nhu-thu-thu-nhat',
+  title: '112. Thư gởi cư sĩ Từ Úy Như (thư thứ nhất)',
+  content: `
+<p>Người chưa thọ giới chẳng được xem Luật tạng:</p>
+<p>1) Một là vì sợ kẻ chưa hiểu lý sâu, trông thấy hành vi của những người phạm giới cấm, chẳng biết là bậc Đại quyền Bồ-tát thị hiện, vì mong Phật chế giới hòng lợi lạc cho đời sau, bèn hiện tướng chẳng như pháp để Phật có dịp chế lập giới, nêu khuôn phép. Do chẳng hiểu lý này, chỉ căn cứ vào những hành vi trước mắt, cho là khi Như Lai tại thế, các đệ tử Phật phần nhiều chẳng như pháp. Từ đấy, khởi lên tà kiến miệt thị tăng chúng, tội đó chẳng nhỏ.</p>
+<p>2) Hai là những chuyện trong Luật tạng chỉ tăng được biết, nếu để kẻ chưa phải là tăng đọc được, rất có thể có kẻ ngoại đạo giả vờ dự vào hàng tỳ-kheo, làm chuyện sai pháp, vu báng Phật pháp thì hại chẳng nhỏ.</p>
+<p>Do vậy, nghiêm cấm như thế là để dự phòng. Còn như kẻ hảo tâm hộ pháp, giảo chánh, lưu thông, há có nên cứ tuân theo thường lệ chăng? Nếu chấp chặt vào lời ấy thì luật phải do tăng chép, tăng khắc, tăng in, tăng truyền mới khỏi trái nghịch cấm chế của Phật. Vạn sự trong thiên hạ đều có lý nhất định, làm điều gì phải thuận theo cái lý nhất định, nhưng cách thực hiện thì phải tuân theo cái đạo thích nghi thời tiết, nhân duyên. Lý khế hợp với quyền, pháp phù hợp cùng đạo mới nên. Trong luật ắt có những đoạn văn nói rõ điều ấy, Quang mắt mờ chẳng thể xem trọn. Bộ Tỳ-ni Tập Yếu của ngài Ngẫu Ích cũng nhắc đến nghĩa lý này, ông cũng không cần phải kiểm lại.</p>
+<p>Nếu đã không vướng vào những lỗi như: không phải người hiểu lý sâu xa, chỉ biết căn cứ vào chuyện trước mắt, muốn biết chuyện cơ mật trong Phật pháp, hoặc muốn giả vờ dự vào chúng tỳ-kheo v.v. thì cứ thanh thản yên tâm giảo chánh, lưu thông. Công đức ấy vô lượng vô biên, cần gì phải lo nghĩ quá? Nhưng phải im lặng, chẳng được đem những sự tướng chép trong luật tuyên nói cho kẻ vô tri vô thức, cũng như trích đăng bừa bãi trong những văn tập tầm thường, khiến kẻ vô tri lầm lạc tạo khẩu nghiệp. Lý thế gian hay xuất thế gian về lý đều nhất định, nhưng pháp không nhất định. Lớn như chuyện giữ nước yên đời, nhỏ như một miếng ăn hớp uống, không chuyện gì chẳng như vậy. Sao lại riêng chấp khăng khăng nơi Luật tạng?</p>
+`,
+}

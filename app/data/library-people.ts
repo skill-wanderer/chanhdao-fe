@@ -83,10 +83,12 @@ export const libraryPeople: Record<string, LibraryPerson> = {
   'nhu-hoa': {
     about: [
       'Dịch giả đã chuyển sang tiếng Việt nhiều sách và bài giảng về Tịnh độ, trong đó có lời dạy của Ấn Quang Đại Sư và các bài giảng của Pháp sư Tịnh Không. Trên các bản dịch, dịch giả chỉ ký khiêm tốn là “Bửu Quang Tự đệ tử Như Hòa”.',
+      'Từ giữa năm 2005 đến cuối năm 2008, dịch giả chuyển ngữ trọn ba bộ Văn Sao của Ấn Quang Đại Sư: Tăng Quảng Chánh Biên, Tục Biên và Tam Biên. Trong lời kết, dịch giả nhắc đến bổn sư là Thượng tọa Thích Giải Thắng, trụ trì chùa Bửu Quang ở quận 7, Sài Gòn.',
     ],
     sources: [
       { label: 'Ấn Quang Đại Sư Gia Ngôn Lục', href: '/thu-vien/an-quang-dai-su-gia-ngon-luc' },
       { label: 'Kinh A Di Đà Yếu Giải Giảng Ký', href: '/thu-vien/kinh-a-di-da-yeu-giai-giang-ky' },
+      { label: 'Thay lời kết, Văn Sao Tam Biên quyển 5', href: '/thu-vien/an-quang-van-sao-tam-bien-quyen-5/thay-loi-ket-va-hoi-huong' },
     ],
   },
   'ngau-ich-dai-su': {
@@ -480,8 +482,10 @@ export const libraryPeople: Record<string, LibraryPerson> = {
     workOnly: true,
     about: [
       'Minh Tiến dịch 6 tập, từ tập 193 đến tập 198, của bộ Tịnh Độ Đại Kinh Giải Diễn Nghĩa, loạt 600 tập Pháp sư Tịnh Không giảng trong hai năm 2010 và 2011.',
+      'Cuối năm 2003, Minh Tiến từ California gửi tặng dịch giả Như Hòa một bộ Ấn Quang Văn Tập trọn đủ, rồi về sau kiên trì giảo chánh bản dịch bộ Văn Sao.',
     ],
     sources: [
+      { label: 'Lời giãi bày, Văn Sao Tăng Quảng Chánh Biên quyển 1', href: '/thu-vien/an-quang-van-sao-tang-quang-chanh-bien-quyen-1/loi-giai-bay' },
       { label: 'Tập 193, Tịnh Độ Đại Kinh Giải Diễn Nghĩa', href: '/thu-vien/tinh-do-dai-kinh-giai-dien-nghia-quyen-7/tap-193' },
     ],
   },
@@ -546,6 +550,62 @@ export const libraryPeople: Record<string, LibraryPerson> = {
     ],
     sources: [
       { label: 'Tập 590, Tịnh Độ Đại Kinh Giải Diễn Nghĩa', href: '/thu-vien/tinh-do-dai-kinh-giai-dien-nghia-quyen-20/tap-590' },
+    ],
+  },
+  'la-hong-dao': {
+    about: [
+      'Cư sĩ La Hồng Đào (La Ung), người Thượng Ngu, là người biên tập bộ Ấn Quang Pháp Sư Văn Sao Tam Biên. Ông không được học trực tiếp với Ấn Quang Đại Sư, chỉ đọc Văn Sao rồi tu theo lời dạy của Ngài sau khi Ngài viên tịch, nên gọi mình là “tư thục đệ tử”.',
+      'Tình cờ thấy hơn hai mươi lá thư chưa in trong Chánh Biên và Tục Biên, ông chép lại, rồi sưu tập tiếp được gần 700 bức thư và 130 bài tạp văn. Lời tựa của ông đề năm 1950, mười năm sau ngày Đại Sư viên tịch.',
+    ],
+    sources: [
+      { label: 'Lời tựa, Văn Sao Tam Biên quyển 1', href: '/thu-vien/an-quang-van-sao-tam-bien-quyen-1/loi-tua-cho-bo-an-quang-phap-su-van-sao-tam-bien' },
+    ],
+  },
+  'hue-trang': {
+    workOnly: true,
+    about: [
+      'Giữa năm 2003, sau khi đọc và sửa bản dịch Gia Ngôn Lục, Huệ Trang cùng Vạn Từ tha thiết xin Như Hòa dịch trọn bộ Ấn Quang Văn Sao, vì chỉ đọc vài đoạn trích thì khó cảm nhận trọn ý Tổ.',
+      'Huệ Trang sau đó giảo chánh bản dịch các bộ Văn Sao, và cũng có tên ở phần giảo chánh nhiều tập Tịnh Độ Đại Kinh Giải Diễn Nghĩa.',
+    ],
+    sources: [
+      { label: 'Lời giãi bày, Văn Sao Tăng Quảng Chánh Biên quyển 1', href: '/thu-vien/an-quang-van-sao-tang-quang-chanh-bien-quyen-1/loi-giai-bay' },
+      { label: 'Hồi hướng, Văn Sao Tục Biên quyển 3', href: '/thu-vien/an-quang-van-sao-tuc-bien-quyen-3/hoi-huong' },
+      { label: 'Tập 193, Tịnh Độ Đại Kinh Giải Diễn Nghĩa', href: '/thu-vien/tinh-do-dai-kinh-giai-dien-nghia-quyen-7/tap-193' },
+    ],
+  },
+  'duc-phong': {
+    workOnly: true,
+    about: [
+      'Đức Phong giảo chánh bộ Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ cùng Huệ Trang và Chúc Bảo, và cũng có tên ở phần giảo chánh nhiều tập Tịnh Độ Đại Kinh Giải Diễn Nghĩa.',
+    ],
+    sources: [
+      { label: 'Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ', href: '/thu-vien/an-quang-van-sao-tam-bien-bo' },
+      { label: 'Tập 193, Tịnh Độ Đại Kinh Giải Diễn Nghĩa', href: '/thu-vien/tinh-do-dai-kinh-giai-dien-nghia-quyen-7/tap-193' },
+    ],
+  },
+  'chuc-bao': {
+    workOnly: true,
+    about: [
+      'Chúc Bảo giảo chánh bộ Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ cùng Đức Phong và Huệ Trang.',
+    ],
+    sources: [{ label: 'Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ', href: '/thu-vien/an-quang-van-sao-tam-bien-bo' }],
+  },
+  'lien-huong': {
+    workOnly: true,
+    about: [
+      'Bửu Quang Tự đệ tử Liên Hương chuyển ngữ tập khai thị của Ấn Quang Đại Sư tại pháp hội Hộ Quốc Tức Tai ở Thượng Hải. Sách Dạy Tốt Con Cái trích dùng bản dịch này.',
+    ],
+    sources: [
+      { label: 'Các sách được trích dẫn, Dạy Tốt Con Cái', href: '/thu-vien/day-tot-con-cai/an-quang-dai-su-gia-dinh-giao-duc-phap-ngu' },
+    ],
+  },
+  'thien-tuong-khuyen': {
+    workOnly: true,
+    about: [
+      'Thiện Tương Khuyến biên tập và chỉnh lý thành sách cuốn Dạy Tốt Con Cái, gom những lời khai thị của Ấn Quang Đại Sư về việc giáo dục trong gia đình.',
+    ],
+    sources: [
+      { label: 'Các sách được trích dẫn, Dạy Tốt Con Cái', href: '/thu-vien/day-tot-con-cai/an-quang-dai-su-gia-dinh-giao-duc-phap-ngu' },
     ],
   },
 }

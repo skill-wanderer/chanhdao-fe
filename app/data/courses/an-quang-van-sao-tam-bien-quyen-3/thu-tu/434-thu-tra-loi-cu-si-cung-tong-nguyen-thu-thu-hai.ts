@@ -1,0 +1,8 @@
+export default {
+  slug: '434-thu-tra-loi-cu-si-cung-tong-nguyen-thu-thu-hai',
+  title: '434. Thư trả lời cư sĩ Cung Tông Nguyên (thư thứ hai)',
+  content: `
+<p>Đang trong thời thế này chỉ nên giữ bổn phận, mặc kệ những kẻ mất trí điên cuồng làm gì thì làm, trọn chẳng tranh luận hoặc bắt bẻ bọn chúng. Bởi lẽ người hiểu lý thì ít, kẻ hồ đồ thì nhiều. Nếu có tranh biện xảy ra, do bọn ma thế mạnh, sẽ đâm ra càng làm tăng thế lực của chúng. Đối với người biết tốt xấu, hãy gắng khuyên họ đừng theo bọn chúng; nếu là kẻ chẳng biết tà chánh thì chỉ đành bỏ mặc. Ví như con chó ăn phân cho là thơm ngon, nếu bảo là hôi thối, ngăn trở nó đừng ăn, ắt nó sẽ ôm lòng giận dữ, cho là muốn đoạt món ăn ngon lành của nó. Chẳng những vô ích mà còn có thể chuốc lấy họa lớn!</p>
+<p>Pháp của ngoại đạo bí mật chẳng truyền. Muốn nói ra sợ bẩn miệng tôi, muốn viết ra sợ bẩn tay tôi. Chỉ nên dùng lòng chí thành niệm Phật, niệm Quán Thế Âm để xoay chuyển pháp của bọn chúng. Dẫu chẳng thể chuyển được, há để bị bọn chúng xoay chuyển ta ư? Sở dĩ ngoại đạo được truyền khắp cả thế giới là do dùng hai thứ biện pháp bí mật và thốt lời thề độc. Nếu bỏ hai cách ấy đi, ắt sẽ băng tan, ngói vỡ liền! Quang vốn muốn nói sơ lược, nhưng sợ kẻ đố kỵ giáng họa, nên chỉ nói tóm tắt mà thôi. Lũ ma rất đông đảo, không tìm được cách nào ngăn chặn, nay gởi cho ông bài tựa về Cư sĩ lâm ở Triều Dương, xin hãy chép lại treo trong Lâm để những ai hiểu văn lý xem đến ắt sẽ sanh lòng chánh tín rồi hộ trì. Quang già rồi, sáng chẳng bảo đảm được tối, từ nay đừng gởi thư đến nữa, cũng đừng giới thiệu người khác quy y, bởi tôi không có mục lực lẫn tinh thần để thù tiếp vậy.</p>
+`,
+}

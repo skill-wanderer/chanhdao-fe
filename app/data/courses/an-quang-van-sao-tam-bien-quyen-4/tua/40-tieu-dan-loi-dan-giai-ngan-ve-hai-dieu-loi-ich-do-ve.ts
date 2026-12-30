@@ -1,0 +1,7 @@
+export default {
+  slug: '40-tieu-dan-loi-dan-giai-ngan-ve-hai-dieu-loi-ich-do-ve',
+  title: '40. Tiểu dẫn (lời dẫn giải ngắn) về hai điều lợi ích do vẽ tượng Phật',
+  content: `
+<p>Quán kinh dạy: “Tâm này làm Phật, tâm này là Phật.” Phàm nhớ Phật, niệm Phật, quán Phật, lễ Phật, vẽ hình Phật đều gọi là “làm Phật”. Do tâm nghĩ đến đức Phật nên trong tâm liền hiện tướng hảo trang nghiêm, công đức, oai thần của Phật, cho nên nói “tâm này là Phật”. Kẻ làm đệ tử Phật sao chẳng dốc sức nơi đây? Trong những việc ấy, chỉ có vẽ hình Phật lại càng thân thiết, bởi lẽ chẳng dốc trọn hết tinh thần sẽ chẳng thể diễn tả được tướng hảo, thái độ trang nghiêm, từ bi được. Học trò tôi là Lý Trọng Hòa khá thích vẽ vời, vẽ khá đẹp. Gần đây, ông ta quy y tam bảo, muốn chuyên vẽ hình Phật để lợi mình lẫn người. Hơn nữa, do nhà nghèo chẳng thể tùy ý thực hiện các công đức, vì vậy bèn phát tâm vẽ hình Phật, định giá cho người khác thỉnh. Đối với món tiền trả công vẽ tranh ấy, ngoài khoản chi phí dành cho giấy, bút, màu vẽ, hương, đuốc ra, đều dùng để cúng dường hết cho tam bảo và làm chuyện công ích, quyết chẳng để dùng riêng cho chính mình. Nếu dùng, sẽ mắc tội ăn trộm đồ vật của tam bảo cũng như tội khinh Phật, dối người! Ông ta thực hiện như thế để mong mình lẫn người đều cùng gieo thiện căn, cùng tiêu ác nghiệp, trong đời này phước tăng, tuệ rạng, khi báo thân đã hết bèn về thẳng Tây Phương làm đệ tử Phật Di-đà, làm bạn lành trong hải hội. Do vậy tôi bèn viết hai điều lợi ích do vẽ hình Phật và lược thuật đại ý vậy.</p>
+`,
+}

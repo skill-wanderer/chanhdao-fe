@@ -1,0 +1,7 @@
+export default {
+  slug: '252-thu-tra-loi-cu-si-ta-hue-lam-thu-thu-ba-muoi',
+  title: '252. Thư trả lời cư sĩ Tạ Huệ Lâm (thư thứ ba mươi)',
+  content: `
+<p>Trước kia, sư Thánh Khâm đến đây cầm theo thư ông và 20 đồng, hai chữ “cúng dường” tôi nào dám nhận! Liền gởi cho ông mười mấy gói sách như Khuê Phạm v.v. để mong hữu ích cho quý xứ. Hiện tại, pháp yếu ma mạnh, kẻ thông minh phần nhiều theo về phái của gã X… Hắn ta ôm thành kiến cách mạng, nhưng do chưa nắm được đại quyền nên chưa thể mãn nguyện. Nếu nắm được đại quyền, ắt sẽ lập tức tiến hành đuổi tăng đoạt tài sản để làm tổ nghiệp vĩnh viễn cho quyến thuộc của hắn. Những ông tăng bị xua đuổi ở những nơi khác sẽ được phân phối về các chùa làm công cụ chống đỡ mặt ngoài cho hắn. Hạng người như vậy há nên cùng bàn bạc, làm việc chung ư? Quang vốn biết chuyện trong pháp môn khó thể duy trì, vì thế chẳng làm chủ chùa miếu, chẳng thu nhận đồ chúng. Nay đã già rồi, hết thảy mọi chuyện đều chẳng can dự, do ông chẳng biết nguyên do nên phải nói đại lược. Chuyện ảnh chụp là chuyện nhỏ nhặt nhất trong những chuyện vụn vặt (hòa thượng Thánh Khâm đã cầm đi rồi), há nên bảo Thánh Khâm ứng tiền ra trả trước, ông sẽ trả lại cho thầy ấy sau? Huống chi ông đã gởi tới 20 đồng, dẫu Quang hẹp lượng, lẽ đâu lại có cử chỉ chẳng đếm xỉa tình người như thế? Ông nói lời ấy, cũng là chưa suy nghĩ kỹ càng đó thôi! Khiêm tốn quá đáng thì cũng gần như hủy báng vậy, đối với hết thảy mọi người hãy đều nên hồn hậu, đừng làm như thế!</p>
+`,
+}

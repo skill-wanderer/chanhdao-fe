@@ -1,0 +1,10 @@
+export default {
+  slug: '117-thu-tra-loi-cu-si-duong-hue-phuong-o-doc-son-thu-thu-ba',
+  title: '117. Thư trả lời cư sĩ Dương Huệ Phương ở Độc Sơn (thư thứ ba)',
+  content: `
+<p>Thư nhận được đầy đủ. Mồng 10 tháng 10 năm trước, Quang tỵ nạn sang Linh Nham Sơn Tự cách Tô Châu hơn 20 dặm. Nay đã 79 tuổi rồi, sẽ chết trong sớm tối, mục lực suy đến tột cùng, phải nhờ vào kính lão lẫn kính lúp mới thấy lờ mờ để xem thư gởi tới và viết thư trả lời. Sau này đừng gởi thư đến nữa, cứ coi như Quang đã mất rồi, hoặc mắt chẳng xem được nữa. Có ai phát tâm hãy bảo họ quy y với vị tăng nơi ấy cho đôi bên khỏi nhọc trí mà đều chẳng ích lợi gì.</p>
+<p>Phàm những ai quy y đều phải chuyên chú giữ vẹn luân thường, trọn hết bổn phận, dứt lòng tà, giữ lòng thành, kiêng giết, ăn chay, tín nguyện niệm Phật cầu sanh Tây Phương ngõ hầu chẳng phụ cái danh quy y tam bảo. Nếu không, chính là dùng thân để báng pháp, là tội nhân trong cả Phật giáo lẫn Nho giáo, chẳng phải là đệ tử Phật. Chuyện Hoằng Hóa Xã, Quang chẳng hỏi đến. Hiện thời khốn khó gian nan, không có sức để tặng sách, mà đường sá lại tắc nghẽn, bưu phí đắt đỏ, không có biện pháp nào hết. Bưu phí cho mỗi bưu kiện là một cắc năm xu, chuyển một lần xe hơi bưu điện tính thêm bốn cắc nữa. Hai ba bốn năm lần chuyển sẽ tốn hơn hai đồng, nhưng binh lính, giặc cướp đầy dẫy, chẳng biết có chuyển được đến nơi hay không? Phàm những người thỉnh kinh đều phải gởi tiền đến trước, rồi theo kỳ hạn giao sách. Nhưng giao cho bưu cục, họ chỉ ghi vào sổ thôi, tới nơi hay không họ chẳng chịu trách nhiệm. Nếu thỉnh kinh sách, hãy gởi thẳng đến chùa Báo Quốc ở Tô Châu, Quang chẳng thể chuyển giùm. Giá giấy và công thợ ngày một đắt dần lên. Người học Phật nên cực lực quý trọng kinh sách, nếu không khó thể mua hay thỉnh được. Gởi kèm cho ông một tờ Một Bức Thư Trả Lời Khắp để làm khai thị, một tờ Kinh Nghiệm Dược Phương để làm phương tiện.</p>
+<p class="text-right"><em>(Ngày Rằm tháng 3)</em></p>
+<p>Hãy nên nói với những người quy y đừng gởi thư tới, mà cũng đừng giới thiệu người khác quy y do không có mục lực để thù tiếp!</p>
+`,
+}

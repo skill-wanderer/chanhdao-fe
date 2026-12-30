@@ -1,0 +1,7 @@
+export default {
+  slug: '73-thu-tra-loi-cu-si-luu-tri-khong',
+  title: '73. Thư trả lời cư sĩ Lưu Trí Không',
+  content: `
+<p>Hôm qua nhận được thư mới biết bệnh đã lâu nay mới lành, khôn ngăn mừng vui. Sanh tử đại sự, vô thường nhanh chóng. Kẻ nghe đến hoảng sợ không thống thiết bằng người đích thân trải qua, hãy nên phát khởi tâm đại Bồ-đề để dạy người nhà, quyến thuộc và bằng hữu, người quen biết cũ bên ngoài cũng như kẻ hữu duyên thì lợi ích lớn lao vậy. Trong thư ông nói hễ niệm Phật gấp thì bị hụt hơi là do ông chưa khéo dụng tâm mà nên nỗi. Phàm chuyện niệm Phật phải tùy sức mỗi người, tùy tiện niệm ra tiếng hoặc niệm thầm, lớn tiếng hay nhỏ tiếng, không gì là không được, cớ sao cứ một mực niệm lớn tiếng đến nỗi tổn khí mắc bệnh vậy? Chứng bệnh nặng của ông tuy do tổn khí mà ra, nhưng thật ra là vì nghiệp lực từ vô lượng kiếp đến nay biến hiện, do ông tinh tấn niệm Phật nên chuyển hậu báo thành hiện báo (báo trong đời này), chuyển báo nặng thành báo nhẹ. Căn bệnh ấy không biết đã tiêu bao nhiêu tội tam đồ ác đạo mấy kiếp! Phật lực khó nghĩ tưởng, Phật ân khó báo, hãy nên sanh ý tưởng may mắn, mừng rỡ lớn lao, sanh lòng hổ thẹn lớn lao, sanh lòng tin trong sạch lớn lao, dùng một pháp Tịnh độ để tự hành, dạy người, ngõ hầu quyến thuộc trong nhà và hết thảy những ai hữu duyên cùng sanh Tây Phương thì mới chẳng phụ căn bệnh này và Phật vì mình hiện thân vậy. Phổ Đà không cần phải tới, bởi lẽ phí tổn đi về nặng gấp mười lần, ở nhà niệm Phật một là công hạnh dễ tiến, hai là chẳng tốn kém, tốt lắm, hay lắm!</p>
+`,
+}

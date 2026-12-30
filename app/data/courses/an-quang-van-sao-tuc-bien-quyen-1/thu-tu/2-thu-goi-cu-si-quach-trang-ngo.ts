@@ -1,0 +1,8 @@
+export default {
+  slug: '2-thu-goi-cu-si-quach-trang-ngo',
+  title: '2. Thư gởi cư sĩ Quách Trang Ngộ',
+  content: `
+<p class="text-right"><em>(Năm Dân Quốc 21 - 1932)</em></p>
+<p>Nhận được thư của thầy Minh Đạo, biết cư sĩ có chí lớn. Nếu muốn liễu sanh thoát tử ngay trong đời này thì Quang chẳng ngại làm cái mốc chuẩn để nặn đất, chạm gỗ. Nếu muốn thông hiểu sâu xa kinh giáo và triệt ngộ tự tâm thì cái mốc chuẩn để nặn đất, chạm gỗ của Quang chẳng dùng được! Nay “đem sai lầm đáp tạ sai lầm”, đặt pháp danh cho cư sĩ là Huệ Trang. Trang là kính, một pháp kính chính là căn bản để học đạo thế gian lẫn xuất thế gian. Nếu chẳng trọng lòng kính, giữ lòng thành, dù có sở ngộ nhưng vẫn chẳng thể được lợi ích thật sự. Hễ rơi vào cuồng huệ, chắc chắn khó thể sự lý viên dung. Thiên chấp lý tánh, chẳng trọng tu trì, tuy thấy lý chẳng lầm, cũng chẳng khác gì tà ma, ngoại đạo cho mấy. Huống chi đã chấp lý phế sự thì cái lý được ngộ cũng khó thể thích đáng, do vậy nói: <em>“Bất quý tử kiến địa, chỉ quý tử hành lý”</em> (Chẳng quý chỗ kiến địa của ông, chỉ quý chỗ ông thực hiện). Đấy chính là bẫy sập lớn cho người thông minh trong cả cõi đời; chẳng mắc phải bệnh này mới đáng gọi là thông minh. Nếu không, thông minh lại bị thông minh làm cho lầm lạc, biến thành hạng người tự lầm, lầm người. Quang đã già rồi, chẳng nên thường gởi thư đến nữa. Hễ gởi thư đến chỉ dùng bức thư dài đã in để hồi đáp, nhất loạt chẳng giải thích cho riêng ai để khỏi mệt nhọc quá đỗi, mà cũng chẳng có lợi gì cho người. Không lâu nữa, sẽ có sách Tịnh Độ Thập Yếu bản mới in và bức thư dài gởi đến, không cần phải viết thư nữa. Ngoài nguyên bản sách Thập Yếu ra, còn có kèm thêm mấy cuốn sách cần thiết khác, thật sự là những sách vở quan trọng nhất cho việc tu tịnh nghiệp.</p>
+`,
+}

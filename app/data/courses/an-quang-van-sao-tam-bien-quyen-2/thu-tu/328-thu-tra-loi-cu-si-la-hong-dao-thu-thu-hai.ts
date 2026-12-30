@@ -1,0 +1,11 @@
+export default {
+  slug: '328-thu-tra-loi-cu-si-la-hong-dao-thu-thu-hai',
+  title: '328. Thư trả lời cư sĩ La Hồng Đào (thư thứ hai)',
+  content: `
+<p>Nhận được thư trách Quang trả lời chẳng hợp với câu hỏi, ông chẳng biết đấy chính là lá bùa hộ thân của kẻ tầm thường, kém cỏi! Các hạ lầm tưởng ông tăng tầm thường vô tri vô thức là thiện tri thức. Lỗi lầm căn bản thuộc về các hạ, chứ không phải do Ấn Quang. Các hạ đã tin Phật, hãy nên dựa theo những lý tột cùng của Phật để luận, sao lại chỉ dựa theo những dấu tích thần diệu để bàn? Hơn nữa, những dấu tích thần diệu nhiều vô lượng, các hạ lại chẳng nói rõ dấu tích thần diệu nào, mà vẫn cứ mong muốn một kẻ trọn chẳng nghiên cứu đạo Gia Tô<sup>(1)</sup> như Quang biện định dấu tích thần diệu của Gia Tô và Phật giống nhau hay khác nhau ra sao. Hơn nữa, các hạ bảo Quang chê các hạ “dùng tri kiến của phàm phu để suy lường trí Phật lẫn cảnh giới của Phật” là đã hiểu lầm ý các hạ. Như vậy thì xét theo phía Quang, cố nhiên Quang không trả lời câu hỏi của các hạ là đúng rồi, bởi Quang sợ các hạ sẽ nói Quang đem tri kiến phàm phu suy lường cảnh giới Phật, nên chối từ như thế. Đúng hay sai xin các hạ tự cân nhắc, nếu gởi thư tới nữa sẽ không trả lời một chữ nào. Xin hãy sáng suốt suy xét điều này!</p>
+<p>Ấn Quang tái bút: <em>“Đăng Đông Sơn nhi tiểu Lỗ, đăng Thái Sơn nhi tiểu thiên hạ. Quán ư hải giả nan vi thủy, du ư thánh nhân chi môn giả nan vi ngôn”</em> (Lên Đông Sơn thấy nước Lỗ nhỏ, lên Thái Sơn thấy thiên hạ nhỏ. Nhìn biển cả khó thấy được nước, dạo chơi cửa thánh nhân khó thốt lời). Các hạ đã biết đạo Gia Tô sai lầm, lại tin Phật đến mức tột bậc, nhưng chẳng nương theo lý lẽ tột cùng mà lại biện luận dấu tích thần diệu thì có khác nào bảo kênh, lạch, khe, rãnh giống hệt biển cả chẳng khác gì. Đã chẳng thể biết được trí của chính mình, lại muốn được thiện tri thức trả lời trọn vẹn. Xin các hạ chớ đem tri kiến phàm phu suy lường cảnh giới Phật thì thiện tri thức chẳng cần phúc đáp mà các hạ vẫn tự hiểu rành rẽ!</p>
+<p class="text-right"><em>(Ngày mồng 2 tháng 3 năm Dân Quốc 17 - 1928)</em></p>
+<hr>
+<p><sup>(1)</sup> Nguyên văn “Da giáo” (đạo Gia Tô). Gia Tô là cách người Trung Hoa phiên âm chữ Jesus. Đúng ra phải viết là Da Tô, nhưng phần lớn các sách vở từ trước đến nay thường ghi là Gia Tô, nên chúng tôi cũng thuận theo cách viết phổ biến này.</p>
+`,
+}

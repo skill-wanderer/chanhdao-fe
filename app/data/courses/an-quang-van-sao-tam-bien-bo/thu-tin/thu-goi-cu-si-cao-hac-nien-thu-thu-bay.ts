@@ -1,0 +1,9 @@
+export default {
+  slug: 'thu-goi-cu-si-cao-hac-nien-thu-thu-bay',
+  title: 'Thư gởi cư sĩ Cao Hạc Niên (thư thứ bảy)',
+  content: `
+<p>Đã lâu chưa gặp gỡ, vẫn luôn tưởng nhớ, Quang đoán ông đang xây cất viện Trinh Tiết<sup>(1)</sup> tại nhà. Hôm qua nhận được thư của một người bạn là cư sĩ Trương Thụy Tăng, nói cư sĩ đang nghe kinh ở Nam Viên. Lần này cư sĩ Thụy Tăng bị dính tới chuyện mất mát tiền bạc, được cư sĩ từ ái lo liệu vẹn toàn, chẳng đến nỗi nguy khốn, cảm kích sâu đậm. Quang nghe tin cũng cảm thấy giống như chính mình mắc nạn, cảm tạ khôn ngằn. Vẫn mong ông thay mặt cư sĩ Thụy Tăng cảm ơn cư sĩ Quan Biệt Tiều. Cố nhiên là ông Quan phát tâm Bồ-tát, nhưng ông Trương đã là người chịu ơn được lo liệu vẹn toàn, ắt chẳng thể nào không khấu đầu tạ ơn. Đầu tháng 7 Quang sẽ xuống núi, cùng Thí Tỉnh Chi đi Hàng Châu lo toan chuyện ở chùa Phạm Thiên. Khi trở về sẽ lại đến Nam Kinh để thành lập chùa Pháp Vân. Kế đó, thuận tiện sẽ đến Dương Châu, một là để gặp gỡ cư sĩ Thụy Tăng, hai là sắp đặt chuyện khắc ván bộ Văn Sao. Phỏng chừng sẽ trở về núi vào cuối tháng 9. Trong tháng 7 và tháng 8, đừng gởi thư tới.</p>
+<hr>
+<p><sup>(1)</sup> Tịnh độ viện Trinh Tiết chính là nhà của ông Cao Hạc Niên. Tính ông Cao Hạc Niên thích du lịch, thường đi khắp các thánh tích chiêm bái. Tuy có vợ, nhưng hai vợ chồng đối với nhau tương kính như khách, chưa bao giờ ân ái. Năm Dân Quốc thứ mười (1921), ông về thăm nhà, thấy vợ đã già, không có con cái nương tựa, cảm mộ vợ thủ tiết, hiếu thuận với bố mẹ chồng như cha mẹ ruột, bèn sửa nhà mình thành Tịnh độ viện Trinh Tiết cho vợ mình và các phụ nữ góa chồng, hoặc các cô trinh nữ thề không lấy chồng sống ở đó chuyên tu tịnh nghiệp. Xem chi tiết trong bài ký Giang Tô Hưng Hóa Lưu Trang Trường Trinh Tiết Tịnh Độ Viện Bi Ký trong Ấn Quang Văn Sao Tăng Quảng Chánh Biên.</p>
+`,
+}

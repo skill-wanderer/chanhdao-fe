@@ -1,0 +1,7 @@
+export default {
+  slug: '294-thu-tra-loi-cu-si-duc-boi-thu-thu-hai',
+  title: '294. Thư trả lời cư sĩ Đức Bồi (thư thứ hai)',
+  content: `
+<p>Đang nhằm thời mạt pháp, con người căn cơ kém hèn, chỉ có một pháp niệm Phật là phù hợp căn cơ nhất. Có nhiều người hễ cầu đảo đều luôn bận tâm về chuyện con người chẳng thể niệm tụng trọn hết kinh chú; chẳng biết hễ trì vạn đức hồng danh của A-di-đà Phật còn có thể thành Phật, há chẳng thể tiêu tai được ư? Quán Thế Âm Bồ-tát có duyên với thế giới này của chúng ta nhất, cũng nên niệm kèm thêm; chỉ cần chí thành, cung kính, nhất định “hễ có cảm liền thông”. Dẫu cho tu trì lúc bình thường hay do có chuyện bèn cầu đảo đều cùng phải coi trọng chuyện “ai nấy đều có thể niệm được”. Tứ Xuyên nhiều lần tổ chức cầu đảo nhưng không có hiệu quả, nguyên nhân chánh yếu đều là vì không phải ai cũng niệm được chú Lăng-nghiêm, khiến cho người ngoài cuộc cảm thấy đáng cười, đáng thương thay! Những kẻ đứng ra tổ chức những pháp hội cầu đảo ấy thuộc hạng ưa ăn nói lớn lối, thích làm chuyện khó khăn, chính họ làm thì được nhưng bảo nam nữ trọn tỉnh Tứ Xuyên đều niệm thì lại không thể niệm được. Họ chẳng biết rằng: Niệm Phật, hay niệm Quán Âm, đứa trẻ lên ba cũng có thể niệm được! Sau này, ông tổ chức liên xã để cầu đảo, hãy nên lấy niệm Phật, niệm Quán Âm làm chánh thì lợi ích lớn lắm. Hơn nữa, cố nhiên nhiều liên xã thì tốt, nhưng nhiều mà tràn lan hỗn loạn thì không nên. Đừng chú trọng lôi kéo người gia nhập liên xã cho đông đến nỗi xen lạm, tràn lan, hỗn tạp thì công chẳng cự được lỗi đâu!</p>
+`,
+}

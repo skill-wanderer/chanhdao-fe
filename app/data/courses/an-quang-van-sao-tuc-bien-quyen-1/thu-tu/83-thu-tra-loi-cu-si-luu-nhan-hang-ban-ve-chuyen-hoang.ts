@@ -1,0 +1,8 @@
+export default {
+  slug: '83-thu-tra-loi-cu-si-luu-nhan-hang-ban-ve-chuyen-hoang',
+  title: '83. Thư trả lời cư sĩ Lưu Nhân Hàng bàn về chuyện hoằng dương nhân quả',
+  content: `
+<p>Quang là một ông tăng chỉ biết cơm cháo, sao lại khen ngợi quá mức khiến Quang hổ thẹn không chốn nương thân! Thánh nhân thế gian lẫn xuất thế gian dùng sự lý nhân quả để bình trị thiên hạ, độ thoát chúng sanh. Người đời nay đa phần chẳng cho như vậy là đúng, cứ làm riêng theo cách mới, đến nỗi chú trọng cạnh tranh, xâm đoạt để mong tăng lớn thế lực, mở rộng lãnh thổ của ta, tàn sát lẫn nhau, trọn không ngưng dứt. Nhân họa đã khốc liệt, thiên tai lại giáng xuống, vận nước nguy ngập, dân không lẽ sống, đều vì chẳng coi nhân quả báo ứng là đúng mà ra. Cái gốc họa này vấn vít kết lại đã lâu, nay đã dần dần bộc phát, nào phải do một hai người tuyên truyền mà có thể vãn hồi được ư?</p>
+<p>Nguyện rộng sâu của các hạ Quang khâm phục cùng cực, nhưng Quang đã trở thành phế nhân, chẳng những không thể tương trợ, mà cũng chẳng thể khuyên người khác tương trợ. Vì sao vậy? Do không có tinh thần ăn nói và không có mục lực để viết chữ. Trộm cho rằng tuyên truyền trong lúc sắp đánh nhau hay lúc sắp đánh nhau, cái tâm quyết liệt của đôi bên hơi khó buông xuống ngay lập tức được. Vừa uổng tiền tàu xe, vừa bị nguy hiểm. Chẳng bằng dứt lo, quên duyên, nhất tâm lễ tụng, cầu tam bảo ngầm rủ lòng gia bị khiến cho những kẻ có quyền lực trong các nước diệt dứt niệm ác, phát khởi tâm từ. Nếu được cảm ứng, lợi ích ấy lớn lắm. Nếu chẳng thể cảm ứng nơi các nước thì cũng sẽ ngầm kết pháp duyên với người các nước, lợi ích ấy cũng chẳng nông cạn đâu!</p>
+`,
+}

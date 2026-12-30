@@ -1,0 +1,9 @@
+export default {
+  slug: '127-thu-tra-loi-cu-si-vuong-hai-tuyen',
+  title: '127. Thư trả lời cư sĩ Vương Hải Tuyền',
+  content: `
+<p>Phàm là người quy y, ắt phải chí thành, khẩn thiết tu trì pháp môn Tịnh độ. Nếu vẫn dùng những công phu luyện đan, vận khí v.v. của ngoại đạo sẽ trở thành tà chánh chẳng phân, hoặc đến nỗi coi tà là chánh, tưởng chánh là tà. Ngàn vạn phần chớ để cho hạng người ấy trà trộn. Nếu trước kia đã từng học pháp ngoại đạo, sau biết đấy không phải là chánh đạo, hoàn toàn vứt bỏ, tách rời khỏi cách tu của bọn chúng thì được. Nếu không, chẳng thể được! Lại có những kẻ tin vào cầu cơ, hạng người ấy cũng đừng nên cho quy y. Vì cầu cơ phần nhiều là linh quỷ mạo danh tiên, Phật. Linh quỷ thượng đẳng tuy chẳng biết lý sâu nhưng vẫn chưa đến nỗi khiến cho người cầu cơ bị lầm lẫn. Linh quỷ hạ đẳng chắc sẽ đến nỗi làm hỏng đại sự của người khác. Người niệm Phật ngàn vạn phần chẳng được kết giao với những kẻ ấy.</p>
+<p>Nay đặt pháp danh cho những người quy y, xin hãy chép ra, giao cho họ, xin hãy bảo họ: Cần phải giữ vẹn luân thường, trọn hết bổn phận, dứt lòng tà, giữ lòng thành, đừng làm các điều ác, vâng giữ các điều lành, giữ tấm lòng tốt, nói lời lành, làm chuyện tốt, sanh lòng tin chân thật, phát nguyện thiết tha, ăn chay, niệm Phật cầu sanh Tây Phương. Dùng những điều ấy để tự hành, lại dùng những điều ấy để dạy người thì mới chẳng phụ hai chữ “quy y”. Nếu không, sẽ hữu danh vô thật, trọn chẳng được lợi ích gì, lại còn phạm tội lỗi khinh pháp, mạn pháp.</p>
+<p>Muốn tiêu trừ kiếp nạn mênh mông này thì phải dạy hết thảy già trẻ trai gái cùng niệm “Nam-mô Quán Thế Âm Bồ-tát”. Sức của bốn mươi mấy người làm sao địch nổi ác nghiệp trong đời trước hay trong đời này của trăm ngàn vạn người? Nay gởi cho ông Khuyến Niệm Quán Âm Văn và Một Lá Thư Trả Lời Khắp, xin hãy đưa cho những người quy y xem.</p>
+`,
+}

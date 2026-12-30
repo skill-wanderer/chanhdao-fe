@@ -1,0 +1,8 @@
+export default {
+  slug: '477-thu-tra-loi-cu-si-ngo-kinh-nhan',
+  title: '477. Thư trả lời cư sĩ Ngô Kính Nhân',
+  content: `
+<p>Thư nhận được đầy đủ, muốn cho quốc dân giàu mạnh, phải bắt đầu từ đề xướng nhân quả báo ứng. Nếu con người đều biết đến nhân quả, sẽ tự chẳng làm chuyện vượt lý, phạm phận, cũng chẳng chịu chuyên trọng cầu hoa mỹ, hao phí tiền bạc hữu dụng, vung vãi tiền bạc trong sự sưu tập những món vật ưa thích, chôn vùi ý chí. Mấy chục năm qua, đem mỡ màng của nhân dân để mua khí giới tự sát, mỗi năm chẳng biết đã chở ra ngoại quốc mấy ngàn vạn vạn đồng. Đấy chính là cái gốc khiến cho nước ta tự tàn hại, cướp bóc lẫn nhau. Quyền ấy tuy chẳng nằm trong tay người không có địa vị, nhưng nào ngại nói với hết thảy mọi người để họ đừng ngả theo thói ấy.</p>
+<p>Ông đã cầu quy y, nay đặt pháp danh cho ông là Đôn Bổn. Kính là gốc của đức, hễ kính thì sẽ kìm nén được giận dữ, ngăn chặn lòng dục, chẳng làm các điều ác. Nhân là gốc của đạo, hễ nhân thì sẽ có thể nhân từ với dân, yêu thương loài vật, vâng làm các điều lành. Lại còn sanh lòng tin, phát nguyện, niệm Phật cầu sanh Tây Phương, khuyên hết thảy mọi người đừng tạo cái nhân giết chóc để khỏi phải chịu sát báo. Hễ vãng sanh Tây Phương thì sẽ siêu phàm nhập thánh, liễu sanh thoát tử. Phong thái ấy sẽ từ nhà lan đến làng, đến ấp, chẳng tiếc tâm lực để kính khuyên, ấy chính là “làm nghề mà cũng tăng tấn đạo” vậy! Đối với chỗ trọng yếu nơi tu trì thì Văn Sao đã có nói đủ, xin hãy đọc kỹ sẽ tự biết rõ. Chỗ cốt yếu nằm nơi thực hành và chí thành. Nếu không, sẽ chẳng phải là Đôn Bổn (đôn đốc, vun quén cái gốc), mà là Hại Bổn. Nay gởi cho ông Một Lá Thư Trả Lời Khắp và toa thuốc để mong lợi khắp các đồng nhân.</p>
+`,
+}

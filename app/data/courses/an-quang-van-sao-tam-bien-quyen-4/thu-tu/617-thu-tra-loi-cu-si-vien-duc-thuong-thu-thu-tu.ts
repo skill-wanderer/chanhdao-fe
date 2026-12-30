@@ -1,0 +1,11 @@
+export default {
+  slug: '617-thu-tra-loi-cu-si-vien-duc-thuong-thu-thu-tu',
+  title: '617. Thư trả lời cư sĩ Viên Đức Thường (thư thứ tư)',
+  content: `
+<p>Ngày hôm qua, thầy Diệu Chân giao cho tôi 6 đồng hương kính nói do ông gởi. Pháp danh của năm người xin quy y được viết trong một tờ giấy khác, xin hãy nói với họ: Quy y Phật pháp thì chẳng thể lại quy y tà ma, ngoại đạo nữa. Ai nấy hãy nên trọn hết chức phận của chính mình, phải hiếu thuận với cha mẹ ruột và bố mẹ chồng, phải giúp chồng thành tựu đức hạnh, phải dạy dỗ con cái khiến chúng đều trở thành hiền nhân, thiện nhân. Phải ăn chay, phải niệm Phật cầu sanh Tây Phương, chớ nên cầu sanh lên trời hay sanh vào nhà phú quý. Chớ nên niệm kinh Huyết Bồn, phá huyết hồ, trả tiền thọ sanh, gởi kho. Đấy là những chuyện ngụy tạo. Chớ nên học theo ngoại đạo luyện đan, vận khí. Nếu vẫn chiếu theo kẻ vô tri vô thức để làm như thế thì sẽ chẳng vãng sanh Tây Phương được đâu. Bởi lẽ đã nhất tâm làm một con quỷ giàu có, hoặc muốn thành tiên, sanh lên trời, làm sao hưởng lợi ích vãng sanh Tây Phương lớn lao cho được? Xin hãy nói với bọn họ thì sẽ có lợi ích lớn lao.</p>
+<p>Sách Đồng Mông Tu Tri tôi chưa đọc qua, sợ rằng sẽ giống như Tiểu Nhi Ngữ, Tiểu Học Vận Ngữ có những lời lẽ báng Phật trong ấy nên tôi chẳng dám viết lời tựa. Nhưng bài nêu bày ý nghĩa ẩn kín “giáo dục trong gia đình chính là căn bản để thiên hạ thái bình” chắc cũng có thể giúp nêu rõ ý nghĩa của sách Đồng Mông Tu Tri. Xin hãy cẩn thận trình bày, giảo duyệt, cũng nên thêm dấu chấm câu. Trong gói sách đã gởi lần trước, tôi có viết bài “Nêu tỏ ý nghĩa ẩn kín của chữ người”. Phía sau đính kèm đôi câu đối ghi trước bàn thờ Phật của đại sư Liên Trì. Hai câu đối ấy hay tuyệt, không chi hơn được nữa! Sao lại còn cậy tôi soạn câu đối làm gì? Tôi viết lại ở đây:</p>
+<p><em>Chủ Cực Lạc lục bát đại nguyện chi từ tôn, tuyệt hạn lượng thọ mạng quang minh, bất ly đương xứ.</em><br><em>Quá Sa-bà vạn triệu Phật bang chi Tịnh độ, diệu trang nghiêm lâu đài trì chiểu, nguyên thị ngô hương</em>.</p>
+<p>(Đức Từ Tôn chủ cõi Cực Lạc bốn mươi tám đại nguyện, thọ mạng, quang minh không hạn lượng, chẳng rời chỗ này,<br>Cõi Tịnh độ vượt khỏi Sa-bà vạn triệu cõi nước Phật, lâu đài, ao chuôm đẹp trang nghiêm, đích thị quê ta.)</p>
+<p>Sợ thư trước bị thất lạc, nên chép thêm vào đây!</p>
+`,
+}
