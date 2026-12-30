@@ -60,6 +60,14 @@ const total = computed(() => props.books.filter(book => book.listenMinutes).leng
               Đã có {{ total }} cuốn, các cuốn khác đang được thực hiện.
             </template>
           </p>
+          <p class="mt-2 text-sm">
+            Giọng đọc AI:
+            <NuxtLink
+              to="/tri-an#giong-doc"
+              prefetch-on="interaction"
+              class="font-semibold text-[#EBCB6B] underline decoration-[#EBCB6B]/50 underline-offset-4 hover:text-[#FFF8E6] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#EBCB6B]"
+            >VieNeu-TTS</NuxtLink>
+          </p>
         </div>
       </div>
 

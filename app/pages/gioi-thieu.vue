@@ -340,6 +340,9 @@ const projectRepositories: ProjectRepository[] = [
           <NuxtLink to="/phap-quyen" class="btn btn-outline">
             Xem pháp tập <Icon name="mdi:arrow-right" />
           </NuxtLink>
+          <NuxtLink to="/tri-an" class="btn btn-outline">
+            Lời tri ân <Icon name="mdi:arrow-right" />
+          </NuxtLink>
         </div>
       </div>
     </section>

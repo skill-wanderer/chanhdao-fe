@@ -10,6 +10,7 @@ const footerLinks = {
   ],
   about: [
     { label: 'Giới thiệu', to: '/gioi-thieu' },
+    { label: 'Tri ân', to: '/tri-an' },
     { label: 'Liên hệ', to: '/lien-he' },
     { label: 'Mã nguồn mở', href: 'https://github.com/skill-wanderer' },
   ],

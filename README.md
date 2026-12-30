@@ -84,6 +84,10 @@ npm run build:ssr
 
 Nếu bạn muốn đóng góp, hãy bắt đầu bằng việc tạo issue hoặc pull request trong repository này. Mọi thay đổi nên giữ đúng tính chất phi lợi nhuận, dễ truy cập, và phù hợp với định hướng nội dung của dự án.
 
+## Tri ân
+
+Sách nói trên Chánh Đạo được đọc bằng [VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) của Phạm Nguyễn Ngọc Bảo (giấy phép Apache-2.0). Lời tri ân đầy đủ: https://chanhdao.vn/tri-an
+
 ## Giấy phép
 
 Apache-2.0

@@ -24,6 +24,7 @@ export default defineSitemapEventHandler(() => {
     { loc: '/phap-lo', changefreq: 'weekly' as const, priority: 0.8 },
     { loc: '/thien-thu', changefreq: 'weekly' as const, priority: 0.7 },
     { loc: '/thu-vien', changefreq: 'weekly' as const, priority: 0.8 },
+    { loc: '/tri-an', changefreq: 'yearly' as const, priority: 0.4 },
   ]
 
   for (const page of staticPages) {

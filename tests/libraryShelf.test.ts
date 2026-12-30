@@ -188,6 +188,15 @@ test('lists people by number of works, then name, and their roles', () => {
   assert.deepEqual(shelf.libraryAuthorRoles(books, 'ngau-ich-dai-su'), ['Tác giả'])
 })
 
+test('lists people as teachers, translators or editors by what they did', () => {
+  const kindOf = (...roles: string[]) => shelf.libraryPersonKind(roles)
+  for (const role of ['Tác giả', 'Nguyên tác', 'Yếu Giải', 'Giảng giải', 'Lược giảng', 'Thiển thích']) assert.equal(kindOf(role), 'teacher', role)
+  for (const role of ['Việt dịch', 'Biên dịch', 'Cẩn dịch', 'Dịch thơ']) assert.equal(kindOf(role), 'translator', role)
+  for (const role of ['Biên tập', 'Biên soạn', 'Kết tập', 'Hội tập', 'Ghi chép', 'Bút ký', 'Chủ biên, hiệu đính', 'Hội tập'.normalize('NFD')]) assert.equal(kindOf(role), 'editor', role)
+  assert.equal(kindOf('Chủ biên, hiệu đính', 'Việt dịch'), 'translator')
+  assert.equal(kindOf('Việt dịch', 'Giảng giải'), 'teacher')
+})
+
 test('puts the volumes of a series in one work, and keeps the versions of a text apart', () => {
   const works = shelf.libraryShelfWorks([
     ...volumes('Phật học phổ thông', 3, () => ({ authors: [thienHoa] })),

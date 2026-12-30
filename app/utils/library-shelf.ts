@@ -82,6 +82,19 @@ export function isLibraryTranslatorRole(role: string | undefined): boolean {
   return Boolean(role && /dịch/i.test(role.normalize('NFC')))
 }
 
+/** What someone did for the books: taught or wrote them, translated them, or compiled, edited and wrote them down. */
+export type LibraryPersonKind = 'teacher' | 'translator' | 'editor'
+
+/** "Biên tập", "Biên soạn", "Kết tập", "Hội tập", "Ghi chép", "Bút ký", "Chủ biên, hiệu đính". */
+const EDITOR_ROLE = /biên|tập|ghi chép|bút ký/iu
+
+/** The kind to list someone under, from their roles: teaching comes before translating, and translating before editing. */
+export function libraryPersonKind(roles: string[]): LibraryPersonKind {
+  const others = roles.filter(role => !isLibraryTranslatorRole(role))
+  if (others.some(role => !EDITOR_ROLE.test(role.normalize('NFC')))) return 'teacher'
+  return others.length < roles.length ? 'translator' : 'editor'
+}
+
 // ---- The shelf's address ----
 
 const PARAMS = { query: 'q', category: 'the-loai', author: 'tac-gia', listen: 'nghe', sort: 'sap-xep' } as const

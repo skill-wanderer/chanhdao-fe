@@ -176,7 +176,7 @@ useSeo({
           <p class="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm text-text-muted">
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:format-list-bulleted" aria-hidden="true" /> {{ book.chapterCount }} chương</span>
             <span class="inline-flex items-center gap-1.5"><Icon name="mdi:clock-outline" aria-hidden="true" /> Khoảng {{ formatReadingTime(book.minutes) }} đọc</span>
-            <span v-if="book.listenMinutes" class="inline-flex items-center gap-1.5"><Icon name="mdi:headphones" aria-hidden="true" /> {{ formatReadingTime(book.listenMinutes) }} nghe, giọng đọc AI</span>
+            <span v-if="book.listenMinutes" class="inline-flex items-center gap-1.5"><Icon name="mdi:headphones" class="shrink-0" aria-hidden="true" /> <span>{{ formatReadingTime(book.listenMinutes) }} nghe, giọng đọc AI: <NuxtLink to="/tri-an#giong-doc" prefetch-on="interaction" class="underline underline-offset-2 hover:text-brand-accent">VieNeu-TTS</NuxtLink></span></span>
             <span v-if="updatedLabel" class="inline-flex items-center gap-1.5"><Icon name="mdi:update" aria-hidden="true" /> Cập nhật {{ updatedLabel }}</span>
           </p>
 

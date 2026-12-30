@@ -80,7 +80,8 @@ export interface LibraryAuthorConfig {
 /**
  * Everyone credited on a library book (authors, translators, compilers,
  * editors), keyed by the slug of their page: /thu-vien/tac-gia/<slug>.
- * Lowercase letters, digits and dashes.
+ * Lowercase letters, digits and dashes. The short introduction on that page
+ * comes from library-people.ts.
  */
 export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'thich-thien-hoa': { name: 'Hòa thượng Thích Thiện Hoa' },

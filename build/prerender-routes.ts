@@ -12,6 +12,7 @@ const staticRoutes = [
   '/search',
   '/sitemap.xml',
   '/thien-thu',
+  '/tri-an',
 ]
 
 /** Library, course and lesson pages are added by ./library/module.ts and ./courses/module.ts. */
