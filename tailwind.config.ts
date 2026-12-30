@@ -1,4 +1,17 @@
+import { readdirSync, readFileSync } from 'node:fs'
 import type { Config } from 'tailwindcss'
+
+/**
+ * Books that are only read (createReadingBook) are most of the text under
+ * app/data/courses. Tailwind would read all of it looking for class names, and
+ * the build then runs out of memory. So their folders are left out of `content`,
+ * and the few classes their text uses are in `safelist`
+ * (tests/tailwindContent.test.ts keeps that list complete).
+ */
+const readingBooks = readdirSync('app/data/courses', { withFileTypes: true })
+  .filter(entry => entry.isDirectory()
+    && readFileSync(`app/data/courses/${entry.name}/index.ts`, 'utf8').includes('createReadingBook('))
+  .map(entry => entry.name)
 
 const config: Config = {
   content: [
@@ -8,6 +21,11 @@ const config: Config = {
     './pages/**/*.{vue,js,ts,jsx,tsx}',
     './plugins/**/*.{js,ts}',
     './nuxt.config.ts',
+    ...readingBooks.map(name => `!./app/data/courses/${name}/**`),
+  ],
+  safelist: [
+    'text-center', 'text-right', 'text-sm', 'text-text-muted', 'font-semibold', 'uppercase',
+    'my-5', 'pl-4', 'border-l-4', 'border-brand-primary/40',
   ],
   theme: {
     extend: {
