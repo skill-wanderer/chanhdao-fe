@@ -230,6 +230,18 @@ test('keeps a set whole when its later volumes have another translator', () => {
   assert.equal(shelf.libraryShelfAuthors(list).find(person => person.slug === giacKhang.slug)?.count, 1)
 })
 
+test('a set names everyone when different people lead its volumes', () => {
+  const credits = (list: LibraryBookSummary[]) => shelf.workCredits(shelf.libraryShelfWorks(list, {})[0]!)
+  const translated = volumes('Kinh Tiểu Bộ', 3, number => ({
+    author: ['Việt dịch: A', 'Việt dịch: A · Việt dịch: B', 'Việt dịch: B'][number - 1],
+    authors: number < 3 ? [thienHoa] : [giacKhang],
+  }))
+  assert.deepEqual(credits(translated), ['Việt dịch: A', 'Việt dịch: B'])
+  // One teacher and a translator for each volume: the first volume's line, not every translator's.
+  const lectures = volumes('Giảng Ký', 2, number => ({ author: `Tịnh Không · Việt dịch: ${number}`, authors: [thienHoa] }))
+  assert.deepEqual(credits(lectures), ['Tịnh Không', 'Việt dịch: 1'])
+})
+
 test('a work shows the volumes a search finds, and says how many there are', () => {
   const list = volumes('Phật học phổ thông', 12, number => ({
     authors: [thienHoa],

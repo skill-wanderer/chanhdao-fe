@@ -343,6 +343,17 @@ export function lastReadBook(work: LibraryWork, marks: Record<string, LibraryBoo
   return readAt(last) ? last : undefined
 }
 
+/**
+ * The credit line of a work, in its parts. A set whose volumes are led by
+ * different people, as when someone else translates the later ones, names
+ * everyone; any other work has the credits of its first book.
+ */
+export function workCredits(work: LibraryWork): string[] {
+  const oneLead = new Set(work.books.map(book => leadOf(book).slug)).size === 1
+  const books = oneLead ? work.books.slice(0, 1) : work.books
+  return [...new Set(books.flatMap(book => book.author?.split(' · ') ?? []))]
+}
+
 /** What the volumes of a work are called: "quyển" when they are Quyển 1, Quyển 2…, "tập" when they are Tập 1, Tập 2… */
 export function volumeUnit(work: LibraryWork): string {
   const [unit = 'quyển'] = /^\p{L}+/u.exec(work.books[0]?.volume?.normalize('NFC') ?? '') ?? []

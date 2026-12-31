@@ -2,7 +2,7 @@
 import type { LibraryBookMarks } from '~/types/library'
 import { libraryBookPath } from '~/types/library'
 import type { LibraryWork } from '~/utils/library-shelf'
-import { formatListening, formatVolumeCount, volumeUnit } from '~/utils/library-shelf'
+import { formatListening, formatVolumeCount, volumeUnit, workCredits } from '~/utils/library-shelf'
 
 /**
  * A work as a cover card, on screens wider than a phone. It leads to the book.
@@ -27,6 +27,7 @@ const NAMED_VOLUMES = 4
 const several = computed(() => props.work.books.length > 1)
 const book = computed(() => props.work.books[0]!)
 const unit = computed(() => volumeUnit(props.work))
+const credits = computed(() => workCredits(props.work).join(' · '))
 /** The volumes the card names, leaving room to say how many more there are. */
 const named = computed(() => {
   const { books } = props.work
@@ -72,8 +73,8 @@ const listening = computed(() => {
         {{ work.title }}
       </NuxtLink>
     </h3>
-    <p v-if="book.author" class="mt-1 text-sm text-text-secondary">
-      {{ book.author }}
+    <p v-if="credits" class="mt-1 text-sm text-text-secondary">
+      {{ credits }}
     </p>
     <template v-if="several">
       <ul class="mt-3 grid auto-cols-[1fr] grid-flow-col gap-1.5 text-center text-[0.8rem] font-semibold leading-9 xl:text-[0.875rem]" :aria-label="`Các ${unit} của ${work.title}`">
