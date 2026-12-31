@@ -14,6 +14,7 @@ and atomically replaces .mp3, .srt, and .timestamps.json.
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import importlib.util
 import json
 import multiprocessing
@@ -115,6 +116,97 @@ def encode_mp3(ffmpeg: str, f32_path: Path, target: Path, sample_rate: int, bitr
         raise RuntimeError(f"ffmpeg failed ({result.returncode}): {result.stderr.strip()[-300:]}")
 
 
+CHUNK_TARGET_RE = re.compile(r"^([^/#]+)/([^/#]+)#(\d+)$")
+
+
+def _words(s: str) -> list[str]:
+    return re.findall(r"[^\W\d_]+", s.lower())
+
+
+def _bigrams(s: str) -> set[tuple[str, str]]:
+    words = _words(s)
+    return {(words[i], words[i + 1]) for i in range(len(words) - 1)}
+
+
+def _has_repeat(s: str) -> bool:
+    words = _words(s)
+    if any(v >= 2 for v in Counter(words).values()):
+        return True
+    bigrams = [(words[i], words[i + 1]) for i in range(len(words) - 1)]
+    return any(v >= 2 for v in Counter(bigrams).values())
+
+
+def split_for_manual_repair(text: str, target_chars: int = 55, hard_max: int = DEFAULT_MAX_CHARS) -> list[str]:
+    """Split a chunk along sentence/comma boundaries so repeated phrases are separated."""
+    text = text.strip()
+    if not text:
+        return []
+    clauses: list[str] = []
+    for sent in re.split(r"(?<=[.?!;:])\s+", text):
+        sent = sent.strip()
+        if not sent:
+            continue
+        if len(sent) <= target_chars and not _has_repeat(sent):
+            clauses.append(sent)
+        else:
+            for piece in re.split(r"(?<=,)\s+", sent):
+                piece = piece.strip()
+                if not piece:
+                    continue
+                if len(piece) <= hard_max:
+                    clauses.append(piece)
+                else:
+                    clauses.extend(split_long_block(piece, max_chars=hard_max))
+    out: list[str] = []
+    for cl in clauses:
+        if (
+            out
+            and len(out[-1]) + 1 + len(cl) <= target_chars
+            and not (_bigrams(out[-1]) & _bigrams(cl))
+            and len(set(_words(out[-1])) & set(_words(cl))) < 2
+        ):
+            out[-1] = f"{out[-1]} {cl}"
+        else:
+            out.append(cl)
+    return out or [text]
+
+
+def parse_chunk_targets(audio_dir: Path, spec: str) -> list[dict]:
+    """Parse comma-separated 1-based book/chapter#index targets into repair tasks."""
+    entries = [item.strip() for item in spec.split(",") if item.strip()]
+    if not entries:
+        raise ValueError("No chunk targets provided in --chunks")
+    grouped: dict[tuple[str, str], set[int]] = {}
+    times_cache: dict[tuple[str, str], dict] = {}
+    for entry in entries:
+        match = CHUNK_TARGET_RE.match(entry)
+        if not match:
+            raise ValueError(f"Invalid chunk target {entry!r} (expected book/chapter#index with 1-based index)")
+        book, chapter, idx_str = match.groups()
+        index = int(idx_str)
+        key = (book, chapter)
+        if key not in times_cache:
+            if (audio_dir / DRAFTS_FOLDER / book / f"{chapter}.jsonl").exists():
+                raise ValueError(f"Target chapter {book}/{chapter} has an active draft in {DRAFTS_FOLDER}/")
+            files = chapter_files(audio_dir, book, chapter)
+            if not files.mp3.exists() or not files.times.exists():
+                raise ValueError(f"Missing MP3 or timestamps.json for {book}/{chapter}")
+            times = read_times(files.times)
+            if times is None:
+                raise ValueError(f"Broken timestamps.json for {book}/{chapter}")
+            if not size_fits(files.mp3.stat().st_size, times["duration"], times.get("bitrate", DEFAULT_BITRATE)):
+                raise ValueError(f"MP3 size mismatch for {book}/{chapter}")
+            times_cache[key] = times
+        total = len(times_cache[key]["chunks"])
+        if index < 1 or index > total:
+            raise ValueError(f"Chunk index #{index} out of range for {book}/{chapter} (1..{total})")
+        grouped.setdefault(key, set()).add(index - 1)
+    return [
+        {"book": book, "chapter": chapter, "flagged": [(idx, "manual") for idx in sorted(indices)]}
+        for (book, chapter), indices in sorted(grouped.items())
+    ]
+
+
 def find_tasks(audio_dir: Path, books: set[str] | None) -> list[dict]:
     """Scan existing completed chapters and return those with chunks needing repair."""
     tasks: list[dict] = []
@@ -185,7 +277,11 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
             generator.odd_length(text, orig_dur),
             (exp - orig_dur) if (len(text) >= 150 and (exp - orig_dur) >= 1.8) else 0.0,
         )
-        sub_texts = split_long_block(text, max_chars=settings["max_chars"])
+        sub_texts = (
+            split_for_manual_repair(text, hard_max=settings["max_chars"])
+            if reason == "manual"
+            else split_long_block(text, max_chars=settings["max_chars"])
+        )
         sub_results: list[tuple[str, np.ndarray]] = []
         sub_offs: list[float] = []
         for sub_text in sub_texts:
@@ -195,7 +291,8 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
             sub_offs.append(sub_off)
         new_off = sum(sub_offs)
         accept = (
-            new_off == 0.0
+            reason == "manual"
+            or new_off == 0.0
             or new_off < old_off
             or orig_dur >= generator.FRAME_CAP_SECONDS
             or len(sub_texts) > 1
@@ -213,6 +310,7 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
     # Splice clean PCM runs and replacement sub-chunks together
     audio_parts: list[np.ndarray] = []
     new_chunks: list[dict] = []
+    spans: list[tuple[int, float, float, int]] = []
     cursor_samples = 0
     i = 0
     n = len(chunks)
@@ -250,11 +348,14 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
                 else max(0.0, float(times["duration"]) - float(chunks[i]["end"]))
             )
             subs = replacements[i]
+            first_sub_start = cursor_samples / sr
+            last_sub_end = first_sub_start
             for sub_idx, (sub_text, sub_wav) in enumerate(subs):
                 sub_start = cursor_samples / sr
                 audio_parts.append(sub_wav)
                 cursor_samples += len(sub_wav)
                 sub_end = cursor_samples / sr
+                last_sub_end = sub_end
                 new_chunks.append(
                     {
                         "index": 0,
@@ -265,11 +366,12 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
                         "section": chunks[i].get("section", ""),
                     }
                 )
-                pause_s = 0.35 if sub_idx < len(subs) - 1 else orig_pause_s
+                pause_s = (0.22 if sub_text.endswith(",") else 0.35) if sub_idx < len(subs) - 1 else orig_pause_s
                 pause_n = round(pause_s * sr)
                 if pause_n > 0:
                     audio_parts.append(np.zeros(pause_n, dtype=np.float32))
                     cursor_samples += pause_n
+            spans.append((i + 1, round(first_sub_start, 2), round(last_sub_end, 2), len(subs)))
             i += 1
 
     for idx, cue in enumerate(new_chunks, start=1):
@@ -315,6 +417,7 @@ def repair_chapter(reader, audio_dir: Path, settings: dict, task: dict) -> dict:
         "repaired": len(replacements),
         "kept": kept,
         "doubtful": doubtful,
+        "spans": spans,
         "old_dur": float(times["duration"]),
         "new_dur": duration,
     }
@@ -346,6 +449,11 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true", help="List affected books, chapters, and chunks without changing files")
     parser.add_argument("--published-only", action="store_true", help="Only inspect/repair books listed in library-audio.json")
     parser.add_argument("--books", default=None, help="Comma-separated book slugs (overrides --published-only)")
+    parser.add_argument(
+        "--chunks",
+        default=None,
+        help="Comma-separated book/chapter#index targets (1-based) to surgically repair (overrides --books/--published-only)",
+    )
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--threads", type=int, default=2)
     parser.add_argument("--voice", default=generator.DEFAULT_VOICE)
@@ -356,14 +464,21 @@ def main() -> int:
     args = parser.parse_args()
 
     audio_dir = (REPO_ROOT / args.output_dir).resolve()
-    books: set[str] | None = None
-    if args.books:
-        books = {slug.strip() for slug in args.books.split(",") if slug.strip()}
-    elif args.published_only:
-        list_file = Path(os.environ.get("AUDIOBOOK_LIST_FILE") or DEFAULT_LIST_FILE)
-        books = set(json.loads(list_file.read_text(encoding="utf-8")).keys())
+    if args.chunks:
+        try:
+            tasks = parse_chunk_targets(audio_dir, args.chunks)
+        except ValueError as error:
+            print(f"Error: {error}", file=sys.stderr)
+            return 1
+    else:
+        books: set[str] | None = None
+        if args.books:
+            books = {slug.strip() for slug in args.books.split(",") if slug.strip()}
+        elif args.published_only:
+            list_file = Path(os.environ.get("AUDIOBOOK_LIST_FILE") or DEFAULT_LIST_FILE)
+            books = set(json.loads(list_file.read_text(encoding="utf-8")).keys())
+        tasks = find_tasks(audio_dir, books)
 
-    tasks = find_tasks(audio_dir, books)
     if args.dry_run:
         by_book: dict[str, list[dict]] = {}
         for task in tasks:
@@ -378,6 +493,16 @@ def main() -> int:
                     reasons[reason] = reasons.get(reason, 0) + 1
             detail = ", ".join(f"{k}={v}" for k, v in sorted(reasons.items()))
             print(f"  {book}: {len(btasks)} chapters, {nck} chunks ({detail})")
+            for t in btasks:
+                manual_idxs = [idx for idx, reason in t["flagged"] if reason == "manual"]
+                if manual_idxs:
+                    times = read_times(chapter_files(audio_dir, t["book"], t["chapter"]).times)
+                    for idx in manual_idxs:
+                        txt = times["chunks"][idx]["text"].strip()
+                        parts = split_for_manual_repair(txt, hard_max=args.max_chars)
+                        print(f"    {t['book']}/{t['chapter']}#{idx + 1} -> {len(parts)} sub-chunk(s):")
+                        for part in parts:
+                            print(f"      | ({len(part):2d}c) {part}")
         print(f"TOTAL: {len(by_book)} books, {len(tasks)} chapters, {total_chunks} chunks to inspect/repair")
         return 0
 
@@ -416,9 +541,11 @@ def main() -> int:
         if res["repaired"]:
             total_repaired_chapters += 1
             total_repaired_chunks += res["repaired"]
+            span_text = ", ".join(f"#{i}->{s:.2f}-{e:.2f}s({n})" for i, s, e, n in res.get("spans", []))
+            extra = f" [{span_text}]" if span_text else ""
             print(
                 f"[{done}/{total}] REPAIRED {res['name']}: {res['repaired']} chunk(s) "
-                f"({res['old_dur']:.1f}s -> {res['new_dur']:.1f}s)",
+                f"({res['old_dur']:.1f}s -> {res['new_dur']:.1f}s){extra}",
                 flush=True,
             )
         else:

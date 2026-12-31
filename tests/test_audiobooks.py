@@ -295,6 +295,38 @@ class Reading(Folder):
         self.assertIn("No chunks need repair.", self.run_script("repair-audiobooks.py", "--workers", "1"))
         self.assertEqual(len(self.said()), before)
 
+    def test_surgical_repair_manual_chunks(self) -> None:
+        repair = load_script("repair-audiobooks")
+        middle = "Không có lợi ích, không có lợi ích tức là có tổn hại."
+        self.assertLessEqual(len(middle), 140)
+        self.write_library({"mot/a": f"<p>Đoạn một ngắn gọn.</p><p>{middle}</p><p>Đoạn ba kết thúc.</p>"})
+        self.batch()
+        self.assertEqual(self.states(), {"mot/a": text.READY})
+
+        times_path = self.audio / "mot" / "a.timestamps.json"
+        times = text.read_times(times_path)
+        self.assertEqual(len(times["chunks"]), 3)
+        self.assertFalse(repair.needs_repair(times["chunks"][1])[0])
+
+        said_path = self.folder / "said.txt"
+        said_path.unlink(missing_ok=True)
+        output = self.run_script("repair-audiobooks.py", "--chunks", "mot/a#2", "--workers", "1")
+        self.assertIn("REPAIRED mot/a: 1 chunk(s)", output)
+        self.assertIn("#2->", output)
+        said = self.said()
+        self.assertEqual(said, ["Không có lợi ích,", "không có lợi ích tức là có tổn hại."])
+        self.assertNotIn("Đoạn một ngắn gọn.", said)
+        self.assertNotIn("Đoạn ba kết thúc.", said)
+        self.assertEqual(self.states(), {"mot/a": text.READY})
+
+        repaired = text.read_times(times_path)
+        self.assertGreaterEqual(len(repaired["chunks"]), 4)
+        for prev, curr in zip(repaired["chunks"], repaired["chunks"][1:]):
+            self.assertGreaterEqual(curr["start"], prev["end"])
+        srt_text = (self.audio / "mot" / "a.srt").read_text(encoding="utf-8")
+        srt_blocks = [block for block in srt_text.strip().split("\n\n") if block.strip()]
+        self.assertEqual(len(srt_blocks), len(repaired["chunks"]))
+
     def test_without_a_voice_it_says_so_and_ends(self) -> None:
         (self.folder / "no-voice").touch()
         self.write_library({"mot/a": "<p>Một câu.</p>"})
