@@ -201,38 +201,41 @@ days it says are left; any `LISTEN` or `FAILED` lines; and anything you had to s
 
 ## The batch
 
-It runs on the NUC only. These commands are typed on this computer:
+It runs on the NUC only, as a service called `audiobooks`, which also starts by itself when
+the NUC is switched on. These commands are typed on this computer:
 
 ```
 .venv-tts/Scripts/python.exe scripts/pull-audio.py --status
-ssh nuc "cd Github/chanhdao-fe && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 19 .venv-tts/bin/python scripts/generate-audiobooks.py --start --workers 4"
-ssh nuc "cd Github/chanhdao-fe && .venv-tts/bin/python scripts/generate-audiobooks.py --stop"
+ssh nuc "systemctl --user start audiobooks"
+ssh nuc "systemctl --user stop audiobooks"
+ssh nuc "systemctl --user restart audiobooks"
 ```
 
-- `--start` carries on where the last run ended. It does not start by itself after the NUC
-  was restarted, so look at `--status` whenever you work on audiobooks. Always start it
-  as written here.
-- `--stop` waits for the sentences being read, up to a few minutes, and loses nothing. Stop it
-  only when asked, or when this document says so. Never end its processes by force.
-- Never leave out `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`: without them every worker grabs
-  all cores, and several workers together are slower than one. 4 workers were the fastest.
-- `nice -n 19` gives it the lowest priority, so the NUC can do other work meanwhile.
+- `start` carries on where the last run ended. When everything is read, the batch ends by itself.
+- `stop` and `restart` lose only the sentences being read at that moment. Stop it only when
+  asked, or when this document says so. After `stop` it stays stopped until `start`, or until
+  the NUC is restarted. To keep it off after a restart too:
+  `ssh nuc "systemctl --user disable --now audiobooks"`, and `enable --now` to bring it back.
+- Never start it any other way, such as with `--start`. The service sets
+  `OPENBLAS_NUM_THREADS=1` and `OMP_NUM_THREADS=1`: without them every worker grabs all cores,
+  and several workers together are slower than one. 4 workers were the fastest.
+- It runs at the lowest priority, so the NUC can do other work meanwhile.
 - It reads the shortest books first.
 - New and corrected books must be pushed to `main`. `pull-audio.py` then gives them to the
-  NUC, and the batch reads them after its next start, or when its queue is done. A corrected
-  chapter is read again, comes back with `pull-audio.py`, and step 1 lists its book under
-  `publish again`.
+  NUC, and after a `restart` the batch sees them. A corrected chapter is read again, comes back
+  with `pull-audio.py`, and step 1 lists its book under `publish again`.
 
 What `--status` can say:
 
 | Message | Meaning |
 | --- | --- |
 | `The batch is running.` | All is well. `reading …` lines show what it is doing. |
-| `The batch is not running.` | Start it, unless the owner stopped it on purpose. |
-| `FAILED <book>/<chapter>: …` | That chapter failed three times and the batch went on. Stop and start the batch once: that tries it again. If it fails again, stop and report the line. |
+| `The batch is not running.` | Start it, unless the owner stopped it on purpose or it has read everything. |
+| `FAILED <book>/<chapter>: …` | That chapter failed three times and the batch went on. Restart the batch once: that tries it again. If it fails again, stop and report the line. |
 
 The details are in `audio/_batch.log` on the NUC; `pull-audio.py` copies it here as
-`audio/_batch.nuc.log`. Lines with `DONE`, `BOOK_COMPLETE` and `LISTEN` are normal.
+`audio/_batch.nuc.log`. Lines with `DONE`, `BOOK_COMPLETE` and `LISTEN` are normal, and so is
+`STOPPED with Ctrl+C`: that is what `stop` and `restart` leave.
 
 ### Read a chapter again
 
@@ -273,9 +276,8 @@ Other messages:
 
 | Message | What to do |
 | --- | --- |
-| `It did not start. Look at the end of audio/_batch.out.log.` | Copy the last 20 lines of that file into your answer, and stop. |
+| `The batch is not running.` right after you started it | Run `ssh nuc "journalctl --user -u audiobooks -n 20"`, copy those lines into your answer, and stop. |
 | `A batch is running already.` | Good. Do not start a second one. |
-| `It has not stopped yet.` | Wait 5 minutes and look at `--status`. Do not end processes by force. |
 | `ffmpeg was not found`, `The voice is not installed for this Python` | You used another Python, or the computer changed. Use the exact commands of this document. If it stays, stop. |
 | `STOPPING the disk of … is almost full` in the log | The batch stops below 10 GB of free space. Tell the owner. Do not delete anything yourself. |
 | The site build says `has audio for … chapter(s) it does not have` | A chapter was renamed. When the batch has read it under its new name, publish the book again. |
