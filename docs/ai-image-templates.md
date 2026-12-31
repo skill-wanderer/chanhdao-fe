@@ -16,6 +16,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Bát Nhã Tâm Kinh Lược Giảng, Chứng Đạo Ca Thiển Thích, Kinh Địa Tạng Thiển Thích, Quê Hương Cực Lạc (Tuyên Hóa) | art added |
 | Tịnh Độ Đại Kinh Giải Diễn Nghĩa (both translations), A Di Đà Kinh Sớ Sao Diễn Nghĩa, Cảm Ứng Thiên, Thập Thiện (80 tập), Khai Thị Kinh Kim Cang, Vấn Đáp Học Phật, Tuyển Chọn Vấn Đáp, Kinh Vô Lượng Thọ (Singapore and Tinh Hoa), Địa Tạng Huyền Nghĩa, Bát Nhã Tâm Kinh, Tịnh Tông Nhập Môn, Bài Văn Sám Hối (Tịnh Không) | plain stand-ins, to be replaced |
 | Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | plain stand-ins, to be replaced |
+| Kinh Trường Bộ, Kinh Tương Ưng Bộ, Kinh Tăng Chi Bộ, Kinh Tiểu Bộ (Pāli Nikāya) | plain stand-ins, one per series, to be replaced |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -942,4 +943,80 @@ water, a warm oil lamp beside them.
 Text, exactly, elegant serif, gold: at the top "DẠY TỐT CON CÁI" and below it "Giáo dục trong gia đình"; at the bottom
 "Ấn Quang Đại Sư".
 No people, no watermark, no logo, no other text.
+```
+
+## Kinh Trường Bộ – Tập 1 and 2
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/kinh-truong-bo.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art in the style of
+the Kinh Trung Bộ cover: warm cream paper, a dark brown ornamental frame with
+lotus corners, fine gold line work, soft light, calm, generous empty space.
+Subject: a golden Dharma wheel above an open lotus on rippling water, one long
+palm-leaf manuscript resting before it.
+Text, exactly, elegant serif, dark brown: at the top "KINH TRƯỜNG BỘ" and below it
+"DĪGHA NIKĀYA" in gold brown; below the picture "Việt dịch: Hòa thượng Thích Minh Châu".
+Keep the bottom 280 px free of text and detail: the site prints the volume
+number there.
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Tương Ưng Bộ – Tập 1 to 5
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/kinh-tuong-ung-bo.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art in the style of
+the Kinh Trung Bộ cover: warm cream paper, a dark brown ornamental frame with
+lotus corners, fine gold line work, soft light, calm, generous empty space.
+Subject: five lotus stems of different heights joined by one winding root
+under calm water, a small golden Dharma wheel above them.
+Text, exactly, elegant serif, dark brown: at the top "KINH TƯƠNG ƯNG BỘ" and below it
+"SAṂYUTTA NIKĀYA" in gold brown; below the picture "Việt dịch: Hòa thượng Thích Minh Châu".
+Keep the bottom 280 px free of text and detail: the site prints the volume
+number there.
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Tăng Chi Bộ
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-tang-chi-bo.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art in the style of
+the Kinh Trung Bộ cover: warm cream paper, a dark brown ornamental frame with
+lotus corners, fine gold line work, soft light, calm, generous empty space.
+Subject: a young bodhi tree whose branches multiply as they rise, a golden
+Dharma wheel glowing softly behind the crown.
+Text, exactly, elegant serif, dark brown: at the top "KINH TĂNG CHI BỘ" and below it
+"AṄGUTTARA NIKĀYA" in gold brown; below the picture "Việt dịch: Hòa thượng Thích Minh Châu".
+Keep the bottom 280 px free of text and detail: the site prints the volume
+number there.
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Tiểu Bộ – Tập 1 to 10
+
+The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+
+`public/images/courses/kinh-tieu-bo.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art in the style of
+the Kinh Trung Bộ cover: warm cream paper, a dark brown ornamental frame with
+lotus corners, fine gold line work, soft light, calm, generous empty space.
+Subject: an open palm-leaf manuscript from which lotus petals rise, a deer,
+a swan and a small elephant resting quietly around it.
+Text, exactly, elegant serif, dark brown: at the top "KINH TIỂU BỘ" and below it
+"KHUDDAKA NIKĀYA" in gold brown; below the picture "Tạng Kinh Pāli".
+Keep the bottom 280 px free of text and detail: the site prints the volume
+number there.
+No people, no watermark, no logo, no other text. The pages carry no writing.
 ```

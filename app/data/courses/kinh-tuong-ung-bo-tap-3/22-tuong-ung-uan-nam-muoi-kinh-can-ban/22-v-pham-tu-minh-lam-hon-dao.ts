@@ -1,0 +1,115 @@
+export default {
+  slug: '22-v-pham-tu-minh-lam-hon-dao',
+  title: 'V. Phẩm Tự Mình Làm Hòn Đảo',
+  content: `
+<p><strong>I. Tự Mình Làm Hòn Đảo</strong> (Đại 2,8a) (S.iii,42)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Hãy sống tự mình làm hòn đảo cho chính mình, này các Tỷ-kheo, hãy nương tựa nơi chính mình, không nương tựa một ai khác. Hãy lấy pháp làm hòn đảo, hãy lấy pháp làm chỗ nương tựa, không nương tựa một ai khác.</p>
+<p>4) Với những ai sống tự mình làm hòn đảo cho chính mình, này các Tỷ-kheo, nương tựa nơi chính mình, không nương tựa một ai khác. Lấy pháp làm hòn đảo, lấy pháp làm chỗ nương tựa, không nương tựa một ai khác, hãy như lý quán sát: "Sầu, bi, khổ, ưu, não do nguồn gốc gì sanh? Do cái gì làm cho hiện hữu?"</p>
+<p>5) Và này các Tỷ-kheo, sầu, bi, khổ, ưu, não do nguồn gốc gì sanh? Do cái gì làm cho hiện hữu?</p>
+<p>6) Ở đây, này các Tỷ-kheo, kẻ vô văn phàm phu không thấy rõ các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh, không thấy rõ các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán (samamupassati) sắc như là tự ngã, hay tự ngã như là có sắc, hay sắc ở trong tự ngã, hay tự ngã ở trong sắc. Sắc của vị ấy biến hoại và đổi khác. Khi sắc của vị ấy biến hoại và đổi khác thì sầu, bi, khổ, ưu, nào sẽ khởi lên.</p>
+<p>7) Vị ấy quán thọ như là tự ngã, hay tự ngã như là có thọ...</p>
+<p>8) Vị ấy quán tưởng như là tự ngã...</p>
+<p>9) Vị ấy quán các hành như là tự ngã...</p>
+<p>10) Vị ấy quán thức như là tự ngã, hay tự ngã như là có thức, hay thức ở trong tự ngã, hay tự ngã ở trong thức. Thức này của vị ấy biến hoại và đổi khác. Khi thức của vị ấy biến hoại và đổi khác thì sầu, bi, khổ, ưu, não sẽ khởi lên.</p>
+<p>11) Này các Tỷ-kheo, biết sắc là vô thường, biến hoại, ly tham, đoạn diệt; vị ấy thấy tất cả sắc xưa và nay là vô thường, khổ, chịu sự biến hoại. Do thấy như thật với chánh trí tuệ như vậy, sầu, bi, khổ, ưu, não được đoạn tận. Do chúng được đoạn tận, vị ấy không bị ưu, não. Do không bị ưu, não, vị ấy sống an lạc. Do sống an lạc, vị Tỷ-kheo được gọi là (Tadanganibbuto) vị đã lắng dịu mọi tướng phần, nhứt hướng Niết-bàn.</p>
+<p>12) Này các Tỷ-kheo, biết thọ là vô thường, biến hoại, ly tham, đoạn diệt, vị ấy thấy tất cả thọ xưa và nay là vô thường, khổ, chịu sự biến hoại. Do thấy như thật với chánh trí tuệ như vậy, các sầu, bi, khổ, ưu, não được đoạn tận. Do chúng được đoạn tận, vị ấy không bị ưu, não. Do không bị ưu, não, vị ấy sống an lạc. Do sống an lạc, vị Tỷ-kheo được gọi là vị đã lắng dịu mọi tướng phần, nhứt hướng Niết-bàn..</p>
+<p>13) Này các Tỷ-kheo, biết tưởng là vô thường...</p>
+<p>14) Này các Tỷ-kheo, biết các hành là vô thường...</p>
+<p>15) Này các Tỷ-kheo, biết thức là vô thường, biến hoại, ly tham, đoạn diệt; vị ấy thấy tất cả thức xưa và nay là vô thường, khổ, chịu sự biến hoại. Do thấy như thật với chánh trí tuệ như vậy, các sầu, bi, khổ, ưu, não được đoạn tận. Do chúng được đoạn tận, vị ấy không bị ưu, não. Do không bị ưu, não, vị ấy sống an lạc. Do sống an lạc, vị Tỷ-kheo được gọi là vị đã lắng dịu mọi tướng phần, nhứt hướng Niết-bàn..</p>
+<p><strong>II. Con Đường</strong> (Đại 2,8a) (S.iii,44)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Này các Tỷ-kheo, Ta sẽ giảng cho các Ông con đường đưa đến thân kiến tập khởi và con đường đưa đến thân kiến đoạn diệt. Hãy lắng nghe.</p>
+<p>4) Và này các Tỷ-kheo, thế nào là con đường đưa đến thân kiến tập khởi?</p>
+<p>5) Ở đây, này các Tỷ-kheo, kẻ vô văn phàm phu không thấy rõ các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh, không thấy rõ các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân; quán sắc như là tự ngã, hay tự ngã như là có sắc, hay sắc ở trong tự ngã, hay tự ngã ở trong sắc.</p>
+<p>6-8) ... quán thọ... quán tưởng... quán các hành...</p>
+<p>9) ... quán thức như là tự ngã, hay tự ngã như là có thức, hay thức ở trong tự ngã, hay tự ngã ở trong thức.</p>
+<p>10) Này các Tỷ-kheo, đây gọi là con đường đưa đến thân kiến tập khởi. Con đường đưa đến thân kiến tập khởi có nghĩa là: Sự quán sát đưa đến khổ tập khởi.</p>
+<p>11) Và này các Tỷ-kheo, thế nào là con đường đưa đến thân kiến đoạn diệt?</p>
+<p>12) Ở đây, này các Tỷ-kheo, vị Đa văn Thánh đệ tử thấy rõ các bậc Thánh, thuần thục pháp các bậc Thánh, tu tập pháp các bậc Thánh, thấy rõ các bậc Chân nhân, thuần thục pháp các bậc Chân nhân, tu tập pháp các bậc Chân nhân; không quán sắc như là tự ngã, hay không quán tự ngã như là có sắc, hay không quán sắc ở trong tự ngã, hay không quán tự ngã ở trong sắc.</p>
+<p>13-15) ... không quán thọ... không quán tưởng... không quán các hành...</p>
+<p>16) ... không quán thức như là tự ngã, hay không quán tự ngã như là có thức, hay không quán thức ở trong tự ngã, hay không quán tự ngã ở trong thức.</p>
+<p>17) Này các Tỷ-kheo, đây gọi là con đường đưa đến thân kiến đoạn diệt. Con đường đưa đến thân kiến đoạn diệt có nghĩa là: Sự quán sát đưa đến sự khổ đoạn diệt.</p>
+<p><strong>III. Vô Thường</strong> (Tạp 3,35, Thanh Tịnh, Đại 2,21c) (S.iii,44)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Sắc, này các Tỷ-kheo, là vô thường. Cái gì vô thường là khổ. Cái gì khổ là vô ngã. Cái gì vô ngã, cần phải như thật quán với chánh trí tuệ là: "Cái này không phải của tôi; cái này không phải là tôi; cái này không phải tự ngã của tôi". Do như thật quán với chánh trí tuệ như vậy, tâm ly tham, được giải thoát, không có chấp thủ các lậu hoặc.</p>
+<p>4-6) Thọ, này các Tỷ-kheo, là vô thường... Tưởng, này các Tỷ-kheo... Các hành, này các Tỷ-kheo...</p>
+<p>7) Thức, này các Tỷ-kheo, là vô thường. Cái gì vô thường là khổ. Cái gì khổ là vô ngã. Cái gì là vô ngã, cần phải như thật quán với chánh trí tuệ là: "Cái này không phải của tôi; cái này không phải là tôi; cái này không phải tự ngã của tôi". Do như thật quán với chánh trí tuệ như vậy, tâm ly tham, được giải thoát, không có chấp thủ các lậu hoặc.</p>
+<p>8) Này các Tỷ-kheo, nếu vị Tỷ-kheo đối với sắc giới có tâm ly tham, giải thoát, không có chấp thủ các lậu hoặc, đối với thọ giới... đối với tưởng giới... đối với hành giới... đối với thức giới, có tâm ly tham, giải thoát, không có chấp thủ các lậu hoặc. Do giải thoát, vị ấy an trú. Do an trú, vị ấy tri túc. Do tri túc, vị ấy không ưu não. Do không ưu não, vị ấy tự mình tịch tịnh. Vị ấy biết: " Sanh đã tận, Phạm hạnh đã thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".</p>
+<p><strong>IV. Vô Thường</strong> (Tạp 3,36, Chánh Quán Sát, Đại 2,21c) (S.iii,45)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Sắc, này các Tỷ-kheo, là vô thường. Cái gì vô thường là khổ. Cái gì khổ là vô ngã. Cái gì vô ngã, cần phải như thật quán với chánh trí tuệ là: "Cái này không phải của tôi; cái này không phải là tôi; cái này không phải tự ngã của tôi".</p>
+<p>4-6) Thọ, này các Tỷ-kheo, là vô thường... Tưởng, này các Tỷ-kheo, là vô thường... Các hành, này các Tỷ-kheo, là vô thường...</p>
+<p>7) Thức, này các Tỷ-kheo, là vô thường. Cái gì vô thường là khổ. Cái gì khổ là vô ngã. Cái gì vô ngã, cần phải như thật quán với chánh trí tuệ là: "Cái này không phải của tôi; cái này không phải là tôi; cái này không phải tự ngã của tôi".</p>
+<p>8) Do như thật quán với chánh trí tuệ như vậy, vị ấy không có các tùy kiến về quá khứ. Do không có các tùy kiến về quá khứ nên không có các tùy kiến về tương lai. Do không có các tùy kiến về tương lai, kiên trì chấp thủ không có. Do không có kiên trì chấp thủ, đối với sắc... đối với thọ... đối với tưởng... đối với các hành... đối với thức, tâm ly tham, giải thoát, không chấp thủ các lậu hoặc. Do giải thoát, vị ấy an trú. Do an trú, vị ấy tri túc. Do tri túc, vị ấy không ưu não. Do không ưu não, vị ấy tự mình được tịch tịnh một cách viên mãn. Vị ấy biết: "Sanh đã tận, Phạm hạnh đã thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".</p>
+<p><strong>V. Quán Kiến</strong> (Tạp 2,13, Giác, Đại 2,11b) (S.iii,46)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Này các Tỷ-kheo, những Sa-môn hay Bà-la-môn nào quán tự ngã dưới nhiều hình thức sai khác, quán cả năm thủ uẩn hay quán một trong năm thủ uẩn.</p>
+<p>4) Thế nào là năm? Này các Tỷ-kheo, ở đây kẻ vô văn phàm phu không được thấy rõ các bậc Thánh, không thuần thục pháp các bậc Thánh, không tu tập pháp các bậc Thánh, không được thấy rõ các bậc Chân nhân, không thuần thục pháp các bậc Chân nhân, không tu tập pháp các bậc Chân nhân, quán sắc như là tự ngã, hay tự ngã như là có sắc, hay sắc ở trong tự ngã, hay tự ngã ở trong sắc, quán thọ... quán tưởng... quán các hành... quán thức như là tự ngã, hay tự ngã như là có thức, hay thức ở trong tự ngã, hay tự ngã ở trong thức. Nếu quán như vậy, thời đi đến chấp kiến: "Tôi là".</p>
+<p>5) Này các Tỷ-kheo, khi đi đến chấp kiến: "Tôi là", thời năm căn nhập vào avakkanti (hiện hữu), tức là nhãn căn, nhĩ căn, tỷ căn, thiệt căn, thân căn.</p>
+<p>6) Này các Tỷ-kheo, có ý, có các pháp, có vô minh giới. Cảm xúc bởi cảm thọ, (cảm thọ này) sanh do xúc chạm với vô minh; kẻ vô văn phàm phu đi đến chấp kiến: "Tôi là", đi đến chấp kiến: "Cái này là tôi", đi đến chấp kiến: " Tôi sẽ là", đi đến chấp kiến: "Tôi sẽ không là" đi đến chấp kiến: "Tôi sẽ hiện hữu với sắc", đi đến chấp kiến: "Tôi sẽ hiện hữu với vô sắc", đi đến chấp kiến: "Tôi sẽ hiện hữu với tưởng", đi đến chấp kiến: "Tôi sẽ hiện hữu với không tưởng", đi đến chấp kiến: "Tôi sẽ hiện hữu với phi tưởng phi phi tưởng".</p>
+<p>7) Như vậy, này các Tỷ-kheo, do năm căn an trú ở đây, nhưng đối với vị Đa văn Thánh đệ tử, vô minh được đoạn trừ và minh khởi lên. Do vô minh được viễn ly, do minh sanh khởi, không đi đến chấp kiến: "Tôi là", không đi đến chấp kiến: "Cái này là tôi", không đi đến chấp kiến: "Tôi sẽ hiện hữu"... "Tôi sẽ không hiện hữu"... "Tôi sẽ hiện hữu với sắc"... "Tôi sẽ hiện hữu với vô sắc"... "Tôi sẽ hiện hữu với tưởng"... "Tôi sẽ hiện hữu với vô tưởng", không đi đến chấp kiến: "Tôi sẽ hiện hữu với phi tưởng phi phi tưởng".</p>
+<p><strong>VI. Các Uẩn</strong> (Tạp 2,23 Ấm, Đại 2,13b) (S.iii,47)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Này các Tỷ-kheo, Ta sẽ giảng năm uẩn và năm thủ uẩn, hãy lắng nghe...</p>
+<p>4) Này các Tỷ-kheo, thế nào là năm uẩn?</p>
+<p>5) Này các Tỷ-kheo, phàm có sắc gì quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần; đây gọi là sắc uẩn.</p>
+<p>6-8) Này các Tỷ-kheo, phàm có thọ gì... phàm có tưởng gì... phàm có các hành gì...</p>
+<p>9) Này các Tỷ-kheo, phàm có thức gì quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần; đây gọi là thức uẩn.</p>
+<p>10) Những cái này, này các Tỷ-kheo, được gọi là năm uẩn.</p>
+<p>11) Và này các Tỷ-kheo, thế nào là năm thủ uẩn?</p>
+<p>12) Này các Tỷ-kheo, phàm có sắc gì quá khứ vị lai, hiện tại, thuộc nội hay ngoại... hoặc xa hay gần, có lậu hoặc, được chấp thủ; đây gọi là sắc thủ uẩn.</p>
+<p>13-15) Này các Tỷ-kheo, phàm có thọ gì... phàm có tưởng gì... phàm có các hành gì...</p>
+<p>16) Này các Tỷ-kheo, phàm có thức gì, quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần, có lậu hoặc, được chấp thủ; đây gọi là thức thủ uẩn.</p>
+<p>17) Này các Tỷ-kheo, đây được gọi là năm thủ uẩn.</p>
+<p><strong>VII. Sona</strong> (Tạp 1,20, Thu-lữ-na, Đại 2,6a) (S.iii,48)</p>
+<p>1) Như vầy tôi nghe.</p>
+<p>Một thời Thế Tôn ở Ràjagaha (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng các con sóc.</p>
+<p>2) Rồi Sona, con một gia chủ, đi đến Thế Tôn; sau khi đến, đảnh lễ Thế Tôn, rồi ngồi xuống một bên.</p>
+<p>3) Thế Tôn nói với Sona, con một gia chủ, đang ngồi một bên:</p>
+<p>4) -- Này Sona, những Sa-môn hay Bà-la-môn nào quán sắc vô thường, khổ, biến hoại là: "Ta tốt đẹp hơn", hay quán: "Ta bằng nhau", hay quán: "Ta hạ liệt hơn"; những vị ấy đâu phải là những ai khác, nếu không phải là những người không thấy như thật!</p>
+<p>5) ... quán thọ vô thường, khổ, biến hoại...</p>
+<p>6) ... quán tưởng vô thường, khổ, biến hoại...</p>
+<p>7) ... quán các hành vô thường, khổ, biến hoại...</p>
+<p>8) ... quán thức vô thường, khổ, biến hoại là : "Ta tốt đẹp hơn", hay quán: "Ta bằng nhau", hay quán: "Ta hạ liệt hơn"; những vị ấy đâu phải là những ai khác, nếu không phải là những người không thấy như thật!</p>
+<p>9) Này Sona, những Sa-môn hay Bà-la-môn nào không quán sắc vô thường, khổ, biến hoại là: "Ta tốt đẹp hơn", hay không quán: "Ta bằng nhau", hay không quán: "Ta hạ liệt hơn"; những vị ấy đâu phải là những ai khác, nếu không phải là những vị thấy như thật!</p>
+<p>10-12) Này Sona, những Sa-môn hay Bà-la-môn nào không quán thọ... không quán tưởng... không quán các hành...</p>
+<p>13) Này Sona, những Sa-môn hay Bà-la-môn nào không quán thức vô thường, khổ, biến hoại là: "Ta tốt đẹp hơn", hay không quán: "Ta bằng nhau", hay không quán: "Ta hạ liệt hơn"; những vị ấy đâu phải là những ai khác, nếu không phải là những vị thấy như thật!</p>
+<p>14) Ông nghĩ thế nào, này Sona, sắc là thường hay vô thường?</p>
+<p>-- Vô thường, bạch Thế Tôn.</p>
+<p>-- Cái gì vô thường là khổ hay lạc?</p>
+<p>-- Là khổ, bạch Thế Tôn.</p>
+<p>-- Cái gì vô thường, khổ, chịu sự biến hoại, có hợp lý chăng nếu quán cái ấy là: "Cái này là của tôi, cái này là tôi, cái này là tự ngã của tôi"?</p>
+<p>-- Thưa không, bạch Thế Tôn.</p>
+<p>15) -- Thọ là thường hay vô thường?...</p>
+<p>16) Tưởng là thường hay vô thường?...</p>
+<p>17) Các hành là thường hay vô thường?...</p>
+<p>18) Thức là thường hay vô thường?</p>
+<p>-- Vô thường, bạch Thế Tôn.</p>
+<p>-- Cái gì vô thường là khổ hay lạc?</p>
+<p>-- Là khổ, bạch Thế Tôn.</p>
+<p>-- Cái gì vô thường, khổ, chịu sự biến hoại, có hợp lý hay chăng nếu quán cái ấy là: "Cái này là của tôi, cái này là tôi, cái này là tự ngã của tôi"?</p>
+<p>-- Thưa không, bạch Thế Tôn.</p>
+<p>19) -- Do vậy, này Sona, phàm sắc gì quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần; tất cả sắc cần phải như thật quán với chánh trí tuệ: "Cái này không phải của tôi, cái này không phải là tôi, cái này không phải tự ngã của tôi".</p>
+<p>20-22) Phàm thọ gì... phàm tưởng gì... phàm các hành gì...</p>
+<p>23) Phàm thức gì quá khứ, vị lai, hiện tại, thuộc nội hay ngoại, thô hay tế, liệt hay thắng, xa hay gần; tất cả thức cần phải như thật quán với chánh trí tuệ: "Cái này không phải của tôi, cái này không phải là tôi, cái này không phải tự ngã của tôi".</p>
+<p>24) Nếu thấy vậy, này Sona, vị Đa văn Thánh đệ tử yếm ly đối với sắc, yếm ly đối với thọ, yếm ly đối với tưởng, yếm ly đối với các hành, yếm ly đối với thức. Do yếm ly, vị ấy ly tham. Do ly tham, vị ấy giải thoát. Trong sự giải thoát, khởi lên chánh trí: "Ta đã giải thoát". Vị ấy biết rõ: "Sanh đã tận, Phạm hạnh đã thành, những việc nên làm đã làm, không còn trở lui trạng thái này nữa".</p>
+<p><strong>VIII. Sona</strong> (Tạp 1,31, Thu-lữ-na, Đại 2,6c) (S.iii,50)</p>
+<p>1) Như vầy tôi nghe.</p>
+<p>Một thời Thế Tôn trú ở Ràjagala (Vương Xá), Veluvana (Trúc Lâm), tại chỗ nuôi dưỡng các con sóc.</p>
+<p>2) Rồi Sona, con vị gia chủ, đi đến Thế Tôn; sau khi đến, đảnh lễ Ngài rồi ngồi xuống một bên.</p>
+<p>3) Thế Tôn nói với Sona, con vị gia chủ, đang ngồi một bên:</p>
+<p>4) -- Những Sa-môn hay Bà-la-môn nào, này Sona, không biết rõ sắc, không biết rõ (nappajananti) sắc tập khởi, không biết rõ sắc đoạn diệt, không biết rõ con đường đưa đến sắc đoạn diệt; không biết rõ thọ... không biết rõ tưởng... không biết rõ các hành... không biết rõ thức, không biết rõ thức tập khởi, không biết rõ thức đoạn diệt, không biết rõ con đường đưa đến thức đoạn diệt; những Sa-môn hay Bà-la-môn ấy, này Sona, không những không được chấp nhận là Sa-môn giữa các hàng Sa-môn, không được chấp nhận là Bà-la-môn giữa các hàng Bà-la-môn; những vị ấy trong đời sống hiện tại, cũng không tự mình chứng tri với thắng trí, chứng đạt và an trú mục đích của Sa-môn hạnh hay mục đích của Bà-la-môn hạnh.</p>
+<p>5) Còn những Sa-môn hay Bà-la-môn nào, này Sona, biết rõ sắc, biết rõ sắc tập khởi, biết rõ sắc đoạn diệt, biết rõ con đường đưa đến sắc đoạn diệt; biết rõ thọ... biết rõ tưởng... biết rõ các hành... biết rõ thức, biết rõ thức tập khởi, biết rõ thức đoạn diệt, biết rõ con đường đưa đến thức đoạn diệt; những Sa-môn hay Bà-la-môn ấy, này Sona, không những được chấp nhận là Sa-môn giữa các hàng Sa-môn, được chấp nhận là Bà-la-môn giữa các hàng Bà-la-môn; những vị Tôn giả ấy, ngay trong đời sống hiện tại, còn tự mình chứng tri với thắng trí, chứng đạt và an trú mục đích của Sa-môn hạnh hay mục đích của Bà-la-môn hạnh.</p>
+<p><strong>IX. Hỷ Được Đoạn Tận</strong> (S.iii,51)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Này các Tỷ-kheo, khi một Tỷ-kheo thấy sắc vô thường là vô thường; đấy là chánh tri kiến của vị ấy. Thấy chơn chánh như vậy, vị ấy yếm ly. Do hỷ đoạn tận, tham được đoạn tận. Do tham đoạn tận, hỷ được đoạn tận. Do hỷ, tham đoạn tận, tâm được giải thoát, vị ấy được gọi là vị đã khéo giải thoát.</p>
+<p>4-6) Này các Tỷ-kheo, khi một Tỷ-kheo thấy thọ vô thường là vô thường... tưởng vô thường... các hành vô thường...</p>
+<p>7) Này các Tỷ-kheo, khi vị Tỷ-kheo thấy thức vô thường là vô thường; đấy là chánh tri kiến của vị ấy. Thấy chơn chánh như vậy, vị ấy yếm ly. Do hỷ đoạn tận, tham được đoạn tận. Do tham đoạn tận, nên hỷ được đoạn tận. Do hỷ, tham đoạn tận, tâm được giải thoát, vị ấy được gọi là vị đã được khéo giải thoát.</p>
+<p><strong>X. Hỷ Được Đoạn Tận</strong> (S.iii,52)</p>
+<p>1-2) Nhân duyên ở Sàvatthi...</p>
+<p>3) -- Hãy như lý tác ý sắc, này các Tỷ-kheo, hãy như thật quán (samanupassati) sắc là vô thường. Này các Tỷ-kheo, Tỷ-kheo nào như lý tác ý sắc, như thật quán sắc là vô thường, vị ấy yếm ly đối với sắc. Do hỷ đoạn tận, tham được đoạn tận. Do tham đoạn tận, hỷ được đoạn tận. Do hỷ, tham đoạn tận, tâm được giải thoát, vị ấy được gọi là vị đã được khéo giải thoát.</p>
+<p>4) Này các Tỷ-kheo, Tỷ-kheo nào như lý tác ý thọ... tác ý tưởng... tác ý các hành...</p>
+<p>5) Này các Tỷ-kheo, Tỷ-kheo nào như lý tác ý thức, như thật quán thức là vô thường, vị ấy yếm ly đối với thức. Do hỷ đoạn tận, tham được đoạn tận. Do tham đoạn tận, hỷ được đoạn tận. Do hỷ, tham đoạn tận, tâm được giải thoát, vị ấy được gọi là đã được khéo giải thoát.</p>
+`,
+}

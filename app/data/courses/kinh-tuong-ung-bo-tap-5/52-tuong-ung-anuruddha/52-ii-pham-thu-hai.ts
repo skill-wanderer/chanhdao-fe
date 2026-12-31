@@ -1,0 +1,38 @@
+export default {
+  slug: '52-ii-pham-thu-hai',
+  title: 'II. Phẩm Thứ Hai',
+  content: `
+<p><strong>11. I. Một Ngàn</strong> (S.v,303)</p>
+<p>1) Một thời, Tôn giả Anuruddha trú ở Sàvatthi, tại Thắng Lâm, trong khu vườn ông Anàthapindika.</p>
+<p>2-3) Rồi nhiều Tỷ-kheo đi đến Tôn giả Anuruddha; sau khi đến, nói lên với Tôn giả Anuruddha những lời chào đón hỏi thăm... nói với Tôn giả Anuruddha:</p>
+<p>-- Do tu tập, do làm cho sung mãn những pháp gì, Tôn giả Anuruddha đạt được đại thắng trí?</p>
+<p>-- Thưa chư Hiền, do tu tập, làm cho sung mãn bốn niệm xứ, nên tôi chứng được đại thắng trí. Thế nào là bốn?</p>
+<p>4) Ở đây, này chư Hiền, tôi trú, quán thân trên thân... quán thọ trên các cảm thọ... quán tâm trên tâm... quán pháp trên các pháp, nhiệt tâm, tỉnh giác, chánh niệm, nhiếp phục tham ưu ở đời. Do tu tập, do làm cho sung mãn bốn niệm xứ này, thưa chư Hiền, nên tôi nhớ được ngàn kiếp.</p>
+<p><strong>12. II. Như Ý Lực</strong> (1) (S.v,303)</p>
+<p>5) -- Thưa chư Hiền, do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi thực hiện nhiều loại thần thông: Một thân hiện ra nhiều thân, nhiều thân hiện ra một thân... có thể tự thân bay đến Phạm thiên giới.</p>
+<p><strong>13. III. Như Ý Lực</strong> (2) (S.v,304)</p>
+<p>5) -- Thưa chư Hiền, do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi chứng được thiên nhĩ thông, thanh tịnh siêu nhân, có thể nghe được hai thứ tiếng, chư Thiên và loài Người, hoặc xa hoặc gần.</p>
+<p><strong>14. IV. Với Tâm Của Mình</strong> (S.v,304)</p>
+<p>5) -- Thưa chư Hiền, do tu tập, do làm cho sung mãn bốn niệm xứ, tôi với tâm của mình biết được tâm của nhiều loại hữu tình khác, nhiều loại người khác. Với tâm có tham, tôi rõ biết là tâm có tham... với tâm giải thoát, rõ biết là tâm giải thoát.</p>
+<p><strong>15. V.Xứ</strong> (1) (S.v,304)</p>
+<p>5) -- Thưa chư Hiền, do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thực rõ biết xứ là xứ, phi xứ là phi xứ.</p>
+<p><strong>16. VI. Xứ</strong> (2) (S.v,304)</p>
+<p>-- Thưa chư Hiền, do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết quả dị thục các nghiệp báo (kammasamadanam) quá khứ, vị lai, hiện tại tùy thuộc sở do (thànati) và tùy thuộc về thân (hetaso).</p>
+<p><strong>17. VII. Đạo Lộ</strong> (S.v,304)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết con đường đưa đến tất cả cảnh giới.</p>
+<p><strong>18. VIII. Thế Giới</strong> (S.v,304)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết thế giới với mọi cảnh giới, nhiều chủng loại sai biệt.</p>
+<p><strong>19. IX. Thắng Giải Sai Biệt</strong> (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết chỉ hướng sai biệt của các loại hữu tình.</p>
+<p><strong>20. X. Căn</strong> (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết các căn thượng hạ (indriyaparopariyattim) của các loại hữu tình và các loại người.</p>
+<p><strong>21. XI. Thiền</strong> (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi như thật rõ biết sự tạp nhiễm, sự thanh tịnh, sự xuất khởi của các Thiền chứng, về Thiền, về Giải thoát, về Định.</p>
+<p><strong>22. XII. Minh</strong> (1) (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi nhớ được nhiều đời quá khứ, như một đời, hai đời... nhiều đời sống quá khứ cùng các nét đại cương và các chi tiết.</p>
+<p><strong>23. XIII. Minh</strong> (2) (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, tôi chứng được thiên nhãn thanh tịnh, siêu nhân, thấy sự sống và sự chết của chúng sanh.</p>
+<p><strong>24. XIV. Minh</strong> (3) (S.v,305)</p>
+<p>5) -- Do tu tập, do làm cho sung mãn bốn niệm xứ này, do đoạn tận các lậu hoặc, ngay trong hiện tại, với thắng trí, tôi chứng ngộ, chứng đạt và an trú tâm giải thoát, tuệ giải thoát.</p>
+`,
+}

@@ -221,6 +221,15 @@ test('puts the volumes of a series in one work, and keeps the versions of a text
   assert.equal(shelf.formatShelfSize(works.slice(1, 3)), '2 đầu sách')
 })
 
+test('keeps a set whole when its later volumes have another translator', () => {
+  const list = volumes('Kinh Tiểu Bộ', 3, number => ({ authors: number < 3 ? [thienHoa] : [giacKhang] }))
+  const shown = (author?: string) => shelf.libraryShelfWorks(list, { author }).map(work => [work.title, work.books.length, work.total])
+  assert.deepEqual(shown(), [['Kinh Tiểu Bộ', 3, 3]])
+  // By the second translator: the one volume, still counted as one of three.
+  assert.deepEqual(shown(giacKhang.slug), [['Kinh Tiểu Bộ – Quyển 3', 1, 3]])
+  assert.equal(shelf.libraryShelfAuthors(list).find(person => person.slug === giacKhang.slug)?.count, 1)
+})
+
 test('a work shows the volumes a search finds, and says how many there are', () => {
   const list = volumes('Phật học phổ thông', 12, number => ({
     authors: [thienHoa],

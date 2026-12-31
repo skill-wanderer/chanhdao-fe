@@ -1,0 +1,18 @@
+export default {
+  slug: '1-ix-kinh-long-tu-metta-sutta',
+  title: 'IX. Kinh Lòng Từ (Mettà Sutta)',
+  content: `
+<blockquote>
+<p><em>1. Vị thiện xảo mục đích,<br>Cần phải làm như sau:<br>Sau khi hiểu thông suốt,<br>Con đường an tịnh ấy,<br>Có khả năng trực tánh,<br>Thật sự, khéo chân trực,<br>Dễ nói và nhu hòa,<br>Không có gì cao mạn.</em></p>
+<p><em>2. Sống cảm thấy vừa đủ,<br>Nuôi sống thật dễ dàng,<br>Ít có sự rộn ràng,<br>Sống đạm bạc, giản dị.<br>Các căn được tịnh lạc,<br>Khôn ngoan và thận trọng,<br>Không xông xáo gia đình,<br>Không tham ái, tham vọng.</em></p>
+<p><em>3. Các hành sở của mình,<br>Không nhỏ nhen, vụn vặt,<br>Khiến người khác có trí,<br>Có thể sanh chỉ trích,<br>Mong mọi loài chúng sanh,<br>Được an lạc, an ổn,<br>Mong chúng chứng đạt được,<br>Hạnh phúc và an lạc.</em></p>
+<p><em>4. Mong tất cả những ai,<br>Hữu tình có mạng sống,<br>Kẻ yếu hay kẻ mạnh,<br>Không bỏ sót một ai,<br>Kẻ dài hay kẻ lớn,<br>Trung thấp, loài lớn, nhỏ.</em></p>
+<p><em>5. Loài được thấy, không thấy,<br>Loài sống xa, không xa,<br>Các loài hiện đang sống,<br>Các loài sẽ được sanh,<br>Mong mọi loài chúng sanh,<br>Sống hạnh phúc an lạc.</em></p>
+<p><em>6. Mong rằng không có ai,<br>Lường gạt, lừa dối ai,<br>Không có ai khinh mạn,<br>Tại bất cứ chỗ nào,<br>Không vì giận hờn nhau,,<br>Không vì tưởng chống đối.<br>Lại có người mong muốn,<br>Làm đau khổ cho nhau.</em></p>
+<p><em>7. Như tấm lòng người mẹ,<br>Đối với con của mình,<br>Trọn đời lo che chở,<br>Con độc nhất mình sanh.<br>Cũng vậy, đối tất cả<br>Các hữu tình chúng sanh,<br>Hãy tu tập tâm ý,<br>Không hạn lượng, rộng lớn.</em></p>
+<p><em>8. Hãy tu tập từ tâm,<br>Trong tất cả thế giới,<br>Hãy tu tập tâm ý,<br>Không hạn lượng, rộng lớn,<br>Phía trên và phía dưới,<br>Cũng vậy cả bề ngang,<br>Không hạn chế, trói buộc,<br>Không hận, không thù địch.</em></p>
+<p><em>9. Khi đứng hay khi ngồi,<br>Khi ngồi hay khi nằm,<br>Lâu cho đến khi nào,<br>Khi đang còn tỉnh thức,<br>Hãy an trú niệm này,<br>Nếp sống này như vậy.<br>Được đời đề cập đến,<br>Là nếp sống tối thượng.</em></p>
+<p><em>10. Ai từ bỏ tà kiến,<br>Giữ giới, đủ chánh kiến,<br>Nhiếp phục được tham ái,<br>Đối với các dục vọng,<br>Không còn phải tái sanh,<br>Đi đến thai tạng nữa.</em></p>
+</blockquote>
+`,
+}

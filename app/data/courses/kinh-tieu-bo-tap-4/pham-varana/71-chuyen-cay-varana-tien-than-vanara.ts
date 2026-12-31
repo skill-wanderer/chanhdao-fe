@@ -1,0 +1,37 @@
+export default {
+  slug: '71-chuyen-cay-varana-tien-than-vanara',
+  title: '71. Chuyện Cây Varana (Tiền Thân Vanara)',
+  content: `
+<p><strong><em>Ai có việc làm trước...,</em></strong></p>
+<p><em>Câu chuyện này, khi ở tại Kỳ Viên, bậc Đạo Sư đã kể về Trưởng lão tên là Kutumbikaputtatissa (Tissa, con vị điền chủ). Theo truyền thuyết, một hôm, ba mươi thiện nam tử thân hữu với nhau ở Xá-vệ, đem theo hương hoa, vải, áo, với đại chúng vây quanh, đi đến Kỳ Viên để nghe bậc Đạo Sư thuyết pháp. Khi đến, họ ngồi một lát trong những lùm cây Sàla có tàm lá phủ xung quanh.</em></p>
+<p><em>Cho đến chiều, khi bậc Đạo Sư từ Hương phòng thơm ngát đến Pháp đường, ngồi trên Phật tọa trang nghiêm, họ cùng với tùy tùng đi đến cúng dường hương hoa lên bậc Đạo Sư, đảnh lễ dưới chân Ngài, đôi bàn chân tốt đẹp như hoa sen nở rộ, dưới bàn chân có dấu bánh xe, và họ ngồi xuống một bên nghe pháp. Họ suy nghĩ như sau: “Tùy theo sự hiểu biết của chúng ta đối với pháp được Thế Tôn thuyết giảng, chúng ta sẽ xuất gia”.</em></p>
+<p><em>Khi Như Lai từ Pháp đường đi ra, họ đến đảnh lễ Ngài rồi xin xuất gia. Bậc Đạo Sư cho họ xuất gia. Được sự chấp nhận của bậc Sư trưởng và Giáo thọ sư, họ được thọ đại giới. Trong năm năm, sống gần bậc Sư trưởng và Giáo thọ sư, họ học thuộc lòng hai bản tóm tắt, biết được những điều gì nên làm, những điều gì không nên làm, học thuộc lòng ba cách thức nói lên lời tùy hỷ, biết may và nhuoäm các y. Muốn thực hành Sa-môn pháp, họ xin phép vị Sư trưởng và Giáo thọ sư, đi đến bậc Đạo Sư đảnh lễ, ngồi xuống một bên và thỉnh cầu:</em></p>
+<p><em>- Bạch Thế Tôn, chúng con ưu não đối với sanh hữu, lo âu về sanh, già, bệnh, chết; vì mục đích thoát khỏi luân hồi, xin Thế Tôn cho chúng con đề tài Thiền quán.</em></p>
+<p><em>Bậc Đạo Sư lựa chọn một đề tài thích hợp trong ba mươi tám đề tài Thiền quán, và đã nói cho họ đề tài ấy. Sau khi được nghe đề tài Thiền quán từ bậc Đạo Sư, họ đảnh lễ Ngài, thân hướng vế phía hữu, đi về am thất. Rồi nhìn vị Sư trưởng và Giáo thọ sư, lấy y bát, với ý định sẽ hành trì Sa-môn pháp, họ ra đi.</em></p>
+<p><em>Trong hội chúng, có một Trưởng lão Tỷ-kheo tên là Kutumbika-puttatissa biếng nhác, yếu kém, thiếu tinh tấn, tham ăn vị ngon. Vị ấy suy nghĩ: “Ta không thể sống ở trong rừng, ta không thể nổ lực tinh tấn, ta không thể sống theo hạnh khất thực. Vậy ta đi theo họ nào có ích lợi gì? Ta sẽ trở lui”. Vị ấy thối thất tinh tấn, đi theo các Tỷ-kheo một đoạn rồi trở lui. Các Tỷ-kheo đi bộ trong xứ Kosala, đến một làng ở biên địa, an cư mùa mưa tại một khu rừng gần làng ấy. Sau ba tháng khổ luyện tinh cần, nhận được hột giống Thiền quán khiến cho quả đất reo mừng, các Tỷ-kheo ấy chứng quả A-la-hán, làm lễ tự tứ, xuất an cư, với ý định: Chúng ta sẽ báo tin công đức đạt được lên bậc Đạo Sư”.</em></p>
+<p><em>Từ chỗ ấy họ dần dần đi đến Kỳ Viên. Sau khi cất đặt y bát, gặp vị Sư trưởng và Giáo thọ sư, các Tỷ- kheo ấy đi đến yết kiến bậc Đạo Sư, đảnh lễ rồi ngồi xuống. Bậc Đạo Sư nói lên những lời thăm hỏi dịu ngọt. Sau đó, họ báo cáo lên bậc Đạo Sư những công đức tự mình chứng đắc. Bậc Đạo Sư tán thán các Tỷ-kheo ấy.</em></p>
+<p><em>Riêng Trưởng lão Kutumbikaputtatissa nghe bậc Đạo Sư tán thán những công đức của họ, liền khởi ý muốn tự mình hành trỉ Sa-môn pháp. Còn các Tỷ-kheo kia xin phép bậc Đạo Sư được trở về sống tại khu rừng trước của họ và được bậc Đạo Sư chấp thuận. Họ đảnh lễ Ngài và đi về am thất.</em></p>
+<p><em>Rồi Trưởng lão Kutumbikaputtatissa, giữa đêm, quá hăng hái tinh tấn, quá hấp tấp hành trì Sa-môn pháp, trong canh giữa, ngủ đứng, dựa vào giường gỗ, trở mình và ngã xuống, làm gãy xương bắp vế, đau đớn vô cùng. Các Tỷ-kheo phải chăm sác cho Trưởng lão Tissa nên không đi được. Vào giờ họ đến yết kiến bậc Đạo Sư, Ngài hỏi:</em></p>
+<p><em>- Này các Tỷ-kheo, phải chăng hôm nay các ông sẽ lên đường. Hôm qua các ông đã xin phép rồi mà?</em></p>
+<p><em>- Thưa phải, bạch Thế Tôn. Nhưng bạn của chúng con là Trưởng lạo Tissa, vì tinh tấn phi thời, quá hấp tấp hành trì Sa-môn pháp, bị giấc ngủ chi phối, xoay mình và ngã xuống, làm bắp vế gãy. Vì Trưởng lão ấy, chúng con chưa đi được, Bậc Đạo Sư nói:</em></p>
+<p><em>- Này các Tỷ-kheo, không phải chỉ nay, do thiếu sự tinh tấn của mình, Tissa đã tinh tấn phi thời và quá hấp tấp, tạo chướng ngại việc các ông ra đi. Thuở trước, Tissa cũng đã tạo chướng ngại cho sự ra đi của các ông rồi.</em></p>
+<p><em>Nói vậy xong, theo lời yêu cầu của các vị Tỷ-kheo, bậc Đạo Sư kể câu chuyện quá khứ.</em></p>
+<p>Thuở xưa, tại nước Gandhara, ở Takkasila, Bồ-tát sanh ra làm vị giáo sư có danh tiếng khắp nơi, dạy nghề cho năm trăm thanh niên Bà-la-môn. Các thanh niên ấy, một hôm, đi vào rừng để lượm củi đem về. Trong bọ họ có một thanh niên biếng nhác, thấy một cây Varana lớn, tưởng cây ấy đã khô, nên nghĩ: “Ta sẽ nằm ngủ một lát, sau sẽ leo lên cây, bẻ củi xuống, nhặt lấy rồi mang về”. Nghĩ vậy, anh ta trải áo ngoài, nằm xuống, rơi vào giấc ngủ và ngáy lớn. Các thanh niên khác bó lại từng bó củi, mang đi, đến chỗ ấy, lấy chân đá vào lưng cho đến khi anh ta thức dậy rồi bỏ đi.</p>
+<p>Thanh niên biếng nhác thức dậy, chùi mắt chùi mấy lần vẫn còn ngái ngủ. Anh ta leo lên cây, nắm một cành, kéo đến sát mặt mình và bẻ gãi cành ấy. Khi bẻ gãy, phần bị gãy của cành cây quật lại đập vào mắt anh ta. Với một tay, anh ta bịt mắt, và với một tay anh ta bẻ gãy cành tươi. Rồi anh ta leo xuống, bó lại thành bó củi, mang lên vai, đi mau về nhà, quăng bó củi của mình trên các bó củi của những người khác.</p>
+<p>Hôm ấy, một gia đình ở làng quê mời vị giáo sư ngày mai đến nhà họ làm lễ cúng dường. Vị giáo sư nói với các thanh niên:</p>
+<p>- Này các con thân, ngày mai các con phải đến một làng. Các con không thể đi mà không ăn. Vậy sáng sớm, hãy cho nấu cháo và ăn cháo trước khi đi đến đấy. Rồi các con sẽ lấy phần của ta, và lấy tất cả phần các con mang về.</p>
+<p>Sáng sớm hôm sau, các thanh niên đánh thức một tỳ nữ dậy, bảo nó nấu cháo gấp cho họ. Nữ tỳ ấy đi lấy củi, lấy những bó củi xanh chồng trên cao nhất, liên tiếp dùng miệng thổi, nhưng không làm cho lửa cháy được, cho đến khi mặt trời mọc. Các thanh niên thấy trời đã quá sáng, không thể đi được nữa, bèn đi đến gặp giáo sư. Giáo sư hỏi sao các thanh niên chưa đi. Họ nói lý do:</p>
+<p>- Có một thanh niên biếng nhác đi cùng với chúng con hái củi, nằm ngủ dưới gốc cây Vanara, sau khi leo lên cây hấp tấp, bị cành cây đánh vào mắt, đã đem về các củi xanh của cây Vanara, quăng lên trên các bó củi của chúng con đem về. Vì vậy, người tỳ nữ định nấu cháo, lấy các củi ấy tưởng là khô, cho đến khi mặt trời mọc vẫn không thể nhen lửa. Đó là lý do làm chướng ngại việc chúng con đi.</p>
+<p>Vị giáo sư nghe việc làm của thanh niên ấy, liền nói:</p>
+<p>- Chính việc làm của kẻ ngu si đã đem đến sự tổn hại như vậy.</p>
+<p>Rồi vị giáo sư đọc bài kệ này:</p>
+<blockquote>
+<p><em>Ai có việc làm trước,<br>Về sau mới chịu làm<br>Như bẻ Va-ra-na,<br>Về sau nó chịu khổ.</em></p>
+</blockquote>
+<p>Như vậy, Bồ-tát nói rõ lý do này cho các đệ tử, rồi trọn đời làm các công đức như bố thí.... Và khi mạng chung, ngài đi theo nghiệp của mình.</p>
+<p><em>Bậc Đạo Sư nói:</em></p>
+<p><em>- Này các Tỷ-kheo, không phải ngày nay kẻ ấy mới làm chướng ngại cho các ông. Thuở trước, kẻ ấy cũng đã làm vậy rồi.</em></p>
+<p><em>Sau khi bậc Đạo Sư kể pháp thoại này, Ngài kết hợp hai mẫu chuyện, và nhận diện Tiền thân như sau:</em></p>
+<p><em>- Thời ấy, thanh niên bị cành cây đánh vào mắt là Tỷ-kheo bị gãy xương bắp vế. Các thanh niên khác là hội chúng của Đức Phật, còn giáo sư Bà-la-môn là Ta vậy.</em></p>
+`,
+}

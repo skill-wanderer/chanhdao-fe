@@ -8,13 +8,13 @@
     "url": "https://github.com/skill-wanderer/chanhdao-fe"
   },
   "scripts": {
-    "build": "nuxt build",
-    "build:cloudflare": "nuxt build",
+    "build": "node --max-old-space-size=6144 node_modules/nuxt/bin/nuxt.mjs build",
+    "build:cloudflare": "node --max-old-space-size=6144 node_modules/nuxt/bin/nuxt.mjs build",
     "build:ssr": "nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "wrangler dev",
-    "deploy": "nuxt build && wrangler deploy",
+    "deploy": "npm run build && wrangler deploy",
     "postinstall": "nuxt prepare"
   },
   "dependencies": {

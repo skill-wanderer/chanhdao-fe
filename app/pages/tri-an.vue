@@ -75,6 +75,12 @@ const voiceLinks = [
   { label: 'Ủng hộ tác giả', icon: 'mdi:heart-outline', href: 'https://github.com/sponsors/pnnbao97' },
 ]
 
+/** Sites that typed and shared digital texts, as the source files of the books name them. */
+const textSources = [
+  { label: 'BuddhaSasana – Bình Anson', href: 'https://budsas.net/' },
+  { label: 'Thư Viện Hoa Sen', href: 'https://thuvienhoasen.org/' },
+]
+
 /** Only what the site really uses. */
 const tools: Tool[] = [
   { name: 'MOSS-Audio-Tokenizer', role: 'Bộ mã hóa âm thanh mà VieNeu-TTS sử dụng', href: 'https://huggingface.co/OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano' },
@@ -150,6 +156,24 @@ const waysToHelp: WayToHelp[] = [
                 <span class="mr-2 inline-block font-semibold text-brand-accent underline decoration-brand-primary/40 underline-offset-4 group-hover:decoration-current">{{ person.name }}</span>
                 <span v-if="person.years" class="inline-block text-sm text-text-muted">{{ person.years }}</span>
               </NuxtLink>
+            </li>
+          </ul>
+        </div>
+        <div class="mt-8 border-t border-brand-primary/20 pt-6">
+          <h3 class="mb-2 font-serif text-lg font-bold">
+            Người gìn giữ bản điện tử
+          </h3>
+          <p class="leading-relaxed text-text-secondary">
+            Nhiều kinh sách đến được với Thư viện nhờ những người đã đánh máy, đóng tệp và chia sẻ miễn phí.
+            Tệp nguồn của các bộ kinh Nikāya có ghi tên trang BuddhaSasana của Bình Anson, LotusMedia và
+            Thư Viện Hoa Sen. Chúng tôi xin chân thành tri ân.
+          </p>
+          <ul class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
+            <li v-for="source in textSources" :key="source.href">
+              <a :href="source.href" target="_blank" rel="noopener" class="inline-flex min-h-9 items-center gap-2 font-semibold text-brand-accent underline underline-offset-4">
+                <Icon name="mdi:open-in-new" class="shrink-0" aria-hidden="true" />
+                {{ source.label }}
+              </a>
             </li>
           </ul>
         </div>

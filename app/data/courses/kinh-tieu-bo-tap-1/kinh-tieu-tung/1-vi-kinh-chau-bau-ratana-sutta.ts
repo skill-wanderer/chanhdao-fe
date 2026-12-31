@@ -1,0 +1,25 @@
+export default {
+  slug: '1-vi-kinh-chau-bau-ratana-sutta',
+  title: 'VI. Kinh Châu Báu (Ratana Sutta)',
+  content: `
+<blockquote>
+<p><em>1. Phàm ở tại đời này,<br>Có sanh linh tụ hội,<br>Hoặc trên cõi đất này,<br>Hoặc chính giữa hư không,<br>Mong rằng mọi sanh linh,<br>Được đẹp ý vui lòng,<br>Vậy, hãy nên cẩn thận,<br>Lắng nghe lời dạy này.</em></p>
+<p><em>2. Do vậy các sanh linh,<br>Tất cả hãy chú tâm,<br>Khởi lên lòng từ mẫn,<br>Đối với thảy mọi loài,<br>Ban ngày và ban đêm,<br>Họ đem vật cúng dường,<br>Do vậy không phóng dật,<br>Hãy giúp hộ trì họ.</em></p>
+<p><em>3. Phàm có tài sản gì,<br>Đời này hay đời sau,<br>Hay ở tại thiên giới,<br>Có châu báu thù thắng,<br>Không gì sánh bằng được,<br>Với Như Lai Thiện Thệ,<br>Như vậy, nơi Đức Phật,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>4. Đoạn diệt và ly tham,<br>Bất tử và thù diệu.<br>Phật Thích-ca Mâu-ni,<br>Chứng Pháp ấy trong thiền,<br>Không gì sánh bằng được,<br>Với Pháp thù diệu ấy.<br>Như vậy, nơi Chánh Pháp,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>5. Phật, Thế Tôn thù thắng,<br>Nói lên lời tán thán,<br>Pháp thù diệu trong sạch,<br>Liên tục không gián đoạn,<br>Không gì sánh bằng được,<br>Pháp thiền vi diệu ấy.<br>Như vậy, nơi Chánh Pháp,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>6. Tám vị bốn đôi này,<br>Được bậc thiện tán thán.<br>Chúng đệ tử Thiện Thệ,<br>Xứng đáng được cúng dường.<br>Bố thí các vị ấy,<br>Được kết quả to lớn.<br>Như vậy, nơi tăng chúng,<br>Là châu báu thù diệu<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>7. Các vị lòng ít dục,<br>Với ý thật kiên trì,<br>Khéo liên hệ mật thiết,<br>Lời dạy Gô-ta-ma!<br>Họ đạt được quả vị,<br>Họ thể nhập bất tử,<br>Họ chứng đắc dễ dàng,<br>Hưởng thọ sự tịch tịnh,<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>8. Như cây trụ cột đá,<br>Khéo y tựa lòng đất.<br>Dầu có gió bốn phương,<br>Cũng không thể dao động.<br>Ta nói bậc Chơn nhân,<br>Giống như thí dụ này,<br>Vị thể nhập với tuệ,<br>Thấy được những Thánh đế,<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>9. Những vị khéo giải thích,<br>Những sự thật Thánh đế,<br>Những vị khéo thuyết giảng,<br>Với trí tuệ thâm sâu.<br>Dầu họ có hết sức,<br>Phóng dật không chế ngự,<br>Họ cũng không đến nỗi,<br>Sanh hữu lần thứ tám,<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>10. Vị ấy nhờ đầy đủ,<br>Với chánh kiến sáng suốt,<br>Do vậy có ba pháp,<br>Được hoàn toàn từ bỏ,<br>Thân kiến và nghi hoặc,<br>Giới cấm thủ cũng không,<br>Đối với bốn đọa xứ,<br>Hoàn toàn được giải thoát.<br>Vị ấy không thể làm,<br>Sáu điều ác căn bản,<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu.<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>11. Dầu vị ấy có làm,<br>Điều gì ác đi nữa,<br>Với thân hay với lời,<br>Kể cả với tâm ý,<br>Vị ấy không có thể,<br>Che đậy việc làm ấy,<br>Việc ấy được nói rằng,<br>Không thể thấy ác đạo.<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu.<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>12. Đẹp là những cây rừng,<br>Có bông hoa đầu ngọn,<br>Trong tháng hạ nóng bức,<br>Những ngày hạ đầu tiên,<br>Pháp thù thắng thuyết giảng,<br>Được ví dụ như vậy.<br>Pháp đưa đến Niết Bàn,<br>Pháp hạnh phúc tối thượng,<br>Như vậy, nơi Đức Phật,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>13. Cao thượng biết cao thượng,<br>Cho đem lại cao thượng,<br>Bậc Vô thượng thuyết giảng,<br>Pháp cao thượng thù thắng,<br>Như vậy nơi đức Phật,<br>Là châu báu thù diệu,<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>14. Nghiệp cũ đã đoạn tận,<br>Nghiệp mới không tạo nên,<br>Với tâm tư từ bỏ,<br>Trong sanh hữu tương lai,<br>Các hột giống đoạn tận,<br>Ước muốn không tăng trưởng<br>Bậc trí chứng Niết Bàn,<br>Ví như ngọn đèn này,<br>Như vậy, nơi Tăng chúng,<br>Là châu báu thù diệu.<br>Mong với sự thật này,<br>Được sống chơn hạnh phúc.</em></p>
+<p><em>15. Phàm ở tại đời này,<br>Có sanh linh tụ hội,<br>Hoặc trên cõi đất này,<br>Hoặc chính giữa hư không,<br>Hãy đảnh lễ Đức Phật,<br>Đã như thực đến đây,<br>Được loài Trời, loài Người,<br>Đảnh lễ và cúng dường,<br>Mong rằng, với hạnh này,<br>Mọi loài được hạnh phúc.</em></p>
+<p><em>16. Phàm ở tại nơi này,<br>Có sanh linh tụ hội,<br>Hoặc trên cõi đất này,<br>Hoặc chính giữa hư không,<br>Hãy đảnh lễ Chánh pháp,<br>Đã như thực đến đây,<br>Được loài Trời, loài Người,;<br>Đảnh lễ và cúng dường,<br>Mong rằng với hạnh này,<br>Mọi loài được hạnh phúc.</em></p>
+<p><em>17. Phàm ở tại đời này,<br>Có sanh linh tụ hội<br>Hoặc trên cõi đất này,<br>Hoặc chính giữa hư không,<br>Hãy đảnh lễ chúng Tăng,<br>Đảnh lễ và cúng dường,<br>Mong rằng với hạnh này,<br>Mọi loài được hạnh phúc.</em></p>
+</blockquote>
+`,
+}

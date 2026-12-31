@@ -141,6 +141,17 @@ export const libraryPeople: Record<string, LibraryPerson> = {
       { label: 'Wikipedia: Thích Minh Châu', href: 'https://vi.wikipedia.org/wiki/Th%C3%ADch_Minh_Ch%C3%A2u' },
     ],
   },
+  'tran-phuong-lan': {
+    about: [
+      'Giáo sư Trần Phương Lan dịch Chuyện Tiền Thân Đức Phật (Jātaka) trong Tiểu Bộ Kinh: cùng Hòa thượng Thích Minh Châu ở các tập 4 đến 6, và dịch các tập 7 đến 10. Giáo sư cũng viết bài giới thiệu Tiểu Bộ Kinh và bài giới thiệu Thiên Cung Sự, Ngạ Quỷ Sự.',
+    ],
+    workOnly: true,
+    sources: [
+      { label: 'Ghi chú về dịch giả, Kinh Tiểu Bộ – Tập 4', href: '/thu-vien/kinh-tieu-bo-tap-4/70-chuyen-hien-gia-cai-cuoc-tien-than-kuddala' },
+      { label: 'Bài giới thiệu Tiểu Bộ Kinh, Kinh Tiểu Bộ – Tập 1', href: '/thu-vien/kinh-tieu-bo-tap-1/gioi-thieu-tieu-bo-kinh' },
+      { label: 'Thư mục trên BuddhaSasana', href: 'https://budsas.net/dlpp/bai50/index.htm' },
+    ],
+  },
   'phap-su-tinh-khong': {
     years: '1927 – 2022',
     photo: '/images/authors/phap-su-tinh-khong.jpg',

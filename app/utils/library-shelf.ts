@@ -37,9 +37,11 @@ export const EMPTY_LIBRARY_SHELF_FILTER: Readonly<LibraryShelfFilter> = { query:
 
 /**
  * One entry in a list of books: a book, or all the volumes of a series
- * together. Books with the same `series`, a `volume` each and the same first
- * person on their credit line are volumes of one work. A series without
- * volumes, such as the translations of Kinh Kim Cang, is several works.
+ * together. Books with the same `series` and a `volume` each are volumes of one
+ * work, whoever translated each of them. Only when two people each have a
+ * volume of the same number are they two translations, and each person's
+ * volumes a work of their own. A series without volumes, such as the
+ * translations of Kinh Kim Cang, is several works.
  */
 export interface LibraryWork {
   /** The same for a work whatever the filter. */
@@ -235,8 +237,24 @@ function leadOf(book: LibraryBookSummary): { slug: string, name: string } {
   return person ?? { slug: '', name: book.author || 'Khác' }
 }
 
-function workKey(book: LibraryBookSummary): string {
-  return book.series && book.volume ? `${book.series}|${leadOf(book).slug}` : book.slug
+/** The series that hold two translations: two people each have a volume of the same number. */
+function splitSeries(books: LibraryBookSummary[]): Set<string> {
+  const leads = new Map<string, string>()
+  const split = new Set<string>()
+  for (const book of books) {
+    if (!book.series || !book.volume) continue
+    const volume = `${book.series}|${book.volume.normalize('NFC')}`
+    const lead = leads.get(volume)
+    if (lead === undefined) leads.set(volume, leadOf(book).slug)
+    else if (lead !== leadOf(book).slug) split.add(book.series)
+  }
+  return split
+}
+
+/** `split` comes from the whole shelf, so that a work has the same key whatever the filter. */
+function workKey(book: LibraryBookSummary, split: Set<string>): string {
+  if (!book.series || !book.volume) return book.slug
+  return `${book.series}|${split.has(book.series) ? leadOf(book).slug : ''}`
 }
 
 let collator: Intl.Collator | undefined
@@ -281,9 +299,10 @@ export function libraryShelfWorks(books: LibraryBookSummary[], filter: Partial<L
   const words = librarySearchWords(filter.query ?? '')
   const totals = new Map<string, number>()
   const found = new Map<string, RankedWork>()
+  const split = splitSeries(books)
 
   books.forEach((book, order) => {
-    const key = workKey(book)
+    const key = workKey(book, split)
     totals.set(key, (totals.get(key) ?? 0) + 1)
     const score = passesFacets(book, filter) ? libraryBookScore(book, words) : 0
     if (!score) return
@@ -352,10 +371,10 @@ export function formatShelfSize(works: LibraryWork[]): string {
 // ---- What the filters offer ----
 
 /** How many works of `books` each slug belongs to. */
-function countWorks(books: LibraryBookSummary[], slugsOf: (book: LibraryBookSummary) => string[]): Map<string, number> {
+function countWorks(books: LibraryBookSummary[], slugsOf: (book: LibraryBookSummary) => string[], split: Set<string>): Map<string, number> {
   const works = new Map<string, Set<string>>()
   for (const book of books) {
-    for (const slug of slugsOf(book)) works.set(slug, (works.get(slug) ?? new Set()).add(workKey(book)))
+    for (const slug of slugsOf(book)) works.set(slug, (works.get(slug) ?? new Set()).add(workKey(book, split)))
   }
   return new Map([...works].map(([slug, keys]) => [slug, keys.size]))
 }
@@ -366,17 +385,18 @@ export function libraryShelfCounts(books: LibraryBookSummary[], filter: Partial<
   const found = books.filter(book => libraryBookScore(book, words))
   const inAnyCategory = found.filter(book => passesFacets(book, filter, 'category'))
   const byAnyone = found.filter(book => passesFacets(book, filter, 'author'))
+  const split = splitSeries(books)
   return {
-    all: new Set(inAnyCategory.map(workKey)).size,
-    categories: countWorks(inAnyCategory, categorySlugs),
-    authors: countWorks(byAnyone, authorSlugs),
+    all: new Set(inAnyCategory.map(book => workKey(book, split))).size,
+    categories: countWorks(inAnyCategory, categorySlugs, split),
+    authors: countWorks(byAnyone, authorSlugs, split),
     listen: libraryShelfWorks(books, { ...filter, listen: true }).length,
   }
 }
 
 /** Everyone credited on the books, those with the most works first, then by name. */
 export function libraryShelfAuthors(books: LibraryBookSummary[]): LibraryShelfAuthor[] {
-  const counts = countWorks(books, authorSlugs)
+  const counts = countWorks(books, authorSlugs, splitSeries(books))
   const names = new Map(books.flatMap(book => book.authors ?? []).map(person => [person.slug, person.name]))
   return [...names]
     .map(([slug, name]) => ({ slug, name, count: counts.get(slug)! }))
