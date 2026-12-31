@@ -9,13 +9,20 @@ sections are for when something else is asked, or something is wrong.
 
 ## How it works
 
+Two computers: **the NUC reads** the books aloud, and **this computer** (the owner's laptop)
+checks, repairs and publishes them. The NUC is reached as `ssh nuc`, with a key; the project
+there is in `Github/chanhdao-fe` under the home folder.
+
 1. **The batch** (`scripts/generate-audiobooks.py`) reads one book after another aloud, on
-   this computer, and saves an MP3 and the time of every sentence in `audio/`. It runs
+   the NUC, and saves an MP3 and the time of every sentence in `audio/` there. It runs
    for weeks in the background. Git ignores `audio/`.
-2. **Publishing** (`scripts/publish-audiobooks.py`) uploads a finished book to Cloudflare
+2. **Bringing books back** (`scripts/pull-audio.py`) copies the books the NUC has finished
+   into `audio/` here. Only whole books come, and a chapter that matches its text here is
+   never overwritten, so repairs made here stay.
+3. **Publishing** (`scripts/publish-audiobooks.py`) uploads a finished book to Cloudflare
    R2, served at `https://audio.chanhdao.vn`, and writes it in the list
    `app/data/library-audio.json`. That small file is all that git and the site build see.
-3. **The site** offers audio for the chapters on that list, once the list is committed and
+4. **The site** offers audio for the chapters on that list, once the list is committed and
    pushed to `main`. Every push to `main` deploys chanhdao.vn. A new audiobook then shows by
    itself wherever books can be listened to: in the "Sách nói" band on the home page and in
    the library, under the "Có bản nghe" button of the shelf, with headphones on its cover, and
@@ -28,7 +35,9 @@ they stopped, so after an interruption the answer is always: run the same comman
 
 - Run every command from the main folder of the project. The commands work in PowerShell
   and in Bash.
-- Never open, print, copy or commit `.env.audio`. It holds the key to the storage.
+- Never start the batch on this computer (`--start`). It runs on the NUC.
+- Never open, print, copy or commit `.env.audio`. It holds the key to the storage, and
+  stays on this computer.
 - Never delete or move anything in `audio/`. It holds weeks of work.
 - Never edit `app/data/library-audio.json` by hand. Only the script writes it.
 - Commit only `app/data/library-audio.json`. Other changed files belong to someone else:
@@ -44,13 +53,15 @@ are right.
 
 ## Publish finished books
 
-### 1. See what is ready
+### 1. Bring the finished books here and see what is ready
 
 ```
+.venv-tts/Scripts/python.exe scripts/pull-audio.py
 .venv-tts/Scripts/python.exe scripts/publish-audiobooks.py status
 ```
 
-It prints whether the batch is running, and then the books in groups:
+The first command copies the books the NUC has finished; it lists them, or says `Nothing new`.
+The second prints the books in groups:
 
 | Group | What to do |
 | --- | --- |
@@ -59,8 +70,9 @@ It prints whether the batch is running, and then the books in groups:
 | `Finished, ready to publish` | These are the books for this task. |
 | `Being read` | Not yet. Never try to publish part of a book. |
 
-If it says `The batch that reads the books aloud is NOT running` and there are books in
-`Being read` or `Not started`, [start it](#the-batch), then carry on here.
+`The batch that reads the books aloud is NOT running` is expected: it runs on the NUC. Look
+at it there with `… pull-audio.py --status`, and if it is not running, see
+[The batch](#the-batch).
 
 If nothing is ready, say so and stop.
 
@@ -114,8 +126,9 @@ The script checks that the files are complete. Only a person can hear whether th
 right. For every new book, prepare three links:
 
 - the first chapter;
-- a chapter that the batch had doubts about, if there is one: look in `audio/_batch.log` for
-  lines with `LISTEN <book>/`. Such a line quotes the words to listen for;
+- a chapter that the batch had doubts about, if there is one: `pull-audio.py` prints them,
+  and they are in `audio/_batch.nuc.log`, in lines with `LISTEN <book>/`. Such a line quotes
+  the words to listen for;
 - a chapter with a mantra, a poem or many Sanskrit names, if there is one, or else the
   longest chapter.
 
@@ -183,27 +196,32 @@ readers. Stop and tell the owner.
 ### 9. Report
 
 Say in a few lines: which books are online now, with their links
-(`https://chanhdao.vn/thu-vien/<book>`); whether the batch is running, and how many days it
-says are left; any `LISTEN` or `FAILED` lines; and anything you had to skip.
+(`https://chanhdao.vn/thu-vien/<book>`); whether the batch on the NUC is running, and how many
+days it says are left; any `LISTEN` or `FAILED` lines; and anything you had to skip.
 
 ## The batch
 
+It runs on the NUC only. These commands are typed on this computer:
+
 ```
-.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --status
-.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --start
-.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --stop
+.venv-tts/Scripts/python.exe scripts/pull-audio.py --status
+ssh nuc "cd Github/chanhdao-fe && OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 nice -n 19 .venv-tts/bin/python scripts/generate-audiobooks.py --start --workers 4"
+ssh nuc "cd Github/chanhdao-fe && .venv-tts/bin/python scripts/generate-audiobooks.py --stop"
 ```
 
-- `--start` carries on where the last run ended. It does not start by itself after the
-  computer was restarted, so look at `--status` whenever you work on audiobooks. Always start
-  it without other options, except those written in this document.
+- `--start` carries on where the last run ended. It does not start by itself after the NUC
+  was restarted, so look at `--status` whenever you work on audiobooks. Always start it
+  as written here.
 - `--stop` waits for the sentences being read, up to a few minutes, and loses nothing. Stop it
   only when asked, or when this document says so. Never end its processes by force.
-- It runs at the lowest priority, so the computer can be used meanwhile. The site can be built
-  meanwhile too.
+- Never leave out `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1`: without them every worker grabs
+  all cores, and several workers together are slower than one. 4 workers were the fastest.
+- `nice -n 19` gives it the lowest priority, so the NUC can do other work meanwhile.
 - It reads the shortest books first.
-- New and corrected books are found by themselves. When the text of a chapter is corrected,
-  that chapter is read again, and step 1 then lists its book under `publish again`.
+- New and corrected books must be pushed to `main`. `pull-audio.py` then gives them to the
+  NUC, and the batch reads them after its next start, or when its queue is done. A corrected
+  chapter is read again, comes back with `pull-audio.py`, and step 1 lists its book under
+  `publish again`.
 
 What `--status` can say:
 
@@ -213,21 +231,25 @@ What `--status` can say:
 | `The batch is not running.` | Start it, unless the owner stopped it on purpose. |
 | `FAILED <book>/<chapter>: …` | That chapter failed three times and the batch went on. Stop and start the batch once: that tries it again. If it fails again, stop and report the line. |
 
-The details are in `audio/_batch.log`. Lines with `DONE`, `BOOK_COMPLETE` and `LISTEN` are
-normal.
+The details are in `audio/_batch.log` on the NUC; `pull-audio.py` copies it here as
+`audio/_batch.nuc.log`. Lines with `DONE`, `BOOK_COMPLETE` and `LISTEN` are normal.
 
 ### Read a chapter again
 
-For a chapter that sounds wrong although its text is right:
+For a chapter of a finished book that sounds wrong although its text is right. This is a
+repair, so it is done on this computer, without `--start`:
 
 ```
-.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --stop
-.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --start --redo <book>/<chapter>,<book>/<chapter>
+.venv-tts/Scripts/python.exe scripts/generate-audiobooks.py --books <book> --redo <book>/<chapter>,<book>/<chapter>
 ```
 
-It reads the chapters again when their book's turn comes, and then goes on with the rest.
-Publish the book again afterwards. If it sounds wrong a second time, reading it again does
+It reads only those chapters, in this window, and ends. Publish the book again afterwards.
+`pull-audio.py` does not undo it. If it sounds wrong a second time, reading it again does
 not help: tell the owner which words are wrong.
+
+Do not read `phat-hoc-pho-thong-quyen-3/kinh-dai-bat-nha-toat-yeu` or
+`phat-hoc-pho-thong-quyen-3/phan-chanh-ton` again. Their Heart Sutra mantra was repaired by
+hand on 2026-12-30, and reading them again would undo it.
 
 ## Problems
 
@@ -236,6 +258,9 @@ Messages that begin with `PROBLEM:`, and what to do.
 | Message | What to do |
 | --- | --- |
 | `… is not finished: … chapters have no audio that matches their text` | Leave this book out. The batch will finish it. |
+| `PROBLEM: ssh nuc failed …` | The NUC is off or out of reach. Check that it is on. If it is, stop and report. |
+| `WARN ssh nuc failed …` | The copying went on. Report the line. |
+| `PROBLEM: the copy stopped after …`, `… arrived damaged` | Run `pull-audio.py` again. After three times, stop and report. |
 | `… Check the internet connection, then run the same command again` | Do that. After three times, stop and report. |
 | `There is no such book in the library` | A typing mistake. Copy the name from `status`. |
 | `… was uploaded but cannot be played yet, so it is not on the list` | Wait 5 minutes and publish the book again. If it stays, stop and report. |
@@ -273,6 +298,7 @@ node --test "tests/*.test.ts"
 | `scripts/export-library-text.mjs` | Writes the text of all books to `audio/_text.json`, without a site build |
 | `scripts/audiobook_text.py` | Turns a chapter into the sentences to read; knows whether audio is finished |
 | `scripts/generate-audiobooks.py` | The batch |
+| `scripts/pull-audio.py` | Copies the books the NUC has finished to the computer that publishes |
 | `scripts/publish-audiobooks.py` | Storage, the list, and checks. `setup` made the storage; it is done |
 | `app/data/library-audio.json` | The list: per chapter the version of its files, and its length in seconds |
 | `build/library/narration.ts` | Checks the list and adds it to the books when the site is built |
