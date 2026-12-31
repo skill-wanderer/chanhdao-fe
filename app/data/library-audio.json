@@ -2,6 +2,51 @@
   "7-cau-hoi-ve-phap-mon-tinh-do": {
     "bai-1-7-cau-hoi-ve-phap-mon-tinh-do": {"file": "6dfe5007", "seconds": 506}
   },
+  "bai-van-phat-nguyen-sam-hoi": {
+    "bai-van": {"file": "3bbe42bc", "seconds": 732}
+  },
+  "bat-nha-tam-kinh-giang-giai-tinh-khong": {
+    "tap-1": {"file": "0e714140", "seconds": 1636},
+    "tap-2": {"file": "318a6315", "seconds": 1457},
+    "tap-3": {"file": "5bfe1c58", "seconds": 1364},
+    "tap-4": {"file": "ed0f8d71", "seconds": 1510},
+    "tap-5": {"file": "7e46bbdd", "seconds": 1342},
+    "tap-6": {"file": "55b9175a", "seconds": 1280},
+    "tap-7": {"file": "e7eb85b8", "seconds": 1699}
+  },
+  "bat-nha-tam-kinh-luoc-giang-tuyen-hoa": {
+    "kinh-van-va-giai-thich-de-kinh": {"file": "c849e77b", "seconds": 1942},
+    "biet-giai-van-nghia-1-phan-1": {"file": "fc48108a", "seconds": 1580},
+    "biet-giai-van-nghia-1-phan-2": {"file": "6cd0df30", "seconds": 1800},
+    "biet-giai-van-nghia-2-phan-1": {"file": "cc4ef3c6", "seconds": 1624},
+    "biet-giai-van-nghia-2-phan-2": {"file": "4bf08fbd", "seconds": 1167},
+    "biet-giai-van-nghia-3-phan-1": {"file": "61c0ecdc", "seconds": 2029},
+    "biet-giai-van-nghia-3-phan-2": {"file": "553bc6a1", "seconds": 1527},
+    "biet-giai-van-nghia-4-phan-1": {"file": "fd6009bb", "seconds": 1429},
+    "biet-giai-van-nghia-4-phan-2": {"file": "b6ab519a", "seconds": 1390}
+  },
+  "chu-dai-bi-giang-giai-tuyen-hoa": {
+    "loi-tua-va-than-chu": {"file": "bd67632f", "seconds": 265},
+    "loi-giang-mo-dau-va-cau-1-13": {"file": "16fc8a13", "seconds": 2090},
+    "cau-14-24": {"file": "6a47dc20", "seconds": 1631},
+    "cau-25-37": {"file": "0ab4959d", "seconds": 2082},
+    "cau-38-48": {"file": "043e4238", "seconds": 1415},
+    "cau-49-84": {"file": "6afe90af", "seconds": 1926},
+    "muoi-phap-gioi": {"file": "55d301ae", "seconds": 261},
+    "phap-gioi-cua-phat": {"file": "8f98272d", "seconds": 251},
+    "phap-gioi-cua-bo-tat": {"file": "24168590", "seconds": 474},
+    "phap-gioi-cua-duyen-giac": {"file": "b0478eab", "seconds": 349},
+    "phap-gioi-cua-thanh-van": {"file": "55e8a1cb", "seconds": 646},
+    "phap-gioi-cua-troi": {"file": "4f67212e", "seconds": 470},
+    "phap-gioi-cua-a-tu-la": {"file": "c9b13134", "seconds": 451},
+    "phap-gioi-cua-loai-nguoi": {"file": "dae3a1df", "seconds": 107},
+    "phap-gioi-cua-suc-sinh": {"file": "7abc73c6", "seconds": 273},
+    "phap-gioi-cua-nga-quy": {"file": "7a239331", "seconds": 259},
+    "phap-gioi-cua-dia-nguc": {"file": "ca856d38", "seconds": 145},
+    "thap-gioi-nhat-tam": {"file": "f90bd554", "seconds": 81},
+    "nhu-y-ma-nu": {"file": "9ab77bc7", "seconds": 1420},
+    "ke-hoi-huong-cong-duc": {"file": "bbff554f", "seconds": 25}
+  },
   "dai-the-chi-bo-tat-niem-phat-vien-thong-chuong-luoc-giang": {
     "loi-gioi-thieu": {"file": "0688cc6b", "seconds": 244},
     "de-muc-kinh": {"file": "66d9bcb2", "seconds": 1877},
@@ -114,6 +159,31 @@
     "cong-duc-cua-than-chu-phan-2": {"file": "4673188e", "seconds": 2277},
     "hai-cai-nhan-dien-dao": {"file": "be70937e", "seconds": 1083},
     "muoi-hai-loai-chung-sinh": {"file": "1dd00b27", "seconds": 1176}
+  },
+  "kinh-thu-lang-nghiem-giang-giai-tuyen-hoa-quyen-8": {
+    "khai-kinh": {"file": "fb8307dc", "seconds": 125},
+    "ba-tiem-thu-tu-hanh": {"file": "f4593ffc", "seconds": 2265},
+    "thap-tin-thap-tru-thap-hanh": {"file": "24955579", "seconds": 2307},
+    "tu-thap-hoi-huong-den-dieu-giac": {"file": "49f600bd", "seconds": 1980},
+    "ten-kinh-tinh-va-tuong": {"file": "6bf84180", "seconds": 3255},
+    "muoi-tap-nhan": {"file": "12f27e3e", "seconds": 1457},
+    "sau-giao-bao": {"file": "8a019b5c", "seconds": 2147},
+    "phan-quy-va-phan-thu": {"file": "187750ae", "seconds": 1762},
+    "phan-nguoi-va-phan-than-tien": {"file": "213f9b78", "seconds": 1440},
+    "phan-chu-thien": {"file": "f8c23fd2", "seconds": 847}
+  },
+  "kinh-thu-lang-nghiem-giang-giai-tuyen-hoa-quyen-9": {
+    "khai-kinh": {"file": "5d084c35", "seconds": 123},
+    "loi-gioi-thieu": {"file": "74369599", "seconds": 155},
+    "nhung-ma-su-nho-nhiem-khi-tu-chi-quan": {"file": "75df0662", "seconds": 2444},
+    "sac-am-canh-gioi-1-6": {"file": "684b7cf2", "seconds": 1623},
+    "sac-am-canh-gioi-7-10": {"file": "5dc425e4", "seconds": 867},
+    "tho-am-canh-gioi-1-5": {"file": "750f79ae", "seconds": 2102},
+    "tho-am-canh-gioi-6-10": {"file": "012647fe", "seconds": 1752},
+    "tuong-am-thien-xao-va-du-lich": {"file": "7b68809b", "seconds": 1669},
+    "tuong-am-khe-hop-hieu-biet-tham-cam": {"file": "8e27a665", "seconds": 1723},
+    "tuong-am-tinh-lang-tuc-mang-than-luc": {"file": "de70966b", "seconds": 1901},
+    "tuong-am-rong-khong-song-lau-va-loi-ran": {"file": "fc49fbff", "seconds": 2208}
   },
   "kinh-vo-luong-tho": {
     "bai-1-loi-can-bach": {"file": "691b427a", "seconds": 161},
@@ -316,6 +386,26 @@
     "phan-chanh-ton": {"file": "920227fc", "seconds": 2188},
     "phu-luc-mot-su-nghiep-cua-doi-toi": {"file": "7e08a106", "seconds": 1645}
   },
+  "phat-hoc-pho-thong-quyen-4": {
+    "loi-tua": {"file": "128b1825", "seconds": 183},
+    "chon-duong-tu": {"file": "feedba6d", "seconds": 2457},
+    "luat-tong": {"file": "9bc01574", "seconds": 1481},
+    "tinh-do-tong": {"file": "79b6bd72", "seconds": 1559},
+    "phu-hai-phuong-phap-niem-phat": {"file": "bac07bec", "seconds": 881},
+    "thien-tong-quyen-nhut": {"file": "94a3b31b", "seconds": 4592},
+    "thien-tong-quyen-nhi": {"file": "0bcb0aef", "seconds": 6467},
+    "duy-thuc-tong": {"file": "7aefbefc", "seconds": 2620},
+    "mat-tong": {"file": "9d744741", "seconds": 934},
+    "nghi-thuc-tri-ngu-bo-chu": {"file": "0c092db8", "seconds": 651},
+    "thien-thai-tong": {"file": "e397837a", "seconds": 1661},
+    "hoa-nghiem-tong": {"file": "6a56c34c", "seconds": 1461},
+    "tam-luan-tong": {"file": "6edf0311", "seconds": 1188},
+    "cau-xa-tong": {"file": "79a2f112", "seconds": 1161},
+    "thanh-that-tong": {"file": "f3c5ab5d", "seconds": 1301},
+    "con-duong-tu-cua-bac-dai-thua-bo-tat": {"file": "e8631f76", "seconds": 3185},
+    "con-duong-tu-cua-nam-thua": {"file": "e407dae1", "seconds": 3086},
+    "phan-tong-ket": {"file": "ec33d5f1", "seconds": 314}
+  },
   "que-huong-cuc-lac": {
     "1-vi-sao-can-phai-niem-phat": {"file": "bc2591f2", "seconds": 328},
     "2-chan-that-niem-phat": {"file": "eb8cb433", "seconds": 437},
@@ -334,5 +424,25 @@
   "tinh-nghiep-tam-phuoc": {
     "tap-1": {"file": "9963fefb", "seconds": 3595},
     "tap-2": {"file": "270962c2", "seconds": 4954}
+  },
+  "tinh-tong-nhap-mon": {
+    "mo-dau": {"file": "b5d9f850", "seconds": 32},
+    "phan-a": {"file": "58567e79", "seconds": 611},
+    "phan-b": {"file": "3f69d31e", "seconds": 1979},
+    "phan-c": {"file": "204867a8", "seconds": 1050},
+    "phan-d": {"file": "1676b29c", "seconds": 858},
+    "phan-e": {"file": "42a358d0", "seconds": 775},
+    "phan-f": {"file": "4be10d8b", "seconds": 548},
+    "phan-g": {"file": "ee5084d0", "seconds": 194},
+    "phan-h": {"file": "68baab06", "seconds": 807},
+    "phan-i": {"file": "e1d1d565", "seconds": 228},
+    "phan-j": {"file": "4cfd0dbb", "seconds": 778},
+    "phu-luc": {"file": "bb3c67ca", "seconds": 220}
+  },
+  "tuyen-chon-hoc-phat-van-dap": {
+    "phan-1": {"file": "40f343fc", "seconds": 4422},
+    "phan-2": {"file": "d381d4df", "seconds": 4191},
+    "phan-3": {"file": "f42bfc59", "seconds": 3740},
+    "phan-4": {"file": "e5e35507", "seconds": 3503}
   }
 }
