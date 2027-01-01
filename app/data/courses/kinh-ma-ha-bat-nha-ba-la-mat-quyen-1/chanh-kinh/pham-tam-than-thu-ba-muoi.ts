@@ -1,0 +1,33 @@
+export default {
+  slug: 'pham-tam-than-thu-ba-muoi',
+  title: 'Phẩm Tam Thán – Thứ Ba Mươi',
+  content: `
+<p>Bấy giờ chư Thiên Vương và chư Thiên, chư Phạm Vương và chư Phạm Thiên, chư Thần Tiên và chư Thiên nữ đồng thời ba phen ca ngợi rằng:</p>
+<p>Hay thay! Hay thay! Pháp của Đại đức Tu Bồ Đề tuyên thuyết đều do ân lực nhơn duyên của đức Phật xuất thế ban bố giáo pháp nầy. Nếu có đại Bồ tát nào thực hành Bát nhã ba la mật nầy mà chẳng xa rời, thì chúng tôi xem vị đó như đức Phật. Tại sao vậy? Vì trong Bát nhã ba la mật nầy dầu không có pháp nào được có, từ sắc đến Nhứt thiết chủng trí; nhưng có giáo pháp Tam thừa, tức là Thanh văn thừa, Bích chi Phật thừa và Phật thừa.</p>
+<p>Đức Phật nói:</p>
+<p>Đúng như vậy. Nầy chư Thiên Tử! Như lời của các Ngài nói: Trong Bát nhã ba la mật nầy dầu không có pháp nào được có, từ sắc đến Nhứt thiết chủng trí, nhưng có giáo pháp Tam thừa: Thanh văn thừa, Bích Chi Phật thừa và Phật thừa.</p>
+<p>Nầy chư Thiên Tử! Nếu có đại Bồ tát thực hành Bát nhã ba la mật nầy mà chẳng xa rời, thì nên xem như đức Phật, vì vô sở đắc vậy. Tại sao vậy? Trong Bát nhã ba la mật nói rộng về giáo pháp Tam thừa: Thanh văn thừa, Bích chi Phật thừa và Phật thừa. Trong Đàn na ba la mật, Phật bất khả đắc. Rời Đàn na ba la mật, Phật cũng bất khả đắc. Nhẫn đến trong Nhứt thiết chủng trí, Phật bất khả đắc. Rời Nhứt thiết chủng trí, Phật cũng bất khả đắc.</p>
+<p>Nầy chư Thiên Tử! Đại Bồ tát nếu có thể học tất cả pháp nầy, từ Đàn na ba la mật đến Nhứt thiết chủng trí, vì cớ sự trên đây nên xem vị ấy như đức Phật.</p>
+<p>Nầy chư Thiên Tử! Thuở xưa, thời kỳ Phật Nhiên Đăng, nơi đầu ngã tư đường trong thành Hoa Nghiêm, ta được thấy Phật và nghe pháp, liền chẳng rời công hạnh Đàn na ba la mật nhẫn đến chẳng rời công hạnh Bát nhã ba la mật; chẳng rời nội không đến vô pháp hữu pháp không; chẳng rời tứ niệm xứ đến bát Thánh đạo phần; chẳng rời tứ thiền, tứ vô lượng tâm, tứ vô sắc định; chẳng rời tất cả tam muội môn, tất cả đà la ni môn; chẳng rời tứ vô sở úy, thập lực, tứ vô ngại trí, thập bát bất cộng pháp; chẳng rời đại từ đại bi và vô lượng Phật pháp khác, vì vô sở đắc vậy. Bấy giờ đức Phật Nhiên Đăng thọ ký cho Ta, qua khỏi một a tăng kỳ kiếp vị lai, sẽ thành Phật hiệu là Thích Ca Mâu Ni Như Lai, Ứng Cúng, Chánh Đẳng Chánh Giác, Minh Hạnh Túc, Thiện Thệ, Thế Gian Giải, Vô Thượng Sĩ, Điều Ngự Trượng Phu, Thiên Nhơn Sư, Phật, Thế Tôn.</p>
+<p>Chư Thiên Tử thưa: “Bạch đức Thế Tôn! Rất là hy hữu, Bát nhã ba la mật nầy có thể làm cho chư đại Bồ tát được Nhứt thiết trí, vì nơi sắc đến Nhứt thiết chủng trí chẳng thủ chẳng xả vậy”.</p>
+<p>Bấy giờ đức Phật nhìn khắp hội chúng: Chư Tỳ kheo, Tỳ kheo ni, Ưu bà tắc, Ưu bà di, chư đại Bồ tát, chư Thiên vương, chư Phạm vương và chư Thiên tử, Thiên nữ. Nhìn khắp hội chúng xong, đức Phật nói với Thiên Đế Thích Đề Hoàn Nhơn:</p>
+<p>Nầy Kiều Thi Ca! Hoặc đại Bồ tát, hoặc hàng tứ chúng, hoặc chư Thiên tử Thiên nữ, nếu ai nghe thọ trì đọc tụng thân cận giảng thuyết chánh ức niệm Bát nhã ba la mật nầy chẳng rời tâm Nhứt thiết trí, thì các loài ma chẳng phá hoại được. Tại sao vậy? Vì thiện nam thiện nữ nầy biết rõ chắc sắc Không nhẫn đến Nhứt thiết chủng trí Không. Không chẳng thể phá hoại Không, vô tướng chẳng thể phá hoại vô tướng, vô tác chẳng thể phá hoại vô tác. Tại sao vậy? Vì các pháp nầy tự tánh tự tướng bất khả đắc nên không có sự gì phá hoại được thì đâu có ai chịu lấy não hại.</p>
+<p>Lại nầy Kiều Thi Ca! Thiện nam và thiện nữ nầy, hàng Nhơn, Phi nhơn không thể hại được. Tại sao vậy? Vì thiện nam và thiện nữ nầy, ở trong tất cả chúng sanh khéo tu tâm từ bi hỷ xả, vì vô sở đắc vậy.</p>
+<p>Lại nầy Kiều Thi Ca! Thiện nam và thiện nữ nầy trọn không bị hoạnh tử. Tại sao vậy? Vì thiện nam và thiện nữ nầy thực hành Đàn na ba la mật, với tất cả chúng sanh đều dùng tâm bình đẳng mà cung cấp vậy.</p>
+<p>Lại nầy Kiều Thi Ca! Trong Đại thiên thế giới, chư Thiên vương, chư Phạm vương và chư Thiên tử, chư Thiên nữ, có ai phát tâm Vô thượng Bồ đề mà chưa nghe Bát nhã ba la mật nầy và chưa thọ trì thân cận, thì vị Trời ấy nay đây phải nghe thọ trì thân cận đọc tụng chánh ức niệm chẳng rời tâm Nhứt thiết trí.</p>
+<p>Lại nầy Kiều Thi Ca! Các thiện nam và thiện nữ nghe Bát nhã ba la mật nầy rồi thọ trì thân cận đọc tụng chánh ức niệm chẳng rời tâm Nhứt thiết trí, thì hoặc ở nhà vắng, hoặc ở núi rừng, hoặc ở chỗ đông người trọn không có sự kinh sợ. Tại sao vậy? Vì các thiện nam và thiện nữ nầy biết rõ nội Không, biết rõ ngoại không, nhẫn đến biết rõ vô pháp hữu pháp Không, vì vô sở đắc vậy.</p>
+<p>Chư Thiên Tử thưa:</p>
+<p>Bạch đức Thế Tôn! Các thiện nam và thiện nữ có thể thọ trì Bát nhã ba la mật và thân cận đọc tụng chánh ức niệm chẳng rời tâm Nhứt thiết trí, thì chư Thiên chúng tôi phải thường thủ hộ người đó. Tại sao vậy?</p>
+<p>Bạch đức Thế Tôn! Vì do đại Bồ tát nhơn duyên nên dứt được ba ác đạo, dứt được sự nghèo cùng của trời người, dứt được những tai hoạn tật bịnh đói khát.</p>
+<p>Vì do đại Bồ tát nhơn duyên nên có mười nghiệp đạo lành xuất hiện thế gian và cũng xuất hiện tứ thiền đến Nhứt thiết chủng trí.</p>
+<p>Vì do đại Bồ tát nhơn duyên nên thế gian bèn có những nhà đại tộc, những dòng tôn quý và Chuyển Luân Thánh Vương cùng chư Thiên từ Tứ Vương Thiên đến Sắc Cứu Cánh Thiên.</p>
+<p>Vì do đại Bồ tát nhơn duyên nên có quả xuất thế Tu đà hoàn đến Bích chi Phật đạo.</p>
+<p>Vì do đại Bồ tát nhơn duyên nên có thành tựu chúng sanh tịnh Phật quốc độ mà có chư Phật xuất hiện thế gian, mà có chuyển pháp luân, mà biết có Phật bảo Pháp bảo và Tỳ kheo Tăng bảo.</p>
+<p>Bạch đức Thế Tôn! Do nhơn duyên trên đây nên tất cả thế gian chư Thiên và mọi người cùng A tu la phải thủ hộ đại Bồ tát nầy.</p>
+<p>Đức Phật nói:</p>
+<p>Đúng như vậy! Nầy chư Thiên Tử! Do đại Bồ tát nhơn duyên mà dứt ba ác đạo nhẫn đến có Tam Bảo xuất hiện thế gian. Vì thế nên chư Thiên và mọi người cùng A tu la phải thường thủ hộ cúng dường cung kính tôn trọng tán thán đại Bồ tát nầy. Nầy chư Thiên Tử! Cúng dường kính trọng đại Bồ tát nầy thì là cúng dường đức Phật.</p>
+<p>Nầy chư Thiên Tử! Ví như trong cõi Đại thiên, hàng Thanh văn và Bích chi Phật đông nhiều như rừng rậm lúa mè tre lau, có thiện nam thiện nữ cúng dường kính trọng khắp tất cả cũng không bằng phước đức cúng dường kính trọng bực đại Bồ tát sơ phát tâm chẳng rời sáu ba la mật.</p>
+<p>Tại sao vậy? Vì chẳng do nơi Thanh văn và Bích chi Phật nhơn duyên nên có đại Bồ tát và chư Phật xuất thế. Mà do đại Bồ tát nhơn duyên nên có Thanh văn và Bích chi Phật cùng chư Phật xuất hiện thế gian.</p>
+<p>Vì thế nên, nầy Kiều Thi Ca! Tất cả thế gian chư Thiên và mọi người cùng A tu la phải thường thủ hộ cúng dường cung kính, tôn trọng tán thán đại Bồ tát nầy”.</p>
+`,
+}

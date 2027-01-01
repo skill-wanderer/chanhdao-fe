@@ -1,0 +1,15 @@
+export default {
+  slug: '45-gioi-khong-giao-hoa-chung-sanh',
+  title: '45. Giới Không Giáo Hóa Chúng Sanh',
+  content: `
+<p><strong>Nếu là Phật tử nên có lòng đại bi, khi vào trong tất cả thành ấp, thấy những loài chúng sanh phải sướng lên rằng: “Các ngươi nên thọ tam quy và thập giới…”. Nếu gặp trâu, bò, chó, ngựa, heo, dê v.v… nên tâm nghĩ miệng nói: “Các ngươi là súc sanh nên phát Bồ đề tâm”. Khi Phật tử đến núi rừng, sông ngòi, cùng tất cả chỗ, đều làm cho hết thảy chúng sanh phát Bồ đề tâm.</strong></p>
+<p><strong>Nếu Phật tử không phát tâm giáo hóa chúng sanh thời phạm Khinh cấu tội.</strong></p>
+<p>Người mà thọ giới Bồ tát rồi, là phải thực hành hạnh Bồ tát, phải có tâm nguyện giáo hóa chúng sanh khiến cho được tăng trưởng tâm lành, phát Bồ đề tâm và đồng thành Phật. Nếu không có tâm niệm như vậy, tức là phạm nơi điều giới 45 nầy.</p>
+<p>Chẳng những đối với người mà đối với tất cả loài nhỏ như ong, như kiến, như rệp, như muỗi chẳng hạn, đều phải có tâm chú nguyện cho nó được tăng trưởng thiện căn, dần dần gặp Phật pháp tu hành rồi đều thành Phật cả. Phải có cái tâm đó mới gọi là người phát Bồ đề tâm và có cái nguyện Bồ tát độ sanh.</p>
+<p>Có nhiều khi mình nghĩ rằng nếu với người thì phải rồi nhưng mà với loài thú hay là những loài khác như kiến, mối hay ong, những bướm cho đến những rệp, muỗi chẳng hạn, thì dầu mình có biểu nó phát Bồ đề tâm hay là nguyện cho nó gặp được chánh pháp để siêu thoát đi chăng nữa, thì làm gì mà được kết quả?</p>
+<p>Phải biết rằng tất cả đều do tâm tạo. Do đó trong đây đức Phật mới có dặn tâm nghĩ miệng nói, chớ nếu miệng nói mà tâm không tha thiết với vấn đề đó thì việc không thành. Nhưng nếu miệng nói mà tâm tha thiết với việc đó thì, dầu nó không hiểu được tiếng nhưng do nơi tâm nghiệp lực có ảnh hưởng lớn cũng có thể chuyển phần nào nghiệp chướng của loài đó, làm cho nó được lợi ích theo tâm niệm của mình muốn. Đã có nhiều vị thực hành việc nầy rồi. Thời kỳ Phật còn tại thế, tại một thành nọ, Phật không thể giáo hóa dân chúng trong thành đó, Phật sai ngài Mục Kiền Liên đến thì dân chúng trong thành đều vui vẻ theo Phật pháp hết.</p>
+<p>Các vị đại đệ tử bạch Phật nhơn duyên gì mà Phật độ không được, mà ngài Mục Kiền Liên tới đó không tổn hơi sức gì mà cả thành đều theo Phật pháp? Thì Phật mới nói đời trước, Mục Kiền Liên là một ông tiều đi đốn củi, chặt cây động đến ổ ong bay túa xua ra, nó rượt đánh thì ông tiều đó vừa chạy vừa la: “Về sau nầy ta tu hành đắc đạo, ta quyết sẽ độ cho các ngươi cũng được giải thoát”.</p>
+<p>Do nhơn duyên đó, nên có hiện tại bây giờ dân chúng trong thành đó là những con ong, bầy ong hồi xưa đó. Còn Mục Kiền Liên là ông tiều, như thế cho ta thấy ông tiều, là một Phật tử mà việc làm của ông là gặp bất cứ loài nào đều có tâm nguyện muốn độ thoát hết thảy. Nó đã thuần như vậy rồi nên lúc bị ong đuổi đánh cũng không nghĩ đến việc mình đau đớn, chỉ có thuần một tâm niệm độ thoát cho nó mà thôi, như thế mà ảnh hưởng lớn đến bầy ong và nhờ nơi tâm nghiệp lực của ông tiều, nên nó trở lại làm người.</p>
+<p>Rồi cũng do tâm nghiệp lực đó, nên mới có ra nhơn duyên ngài Mục Kiền Liên độ hết đều thành.</p>
+`,
+}

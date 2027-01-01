@@ -1,0 +1,51 @@
+export default {
+  slug: 'pham-than-thong-chung-thuyet-thu-chin',
+  title: 'Phẩm Thần Thông Chứng Thuyết Thứ Chín',
+  content: `
+<p>Bấy giờ, Thiện Trụ Ý Thiên tử lại bạch Văn Thù Sư lợi Bồ tát:</p>
+<p>Bạch Đại sĩ! Trước kia tôi có nghe nói Như huyễn tam muội, xin Ngài thương hiển bày chánh thọ ấy.</p>
+<p>Văn Thù Sư Lợi Bồ tát nói:</p>
+<p>Nầy Thiên tử! Ngài muốn thấy nghe cảnh giới thậm thâm của Như huyễn tam muội ư!</p>
+<p>- Bạch Đại sĩ! Tôi thành tâm muốn thấy.</p>
+<p>Văn Thù Sư Lợi Bồ tát theo lời thỉnh cầu mà nhập Như huyễn tam muội. Liền đó mười phương hằng sa Phật độ tất cả cảnh giới tự nhiên hiện ra. Thiện Trụ Ý Thiên tử thấy phương Đông hằng sa Phật độ, trong ấy có nhiều sự việc: hoặc thấy chúng Tỳ kheo xưng dương tuyên nói kinh điển như vậy, hoặc thấy cảnh tượng chúng Tỳ kheo ni, cảnh tượng Ưu bà tắc, Ưu bà di. Hoặc thấy Đại Phạm Thiên vương, Thiên Đế Thích, Tứ Thiên Đại vương. Hoặc thấy nhơn gian Chuyển Luân Thánh Vương, hoặc thấy chư Thiên, Long, Dạ xoa, Càn thát bà, A tu la, Ca lâu la, Khẩn na la, Ma hầu la già. Hoặc thấy tất cả điểu thú hình mạo đẹp xấu đều được thuyết pháp. Như phương Đông, tất cả mười phương hằng sa Phật độ tất cả sự nghiệp cũng đồng hiển hiện, đều là sức oai thần của Văn Thù Sư lợi Bồ tát.</p>
+<p>Được thấy cảnh giới mười phương Phật độ như vậy, Thiện Trụ Ý Thiên tử vui mừng hớn hở chẳng tự kềm giữ được. Bấy giờ Văn Thù Sư Lợi Bồ tát từ tam muội dậy. Thiện Trụ ý Thiên tử nhứt tâm kính ngưỡng bạch Văn Thù Sư Lợi Bồ tát rằng:</p>
+<p>Bạch Đại sĩ! Vừa rồi thấy cảnh giới của vô lượng Phật độ mười phương, Phật sự sai khác mà đều diễn nói kinh điển thậm thâm như đây cả.</p>
+<p>Văn Thù Sư Lợi Bồ tát hỏi:</p>
+<p>Nầy Thiên tử! Vừa rồi Ngài thấy tất cả cảnh giới mười phương Phật độ có thể gọi là thật chăng?</p>
+<p>Thiện Trụ Ý Thiên tử nói:</p>
+<p>Bạch Đại sĩ! Chẳng thật, tất cả đều hư giả. Tại sao? Vì tất cả các pháp vốn không có sanh, đồng như huyễn hóa khi dối thế gian. Tất cả các pháp chuyển biến đổi dời không thường còn, đều là hư vọng hiện lên, gạn cùng thật thể của nó thì trọn chẳng có được, nó vốn là chẳng tác chẳng sanh, chẳng khởi chẳng diệt.</p>
+<p>Văn Thù Sư Lợi Bồ tát khen Thiện Trụ Ý Thiên tử:</p>
+<p>Lành thay, lành thay, nầy Thiên tử! Đúng như lời Ngài nói.</p>
+<p>Lúc ấy trong đại hội có năm trăm Bồ tát đã được tứ thiền thành tựu ngũ thần thông, chư Bồ tát nầy y nơi thiền nhập xuất dầu chưa được pháp nhẫn nhưng không phỉ báng. Do túc mạng thông, chư Bồ tát nầy tự thấy đời trước mình tạo nghiệp ác: hoặc giết cha giết mẹ A la hán, hoặc hủy phá Phật tự, phá Phật tháp, phá Tăng. Các ngài thấy rõ ác nghiệp trước của mình như vậy rất lo lắng ăn năn, nơi pháp thậm thâm chẳng chứng nhập được. Vì nặng lòng phân biệt, chẳng quên tội ác trước nên chẳng thể được thâm pháp nhẫn.</p>
+<p>Vì muốn diệt trừ tâm phân biệt của năm trăm Bồ tát ấy, đức Thế Tôn dùng oai thần cảnh giác Văn Thù Sư Lợi Bồ tát. Thừa oai thần của Phật, Văn Thù Sư Lợi Bồ tát đứng dậy trịch y vai hữu tay cầm gươm bén tiến đến trước Phật muốn làm sự nghịch hại. Đức Thế Tôn vội bảo Văn Thù Sư Lợi Bồ tát:</p>
+<p>Ông dừng lại, dừng lại! Chẳng nên tạo nghịch, chớ được hại Ta. Ta chắc bị hại là điều lành bị hại. Tại sao? Vì Văn Thù Sư Lợi từ nào tới giờ không ngã, không nhơn, không trượng phu, chỉ là nội tâm thấy có ngã nhơn, lúc nội tâm khởi lên thì ông ấy đã là hại Ta rồi, liền gọi đó là hại vậy.</p>
+<p>Nghe đức Phật nói xong, năm trăm Bồ tát đều suy nghĩ rằng: Tất cả các pháp đều như huyễn hóa, trong ấy không có ngã, nhơn, chúng sanh, thọ mạng, không có trượng phu, không ma-nô-xà, không ma-na-bà, không cha mẹ A la hán, không Phật Pháp Tăng, không có nghịch không người tạo nghịch, há lại có đọa nghịch. Tại sao? Vì nay đây Văn Thù Sư Lợi Bồ tát thông minh thành đạt trí huệ siêu luân? Chư Phật khen ngợi Ngài đã được pháp nhẫn vô ngại thậm thâm, Ngài đã từng cúng dường vô lượng trăm ngàn ức na do tha chư Phật Thế Tôn, nơi Phật pháp Ngài khéo biết rành rẽ, Ngài hay nói pháp chơn thật như vậy, đối với chư Phật Như Lai Ngài hết lòng cung kính mà nay Ngài bỗng cầm gươm muốn bức hại đức Như Lai. Đức Phật vội bảo: Đứng lại đứng lại, Văn Thù Sư Lợi ông chớ hại Ta, nếu quyết hại đó thì phải hại lành. Tại sao? Vì trong ấy nếu có một pháp hòa hiệp tập tụ quyết định thành tựu được gọi là Phật, là Pháp, là Tăng, là cha mẹ, là A la hán chắc chắn có thể nắm lấy được thì chẳng nên diệt tận, nhưng nay đây tất cả các pháp không thể tánh, không chơn thật, hư vọng điên đảo, chẳng phải có, là Không, như huyễn hóa, vì thế nên trong ấy không người mắc tội, không tội bị mắc, ai là người giết mà lại thọ tội khổ. Quan sát biết rõ như vậy rồi, năm trăm Bồ tát liền được Vô sanh pháp nhẫn, tất cả đều vui mừng hớn hở thăng lên hư không cao bằng bảy cây đa la nói kệ tán thán:</p>
+<p>Các pháp như huyễn hóa<br>Đều do phân biệt khởi<br>Trong ấy vô sở hữu<br>Tất cả pháp đều Không.<br>Điên đảo hư vọng tưởng<br>Ngu si lòng chấp ngã<br>Nhớ tội xưa của tôi<br>Quá ác trong ác nghiệp.<br>Quá khứ tạo đại nghịch<br>Giết cha mẹ, Thánh nhơn,<br>Phá tháp chùa, phá Tăng<br>Đó là cực ác nghịch.<br>Do ác nghiệp trước ấy<br>Tôi sẽ thọ khổ lớn<br>Chúng tôi ngập lưới nghi<br>Nghe pháp trừ nghi hối.<br>Thế Tôn nhổ tên độc<br>Phá tan lòng tôi nghi<br>Tôi giác ngộ pháp giới<br>Tội ác vô sở hữu.<br>Chư Phật phương tiện khéo<br>Giỏi biết ý chúng tôi<br>Phương tiện độ chúng sanh<br>Giải trừ lưới nghi họ.<br>Chỗ nào có chư Phật,<br>Pháp, Tăng cũng đều không<br>Cha mẹ vốn tự không<br>A la hán Không tịch.<br>Chỗ ấy không có giết<br>Sao lại có nghiệp quả<br>Như huyễn không có sanh<br>Các pháp tánh như vậy.<br>Người Đại trí Văn Thù<br>Sâu đạt cội nguồn pháp<br>Tự tay cầm gươm bén<br>Đến bức hại thân Phật.<br>Như gươm Phật cũng vậy<br>Nhứt tướng không có hai<br>Vô tướng cũng vô sanh<br>Trong ấy sao lại giết.</p>
+<p>Lúc nói pháp môn vi diệu cầm kiếm ấy, mười phương hằng sa Phật độ chấn động sáu cách, chư Phật mười phương lúc ấy hiện tiền thuyết pháp, thị giả của chư Phật tác lễ bạch Phật mình rằng: Bạch đức Thế Tôn! Nay do thần thông oai đức của ai mà cả đại địa chấn động sáu cách?</p>
+<p>Chư Phật mười phương đều nói với thị giả mình rằng:</p>
+<p>Nầy thiện nam tử! Nay có thế giới tên Ta Bà, nơi ấy có Phật hiệu Thích Ca Mâu Ni Như Lai Ứng Đẳng Chánh Giác hiện tại thuyết pháp, có một thượng thủ Bồ tát Ma ha tát tên Văn Thù Sư Lợi đã lâu chẳng thối chuyển Vô thượng Bồ đề, vì muốn phá hoại tâm chấp trước của hàng tân học Bồ tát nên Ngài cầm gươm bén chạy đến trước Phật Thích Ca Mâu Ni hiển phát pháp môn thậm thâm, do đó mà đại địa mười phương đều chấn động như vậy. Chư Phật mười phương nhơn gươm trí huệ ấy mà nói pháp thậm thâm khiến vô lượng vô biên a tăng kỳ chúng sanh được pháp nhãn thanh tịnh, tâm được giải thoát, chứng thâm pháp nhẫn an trụ Bồ đề.</p>
+<p>Lúc đức Thế Tôn kiến lập đại thần biến ấy, Phật dùng sức phương tiện khiến hàng tân học thiện căn kém ít, chưa rời phân biệt còn thủ tướng đều chẳng thấy sự việc cầm gươm bén cũng chẳng nghe lời thuyết pháp ấy.</p>
+<p>Tôn giả Xá Lợi Phất bạch Văn Thù Sư Lợi Bồ tát:</p>
+<p>Bạch Đại sĩ! Nay Ngài tạo ác nghiệp cực trọng muốn hại đấng Thiên Nhơn Đại Sư, nghiệp ấy nếu thục Ngài sẽ thọ tội nơi nào?</p>
+<p>Văn Thù Sư Lợi Bồ tát nói:</p>
+<p>Nầy Tôn giả! Như lời Ngài nói, nay tôi chỉ có thể tạo ác nghiệp cực trọng như vậy, mà thật tôi chẳng biết ở chỗ nào thọ tội. Nhưng, nầy Tôn giả, như chỗ tôi thấy thì sẽ như hóa nhơn lúc huyễn nghiệp thục tôi thọ tội như vậy. Tại sao? Vì hóa nhơn ấy không có tâm phân biệt, không có niệm tưởng, vì tất cả pháp đều là huyễn hóa vậy. Lại nầy Tôn giả Xá Lợi Phất! Nay tôi hỏi Ngài, tùy ý Ngài đáp:</p>
+<p>- Nầy Tôn giả, thật thấy gươm bén chăng?</p>
+<p>- Bạch Đại sĩ! Không.</p>
+<p>- Nầy Tôn giả! Lại quyết định thấy ác nghiệp ấy có thể được chăng?</p>
+<p>- Bạch Đại sĩ! Không.</p>
+<p>- Nầy Tôn giả! Lại quyết định thấy kia thọ quả báo chăng?</p>
+<p>- Bạch Đại sĩ! Không.</p>
+<p>- Đúng vậy. Nầy Tôn giả! Gươm ấy đã không có, lại không có nghiệp báo, ai tạo nghiệp ấy, ai là kẻ thọ báo, mà Tôn giả lại hỏi tôi chỗ thọ báo?</p>
+<p>- Bạch Đại sĩ! Do nghĩa gì mà Ngài lại nói lời ấy?</p>
+<p>- Nầy Tôn giả! Theo như chỗ thấy của tôi thì thật không có pháp là nghiệp báo thục. Tại sao? Vì tất cả pháp không nghiệp, không báo, không có nghiệp báo thục vậy.</p>
+<p>Bấy giờ chư đại Bồ tát từ mười phương thế giới đến dự hội đồng cầu thỉnh đức Phật rằng:</p>
+<p>Ngưỡng mong đức Thế Tôn dùng sức oai đức khiến Văn Thù Sư Lợi đến mười phương Phật độ diễn nói pháp thậm thâm ấy làm cho các chúng sanh kia đều được thấy nghe như chúng tôi đã được thấy được nghe.</p>
+<p>Văn Thù Sư Lợi Bồ tát nói với chư Bồ tát rằng:</p>
+<p>Nay các Ngài nên nhứt tâm quan sát thế giới của mình.</p>
+<p>Chư đại Bồ tát nghe lời Văn Thù Sư Lợi Bồ tát đều quan sát thế giới của mình, đều thấy Văn Thù Sư Lợi Bồ tát đang ở trước Phật mình vì đại chúng mà diễn nói pháp thậm thâm ấy, cũng đều thấy có Thiện Trụ Ý Thiên tử hỏi về pháp môn ấy, cũng thấy mười phương chư đại Bồ tát đồng vân tập cùng với số đông chư Thiên tử và cũng đều thấy Phật độ mình thanh tịnh trang nghiêm vi diệu như đây không khác.</p>
+<p>Quan sát thấy như vậy, chư đại Bồ tát sanh lòng thù đặc chưa từng có đồng thanh khen rằng:</p>
+<p>Rất lạ rất lạ! Nay ngài Văn Thù Sư Lợi đạo đức nguy nguy, ở an bất động tại thế giới Ta Bà nầy mà có thể hiện thân khắp tại trước chư Phật mười phương.</p>
+<p>Văn Thù Sư Lợi Bồ tát nói với chư Bồ tát:</p>
+<p>Nay các Ngài nên lắng nghe đây, như nhà ảo thuật đã học tập giỏi rồi chẳng rời chỗ mình ngồi mà hay ảo thuật ra các thứ hình sắc. Cũng vậy, đại Bồ tát đã hay học giỏi pháp như huyễn Bát nhã ba la mật rồi liền ở trong các pháp như huyễn, nơi những Phật độ mười phương tùy ý hiện các hình tượng để làm Phật sự. Tại sao? Vì tất cả các pháp đều như huyễn hóa, do đó mà chỗ làm đều theo như ý muốn. Như vầng nhựt nguyệt kia ở hư không chẳng hề xuống vào trong các đồ vật mà ánh sáng của nó chiếu khắp mọi nơi. Cũng vậy, Bồ tát, an trụ bất động mà tùy tâm hiện thân khắp trước chư Phật mười phương hoặc hiện các thân Thanh văn, Duyên giác, hoặc hiện các tượng Phạm vương, Đế Thích, hoặc hiện các sự Tứ Thiên Đại vương, Chuyển Luân Thánh Vương, hoặc hiện quốc chủ đại thần chánh hóa, nhẫn đến hoặc hiện tất cả ác đạo chúng sanh các hình các loại đều tùy ý, nhưng cũng không hề có ý tưởng hưng tác.</p>
+`,
+}

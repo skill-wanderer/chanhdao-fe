@@ -1,0 +1,37 @@
+export default {
+  slug: 'pham-ma-sau-thu-sau-muoi-hai',
+  title: 'Phẩm Ma Sầu – Thứ Sáu Mươi Hai',
+  content: `
+<p>Khi đó Thích Đề Hoàn thưa:</p>
+<p>Bạch đức Thế Tôn! Bát nhã ba la mật nầy rất sâu khó thấy, không có nhớ tưởng, phân biệt, vì là rốt ráo ly vậy. Bạch đức Thế Tôn! Chúng sanh nào nghe Bát nhã ba la mật nầy mà có thể thọ trì, đọc tụng, giảng thuyết, chánh ức niệm, gần gũi, thực hành đúng như lời, nhẫn đến lúc được Vô thượng Bồ đề chẳng xen tạp tâm và tâm sở khác, phải biết là chẳng từ nơi công đức nhỏ.</p>
+<p>Đức Phật dạy:</p>
+<p>Đúng như vậy. Nầy Kiều Thi Ca! Người nghe Bát nhã ba la mật nầy nhẫn đến chẳng xen tạp các tâm, tâm sở khác, chẳng phải từ nơi công đức nhỏ mà được như vậy.</p>
+<p>Nầy Kiều Thi Ca! Theo ý ngươi thế nào? Nếu chúng sanh trong Diêm Phù Đề thành tựu thập thiện đạo, thành tựu tứ thiền, tứ vô lượng tâm, tứ vô sắc định. Lại có thiện nam, thiện nữ thọ trì Bát nhã ba la mật đọc tụng, gần gũi, chánh ức niệm, thực hành đúng như lời. Thiện nam, thiện nữ nầy hơn hẳn chúng sanh kia trăm ngàn muôn ức lần, nhẫn đến toán số ví dụ đều chẳng bằng được.</p>
+<p>Bấy giờ có một Tỳ kheo nói với Thích Đề Hoàn Nhơn: “Thiện nam, thiện nữ hành Bát nhã ba la mật đó, công đức hơn Ngài”.</p>
+<p>Thích Đề Hoàn Nhơn nói:</p>
+<p>Thiện nam, thiện nữ đó chỉ một phen phát tâm còn hơn tôi, huống là nghe Bát nhã ba la mật nầy thọ trì, đọc tụng, chánh ức niệm, thực hành đúng như lời. Thiện nam, thiện nữ đó chẳng phải chỉ hơn tôi mà cũng hơn tất cả chư Thiên, Nhơn, A tu la ở thế gian. Chẳng phải chỉ hơn tất cả chư Thiên, Nhơn, A tu la ở thế gian mà cũng hơn các bực Tu đà hoàn, Tư đà hàm, A na hàm, A la hán và Bích chi Phật. Chẳng phải chỉ hơn các bực Tu đà hoàn đến Bích chi Phật mà cũng hơn chư Bồ tát hành năm ba la mật xa lìa Bát nhã ba la mật, cũng hơn Bồ tát hành Bát nhã ba la mật mà không có sức phương tiện. Thiện nam, thiện nữ đó hành Bát nhã ba la mật đúng như lời, thì chẳng dứt giống Phật, thường thấy Phật, sớm gần đạo tràng. Đại Bồ tát thực hành như vậy là vì muốn cứu vớt chúng sanh khỏi bị chìm đắm trong biển lớn. Đại Bồ tát học như vậy là vì chẳng học những môn học của Thanh văn, của Bích chi Phật.</p>
+<p>Đại Bồ tát học như vậy, bốn Thiên vương đến chỗ Bồ tát thưa rằng: “Ngài nên siêng học gấp. Lúc Ngài ngồi đạo tràng thành Vô thượng Bồ đề, như chư Phật quá khứ thọ bốn cái bát, chúng tôi sẽ mang đến dâng lên Ngài. Và chư Thiên khác nhẫn đến Đại Tự Tại Thiên cũng sẽ cúng dường. Chư Phật mười phương cũng thường hộ niệm đại Bồ tát nầy. Tất cả sự nạn ách khốn khổ thế gian, Bồ tát nầy đều khỏi cả, cũng không có bốn trăm lẽ bốn thứ bịnh thế gian. Vì hành Bát nhã ba la mật mà đại Bồ tát nầy được công đức trong đời hiện tại như vậy”.</p>
+<p>Ngài A Nan nghĩ rằng: Thiên Đế Thích tự lực mình nói như vậy, hay là do thần lực của Phật?</p>
+<p>Biết tâm niệm của ngài A Nan, Thích Đề Hoàn Nhơn nói: “Lời nói của tôi vừa rồi đều là thần lực của đức Phật cả”.</p>
+<p>Đức Phật bảo ngài A Nan:</p>
+<p>Đúng như lời Thích Đề Hoàn Nhơn nói, đều là oai thần của Phật. Nầy A Nan! Lúc đại Bồ tát học Bát nhã ba la mật sâu xa nầy, các ác ma trong cõi Đại thiên đều hồ nghi Bồ tát nầy sẽ được Vô thượng Bồ đề, hay sẽ giữa đường chứng thật tế, sa vào bực Thanh văn, Bích chi Phật.</p>
+<p>Lại nầy A Nan! Lúc Đại Bồ tát nếu chẳng rời lìa Bát nhã ba la mật thì ác ma rất sầu khổ như tên nhọn xoi tim. Ác ma lại phóng gió lửa lớn nổi lên bốn phía, muốn làm cho Bồ tát khiếp sợ biếng trễ, nhẫn đến sanh một niệm loạn tâm ở trong Nhứt thiết chủng trí.</p>
+<p>- Bạch đức Thế tôn! Chư Bồ tát đều bị ác ma làm nhiễu loạn, hay chẳng bị làm nhiễu loạn?</p>
+<p>- Nầy A Nan! Có người bị nhiễu loạn, có người chẳng bị nhiễu loạn.</p>
+<p>- Bạch đức Thế Tôn! Những Bồ tát nào bị ác ma làm nhiễu loạn?</p>
+<p>- Nầy A Nan! Có Bồ tát ở đời trước nghe Bát nhã ba la mật mà lòng không tin, không hiểu. Bồ tát nầy bị ma nhiễu loạn.</p>
+<p>Lại nầy A Nan! Lúc nghe Bát nhã ba la mật, Bồ tát có ý nghi ngờ: Bát nhã ba la mật là thật có hay là thật không? Bồ tát nầy bị ma nhiễu loạn.</p>
+<p>Lại nầy A Nan! Có Bồ tát xa lìa thiện tri thức, theo ác tri thức, chẳng nghe Bát nhã ba la mật. Vì chẳng nghe nên chẳng thấy, chẳng hỏi nên hành Bát nhã ba la mật thế nào (?), nên tu Bát nhã ba la mật thế nào (?), Bồ tát nầy ác ma nhiễu loạn được.</p>
+<p>Lại nầy A Nan! Nếu Bồ tát xa lìa Bát nhã ba la mật để thọ những pháp khác. Bồ tát nầy bị ác ma nhiễu loạn. Ác ma nghĩ rằng: “Bọn nầy sẽ có bạn có đảng, sẽ thỏa mãn nguyện vọng của ta”. Bồ tát nầy tự mình sa vào hai bực, cũng làm cho người khác sa vào hai bực.</p>
+<p>Lại nầy A Nan! Lúc nghe nói Bát nhã ba la mật, nếu đại Bồ tát bảo người khác rằng: “Bát nhã ba la mật sâu xa nầy, chính tôi còn chẳng thấu đáo được, các người nghe học làm gì”. Bồ tát nầy, ác ma nhiễu loạn được.</p>
+<p>Lại nầy A Nan! Nếu Bồ tát khinh khi Bồ tát khác rằng: “Tôi hành Bát nhã ba la mật, hành viễn ly Không, Ngài không có công đức đó”. Bấy giờ ác ma rất vui mừng hớn hở: nếu có Bồ tát tự thị danh tánh bè đảng đông mà khinh khi chư Bồ tát tốt khác, Bồ tát nầy không thật có công đức bất thối chuyển. Vì không có thật công đức nên sanh các phiền não, chỉ ham hư danh mà khinh tiện người khác không ở trong pháp của mình được. Ác ma nghĩ rằng: “Nay cảnh giới cung điện của ta sẽ không trống, sẽ thêm đông ba ác đạo”.</p>
+<p>Bấy giờ, ác ma giúp oai lực cho Bồ tát đó làm cho người khác tin lời nói của Bồ tát đó. Vì tin lời nói nên thọ lãnh tu học theo kinh của Bồ tát đó. Lúc tu học theo kinh đó thêm nhiều các kiết sử. Vì tâm của các người nầy điên đảo nên thân khẩu ý ba nghiệp gây tội mà đều thọ ác báo, do đó thêm nhiều ba ác đạo mà cung điện quyến thuộc ma càng đông. Vì thấy lợi như vậy nên ác ma vui mừng hớn hở.</p>
+<p>Nầy A Nan! Nếu người hành Bồ tát đạo tranh đấu với người cầu Thanh văn, ác ma thấy vậy nghĩ rằng: Đó là xa rời Nhứt thiết chủng trí. Nếu Bồ tát tranh đấu giận dữ mắng nhiếc, ác ma rất mừng rằng cả hai đều xa rời Nhứt thiết chủng trí.</p>
+<p>Nầy A Nan! Nếu Bồ tát chưa được thọ ký có ác tâm tranh đấu mắng nhiếc đối với Bồ tát đã được thọ ký, tùy khởi niệm nhiều ít, sẽ phải trải qua số kiếp bao nhiêu đó, nếu chẳng bỏ Nhứt thiết chủng trí, rồi sau mới được bổ nhậm bao nhiêu số kiếp đại trang nghiêm.</p>
+<p>- Bạch đức Thế Tôn! Ác tâm đó trải qua bao nhiêu kiếp số như vậy, giữa chừng có được xuất trừ chăng?</p>
+<p>- Nầy A Nan! Dầu Ta có nói người cầu Bồ tát đạo và người cầu Thanh văn được xuất tội, nhưng với người cầu Bồ tát đạo mà giận dữ tranh đấu mắng nhiếc ôm hờn chẳng ăn năn, chẳng bỏ lỗi, Ta chẳng nói có xuất tội. Quyết sẽ lại thọ bao nhiêu kiếp số đó. Nếu chẳng bỏ Nhứt thiết chủng trí, vậy sau mới đại trang nghiêm.</p>
+<p>Nếu Bồ tát đó tự cải hối rằng: “Tôi có lỗi lớn, tôi sẽ chịu khuất dưới tất cả chúng sanh, đời nay và đời sau tôi đều làm cho họ được hòa giải. Tôi sẽ nhận chịu sự đạp đi của tất cả chúng sanh như cầu, như đò, như kẻ điếc, kẻ câm. Sao tôi lại mắng nhiếc người, tôi chẳng nên phá hoại tâm Vô thượng Bồ đề. Lúc tôi được Vô thượng Bồ đề, tôi phải độ tất cả chúng sanh khổ não nầy, sao tôi lại giận dữ đối với họ”.</p>
+<p>- Bạch đức Thế Tôn! Bồ tát cùng ở chung với Bồ tát thì phải thế nào?</p>
+<p>- Nầy A Nan! Cùng ở chung, Bồ tát phải xem nhau như Phật. Tại sao vậy? Vì Bồ tát phải quan niệm rằng: Bồ tát nầy là bạn cùng ngồi một thuyền với tôi, cùng tôi đồng học sáu ba la mật đến Nhứt thiết chủng trí. Nếu Bồ tát đó tạp hạnh rời tâm Nhứt thiết chủng trí thì tôi không nên học theo như vậy. Nếu Bồ tát đó chẳng tạp hạnh, chẳng rời tâm Nhứt thiết chủng trí thì tôi cũng học như vậy. Bồ tát học như vậy thì gọi là bạn đồng học.</p>
+`,
+}

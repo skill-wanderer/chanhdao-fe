@@ -1,0 +1,23 @@
+export default {
+  slug: '30-gioi-quan-ly-cho-bach-y',
+  title: '30. Giới Quản Lý Cho Bạch Y',
+  content: `
+<p><strong>Nếu Phật tử vì ác tâm, tự mình hủy báng Tam Bảo, giả tuồng kính mến, miệng thì nói không mà hành vi lại ở trong có, làm quản lý cho hàng bạch y, vì hàng bạch y làm mai mối cho nam nữ giao hội dâm sắc, gây thành các nghiệp kiết phược, những ngày lục trai trong mỗi tháng, ba tháng trường trai trong mỗi năm làm việc sát sanh, trộm cướp, phá thai, phạm giới Phật tử nầy phạm Khinh cấu tội.</strong></p>
+<p>Bạch y là chỉ người tại gia, xưa ở Ấn Độ, người tại gia thường mặc áo trắng (chánh sắc), mà nếu sắc trắng hoại đi làm thành màu khác gọi là hoại sắc.</p>
+<p>Phật tử Bồ tát vì ác tâm (tâm không chơn chánh đúng đạo pháp, không đúng với pháp Đại thừa) gọi là ác tâm, không phải chỉ có tâm hại người, vật, gọi là ác tâm. Cho đến hàng Nhị thừa ác nhơn (tâm ngoài Đại thừa pháp) đều gọi là ác nhơn (ác tâm).</p>
+<p>Miệng và lòng không giống nhau, ở ngoài như là kính ngôi Tam Bảo, nhưng kỳ thiệt là hủy báng Tam Bảo, miệng thì bao giờ cũng nói theo lý chơn Không của Đại thừa (tất cả pháp Không) ngũ uẩn giai Không. Tâm cảnh đều Không, nhưng kỳ thiệt ra không phải người chứng nơi chơn Không, chỉ nói suông mà thôi. Tất cả hành vi đều ở trong CÓ, nghĩa là có gây nghiệp, có phiền não, có đủ thứ, những người như vậy không thành thiệt. Một hành vi cụ thể như làm quản lý bạch y (gánh vác việc cho bạch y).</p>
+<p>Vì hàng bạch y làm mai mối. Gần đây việc hôn lễ dẫn đến chùa, nhờ các vị lớn chứng minh dạy bảo, đó là điều khó hết sức chứ không phải dễ. Nếu đúng theo giới luật thì việc đó không nên làm, dầu sao cũng phạm. Làm như thế cũng là chủ hôn vậy. Trong luật đem thư giùm còn cấm (thư hẹn hò hôn nhân) huống nữa là chủ hôn rất thái quá! Cho nên quy tội về việc không thành thiệt: lời nói và việc làm không giống nhau. Lời nói thì chứng chơn Không mà hành vi hoàn toàn ở trong nghiệp, trong phiền não, cũng thành phạm tội.</p>
+<p>Làm quản lý nhiều việc, nhưng đây chỉ kể ra một việc làm mai mối, bởi vì nhơn duyên gây thành nghiệp kiết phược, ở thế gian nầy, việc nam nữ là nhơn sanh tử luân hồi, gọi là ác nghiệp vô lượng.</p>
+<p>Theo trong Bồ tát giới thì mỗi tháng có sáu ngày trai, mỗi năm có ba tháng trường trai. Trai đây là không ăn chiều, gọi là trai pháp đó.</p>
+<p>Trong giới Sa di cũng có giới không được ăn chiều rồi. Còn giới Bồ tát tại gia không buộc là ăn hay không ăn chiều, những mỗi tháng có sáu ngày trai, bây giờ nhận lầm là ăn chay.</p>
+<p>Trong giới bát quan trai nói rõ. Còn ăn chay là không ăn thịt, đó thuộc giới. Còn lục trai hay ba tháng trường trai là những ngày đó không ăn chiều, gọi là bất phi thời thực.</p>
+<p>Ba tháng trường trai là ba tháng đầu của ba mùa. Mùa xuân: tháng Giêng, mùa hạ: tháng Năm, mùa đông: tháng Chín, trong ba tháng đó phải bất phi thời thực, nghĩa là không ăn quá ngọ, phong tục của ta thì dùng tam nguơn: thượng nguơn, trung nguơn, hạ nguơn, thành ra tháng Giêng, tháng Bảy, tháng Mười, chớ theo luật Phật thì ba tháng đầu là: tháng Giêng, tháng Năm và tháng Chín.</p>
+<p>Tại sao lại có ba tháng đầu mùa như vậy?</p>
+<p>Bởi vì tháng đầu mùa thọ trai, lần lần mấy tháng sau nhờ ảnh hưởng đó cũng lành. Những ngày hay tháng đó, lại làm những việc sát sanh, trộm cướp, phá trai phạm giới, nghĩa là đáng lẽ giữ gìn nghiêm ngặt hơn, lại đi phá giới đã phạm lại thêm tội thứ 30 nầy nữa.</p>
+<p>Nếu sát sanh thì phạm giới thứ nhứt. Sát sanh những ngày khác thì chỉ một tội sát sanh thôi. Nếu sát sanh vào tháng Giêng, tháng Năm, tháng Chín, hoặc vào những ngày lục trai, như vậy ngoài giới sát sanh, còn chồng thêm tội “Khinh Cấu” thứ 30 nầy.</p>
+<p>Người xuất gia cả năm giữ trai luôn, nghĩa là bất phi thời thực (không được ăn quá ngọ). Những vị tại gia Bồ tát, ít nhứt phải có những ngày trai trong mỗi tháng, hay trong mỗi năm, có được một vài tháng, như thọ Bát quan trai giới, trong đó có điều gọi là trai pháp: không ăn phi thời (không ăn quá ngọ).</p>
+<p>Trong đây nói những ngày lục trai, ba tháng trường trai các vị thọ Bồ tát giới lầm cho rằng trai đây là ăn chay, cho nên ăn chay kỳ, ăn chay luôn. Bởi vì giới thứ ba không được ăn thịt. Trong Bồ tát giới không có điều giới cấm ăn chiều. Do đó cho nên quy về việc không được ăn chiều, trong mỗi tháng sáu ngày, trong mỗi năm ba tháng. Như vậy gọi là những ngày trai.</p>
+<p>Nếu ăn phi thời thì là phá trai mà phạm điều giới khác trong đó gọi là phạm giới. Danh từ phạm trai, phạm giới là: nếu ăn chiều là phạm trai và ăn thịt thì phạm giới.</p>
+<p>Chữ trai đây là bất phi thời thực, nghĩa là không ăn phi thời, nếu ăn phi thời thì là phạm trai. Tội phạm trai là những ngày trai pháp, mà lại phạm giới, trên giới đã phạm, đó chồng thêm tội 30 nầy vậy.</p>
+`,
+}

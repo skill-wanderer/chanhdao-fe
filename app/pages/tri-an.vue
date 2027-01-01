@@ -79,6 +79,7 @@ const voiceLinks = [
 const textSources = [
   { label: 'BuddhaSasana – Bình Anson', href: 'https://budsas.net/' },
   { label: 'Thư Viện Hoa Sen', href: 'https://thuvienhoasen.org/' },
+  { label: 'Quỹ Giáo dục Phật Đà (Buddha Educational Foundation)', href: 'https://www.budaedu.org/' },
 ]
 
 /** Only what the site really uses. */
@@ -167,6 +168,13 @@ const waysToHelp: WayToHelp[] = [
             Nhiều kinh sách đến được với Thư viện nhờ những người đã đánh máy, đóng tệp và chia sẻ miễn phí.
             Tệp nguồn của các bộ kinh Nikāya có ghi tên trang BuddhaSasana của Bình Anson, LotusMedia và
             Thư Viện Hoa Sen. Chúng tôi xin chân thành tri ân.
+          </p>
+          <p class="mt-3 leading-relaxed text-text-secondary">
+            Kinh sách của Hòa thượng Thích Trí Tịnh được lấy từ Trí Tịnh Toàn Tập và một số bản in riêng. Bộ Toàn Tập
+            do Ban Biên tập (Trưởng ban: Thượng tọa Thích Hoằng Tri) và Ban Thực hiện (Trưởng ban: Đại đức Thích Pháp
+            Đăng) cùng chư Tăng, Phật tử thực hiện, Ban Văn hóa chùa Hoằng Pháp trình bày, các Nhà xuất bản Hồng Đức,
+            Tôn Giáo, Thời Đại ấn hành, liên kết với chùa Hoằng Pháp và chùa Vạn Đức. Riêng bản Tam Kinh Tịnh Độ được
+            chép lại từ ấn bản kính tặng của Quỹ Giáo dục Phật Đà (Đài Loan). Xin thành kính tri ân.
           </p>
           <ul class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
             <li v-for="source in textSources" :key="source.href">

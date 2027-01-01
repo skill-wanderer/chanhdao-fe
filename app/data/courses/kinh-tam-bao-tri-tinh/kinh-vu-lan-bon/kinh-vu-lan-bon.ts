@@ -1,0 +1,26 @@
+export default {
+  slug: 'kinh-vu-lan-bon',
+  title: 'Kinh Vu Lan Bồn',
+  content: `
+<p class="text-center"><strong>Đời Tây Tấn, ngài Tam Tạng</strong></p>
+<p class="text-center"><strong>Pháp Sư Trúc Pháp Hộ dịch</strong></p>
+<p>Tôi nghe như vầy:</p>
+<p>Một lúc nọ, đức Phật ở trong vườn Kỳ Thọ Cấp Cô Độc tại nước Xá Vệ. Ông Đại Mục Kiền Liên vừa mới chứng được sáu pháp thần thông<strong>(2)</strong> ông muốn cứu độ cha mẹ của ông để đền đáp công ơn bú mớm. Ông liền dùng đạo nhãn<strong>(3)</strong> xem khắp trong thế gian, thấy bà vong mẫu<strong>(4)</strong> của ông sanh vào trong loài ngạ quỷ<strong>(5)</strong> chẳng được uống ăn, thân thể ốm gầy da bọc lấy xương.</p>
+<p>Thấy thế, ông Mục Liên chẳng xiết xót thương, liền lấy bình bát đựng cơm đem dâng cho mẹ ông. Mẹ ông tiếp được bình bát cơm, bèn dùng tay trái che bát, tay mặt bốc cơm. Cơm của bà bốc chưa vào đến miệng đã hóa thành than lửa, bà ăn không đặng. Ông Mục Liên kêu to, buồn rầu khóc lóc, vội vã trở về bạch với đức Phật, thuật đủ những việc như thế.</p>
+<p>Đức Phật dạy rằng:</p>
+<p>Tội căn<strong>(6)</strong> của mẹ ông gây kết sâu nặng, chẳng phải thần lực của một mình ông mà có thể làm cứu được. Dầu rằng ông có lòng hiếu thuận, tiếng tăm vang động cả trời đất, mà những vị thiên thần, địa kỳ, tà ma, ngoại đạo, đạo sĩ và bốn vị Thiên vương thần<strong>(7)</strong> cũng không thể làm thế nào cứu được. Cần phải nhờ đến sức oai thần của chúng Tăng ở mười phương, mẹ ông mới có thể giải thoát. Nay Ta sẽ nói phương pháp cứu tế, làm cho tất cả kẻ bị hoạn nạn như thế, đều được thoát khỏi những sự buồn khổ.</p>
+<p>Đức Phật bảo ông Mục Liên:</p>
+<p>Ngày rằm tháng Bảy là ngày Tự Tứ của chúng Tăng ở mười phương<strong>(8)</strong>, đến ngày ấy người làm con phải nên vì cha mẹ trong bảy đời đã qua<strong>(9)</strong> và cha mẹ trong đời hiện tại đang bị khổn trong vòng ách nạn, mà sắm những giường trải nệm chiếu, những bồn chậu đựng nước rửa, hương dầu, đèn nến, năm thứ trái, cơm canh trăm thứ những đồ ăn ngon lành nhứt trên đời, đựng vào trong bồn cúng dường cho hàng Đại đức Tăng ở mười phương<strong>(10)</strong>.</p>
+<p>Đang trong ngày đó, tất cả Thánh chúng: hoặc những người tu thiền nhập định ở trong núi, hoặc những vị chứng được bốn đạo quả<strong>(11)</strong>, hoặc những người đi kinh hành dưới cội cây hoặc những bực Thanh văn và Duyên giác<strong>(12)</strong> đủ sáu pháp thần thông tự tại giáo hóa, hoặc là hàng Thập địa Bồ tát Đại nhơn<strong>(13)</strong> quyền hiện làm Tỳ kheo<strong>(14)</strong>… đồng hội về ở trong Đại chúng đều đồng nhứt tâm lãnh thọ bát cơm, đạo đức của hàng Thánh chúng hoàn toàn giới hạnh thanh tịnh đó rất là rộng lớn.</p>
+<p>Có người nào cúng dường cho hàng chúng Tăng Tự Tứ dường ấy, thì cha mẹ cùng lục thân<strong>(15)</strong> quyến thuộc trong đời hiện tại của người đó được ra khỏi chốn khổ tam đồ<strong>(16)</strong>, liền giải thoát hưởng thọ những đồ mặc, món ăn tự nhiên. Như cha mẹ hiện đang còn sống, thời sống lâu trăm tuổi hưởng phước an vui. Còn cha mẹ trong bảy đời đã qua, đều được sanh lên cõi trời, hóa sanh tự tại vào trong cõi trời sáng đẹp.</p>
+<p>Bấy giờ, đức Phật truyền chúng Tăng ở mười phương, trước phải vì người thí chủ mong chờ chú nguyện, cầu cho cha mẹ bảy đời, mà chuyên ý thiền định<strong>(17)</strong> rồi sau mới thọ thực.</p>
+<p>Lúc ban đầu thọ thực, trước hết để món ăn nơi trước đức Phật, hay để trước tượng Phật trong chùa tháp, chúng Tăng đồng chú nguyện xong, rồi mới tự thọ thực.</p>
+<p>Lúc đó, ông Mục Liên Tỳ kheo và hàng đại Bồ tát đều rất vui mừng, tiếng buồn rầu khóc lóc của ông Mục Liên liền nín lặng. Chính trong ngày đó, bà mẹ của ông Mục Liên được thoát khỏi một kiếp chịu khổ trong loài ngạ quỷ. Ông Mục Liên lại bạch với đức Phật rằng:</p>
+<p>Sanh mẫu<strong>(18)</strong> của đệ tử nay do nhờ sức công đức của Tam Bảo và sức oai thần của chúng Tăng mà được khỏi khổ. Còn về đời vị lai, tất cả đệ tử của Phật cũng phải phụng Bồn Vu Lan để cứu độ cha mẹ hiện tại nhẫn đến cha mẹ trong bảy đời đã qua, làm như thế được chăng?</p>
+<p>Đức Phật nói:</p>
+<p>Ông hỏi rất hay! Chính là Ta vừa muốn nói, mà ông nay hỏi liền.</p>
+<p>Nầy thiện nam tử! Những người tu hạnh hiếu từ hoặc là Tỳ kheo, Tỳ kheo ni, hoặc là quốc vương, thái tử, quan đại thần, tể tướng, tam công, trăm quan, muôn dân, kẻ thứ thấp hèn v.v… đến ngày rằm tháng Bảy, ngày đức Phật hoan hỷ, ngày chúng Tăng Tự tứ, đều nên trước vì cha mẹ hiện tại và cha mẹ trong bảy đời đã qua, mà sắm cơm và đồ ăn trăm vị thơm ngon để vào Bồn Vu Lan cúng dường cho chúng Tăng Tự tứ ở mười phương. Cầu nguyện cho cha mẹ được sống lâu trăm tuổi, không đau ốm, không tất cả hoạn nạn khổ não, nhẫn đến cầu nguyện cho cha mẹ trong bảy đời đã qua thoát khỏi chốn khổ ngạ quỷ, sanh vào trong loài người, hoặc cõi Trời hưởng phước vui vô cùng.</p>
+<p>Là hàng đệ tử của Phật tu hạnh hiếu thuận, trong mỗi niệm phải thường nhớ tưởng cha mẹ hiện tại, nhẫn đến cha mẹ trong bảy đời. Mỗi năm đến ngày Rằm tháng Bảy, do lòng hiếu thuận<strong>(19)</strong> thường nhớ tưởng đến cha mẹ đã sanh mình, vì cha mẹ sắm Bồn Vu Lan cúng dường đức Phật và chúng Tăng, để đền đáp công ơn từ ái nuôi nấng của cha mẹ. Nếu làm đệ tử của đức Phật, tất cả phải nên phụng trì phương pháp báo hiếu nầy.</p>
+<p>Bấy giờ, ông Đại Mục Kiền Liên Tỳ kheo và bốn hàng đệ tử<strong>(20)</strong> đều vui mừng tuân theo thực hành.</p>
+`,
+}

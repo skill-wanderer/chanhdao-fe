@@ -1,0 +1,67 @@
+export default {
+  slug: 'pham-quyet-dinh-thu-tam-muoi-ba',
+  title: 'Phẩm Quyết Định – Thứ Tám Mươi Ba',
+  content: `
+<p>Ngài Tu Bồ Đề bạch đức Phật:</p>
+<p>Bạch đức Thế Tôn! Đại Bồ tát ấy là quyết định hay chẳng quyết định?</p>
+<p>Đức Phật dạy:</p>
+<p>Nầy Tu Bồ Đề! Đại Bồ tát quyết định, không phải chẳng quyết định.</p>
+<p>- Bạch đức Thế Tôn! Quyết định nơi đâu? Trong đạo Thanh văn, trong đạo Bích chi Phật hay là trong đạo Phật?</p>
+<p>- Đại Bồ tát chẳng phải quyết định trong đạo Thanh văn, Bích chi Phật mà quyết định trong Phật đạo.</p>
+<p>- Bạch đức Thế Tôn! Là sơ phát tâm Bồ tát quyết định hay là tối hậu thân Bồ tát quyết định?</p>
+<p>- Nầy Tu Bồ Đề! Sơ phát tâm Bồ tát quyết định, bất thối Bồ tát quyết định, hậu thân Bồ tát quyết định.</p>
+<p>- Bạch đức Thế Tôn! Quyết định Bồ tát có đọa sanh ác đạo chăng?</p>
+<p>- Không. Nầy Tu Bồ Đề! Ý ông nghĩ sao? Hoặc bực Bát Nhơn, hoặc bực Tu đà hoàn, Tư đà hàm, A na hàm, A la hán, Bích chi Phật có đọa sanh trong ác đạo chăng?</p>
+<p>- Bạch đức Thế Tôn! Không.</p>
+<p>- Cũng vậy! Nầy Tu Bồ Đề! Từ lúc mới phát tâm trở đi, đại Bồ tát bố thí, trì giới, nhẫn nhục, tinh tấn, hành thiền, tu huệ, dứt tất cả nghiệp bất thiện, không bao giờ còn: hoặc đọa ác đạo, hoặc sanh trời Trường Thọ, hoặc sanh chỗ chẳng được tu pháp làm lành, hoặc sanh biên địa, hoặc sanh nhà ác tà kiến… nơi không có tên Phật, tên Pháp, tên Tăng. Bồ tát ấy không bao giờ còn sanh vào những nơi đó.</p>
+<p>Nầy Tu Bồ Đề! Sơ phát tâm Bồ tát ở nơi Vô thượng Bồ đề mà dùng thâm tâm hành mười điều bất thiện là điều không bao giờ có.</p>
+<p>- Bạch đức Thế Tôn! Nếu đại Bồ tát có thiện căn công đức thành tựu như vậy thì tất chẳng thọ lấy quả báo bất thiện. Như đức Phật tự thuật đời trước của mình thọ lấy quả báo bất thiện, lúc đó thiện căn công đức ở đâu?</p>
+<p>- Nầy Tu Bồ Đề! Vì lợi ích cho chúng sanh, đại Bồ tát tùy theo đó mà thọ lấy thân, rồi dùng thân ấy làm lợi ích cho chúng sanh.</p>
+<p>Nầy Tu Bồ Đề! Đại Bồ tát lúc làm súc sanh có sức phương tiện lớn. Nếu bị kẻ oán tặc muốn tìm giết hại, Bồ tát dùng sức nhẫn nhục vô thượng, dùng tâm từ bi vô thượng bỏ thân mà chẳng não hại kẻ oán tặc. Hàng Thanh văn, Bích chi Phật các ông có sức phương tiện ấy chăng?</p>
+<p>- Bạch đức Thế Tôn! Không có.</p>
+<p>- Nầy Tu Bồ Đề! Vì lẽ ấy nên phải biết rằng đại Bồ tát muốn đầy đủ tâm đại từ bi, vì thương xót lợi ích cho chúng sanh mà thọ thân súc sanh.</p>
+<p>- Bạch đức Thế Tôn! Đại Bồ tát an trụ trong những căn lành gì mà thọ những thân như vậy?</p>
+<p>- Nầy Tu Bồ Đề! Đại Bồ tát từ ban sơ phát tâm nhẫn đến lúc ngồi đạo tràng thành Phật, trong khoảng thời gian ấy không có căn lành nào mà chẳng đầy đủ. Đầy đủ rồi sẽ được Vô thượng Bồ đề. Vì thế nên từ ban sơ phát tâm, đại Bồ tát phải học đầy đủ tất cả căn lành. Học căn lành rồi sẽ được Nhứt thiết chủng trí, sẽ dứt tất cả tập khí phiền não.</p>
+<p>- Bạch đức Thế Tôn! Tại sao đại Bồ tát thành tựu pháp lành vô lậu như vậy mà lại sanh vào loài ác đạo, súc sanh?</p>
+<p>- Nầy Tu Bồ Đề! Ý ông nghĩ sao? Đức Phật có thành tựu pháp lành vô lậu chăng?</p>
+<p>- Bạch đức Thế Tôn! Tất cả pháp lành vô lậu đức Phật đều đã thành tựu.</p>
+<p>- Nầy Tu Bồ Đề! Nếu đức Phật tự hóa làm thân súc sanh để làm Phật sự độ chúng sanh thì có phải là thật súc sanh chăng?</p>
+<p>- Bạch đức Thế Tôn! Không phải.</p>
+<p>- Nầy Tu Bồ Đề! Đại Bồ tát cũng như vậy, thành tựu pháp lành vô lậu, vì độ chúng sanh mà thọ thân súc sanh, dùng thân ấy để giáo hóa chúng sanh.</p>
+<p>Nầy Tu Bồ Đề! Như A la hán biến hóa các thứ thân có thể làm cho chúng sanh hoan hỷ chăng?</p>
+<p>- Bạch đức Thế Tôn! Có thể.</p>
+<p>- Nầy Tu Bồ Đề! Đúng như vậy. Đại Bồ tát dùng pháp lành vô lậu ấy tùy theo chỗ đáng độ mà thọ lấy thân. Dùng thân ấy làm lợi ích chúng sanh, cũng chẳng thọ đau khổ. Nầy Tu Bồ Đề! Ý ông nghĩ sao? Như nhà ảo thuật, làm ra các thứ thân hình, nào là: voi, ngựa, bò, dê, nam, nữ v.v… để trình bày cho mọi người, những vật và người ấy có thật chăng?</p>
+<p>- Bạch đức Thế Tôn! Chẳng thật.</p>
+<p>- Nầy Tu Bồ Đề! Cũng vậy, đại Bồ tát thành tựu pháp lành vô lậu hiện làm các thứ thân để dùng các thứ thân ấy làm lợi ích cho tất cả chúng sanh, cũng chẳng thọ các sự khổ.</p>
+<p>- Bạch đức Thế Tôn! Đại Bồ tát được Thánh vô lậu trí huệ mà tùy theo thân hình nào thích ứng để độ chúng sanh thì hiện các thứ thân hình ấy. Bạch đức Thế Tôn! Đại Bồ tát an trụ pháp lành nào để có thể làm những phương tiện như vậy mà chẳng bị ô nhiễm?</p>
+<p>- Nầy Tu Bồ Đề! Bồ tát dùng Bát nhã ba la mật làm sức phương tiện như vậy, ở trong hằng hà sa quốc độ mười phương làm lợi ích cho chúng sanh, cũng chẳng tham lấy những thân ấy. Tại sao? Vì kẻ chấp trước, pháp chấp trước và chỗ chấp trước, cả ba thứ ấy đều bất khả đắc, vì tự tánh rỗng không vậy. Không chẳng chấp lấy Không. Trong Không: chẳng có kẻ chấp trước, cũng chẳng có chỗ chấp trước. Tại sao? Vì tướng rỗng không, trong rỗng không bất khả đắc vậy.</p>
+<p>Nầy Tu Bồ Đề! Đây gọi là bất khả đắc Không. Bồ tát an trụ trong đây có thể được Vô thượng Bồ đề.</p>
+<p>- Bạch đức Thế Tôn! Bồ tát chỉ an trụ trong Bát nhã ba la mật được Vô thượng Bồ đề mà chẳng an trụ trong pháp khác chăng?</p>
+<p>- Nầy Tu Bồ Đề! Có pháp nào chẳng vào trong Bát nhã ba la mật chăng?</p>
+<p>- Bạch đức Thế Tôn! Nếu Bát nhã ba la mật tự tánh không, thì tất cả pháp sao lại đều vào trong Bát nhã ba la mật. Bạch đức Thế Tôn! Trong không chẳng có pháp vào hay chẳng vào?</p>
+<p>- Nầy Tu Bồ Đề! Tất cả pháp, tất cả pháp tướng có không chăng?</p>
+<p>- Bạch đức Thế Tôn! Đều không cả.</p>
+<p>- Nầy Tu Bồ Đề! Nếu tất cả pháp, tất cả pháp tướng không, sao ông lại nói tất cả pháp chẳng vào trong không.</p>
+<p>- Bạch đức Thế Tôn! Thế nào là đại Bồ tát lúc hành Bát nhã ba la mật an trụ trong tất cả pháp không mà có thể khởi thần thông ba la mật. An trụ trong thần thông ba la mật ấy, đi đến hằng sa quốc độ mười phương cúng dường hiện tại chư Phật, nghe chư Phật thuyết pháp, ở chỗ chư Phật gieo căn lành?</p>
+<p>- Nầy Tu Bồ Đề! Lúc hành Bát nhã ba la mật, đại Bồ tát xem hằng hà sa quốc độ mười phương đều không. Chư Phật trong quốc độ ấy cũng tánh không, chỉ vì giả danh tự nên chư Phật hiện thân. Giả danh tự ấy cũng không. Nếu quốc độ mười phương và chư Phật tánh chẳng Không, thì thành ra Không ấy có thiên lệch. Bởi Không ấy chẳng thiên lệch nên tất cả pháp, tất cả pháp tướng không, vì lẽ ấy nên tất cả pháp, tất cả pháp tướng không. Thế nên đại Bồ tát hành Bát nhã ba la mật dùng sức phương tiện sanh Thần thông ba la mật. An trụ trong thần thông ba la mật khởi Thiên nhãn, Thiên nhĩ, như ý túc, tri tha tâm, túc mạng trí, biết chúng sanh sanh tử.</p>
+<p>Nếu rời lìa thần thông ba la mật, Bồ tát chẳng có thể làm lợi ích chúng sanh, cũng chẳng có thể được Vô thượng Bồ đề. Thần thông ba la mật ấy của đại Bồ tát là đạo lợi ích Vô thượng Bồ đề. Tại sao? Vì dùng Thiên nhãn ấy tự thấy các pháp lành của mình và cũng dạy người khác được các pháp lành. Đối với pháp lành ấy cũng chẳng chấp lấy, vì là tự tánh rỗng không vậy. Rỗng không chẳng có chỗ chấp lấy, nếu chấp lấy thì thọ mùi vị, trong rỗng không ấy chẳng có mùi vị.</p>
+<p>Đại Bồ tát ấy lúc hành Bát nhã ba la mật hay sanh Thiên nhãn như vậy. Dùng Thiên nhãn ấy xem tất cả pháp rỗng không. Thấy pháp rỗng không ấy chẳng chấp lấy tướng, chẳng tạo nghiệp và cũng nói pháp ấy cho người, cũng chẳng thấy có tướng chúng sanh, chẳng thấy có tên chúng sanh. Đại Bồ tát ấy vì dùng pháp vô sở đắc nên khởi thần thông ba la mật. Dùng thần thông ba la mật ấy, bao nhiêu chỗ nên làm của thần thông, Bồ tát ấy đều có thể làm được.</p>
+<p>Bồ tát dùng Thiên nhãn quá hơn nhơn nhãn, thấy các quốc độ trong mười phương. Thấy rồi, Bồ tát ấy bay đến mười phương làm lợi ích chúng sanh: hoặc dùng bố thí, hoặc dùng trì giới, hoặc dùng nhẫn nhục, hoặc dùng tinh tấn, hoặc dùng thiền định, hoặc dùng trí huệ làm lợi ích chúng sanh. Hoặc dùng ba mươi bảy pháp trợ đạo, các thiền, giải thoát tam muội, hoặc dùng pháp Thanh văn, pháp Bích chi Phật, pháp Bồ tát, hoặc dùng pháp Phật lợi ích chúng sanh.</p>
+<p>Bồ tát vì kẻ xan tham mà nói pháp như vầy: Các người nên bố thí. Nghèo cùng là sự khổ não. Người nghèo cùng còn chẳng tự lợi ích, làm sao có thể lợi ích người khác, vì thế nên các người phải siêng bố thí. Bố thí thì tự mình được vui sướng, cũng làm cho kẻ khác vui sướng. Chớ vì nghèo cùng mà ăn nuốt trộm cắp lẫn nhau, để rồi chẳng rời khỏi ba ác đạo.</p>
+<p>Bồ tát vì kẻ phá giới mà nói pháp như vầy: Nầy các người! Sự phá giới rất là khổ não. Người phá giới còn tự mình chẳng lợi ích, làm sao có thể lợi ích người khác? Sự phá giới phải nhận quả báo khổ: hoặc ở địa ngục, hoặc ở ngạ quỷ, hoặc ở súc sanh. Các người phá giới bị đọa trong ba ác đạo còn chẳng tự cứu được, làm sao cứu được người khác? Vì thế nên các người chớ nên chìu theo tâm niệm phá giới, đến lúc chết sẽ hối hận.</p>
+<p>Với những người giận hờn hay gây gỗ lẫn nhau, Bồ tát nói pháp như vầy: Các người chớ nên giận nhau. Sự giận làm rối loạn lòng người, chẳng thuận với pháp lành. Nay các người giận nhau loạn tâm hoặc sẽ bị đọa Địa ngục, Ngạ quỷ, Súc sanh. Vì thế nên các người còn chẳng nên sanh một niệm giận thù, huống là nhiều.</p>
+<p>Với những người giải đãi, Bồ tát thuyết pháp làm cho họ tinh tấn. Với những người tâm loạn, Bồ tát thuyết pháp làm cho họ được thiền định. Với những người ngu si, Bồ tát thuyết pháp cho họ được trí huệ. Với kẻ hành dâm dục, dạy họ quán bất tịnh. Với kẻ giận hờn, dạy họ quán từ bi. Với kẻ ngu si, dạy họ quán mười hai nhơn duyên. Chúng sanh hành phi đạo, dạy họ vào chánh đạo, đó là: Thanh văn đạo, Bích chi Phật đạo, Phật đạo. Vì các chúng sanh ấy, Bồ tát thuyết pháp như vầy: “Cứ như chỗ chấp trước của các người, nơi pháp ấy tánh nó rỗng không. Trong pháp tánh rỗng không ấy chẳng nên chấp trước. Tướng chẳng chấp trước là rỗng không”.</p>
+<p>Như vậy, nầy Tu Bồ Đề! Lúc hành Bát nhã ba la mật, đại Bồ tát an trụ trong Thần thông ba la mật làm lợi ích cho chúng sanh. Nầy Tu Bồ Đề! Nếu xa rời thần thông, Bồ tát chẳng thể tùy thuận ý của chúng sanh để khéo thuyết pháp. Vì thế nên lúc hành Bát nhã ba la mật, đại Bồ tát phải phát khởi thần thông.</p>
+<p>Nầy Tu Bồ Đề! Ví như chim kia không cánh thì chẳng bay cao được. Cũng vậy, không thần thông thì Bồ tát chẳng thể giáo hóa chúng sanh theo ý mình. Vì thế nên lúc hành Bát nhã ba la mật, đại Bồ tát phải phát khởi các thần thông. Phát khởi thần thông rồi, nếu muốn lợi ích chúng sanh thì tùy ý có thể làm lợi ích.</p>
+<p>Bồ tát ấy dùng Thiên nhãn thấy hằng hà sa quốc độ, cũng thấy chúng sanh trong các quốc độ ấy. Thấy rồi dùng sức thần thông qua đến các nơi ấy, biết rõ tâm chúng sanh rồi theo chỗ thích ứng mà thuyết pháp cho họ được lợi ích. Hoặc nói bố thí, hoặc nói trì giới, hoặc nói nhẫn nhục, hoặc nói tinh tấn, hoặc nói thiền định, hoặc nói trí huệ, nhẫn đến hoặc nói pháp Niết bàn.</p>
+<p>Dùng Thiên nhĩ, Bồ tát ấy nghe hai loại âm thanh: của người và của phi nhơn. Dùng Thiên nhĩ, Bồ tát ấy nghe chư Phật mười phương thuyết pháp, nghe rồi đều có thể thọ trì. Bồ tát ấy đúng như chỗ đã được nghe, đem dạy lại chúng sanh. Bồ tát ấy dùng Tha tâm trí biết rõ tâm chúng sanh rồi tùy theo chỗ thích ứng để thuyết pháp. Hoặc nói bố thí, nhẫn đến hoặc nói pháp Niết bàn. Bồ tát ấy dùng Túc mạng trí nhớ biết những đời trước của mình, cũng nhớ biết những đời trước của người khác. Dùng túc mạng trí, Bồ tát ấy nhớ biết danh tự của chư Phật và thánh chúng thuở quá khứ cùng các nơi chỗ. Có chúng sanh nào tin ưa túc mạng, Bồ tát ấy vì họ mà hiện sự việc đời trước để thuyết pháp cho họ: hoặc nói bố thí, nhẫn đến hoặc nói pháp Niết bàn. Dùng sức Như ý thần thông, Bồ tát ấy qua đến vô lượng quốc độ của chư Phật, cúng dường chư Phật, theo chư Phật gieo căn lành rồi trở về bổn quốc. Dùng Lậu tận thần thông trí chứng, Bồ tát nầy tùy theo chỗ thích ứng mà thuyết pháp cho chúng sanh. Hoặc nói bố thí, nhẫn đến hoặc nói pháp Niết bàn.</p>
+<p>Như vậy, nầy Tu Bồ Đề! Lúc hành Bát nhã ba la mật, đại Bồ tát phải phát khởi các thần thông như vậy. Do tu những thần thông ấy nên Bồ tát tùy ý thọ thân, sự khổ, cảnh vui chẳng làm nhiễu được. Lúc hành Bát nhã ba la mật, đại Bồ tát du hý thần thông như vậy thì có thể tịnh Phật quốc độ, thành tựu chúng sanh.</p>
+<p>Lại nầy Tu Bồ Đề! Nếu đại Bồ tát chẳng tịnh Phật quốc độ, chẳng thành tựu chúng sanh thì chẳng thể được Vô thượng Bồ đề. Tại sao? Vì chẳng đầy đủ nhơn duyên nên chẳng thể được Vô thượng Bồ đề.</p>
+<p>- Bạch đức Thế Tôn! Những gì là nhơn duyên đầy đủ, do đó đại Bồ tát được Vô thượng Bồ đề?</p>
+<p>- Nầy Tu Bồ Đề! Tất cả pháp lành là nhơn duyên Vô thượng Bồ đề của đại Bồ tát.</p>
+<p>- Bạch đức Thế Tôn! Những gì là pháp lành, do những pháp lành ấy nên được Vô thượng Bồ đề?</p>
+<p>- Nầy Tu Bồ Đề! Bồ tát từ lúc ban sơ phát tâm về sau, Bố thí ba la mật là nhơn duyên pháp lành, trong ấy chẳng phân biệt người thí, kẻ nhận, vì là tánh rỗng không. Dùng Bố thí ba la mật nầy, Bồ tát có thể tự lợi ích và lợi ích chúng sanh, từ chốn sanh tử cứu họ ra khỏi, cho họ được Niết bàn. Các pháp lành ấy đều là nhơn duyên Vô thượng Bồ đề của đại Bồ tát. Hành đạo ấy, chư đại Bồ tát quá khứ, vị lai, hiện tại được ra khỏi sanh tử, đã ra khỏi, nay ra khỏi, sẽ ra khỏi.</p>
+<p>Trì giới ba la mật nhẫn đến Bát nhã ba la mật, bốn thiền, bốn vô lượng tâm, bốn vô sắc định, bốn niệm xứ nhẫn đến tám phần Thánh đạo, mười tám Không nhẫn đến mười tám pháp bất cộng, những công đức như vậy đều là đạo Vô thượng Bồ đề.</p>
+<p>Nầy Tu Bồ Đề! Đó gọi là pháp lành. Đại Bồ tát đầy đủ những pháp lành ấy rồi sẽ được Nhứt thiết chủng trí. Được Nhứt thiết chủng trí rồi, đại Bồ tát sẽ chuyển pháp luân độ tất cả chúng sanh.</p>
+`,
+}

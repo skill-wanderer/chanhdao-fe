@@ -1,0 +1,24 @@
+export default {
+  slug: 'tu-lieu-gian-thien-khong-bao-dam-giai-thoat-bang-tinh',
+  title: 'Tứ liệu giản: Thiền không bảo đảm giải thoát bằng Tịnh',
+  content: `
+<p>Ngừng một giây, Mộ Liên Pháp sư nói tiếp: “Ông có biết ngài Vĩnh Minh Diên Thọ Trí Giác Thiền sư khai thị bốn bài kệ liệu giản, trong ấy chỉ rõ sự lợi hại đắc thất của Thiền, của Tịnh. Vĩnh Minh là bậc Tổ Sư tông tượng của Thiền Tông và Liên tông, có lý nào nỡ di hại cho người ư?”</p>
+<p>Thượng tọa nói: “Liệu giản của Vĩnh Minh không đủ cho người noi theo. Vì trong ấy nói ai có thiền có tịnh thời như cọp thêm sừng, hiện đời làm nhơn sư đời sau làm Phật Tổ. Xem như hiện nay người tu thiền tham cứu câu: Niệm Phật đó là Ai? Có người mãn năm trụ niệm Phật đường để niệm Phật, những vị ấy có được hiện đời làm nhơn sư đời sau làm Phật Tổ chăng?”.</p>
+<p>Trong liệu giản lại nói: “Không thiền mà có tịnh thời mười người tu mười vãng sanh, nếu được gặp Phật A Di Đà lo gì không khai ngộ. Xem như hiện nay vô số người niệm Phật, chưa thấy được mấy người lúc lâm chung hiện các thoại tướng nhờ Phật tiếp dẫn vãng sanh Tịnh độ. Thế nên biết rõ ràng liệu giản của Tổ Vĩnh Minh không có chứng nghiệm cụ thể”.</p>
+<p>Mộ Liên Pháp sư nói: “Sao ông lại trệu trạo nuốt trộng trái táo mà không chịu nhai nếm vị ngọt của trái như thế”.</p>
+<p>Nghiên cứu kỹ lời liệu giản của Tổ Vĩnh Minh chính là cương tông của Đại tạng, là quy giám của sự tu trì, trước nên nhận chơn thế nào là Thiền là Tịnh, thế nào là Có là Không, rồi sau mới gẫm xét toàn văn, sẽ thấy rằng trong liệu giản ấy, mỗi chữ vững như trời tạo đất lập. Không chữ nào không hiệp đúng, không một chữ có thể thay đổi. Ông vội phê bình liệu giản một cách mù mờ, vu vơ. Từ mấy mươi năm nay, tôi thấy các Thiền sư, Giảng sư phần đông cũng đồng kiến thức như ông, trách nào Thiền lẫn Tịnh mỗi ngày mỗi suy tàn!</p>
+<p>Thượng tọa yêu cầu: “Xin Sư hoan hỷ giải rành thế nào là THIỀN là TỊNH và thế nào là CÓ là KHÔNG”.</p>
+<p>Mộ Liên Pháp sư nói: “Thiền chính là chơn như Phật tánh sẵn có của chúng ta. Thiền tông gọi là bổn lai diện mục trước khi cha mẹ sanh, mà không nói rõ ra, cố muốn cho người tự tham cứu tự ngộ lấy. Kỳ thật chính là: TÂM THỂ THUẦN CHƠN, LINH TRI LY NIỆM KHÔNG NĂNG KHÔNG SỞ TỨC TỊCH TỨC CHIẾU vậy.</p>
+<p>TỊNH chính là TIN SÂU NGUYỆN THIẾT CHUYÊN TÂM TRÌ DANH CẦU SANH CỰC LẠC. Chẳng phải thiên chỉ duy tâm Tịnh độ, tự tánh Di Đà.</p>
+<p>Người hành thiền khi sức tham cứu đã tột vọng niệm dừng, vọng tình dứt, suốt thấy bổn lai diện mục, minh tâm kiến tánh đó gọi là <em>“có Thiền”.</em></p>
+<p>Còn người tu Tịnh độ chơn thật phát Bồ đề tâm, tin sâu nguyện thiết chuyên trì hồng danh cầu sanh Tây phương Cực Lạc, thế gọi là <em>“có Tịnh”.</em></p>
+<p>THIỀN và TỊNH là ước về giáo lý. Còn CÓ THIỀN cùng CÓ TỊNH là cứ nơi người tu. Về giáo lý thời hằng nhiên không đổi, Phật không thể thêm, phàm không thể giảm. Còn người tu thời cần phải y cứ nơi giáo mà lập hạnh, công hạnh cao tột chứng lý. Làm sao nơi mình thiệt được thiệt có. Hai điều ấy (THIỀN TỊNH cùng với CÓ THIỀN CÓ TỊNH), văn dầu tương tợ mà ý rất không đồng nhau, phải suy xét kỹ, chớ nên mù mờ lộn lạo.</p>
+<p>Hoặc như người tham thiền mà chưa ngộ, hay ngộ mà chưa thấu triệt đều không được gọi là CÓ THIỀN.</p>
+<p>Còn như người niệm Phật mà thiên chấp duy tâm, không có tín nguyện, hay có tín nguyện mà tín không sâu, nguyện không thiết, làm lấy lệ lấy có, hoặc dầu tinh tấn mà tâm tham luyến cảnh dục trần, hoặc cầu đời sau sang giàu hay sanh lên cõi trời, hoặc cầu đời sau làm tăng để hoằng dương Phật pháp phổ lợi quần sanh, tất cả đều không được gọi là TỊNH”.</p>
+<p>Thượng tọa ngắt lời gạn: “Xuất gia làm tăng hoằng pháp lợi sanh có lỗi gì mà cũng bị khai trừ?”.</p>
+<p>Mộ Liên Pháp sư đáp: “Nếu là bậc đã dứt sạch nghiệp chướng cùng phiền não, đã thoát sanh tử, rồi nương sức đại nguyện thị hiện có thân nơi cõi trược ác để cứu độ chúng sanh thời được.</p>
+<p>Trái lại, nếu là hạng chưa chứng quả giải thoát mà sanh vào đời trược, khó bảo đảm không mê. Dầu có thể hoằng pháp mà tự mình chưa chứng quả Vô sanh tất bị hoàn cảnh chi phối, trần duyên sai sử. Người mê mà may mắn được ngộ rất hiếm. Kẻ mê rồi đi sâu vào cõi mê muôn kiếp trầm luân thời phần nhiều.</p>
+<p>Đức Bổn sư Thích Ca ta vì cớ này nên hết lời khuyên đại chúng hiện thời cũng như mạt pháp chúng sanh, phải cầu sanh Cực Lạc để được thấy Phật nghe pháp mau chứng Vô sanh nhẫn, rồi sau sẽ tùy nguyện vào Ta bà để cứu độ chúng sanh. Như thế thời có tiến mà không thoái, có lợi mà không tổn.</p>
+<p>Vấn đề chưa chứng quả Vô sanh giải thoát mà ở mãi nơi Ta bà, các tông khác có chỗ cho, còn tông niệm Phật thời cấm hẳn. Nhiều người cho rằng tham thiền là có Thiền, niệm Phật là có Tịnh. Đó là chẳng những không rõ Thiền với Tịnh, mà đến văn nghĩa cũng không biết nốt. Thế là cô phụ tâm đại từ bi của Tổ Vĩnh Minh, làm trở ngại con đường tắt thoát khổ của người tu hành. Chính là nhận lầm hướng địa bàn, sai một ly lạc ngàn dặm!”.</p>
+`,
+}

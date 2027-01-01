@@ -1,0 +1,47 @@
+export default {
+  slug: '41-gioi-vi-loi-ma-lam-thay',
+  title: '41. Giới Vì Lợi Mà Làm Thầy',
+  content: `
+<p>Làm Thầy cốt là đem giới pháp hay chánh pháp của Phật dạy cho người thấp kém hơn, là mục đích độ người cũng như độ mình vậy. Độ người mà tâm chú trọng về danh lợi, đem giáo pháp của Phật ra dạy không được thanh tịnh, là chính do nơi tâm không chánh.</p>
+<p><strong>“Nếu Phật tử giáo hóa người sanh lòng tin tưởng pháp Đại thừa, Bồ tát làm Pháp sư giáo giới cho người. Lúc thấy có người muốn thọ giới Bồ tát, nên bảo người ấy thỉnh hai đại sư: Hòa thượng và A xà lê… Phải hỏi người ấy có phạm tội thất nghịch không? Nếu người ấy hiện đời có phạm tội thất nghịch, thời Pháp sư không được cho người ấy thọ giới”.</strong></p>
+<p>Hễ những vị Pháp sư mà đủ đức làm Giới sư để truyền giới cho người thì nếu thấy người muốn thọ giới Bồ tát phải bảo người ấy thỉnh hai đại sư: Hòa thượng và A xà lê.</p>
+<p>Lúc thọ giới Bồ tát thỉnh đức Phật Thích Ca Mâu Ni làm Hòa thượng và thỉnh hai vị Bồ tát để làm A xà lê. Đức Văn Thù Sư Lợi làm Yết ma A xà lê, còn đức Di Lặc thì làm Giáo thọ A xà lê.</p>
+<p><strong>“Nếu có phạm trong mười giới trọng, phải bảo người ấy sám hối, đối trước tượng Phật và Bồ tát ngày đêm sáu thời tụng giới Bồ tát tha thiết đảnh lễ tam thế chư Phật cho được thấy hảo tướng.</strong></p>
+<p><strong>Thấy hảo tướng là thấy Phật đến xoa đầu mình, thấy quang minh, thấy hoa báu v.v… các thứ cảnh tượng lạ. Thấy được những hảo tướng ấy là triệu chứng tội đã tiêu diệt. Nếu không được thấy hảo tướng, dầu có sám hối vẫn vô ích. Người nầy hiện đời tuy không đắc giới nhưng được tăng ích thọ giới”.</strong></p>
+<p>Sự thấy hảo tướng có hai trường hợp:</p>
+<p>Một là trong khi sám hối, lúc niệm Phật hay là lúc lễ Phật mà thấy. Nghĩa là lúc tỉnh táo mà thấy.</p>
+<p>Hai là lúc ngủ chiêm bao thấy, mà chiêm bao phải rõ ràng. Sau khi thấy rồi thì thấy trong tâm nhẹ nhàng, thơ thới, vắng lặng. Như vậy là thấy cảnh tốt, còn nếu mà thấy mập mờ, những hoa lăng xăng đủ thứ, có người thuật: tôi thấy muốn bảo ông Phật ngồi thì thấy ông Phật đó cũng ngồi xuống, bảo ông Phật kia đứng lên, ông Phật nọ cũng đứng. Cái đó là thời gian qua rồi.</p>
+<p>Thấy như thế có tốt không? Đáp: thấy đó là thấy ma chớ không phải thấy Phật. Rồi người đó tinh thần lơ lửng mất hết vẻ tinh anh, say đắm vào cảnh đó ắt bị ma quấy phá. Bao giờ mình thấy Phật mà Phật bảo mình lạy hay Phật bảo mình ngồi, chứ có bao giờ mình thấy Phật mà mình bảo Phật ngồi, bảo Phật đứng như vậy. Tất nhiên là không phải rồi.</p>
+<p>Nếu thấy Phật thì phải rõ ràng là một vị Phật hay nhiều Phật, thấy ngự trên tòa sen rõ ràng. Chứ nếu thấy lăng xăng lộn xộn đó là cảnh loạn trong óc, hay là cảnh ma hiện chớ không phải thiệt. Những cảnh khác cũng thế phải phân minh rõ ràng, sau khi thấy rồi thì tinh thần nhẹ nhàng, trong tâm thanh tịnh. Do đâu vậy? Bởi vì lúc đó tội chướng đã tiêu nên Thánh cảnh, hảo tướng hiện ra, trong tâm nhẹ nhàng, thơ thới, còn nếu thấy mà hồi hợp lo sợ, rối rắm trong tâm, hay là bực bội, khó chịu, đó là không phải thiệt, hoặc là do bệnh hay do ma phá, hay nghiệp chướng nó biến tướng ra. Trong kinh khác cũng có nói đến. Như thấy cỡi ngựa qua sông, hoặc cỡi trâu qua sông, hay đi thuyền bè mà qua tới bờ bên kia. Thì đó cũng thuộc về hảo tướng. Trong đây chỉ nói thấy Phật với thấy Bồ tát thì cũng vậy, hoặc là thấy khách Tăng.</p>
+<p>Có nhiều người thuật: Tôi cũng có tội như vậy đó, nhưng sám hối ít lúc mới xuất gia, thì thấy chư Tăng đến trao cho cái y, biểu đắp vô, như vậy là tội chướng đã tiêu diệt, nó hoàn lại cái bản thế cũ đó rồi. Đó cũng là hảo tướng. Thấy hảo tướng đó là triệu chứng tội đã tiêu diệt.</p>
+<p>Trong đây nói: <strong>“Nếu không được thấy hảo tướng thì sám hối không có lợi ích”</strong> là bởi vì sám hối là để cho tội chướng tiêu diệt, mà hảo tướng không hiện, đó là tội chướng chưa tiêu diệt, cho nên gọi là vô ích. Nói không thấy hảo tướng thì sám hối vô ích, là muốn nhắc nhở người sám hối phải tha thiết thực hành. Mà tha thiết thực hành thì tội chướng dầu lớn bao nhiêu cũng tiêu diệt, chỉ sợ không có thành thật tha thiết mà thôi.</p>
+<p>Nếu tội chướng tiêu diệt thì thọ giới lại đắc giới, mà chưa thấy hảo tướng thì tội không tiêu. Nhưng nếu vẫn có công sám hối cả năm như vậy thì được thọ giới, cho nên gọi rằng tăng ích thọ giới, nhưng trong giới điều nói là không đắc giới. Nó chỉ là hình thức thọ giới mà thôi.</p>
+<p><strong>Nếu là người phạm trong 48 điều giới khinh, đối thú sám hối thì tội đặng tiêu diệt, không phải như tội thất nghịch.</strong></p>
+<p><strong>Phạm ngoài tội thất nghịch ra thì tội nhẹ nên gọi là Khinh cấu tội.</strong></p>
+<p><strong>Đối thú sám hối</strong>: nghĩa là đối với những vị Đại đức tu hành thanh tịnh, hoặc là đối với trước Tam Bảo, thành tâm phát lồ tội của mình và hứa hẹn sẽ chừa cải trong tương lai, như vậy gọi là đối thú sám hối. Đối là đối với vị Đại đức thanh tịnh hay Tam Bảo, thú là phát lồ tội đã phạm ra để sám hối. <strong>Sám hối</strong>: nghĩa là ăn năn chừa bỏ.</p>
+<p>Như vậy tội tiêu diệt đối với giới khinh, khác với tội thất nghịch. Tội thất nghịch không có cách gì để sám hối được.</p>
+<p><strong>“Vị Pháp sư giáo giới ở trong những pháp nầy phải hiểu rõ. Nếu như không hiểu Kinh Luật Đại thừa, những giới khinh, những giới trọng, hành tướng phải, chẳng phải…”.</strong></p>
+<p>Trong giới luật có hai phần: phần về lý tánh, phần về sự tướng. Nơi đây nói giới khinh, giới trọng. Tướng phải, chẳng phải, đó là sự tướng của giới. Phải biết như thế đó thuộc về giới khinh. Như thế đó, nó thuộc về giới trọng. Những điều như vậy đó, nó phải là giới, những điều như vậy, nó không phải là giới. Đối với vị gọi là Pháp sư, Giới sư phải thông hiểu tất cả các môn thiền quán, từng bậc tu hành ở trong địa vị Bồ tát, nên dưới đây có câu: <strong>“Không hiểu Đệ nhứt nghĩa đế, Tập chủng tánh, Trưởng dưỡng tánh, Tánh chủng tánh, Bất khả hoại tánh, Đạo chủng tánh, Chánh pháp tánh. Những quán hạnh đa thiểu, xuất nhập của các pháp đó, cùng mười chi thiền, tất cả Phạm hạnh, mỗi mỗi đều không thông hiểu…”.</strong></p>
+<p>Tất nhiên vị đó không được gọi là Pháp sư.</p>
+<p>Đệ nhứt nghĩa đế, tức là Phật tánh là bổn nguyên của mỗi người, từ nơi đó tu tập các cấp bậc của Bồ tát, Tập chủng tánh, Trưởng dưỡng tánh, Tánh chủng tánh, Bất khả hoại tánh… Đạo chủng tánh, với Chánh pháp tánh đó là các từng bậc đi lên mà ở trước có đề cập đến, nói là Thập Phát Thú, Thập Trưởng Dưỡng, Thập Kim Cang, Thập Địa.</p>
+<p>Thì ở nơi Phật tánh chủng tử đó mà phát sanh những thiện căn, tu hành các pháp môn. Do nơi Phật tánh chủng đó hiển thành lên Tập chủng tánh, rồi đến Tánh chủng tánh, Bất khả hoại tánh, Đạo chủng tánh, rồi đến Chánh pháp tánh. Từng bậc tu hành mà lên Thập Phát Thú, cho đến Thập Địa rồi thành Phật.</p>
+<p>Từ Thập Phát Thú, cho đến Thập Địa là danh từ để gọi quả vị bên ngoài, còn bên trong là từ Phật chủng tánh chuyển thành ra các tánh, nghĩa là chuyển từ Tập chủng tánh cho đến thành Chánh pháp tánh.</p>
+<p>“<strong>… những quán hạnh đa, thiếu, xuất, nhập của các pháp đó…</strong>”.</p>
+<p>Trong các pháp đó (là trong các pháp tu hành làm tới các từng bậc như trên) thời không ngoài ba pháp: quán chơn, quán giả và quán trung.</p>
+<p>Còn mười Chi Thiền là:</p>
+<p>Sơ Thiền có năm chi: hỷ, lạc, giác, quán và nhứt tâm</p>
+<p>Nhị Thiền có bốn chi: hỷ, lạc, nội tịnh và nhứt tâm.</p>
+<p>Tam Thiền có năm chi: lạc, huệ, xả, niệm và nhứt tâm.</p>
+<p>Tứ Thiền có bốn chi: xả, niệm, bất khổ bất lạc và nhứt tâm.</p>
+<p>Cộng lại là 18 chi mà nói mười chi đó là trừ những tên chi trùng nhau nên còn lại mười tên: Hỷ, Lạc, Giác, Quán, Nhứt Tâm, Nội định, Huệ, Xả, Niệm và Bất khổ bất lạc.</p>
+<p>Quán chơn: tất nhiên là chơn Không<br>Quán giả: tức là thế tục đế<br>Quán trung: là trung đạo đế</p>
+<p>Đa thiểu đây hoặc giả là theo từng bậc, quán về chơn Không nhiều, mà quán nơi tục đế ít (quán giả) cho nên gọi là đa hay thiểu. Hoặc trái lại, trong bậc đó thì cần phải quán về tục đế giả nhiều mà quán về Không đế lý thì ít. Hoặc giả là chánh thì quán trung đạo nhiều, mà quán tục với quán chơn ít. Nên trong đây gọi rằng chữ đa, thiểu là vậy.</p>
+<p>Như vậy, thấy một vị Pháp sư giáo giới đó khó chớ không phải dễ, phải thông hiểu hết.</p>
+<p>“<strong>Xuất, nhập</strong>” là gì? Là quán Không. Được Không rồi xuất Không, để quán giả. Như vậy là xuất Không, nhập giả. Được giả rồi thì lại xuất giả, để nhập Không, như vậy gọi là xuất nhập.</p>
+<p><strong>Phật tử vì tài lợi, vì danh tiếng, cầu quấy, cầu nhiều, tham đệ tử đông nên giả tuồng là mình hiểu biết tất cả Kinh Luật để được cúng dường. Đó là tự dối mình và cũng dối người khác. Nếu cố làm Giới sư truyền giới cho người, Phật tử nầy phạm Khinh cấu tội.</strong></p>
+<p>Nếu chưa thông hiểu như vậy, mà có người đến cầu làm Giới sư thì phải từ chối. Sau đó phải cố tâm học hỏi cho được thông hiểu chớ không được để như vậy, cũng có lỗi. Tại sao có lỗi? Như điều trước đã có nói, là phải mang Kinh Luật đến những nơi thuyết kinh, thuyết giới, thuyết luật. Nếu không có tâm học thì phạm điều giới đó.</p>
+<p>Lúc còn đi học như vậy có thể từ chối không làm Giới sư. Bởi vì ham danh lợi, đệ tử đông tất nhiên được cúng dường là phạm giới thứ 41 nầy.</p>
+<p>Những điều trên: thỉnh Hòa thượng, A xà lê thọ giới cho đến phạm tội thất nghịch thì không được thọ giới. Cần phải đúng pháp, sám hối rồi mới được thọ giới.</p>
+<p>Đây là những điều Phật dạy chớ không phải kết tội. Trong đây là kết lại một điều là chưa thông hiểu Kinh Luật mà vì danh vì lợi làm Giới sư, làm Thầy người thì phạm tội thứ 41 nầy.</p>
+`,
+}

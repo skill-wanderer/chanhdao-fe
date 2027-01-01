@@ -1,0 +1,77 @@
+export default {
+  slug: 'pham-thien-dat-thu-bay-muoi-chin',
+  title: 'Phẩm Thiện Đạt – Thứ Bảy Mươi Chín',
+  content: `
+<p>Ngài Tu Bồ Đề bạch đức Phật: “Bạch đức Thế Tôn! Thế nào là Bồ tát khéo thông đạt các pháp tướng?”.</p>
+<p>Đức Phật bảo ngài Tu Bồ Đề:</p>
+<p>Ví như hóa nhơn chẳng hiện hành tham, sân, si; chẳng hiện hành sắc, thọ, tưởng, hành, thức; chẳng hiện hành nội ngoại pháp; chẳng hiện hành phiền não kiết sử; chẳng hiện hành pháp hữu lậu, pháp vô lậu, pháp thế gian, pháp xuất thế gian, pháp hữu vi, pháp vô vi; cũng không có Thánh quả. Cũng như vậy, Bồ tát không có những sự ấy, cũng chẳng phân biệt pháp ấy. Đây gọi là thông đạt các pháp tướng.</p>
+<p>- Bạch đức Thế Tôn! Hóa nhơn thế nào có tu đạo?</p>
+<p>- Nầy Tu Bồ Đề! Hóa nhơn tu đạo chẳng cấu, chẳng tịnh, cũng chẳng ở năm loài sanh tử. Ý của ông nghĩ sao? Nầy Tu Bồ Đề! Hóa nhơn của đức Phật biến hóa ra có sự thật căn bổn, có cấu, có tịnh chăng?</p>
+<p>- Bạch đức Thế Tôn! Không. Hóa nhơn của đức Phật biến hóa ra không có sự thật căn bổn, cũng không có cấu, cũng không có tịnh, cũng chẳng ở năm loài sanh tử.</p>
+<p>- Nầy Tu Bồ Đề! Bồ tát khéo thông đạt các pháp tướng cũng như vậy.</p>
+<p>- Bạch đức Thế Tôn! Tất cả sắc, thọ, tưởng, hành, thức như hóa chăng?</p>
+<p>- Nầy Tu Bồ Đề! Tất cả sắc như hóa, tất cả thọ tưởng hành thức như hóa.</p>
+<p>- Bạch đức Thế Tôn! Nếu tất cả sắc như hóa, tất cả thọ tưởng hành thức… nhẫn đến tất cả pháp như hóa. Hóa nhơn không có sắc; không có thọ, tưởng, hành, thức; không cấu, không tịnh; không năm loài sanh tử, cũng không chỗ giải thoát, thì Bồ tát có những công dụng gì?</p>
+<p>- Nầy Tu Bồ Đề! Ý của ông nghĩ sao? Đại Bồ tát lúc hành đạo Bồ tát, các Ngài có thấy có chúng sanh từ trong địa ngục, ngạ quỷ, súc sanh, Nhơn, Thiên được giải thoát chăng?</p>
+<p>- Bạch đức Thế Tôn! Các Ngài không thấy có.</p>
+<p>- Đúng như vậy. Nầy Tu Bồ Đề! Đại Bồ tát chẳng thấy có chúng sanh từ ba cõi được giải thoát. Tại sao? Vì đại Bồ tát thấy biết tất cả pháp như huyễn, như hóa.</p>
+<p>- Bạch đức Thế Tôn! Nếu đại Bồ tát thấy biết tất cả pháp như huyễn, như hóa, vì những sự gì mà Bồ tát hành sáu ba la mật; hành tứ thiền, tứ vô lượng tâm, hành tứ vô sắc định; hành ba mươi bảy pháp trợ đạo… nhẫn đến hành đại từ đại bi, tịnh Phật quốc độ, thành tựu chúng sanh?</p>
+<p>- Nầy Tu Bồ Đề! Nếu chúng sanh tự biết các pháp như huyễn, như hóa thì đại Bồ tát trọn chẳng ở vô số kiếp vì chúng sanh mà hành Bồ tát đạo. Bởi chúng sanh chẳng tự biết các pháp như huyễn, như hóa nên đại Bồ tát ở vô lượng vô số kiếp hành sáu ba la mật, thành tựu chúng sanh, tịnh Phật quốc độ, được Vô thượng Bồ đề.</p>
+<p>- Bạch đức Thế Tôn! Nếu tất cả pháp như mộng, như hưởng, như ảnh, như diệm, như huyễn, như hóa thì chúng sanh an trụ tại chỗ nào để được Bồ tát hành sáu ba la mật cứu vớt?</p>
+<p>- Nầy Tu Bồ Đề! Chúng sanh chỉ an trụ trong danh tướng hư vọng, ức tưởng, phân biệt, vì thế nên Bồ tát hành sáu ba la mật ở trong danh tướng, hư vọng cứu chúng sanh ra.</p>
+<p>- Bạch đức Thế Tôn! Gì là danh? Gì là tướng?</p>
+<p>- Nầy Tu Bồ Đề! Danh ấy chỉ là cưỡng làm giả đặt ra: nầy là sắc, là thọ tưởng hành thức; nầy là nam, là nữ, là lớn, là nhỏ; nầy là Địa ngục, là Súc sanh, là Ngạ quỷ, là Nhơn, là Thiên; nầy là hữu vi, là vô vi; nầy là quả Tu đà hoàn, quả Tư đà hàm, quả A na hàm, quả A la hán, đạo Bích chi Phật, nầy là Phật đạo.</p>
+<p>Nầy Tu Bồ Đề! Tất cả pháp hòa hiệp đều là giả danh. Dùng danh lấy các pháp thế nên là danh. Tất cả pháp hữu vi chỉ có danh tướng, người phàm ở trong đó sanh chấp trước. Đại Bồ tát hành Bát nhã ba la mật, vì dùng sức phương tiện nên ở trong danh tự, dạy cho họ xa rời mà bảo rằng: “Các chúng sanh nầy! Danh ấy chỉ có danh rỗng không, phát sanh trong hư vọng, ức tưởng, phân biệt. Các ngươi chớ chấp trước hư vọng, ức tưởng. Sự ấy bổn lai đều không có, vì tự tánh rỗng không vậy, bực trí giả chẳng chấp trước nó”. Như vậy, nầy Tu Bồ Đề! Đại Bồ tát hành Bát nhã ba la mật, dùng sức phương tiện vì chúng sanh mà thuyết pháp. Đó là danh.</p>
+<p>Những gì là tướng? Nầy Tu Bồ Đề! Có hai thứ tướng là chỗ mà người phàm chấp trước: Một là sắc tướng. Hai là vô sắc tướng. Những gì gọi là sắc tướng? Những thứ có sắc hoặc thô hoặc tế, hoặc tốt hoặc xấu, đều là rỗng không. Ở trong những pháp rỗng không ấy ức tưởng, phân biệt để tâm nắm lấy tướng. Đây gọi là sắc tướng. Những gì là vô sắc tướng? Nơi các pháp vô sắc ức tưởng, phân biệt để tâm nắm lấy tướng nên sanh phiền não. Đây gọi là vô sắc tướng. Đại Bồ tát hành Bát nhã ba la mật, dùng sức phương tiện dạy chúng sanh xa lìa sự chấp trước tướng ấy. Ở trong pháp vô tướng khiến họ rời lìa hai pháp, đó là tướng, là vô tướng.</p>
+<p>Như vậy, nầy Tu Bồ Đề! Đại Bồ tát hành Bát nhã ba la mật dạy chúng sanh rời lìa tướng khiến họ an trụ trong tánh vô tướng.</p>
+<p>- Bạch đức Thế Tôn! Nếu tất cả pháp chỉ có danh tướng, thế nào đại Bồ tát hành Bát nhã ba la mật có thể tự lợi ích, cũng dạy người khác khiến họ được lợi lành? Thế nào Bồ tát đầy đủ các quả địa: từ một quả địa đến một quả địa, cũng dạy chúng sanh khiến họ được quả Tam thừa?</p>
+<p>- Nầy Tu Bồ Đề! Nếu các pháp căn bổn quyết định có mà chẳng phải chỉ là danh tướng, thì đại Bồ tát hành Bát nhã ba la mật chẳng có thể tự lợi ích, cũng chẳng có thể lợi ích người khác.</p>
+<p>Nầy Tu Bồ Đề! Vì các pháp không có căn bổn sự thật mà chỉ có danh tướng, nên Bồ tát lúc hành Bát nhã ba la mật có thể đầy đủ Thiền ba la mật, Tấn ba la mật, Nhẫn ba la mật, Giới ba la mật, Thí ba la mật, vì vô tướng vậy. Có thể đầy đủ Tứ thiền ba la mật, Tứ vô lượng tâm ba la mật, Tứ vô sắc định ba la mật, vì vô tướng vậy. Có thể đầy đủ Tứ niệm xứ ba la mật… nhẫn đến Bát Thánh đạo phần ba la mật. Có thể đầy đủ Nội Không Ba la mật… nhẫn đến Vô pháp Hữu pháp Không ba la mật, vì vô tướng vậy. Có thể đầy đủ Giải thoát ba la mật, Cửu thứ đệ định ba la mật, vì vô tướng vậy. Có thể đầy đủ Phật thập lực… nhẫn đến mười tám pháp bất cộng ba la mật, vì vô tướng vậy. Vì vô tướng, nên Bồ tát tự mình đầy đủ các pháp lành, cũng giáo hóa người khác khiến họ đầy đủ pháp lành, vì vô tướng vậy.</p>
+<p>Nầy Tu Bồ Đề! Nếu các pháp tướng mà thật có chừng hào ly, thì lúc hành Bát nhã ba la mật, đại Bồ tát chẳng biết được các pháp vô tướng, vô niệm được Vô thượng Bồ đề, cũng dạy chúng sanh khiến họ được pháp vô lậu. Tại sao? Vì tất cả pháp vô lậu đều vô tướng, vô niệm vậy. Như vậy, nầy Tu Bồ Đề! Đại Bồ tát hành Bát nhã ba la mật dùng pháp vô lậu lợi ích chúng sanh.</p>
+<p>- Bạch đức Thế Tôn! Nếu tất cả pháp vô tướng, vô niệm, sao lại kể là pháp Thanh văn, là pháp Bích chi Phật, là pháp Bồ tát, là pháp Phật?</p>
+<p>- Nầy Tu Bồ Đề! Ý ông nghĩ sao? Pháp vô tướng với pháp Thanh văn có khác chăng?</p>
+<p>- Bạch đức Thế Tôn! Không có khác.</p>
+<p>- Nầy Tu Bồ Đề! Pháp vô tướng với pháp Bích chi Phật, pháp Bồ tát, pháp Phật có khác chăng?</p>
+<p>- Bạch đức Thế Tôn! Không có khác.</p>
+<p>- Nầy Tu Bồ Đề! Pháp vô tướng có phải tức là quả Tu đà hoàn, quả Tư đà hàm, quả A na hàm, quả A la hán, pháp Bích chi Phật, pháp Bồ tát, pháp Phật chăng?</p>
+<p>- Bạch đức Thế Tôn! Đúng như vậy.</p>
+<p>- Nầy Tu Bồ Đề! Vì lẽ ấy nên biết tất cả pháp đều vô tướng.</p>
+<p>Nầy Tu Bồ Đề! Đại Bồ tát học tất cả pháp vô tướng nầy thì được thêm lớn pháp lành, đó là sáu ba la mật, tứ thiền, tứ vô lượng tâm, tứ vô sắc định, tứ niệm xứ nhẫn đến mười tám pháp bất cộng. Tại sao vậy? Bồ tát chẳng lấy những pháp khác làm trọng yếu bằng ba môn giải thoát. Vì tất cả pháp tự tướng Không, đó gọi là Không giải thoát môn. Vì tất cả pháp vô tướng, đó gọi là Vô tướng giải thoát môn. Vì tất cả pháp vô tác vô khởi, đó gọi Vô tác giải thoát môn.</p>
+<p>Nếu đại Bồ tát học ba môn giải thoát thì có thể học tướng ngũ ấm, có thể học tướng thập nhị nhập, có thể học tướng thập bát giới, có thể học tướng tứ Thánh đế, có thể học mười hai nhơn duyên, có thể học nội Không nhẫn đến vô pháp hữu pháp Không, có thể học sáu ba la mật nhẫn đến mười tám pháp bất cộng.</p>
+<p>- Bạch đức Thế Tôn! Đại Bồ tát hành Bát nhã ba la mật có thể học tướng ngũ ấm như thế nào?</p>
+<p>- Nầy Tu Bồ Đề! Đại Bồ tát hành Bát nhã ba la mật biết sắc tướng, biết sắc sanh diệt, biết sắc như.</p>
+<p>Thế nào là biết sắc tướng? Biết sắc rốt ráo Không, thành phần của nó phân chia sai khác hư giả không thật như bọt nước không bền không chắc. Đó là biết sắc tướng.</p>
+<p>Thế nào là biết sắc sanh diệt? Lúc sanh khởi, sắc không từ đâu lại, lúc đi không chỗ đến. Nếu biết chẳng đến chẳng đi, đó là biết sắc sanh diệt.</p>
+<p>Thế nào là biết sắc như? Sắc như ấy chẳng sanh chẳng diệt, chẳng đến chẳng đi, chẳng tăng chẳng giảm, chẳng cấu chẳng tịnh, đó là biết sắc như.</p>
+<p>Nầy Tu Bồ Đề! Như đó là nói như thật chẳng hư. Như đó là trước sau và chặng giữa cũng vậy, thường chẳng đổi khác. Đó là biết sắc như.</p>
+<p>Thế nào là biết thọ tướng? Thế nào là biết thọ sanh diệt? Thế nào là biết thọ như?</p>
+<p>Bồ tát biết các thọ tướng như bong bóng nước: một khởi, một diệt. Đó là biết thọ tướng. Biết thọ không từ đâu lại, đi không chỗ đến. Đó là biết thọ sanh diệt. Thọ như ấy chẳng sanh chẳng diệt, chẳng đến chẳng đi, chẳng tăng chẳng giảm, chẳng cấu chẳng tịnh. Đó là biết thọ như.</p>
+<p>Thế nào là biết tưởng tướng? Tưởng sanh diệt? Tưởng như?</p>
+<p>Tưởng ấy, Bồ tát biết như diệm, chẳng thể có được, mà vọng tưởng là nước. Đó là biết tưởng tướng. Tưởng ấy không từ đâu lại, đi không chỗ đến. Đó là biết tưởng sanh diệt. Tưởng như ấy chẳng sanh chẳng diệt, chẳng đến chẳng đi, chẳng tăng chẳng giảm, chẳng cấu chẳng tịnh, chẳng chuyển đổi nơi thật tướng. Đó là biết tưởng như.</p>
+<p>Thế nào là biết hành tướng? Hành sanh diệt? Hành như?</p>
+<p>Bồ tát biết hành như thân cây chuối, từ bẹ từ bẹ lột bỏ chẳng có cứng chắc. Đó là biết hành tướng. Các hành sanh khởi không từ đâu lại, đi không chỗ đến. Đó là biết hành sanh diệt. Các hành chẳng sanh chẳng diệt, chẳng đến chẳng đi, chẳng tăng chẳng giảm, chẳng cấu chẳng tịnh. Đó là biết hành Như.</p>
+<p>Thế nào là biết thức tướng? Thức sanh diệt? Thức như?</p>
+<p>Bồ tát biết thức như nhà ảo thuật, ảo thuật ra bốn binh chủng, không có thật. Đó là biết thức tướng. Thức ấy lúc phát sanh không từ đâu lại, lúc diệt không chỗ đến. Đó là biết thức sanh diệt. Thức như ấy chẳng sanh chẳng diệt, chẳng đến chẳng đi, chẳng tăng chẳng giảm, chẳng cấu chẳng tịnh. Đó là biết thức như.</p>
+<p>Thế nào là biết thập nhị nhập? Bồ tát biết nhãn căn, nhãn căn tánh Không… nhẫn đến ý căn, ý căn tánh Không. Biết sắc, sắc tánh Không… nhẫn đến pháp, pháp tánh không.</p>
+<p>Thế nào là biết thập bát giới? Bồ tát biết nhãn giới, nhãn giới tánh Không… nhẫn đến ý thức, ý thức giới Không.</p>
+<p>Thế nào là biết tứ Thánh đế? Lúc biết Khổ Thánh đế, Bồ tát xa rời quan niệm dị biệt thấy có hai pháp mà biết Khổ đế chẳng hai chẳng khác. Với Tập, Diệt và Đạo cũng như vậy.</p>
+<p>Thế nào là biết mười hai nhơn duyên? Bồ tát biết mười hai nhơn duyên chẳng có tướng sanh.</p>
+<p>Ngài Tu Bồ Đề thưa:</p>
+<p>Bạch đức Thế Tôn! Lúc hành Bát nhã ba la mật, nếu đại Bồ tát đều riêng phân biệt biết các pháp, toan không do sắc tánh mà phá hoại pháp tánh, nhẫn đến do Nhứt thiết chủng trí tánh mà phá hoại pháp tánh chăng?</p>
+<p>- Nầy Tu Bồ Đề! Nếu ngoài pháp tánh lại còn có pháp thì mới có lẽ là phá hoại pháp tánh. Ngoài pháp tánh, pháp chẳng thể có được nên chẳng hoại. Tại sao? Nầy Tu Bồ Đề! Phật và đệ tử của đức Phật biết ngoài pháp tánh, pháp chẳng thể có được. Vì pháp chẳng thể có được nên chẳng thể nói ngoài pháp tánh có pháp. Như vậy, nầy Tu Bồ Đề! Đại Bồ tát hành Bát nhã ba la mật phải học pháp tánh.</p>
+<p>- Bạch đức Thế Tôn! Đại Bồ tát nếu học pháp tánh phải chăng là không chỗ học?</p>
+<p>- Nầy Tu Bồ Đề! Đại Bồ tát học pháp tánh thì học tất cả pháp. Tại sao? Vì tất cả pháp là pháp tánh.</p>
+<p>- Bạch đức Thế Tôn! Duyên cớ gì tất cả pháp là pháp tánh?</p>
+<p>- Nầy Tu Bồ Đề! Tất cả pháp vào trong tánh vô vi, vô tướng. Vì thế nên học pháp tánh thì học tất cả pháp.</p>
+<p>- Bạch đức Thế Tôn! Nếu tất cả pháp là pháp tánh, tại sao đại Bồ tát học sáu ba la mật, tứ thiền, tứ vô lượng tâm, tứ vô sắc định? Tại sao Bồ tát học ba mươi bảy pháp trợ đạo, ba môn giải thoát, tám bội xả, chín định thứ đệ, mười trí lực nhẫn đến mười tám pháp bất cộng? Tại sao học sáu thần thông, ba mươi hai tướng, tám mươi tùy hình hảo? Tại sao Bồ tát học sanh vào nhà đại tộc, các cõi Trời? Tại sao Bồ tát học địa phát tâm thứ Nhứt đến địa thứ Mười? Tại sao Bồ tát học địa Thanh văn, địa Bích chi Phật, vị Bồ tát? Tại sao Bồ tát học thành tựu chúng sanh, tịnh Phật quốc độ, các môn đà la ni, nhạo thuyết biện tài? Tại sao Bồ tát học Vô thượng Bồ đề, học xong được Nhứt thiết chủng trí biết tất cả pháp?</p>
+<p>Bạch đức Thế Tôn! Trong pháp tánh của các pháp không có sự khác biệt ấy.</p>
+<p>Bạch đức Thế Tôn! Phải chăng Bồ tát sa vào phi đạo? Tại sao? Vì trong pháp tánh không có sự khác biệt ấy. Trong pháp tánh không có sắc, thọ, tưởng, hành, thức. Pháp tánh cũng chẳng xa rời sắc, thọ, tưởng, hành, thức. Sắc tức là pháp tánh, pháp tánh tức là sắc. Thọ, tưởng, hành, thức cũng vậy. Tất cả pháp cũng vậy.</p>
+<p>- Nầy Tu Bồ Đề! Đúng như vậy. Đúng như lời ông nói: Sắc tức là pháp tánh, thọ, tưởng, hành, thức tức là pháp tánh.</p>
+<p>Nầy Tu Bồ Đề! Lúc hành Bát nhã ba la mật, nếu đại Bồ tát thấy có pháp ngoài pháp tánh, thì là chẳng cầu Vô thượng Bồ đề. Lúc hành Bát nhã ba la mật, đại Bồ tát biết tánh của tất cả các pháp là Vô thượng Bồ đề. Vì thế nên lúc hành Bát nhã ba la mật, đại Bồ tát biết tất cả pháp là pháp tánh rồi ở nơi pháp không danh tướng dùng danh tướng để giảng thuyết, đó là sắc, là thọ tưởng hành thức… nhẫn đến là Vô thượng Bồ đề.</p>
+<p>Nầy Tu Bồ Đề! Ví như nhà ảo thuật ở trước công chúng thuật làm các thứ hình sắc, nào là: gái trai voi ngựa; nào là vườn rừng xinh tươi và những nhà cửa; nào là suối chảy ao tắm, xiêm y hoa hương anh lạc đồ uống món ăn, nào là hòa ca tấu nhạc để giúp vui mọi người. Nhà ảo thuật lại thuật làm ra người rồi bảo bố thí, trì giới, nhẫn nhục, tinh tấn, thiền định, tu trí huệ.</p>
+<p>Nhà ảo thuật nầy lại thuật làm dòng đại tộc, các cõi trời, các Thánh Tu đà hoàn, Tư đà hàm, A na hàm, A la hán, Bích chi Phật, đại Bồ tát từ sơ phát tâm thực hành sáu ba la mật, hành Sơ địa đến Thập địa, nhập vị Bồ tát du hý thần thông, thành tựu chúng sanh tịnh Phật quốc độ, du hý các thiền định giải thoát tam muội, thực hành Phật thập lực nhẫn đến thân Phật đủ ba mươi hai tướng, tám mươi tùy hình hảo.</p>
+<p>Nhà ảo thuật, thuật làm ra như vậy cho mọi người xem. Trong hàng khán giả, người vô trí hết sức khen ngợi tài giỏi của nhà ảo thuật. Người có trí suy gẫm rằng: “Thật chưa từng có, trong ấy không có sự thật mà có thể dùng pháp không chỗ có để làm vui đẹp mọi người, từ nơi không hình tướng khiến có hình tướng, không sự có sự tướng, nhưng vẫn không tướng có.</p>
+<p>Nầy Tu Bồ Đề! Đại Bồ tát chẳng thấy có pháp rời ngoài pháp tánh. Lúc hành Bát nhã ba la mật, vì sức phương tiện, đại Bồ tát dầu chẳng thấy có chúng sanh mà tự bố thí cũng dạy người khác bố thí, khen ngợi bố thí, vui mừng khen ngợi người bố thí. Nhẫn đến tự tu trí huệ cũng dạy người tu trí huệ, vui mừng khen ngợi người tu trí huệ. Đại Bồ tát tự thực hành thập thiện, ngũ giới, bát giới, tứ thiền, tứ vô lượng tâm, tứ vô sắc định, ba mươi bảy pháp trợ đạo, nhẫn đến tự thực hành mười tám pháp bất cộng, khen ngợi mười tám pháp bất cộng, vui mừng khen ngợi người thực hành mười tám pháp bất cộng.</p>
+<p>Nầy Tu Bồ Đề! Nếu pháp tánh trước, sau và giữa có dị biệt thì đại Bồ tát chẳng thể do sức phương tiện để hiển thị pháp tánh thành tựu chúng sanh. Nầy Tu Bồ Đề! Do vì pháp tánh trước, sau và giữa không dị biệt, thế nên đại Bồ tát hành Bát nhã ba la mật vì sự lợi ích chúng sanh mà thực hành Bồ tát đạo vậy.</p>
+`,
+}

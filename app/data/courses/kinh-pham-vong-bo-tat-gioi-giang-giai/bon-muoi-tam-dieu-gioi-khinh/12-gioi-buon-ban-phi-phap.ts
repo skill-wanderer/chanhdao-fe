@@ -1,0 +1,15 @@
+export default {
+  slug: '12-gioi-buon-ban-phi-phap',
+  title: '12. Giới Buôn Bán Phi Pháp',
+  content: `
+<p><strong>Nếu là Phật tử cố bán người lành, tôi trai tớ gái, lục súc, buôn bán quan tài, ván cây, đồ đựng thây chết, còn không được tự mình buôn bán các thứ ấy, huống lại bảo người? Nếu cố tự buôn bán hay bảo người buôn bán các thứ ấy, Phật tử nầy phạm Khinh cấu tội.</strong></p>
+<h3>LƯỢC GIẢI</h3>
+<p>Người xuất gia, nếu buôn bán, bất luận buôn bán thứ gì cũng là phi pháp. Người xuất gia không được buôn bán. Còn người tại gia thì không cấm, bởi vì cũng là nghề nghiệp sanh nhai, nhưng cấm buôn bán phi pháp.</p>
+<p>Buôn bán người lành, tôi trai, tớ gái như xưa kia có sự buôn mọi, nghĩa là bán những người để làm tôi tớ cho người khác, đi bán nô lệ, buôn mọi nô lệ. Đây cũng là nghề làm ăn của người đời. Nếu là Phật tử thì Phật cấm không được buôn bán như vậy. Cho đến buôn bán lục súc (sáu loại thú nuôi): trâu, bò, chó, ngựa, heo, dê. Đức Phật cấm không được bán sáu loại đó bởi vì trâu, bò, ngựa nó phải lấy sức lực ra để làm việc cực nhọc, nó làm lụng theo người đời sai khiến. Nếu đi buôn bán, tất nhiên đem nó vào chỗ cực khổ. Còn các loài khác, hoặc giả để người ăn thịt, hay là để làm thú săn, hay vật sát sanh như mèo, làm thịt để ăn như heo, dê… nếu buôn bán thì làm cho chúng sanh phải khổ.</p>
+<p>Như chó, mèo là loại sát sanh, chính nó cũng khổ mà nó làm cho những con vật khác phải khổ. Chính nó cũng khổ như tạo nghiệp ác. Còn heo, dê là con vật người ta ăn thịt, còn những con thú khác như trâu, bò, ngựa thì người ta lại đày ải nó vào công việc nhọc nhằn khổ sở. Do đó người Phật tử phải lấy lòng từ bi làm trọng, không được đồng ý vào việc khổ nhọc của các loài, cho nên Phật cấm buôn bán lục súc.</p>
+<p>Thiệt ra, nếu không có những tiệm bán quan tài, hòm đó thì những nhà có người chết không biết lấy chi để chôn cất. Những người bán quan tài thì thường có ác niệm trông mong cho người đến mua nhiều, đồng thời với sự mong mỏi đó thì có quan niệm mong cho nhiều người chết. Như vậy muốn cho Phật tử tránh khỏi duyên khởi niệm ác, cho nên cấm sự buôn bán quan tài.</p>
+<p>Những người trại hòm nhiều khi bán ế quá, phải ban đêm bỏ tóc xả vô nằm trong hòm. Cách đó cũng như trù ếm cho có người chết để đến mua hòm đó là ác ý, cho nên Phật cấm. Phật độ người, lẽ nào không hiểu rõ hậu quả của chúng sanh, Phật đã thấy rõ như vậy.</p>
+<p>Trái lại, bố thí quan tài thì phước đức vô lượng. Vì sao? Vì người bố thí hòm đó, không khi nào mong muốn cho người chết nhiều để người ta đến xin hòm, chỉ nghĩ là để giúp cho những người nghèo thiếu vậy thôi. Do đó lúc nào cũng muốn người ta mạnh giỏi, người ta ít chết. Tâm niệm đã bố thí rồi, lại muốn cho người ta ít chết, mạnh khỏe, có quan niệm tốt, cho nên được phước đức nhiều. Đức Phật chẳng những cấm không được buôn bán quan tài, cho đến ván cây, đồ đựng thây chết.</p>
+<p>Những đồ đựng thây chết, đến như vải để tẩn liệm hay là các vật khác cũng không được buôn bán. Chẳng những tự mình không được buôn bán, cũng chẳng được bảo người khác làm tiệm đó, buôn bán các thứ đó. Nếu tự buôn bán hay bảo người buôn bán hoặc là hùn vốn đều phạm tội nầy vậy.</p>
+`,
+}

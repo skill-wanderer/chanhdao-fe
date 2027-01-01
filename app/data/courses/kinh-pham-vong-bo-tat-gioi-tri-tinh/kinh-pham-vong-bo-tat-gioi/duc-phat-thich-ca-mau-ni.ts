@@ -1,0 +1,18 @@
+export default {
+  slug: 'duc-phat-thich-ca-mau-ni',
+  title: 'Đức Phật Thích Ca Mâu Ni',
+  content: `
+<p>Bấy giờ, đức Thích Ca Mâu Ni, từ lúc sơ khởi hiện thân nơi thế giới Liên Hoa Đài Tạng, rồi qua phương Đông đến tại cung của Thiên Vương, diễn nói kinh Ma Thọ Hóa. Sau đó, Ngài giáng sanh nơi cõi Nam Diêm Phù Đề tại nước Ca Tỳ La, vua Tịnh Phạn là thân phụ và hoàng hậu Ma Gia là sinh mẫu, nhũ danh của Ngài là Tất Đạt Đa.</p>
+<p>Xuất gia bảy năm, ba mươi tuổi thành đạo hiệu Ngài là Thích Ca Mâu Ni Phật.</p>
+<p>Từ Bửu Tòa Kim Cương Hoa Quang nơi đạo tràng Tịch diệt<strong>(x)</strong> nhẫn đến nơi cung của Đại Tự Tại Thiên Vương, trong mười nơi ấy đức Phật tuần tự ngự đến thuyết pháp.</p>
+<p>Lúc đó nhơn khi xem bửu tràng mành lưới của Đại Phạm Thiên Vương, đức Phật vì Đại chúng mà giảng Kinh Phạm Võng<strong>(xi)</strong>.</p>
+<p>Ngài dạy rằng: Vô lượng thế giới dường như là lỗ lưới. Mỗi thế giới đều khác nhau cả, khác nhau đến số vô lượng. Giáo pháp của Phật cũng như vậy.</p>
+<p>Đức Phật đã tám ngàn lần đến thế giới Ta Bà nầy, ngự trên bửu tòa Kim Cương Hoa Quang nhẫn đến ngự nơi cung của Đại Tự Tại Thiên Vương, lược giảng Tâm Địa Pháp Môn cho cả thảy Đại chúng trong những Pháp Hội ấy.</p>
+<p>Sau đó từ cung của Thiên Vương, đức Phật trở xuống ngự dưới cội Bồ đề nơi cõi Diêm Phù, vì tất cả chúng sanh trên quả đất nầy, hạng người Phàm ngu tối mà giảng một giới pháp Kim Cương Quang Minh Bửu Giới<strong>(xii)</strong>. Giới Pháp nầy là lời thường trì tụng của Phật Lô Xá Na, khi Ngài mới phát Bồ đề tâm trong thời kỳ tu nhơn của Ngài. Giới pháp nầy cũng chính là bổn nguyên của tất cả Phật, là bổn nguyên của tất cả Bồ tát và là chủng tử của Phật Tánh<strong>(xiii)</strong>.</p>
+<p>Tất cả chúng sanh đều có Phật Tánh. Tất cả ý thức, sắc, tâm, là tình, là tâm đều vào trong phạm vi giới pháp Phật Tánh. Vì chắc chắn thường có chánh nhơn, nên chắc chắn Pháp thân thường trụ.</p>
+<p>Mười Ba La Đề Mộc Xoa như thế xuất hiện trong đời. Giới pháp nầy là chỗ kính trọng thọ trì của tất cả chúng sanh trong ba thuở. Giờ đây, đức Phật sẽ vì trong Đại chúng nầy mà giảng lại Giới Phẩm Vô Tận Tạng, là giới phẩm của tất cả chúng sanh, bổn nguyên tự tánh thanh tịnh.</p>
+<p>Nay Ta là Lô Xá Na<br>Đương ngồi trên đài Liên Hoa.<br>Trên ngàn cánh sen đơm vòng<br>Lại hiện ra ngàn Thích Ca.<br>Mỗi cánh sen trăm ức cõi<br>Mỗi cõi một Phật Thích Ca.<br>Đều ngồi dưới cội Bồ đề<br>Đồng thời thành Chánh giác đạo.<br>Ngàn trăm ức Phật như vậy<br>Lô Xá Na là bổn thân.<br>Ngàn trăm ức Phật Thích Ca<br>Đều đem theo vi trần chúng<br>Cùng nhau đến tại chỗ Ta<br>Để nghe Ta tụng Phật Giới,<br>Ta liền giảng môn Cam Lộ<strong>(xiv)</strong>.<br>Bây giờ ngàn trăm ức Phật,<br>Trở về đạo tràng của mình,<br>Đều ngồi nơi cội Bồ đề<br>Tụng mười trọng, bốn mươi tám<br>Giới của Bổn Sư Xá Na,<br>Giới như vừng nhựt nguyệt sáng,<br>Cũng như chuỗi báu ngọc châu<strong>(xv).</strong><br>Chúng Bồ tát như vi trần<br>Do giới nầy mà thành Phật,<br>Đây là đức Xá Na tụng<br>Ta đây cũng tụng như vậy.<br>Các ông tân học Bồ tát<br>Phải cung kính thọ trì giới!<br>Khi thọ trì giới nầy rồi<br>Nên truyền lại cho chúng sanh,<br>Lắng nghe Ta đang trì tụng<br>Pháp Ba La Đề Mộc Xoa<br>Là giới tạng trong Phật Pháp.</p>
+<p>Đại chúng lòng nên tin chắc:</p>
+<p>Các người là Phật sẽ thành,<br>Ta đây là Phật đã thành.<br>Thường có lòng tin như vậy<br>Thời giới phẩm đã tròn vẹn<br>Tất cả những người có tâm<br>Đều nên nhiếp hộ Phật giới.<br>Chúng sanh nào thọ Phật giới<br>Chính là vào hàng chư Phật.<br>Đã đồng hàng bực Đại Giác<br>Mới thiệt là con chư Phật<strong>(xvi)</strong>.<br>Đại chúng đều nên cung kính<br>Chí tâm nghe lời Ta tụng.</p>
+`,
+}

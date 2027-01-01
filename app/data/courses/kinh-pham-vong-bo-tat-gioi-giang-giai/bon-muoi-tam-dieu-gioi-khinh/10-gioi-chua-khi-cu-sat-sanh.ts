@@ -1,0 +1,18 @@
+export default {
+  slug: '10-gioi-chua-khi-cu-sat-sanh',
+  title: '10. Giới Chứa Khí Cụ Sát Sanh',
+  content: `
+<p><strong>Nếu là Phật tử, không được cất chứa những binh khí như: dao, gậy, cung tên, búa, giáo v.v… cùng những đồ sát sanh như chài, lưới, rập, bẫy v.v… Là Phật tử dù cho đến cha mẹ bị người giết, còn không báo thù, huống lại đi giết tất cả chúng sanh! Không được cất chứa những khí cụ sát sanh. Nếu cố cất chứa, Phật tử nầy phạm Khinh cấu tội.</strong></p>
+<p><strong>“Mười giới như thế cần nên học và hết lòng kính trọng phụng trì”.</strong></p>
+<h3>LƯỢC GIẢI</h3>
+<p>Xưa không có súng, nên chỉ nói cung tên, bây giờ thì các loại súng đạn cũng không được cất chứa. Chài lưới rập bẫy là những đồ giết hại chúng sanh cũng không được cất chứa. Nếu cố cất chứa thì phạm Khinh cấu tội.</p>
+<p>“<strong>Là Phật tử dù cho đến cha mẹ bị người giết còn không báo thù, huống lại đi giết hại chúng sanh</strong>” là cố ý răn nhắc Phật tử tuyệt đối không được sát sanh. Lúc cha mẹ đang bị người ta giết, nếu có cách gì để cứu thì được. Nếu người ta đã giết rồi thì không được đi báo thù.</p>
+<p>Việc sát sanh phải tránh hẳn, do đó những khí giới hay những đồ chi để sát sanh không được cất chứa. Nếu cất chứa thì tất nhiên có thể tạo nên duyên để có dịp sát sanh. Vì để ngăn chặn duyên đó, nên Phật răn không được cất chứa.</p>
+<p>Cần phải nên học kỹ để hiểu biết, nhớ mà giữ gìn. Trong mười giới nầy quan trọng đối với chánh pháp thì phải tôn sùng cung kính, tín ngưỡng. Do đó đức Phật dạy phải cung kính đối với những bậc Thầy bạn hiểu rành chánh pháp Đại thừa. Có cung kính mới gần gũi để nghe giáo pháp, cũng như phải cúng dường các vị Pháp sư để thỉnh pháp không được trái bỏ pháp Đại thừa mà theo pháp thế gian tà kiến hay Nhị thừa. Phải siêng năng đi nghe pháp ở chỗ nào có giảng Kinh Luật. Còn đối với những người đồng hạnh, đồng học với mình thì phải giữ gìn cho nhau cho được thanh tịnh. Thấy người khác có lỗi, thì phải khuyên nhắc để cho họ chừa lỗi và sám hối.</p>
+<p>Giữ nơi tự thân cho khỏi tội, để được tăng trưởng phước đức lành thì không được uống rượu, vì rượu là nhơn duyên sanh tội lỗi. Trong luật có ghi: Có vị Ưu bà tắc vì uống rượu mà sanh nhiều tội lỗi. Sách có ghi: Một người vào rừng gặp một vị hung thần. Vị hung thần bắt người ấy phải theo một trong hai điều kiện, mà nếu không theo vị thần ấy sẽ giết. Điều thứ nhứt là phải về giết mẹ. Điều thứ hai là phải uống rượu của hung thần đưa.</p>
+<p>Người ấy suy nghĩ, mẹ mà làm sao mình giết được, thôi thà lãnh bầu rượu. Anh liền nhận bầu rượu, uống say rồi về nhà chẳng những mẹ mà vợ con anh ta cũng giết hết.</p>
+<p>Điều ấy cho ta thấy rằng uống rượu say có thể tạo ra nhiều tội lỗi, còn nặng hơn tội giết mẹ nữa!</p>
+<p>Như vậy, muốn tránh duyên tạo tội, Phật răn cấm không được uống rượu, cũng như không được ăn thịt của chúng sanh vì ăn thịt mất lòng từ bi, phạm giới sát gây nghiệp oan trái đối với chúng sanh. Như trong kinh Lăng Nghiêm: <strong>Người ăn thịt đời đời vay trả nhau, không có lúc nào thoát khỏi sanh tử luân hồi. Trong đó, có nói người giết dê để ăn thịt, thì dê nó sẽ làm người rồi vay trả giết xoay dần lẫn nhau, không thể thoát khỏi</strong>. Vì thế nên Phật mới kết rằng: <strong>Ăn thịt thì mắc vô lượng tội lỗi, tất cả các thứ thịt của mọi loài chúng sanh đều không được ăn</strong>.</p>
+<p>Không được ăn loại ngũ tân: hành, hẹ, tỏi, nén, hưng cừ. Các thứ đó làm đồ gia vị trong các thứ thực phẩm cũng không được ăn. Đến như không được cất chứa khí cụ sát sanh. Nếu trong nhà có sẵn thì phải bỏ đi không nên đem cho người và cũng không được bán. Nếu bán là mình xúi người ta sát hại chúng sanh. Vì thế cho nên không được cho hoặc bán, phải hủy bỏ đi.</p>
+`,
+}
