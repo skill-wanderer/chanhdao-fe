@@ -47,6 +47,22 @@
     "nhu-y-ma-nu": {"file": "9ab77bc7", "seconds": 1420},
     "ke-hoi-huong-cong-duc": {"file": "bbff554f", "seconds": 25}
   },
+  "chung-dao-ca-thien-thich-tuyen-hoa": {
+    "chung-dao-ca-han-viet": {"file": "d5cf12c7", "seconds": 770},
+    "song-of-enlightenment": {"file": "22adf389", "seconds": 1415},
+    "chung-dao-ca-ban-dich-truc-thien": {"file": "300da528", "seconds": 784},
+    "loi-tua": {"file": "0469f85a", "seconds": 279},
+    "dai-su-vinh-gia-va-de-bai-chung-dao-ca": {"file": "bf994089", "seconds": 1778},
+    "thien-thich-quan-bat-kien": {"file": "2d2d6ad2", "seconds": 1963},
+    "thien-thich-vo-toi-phuoc-vo-ton-ich": {"file": "ffbbdd01", "seconds": 1468},
+    "thien-thich-thuong-doc-hanh-thuong-doc-bo": {"file": "cb64075d", "seconds": 1531},
+    "thien-thich-su-tu-hong-vo-uy-thuyet": {"file": "9b1e09af", "seconds": 2048},
+    "thien-thich-ky-hoi-sanh-ky-hoi-tu": {"file": "ff88beb2", "seconds": 1458},
+    "thien-thich-hang-long-bat-giai-ho-tich": {"file": "f0feb8f6", "seconds": 1580},
+    "thien-thich-chan-phap-loi-kich-phap-co": {"file": "022993c6", "seconds": 1903},
+    "thien-thich-chan-bat-lap-vong-bon-khong": {"file": "0379ca7a", "seconds": 1521},
+    "thien-thich-phi-bat-phi-thi-bat-thi": {"file": "8eac770c", "seconds": 2145}
+  },
   "dai-the-chi-bo-tat-niem-phat-vien-thong-chuong": {
     "tap-1": {"file": "1cd3411c", "seconds": 3198},
     "tap-2": {"file": "b5433603", "seconds": 3053},
