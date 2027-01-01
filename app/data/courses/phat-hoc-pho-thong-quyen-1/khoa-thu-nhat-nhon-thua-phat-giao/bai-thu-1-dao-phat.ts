@@ -4,8 +4,8 @@ const readingContent = `
 <section id="mo-de">
 <h2>A. MỞ ĐỀ</h2>
 <h3>PHẬT RA ĐỜI VÌ MỘT NHÂN DUYÊN LỚN: "KHAI THỊ CHÚNG SANH NGỘ NHẬP PHẬT TRI KIẾN"</h3>
-<p>Người đời thường nói một cách hời hợt cho qua chuyện: - "Ðạo nào cũng tốt!". Lời nói ấy, hoặc vì xã giao để cho vui lòng khách, hoặc vì chưa rõ bề mặt trong của các Ðạo khác nhau thế nào, nên mới ra như thế. Thật ra về mục đích thì đạo nào cũng có giá trị của nó, chẳng qua chỉ hơn nhau về từng bậc cao thấp mà thôi. Nhưng mục đích tốt dù sao, cũng chưa đủ. Ðiều quan trọng là làm sao thực hiện được mục đích ấy, và đem lợi ích rộng lớn cho đời. Thử hỏi nếu đạo nào cũng có giá trị như nhau, thì sao trước đây 2500 năm, trong lúc xứ Ấn Độ đã có 94 thứ đạo rồi, mà đức Phật Thích Ca còn giáng sinh làm chi nữa?</p>
-<p>Chẳng qua các Ðạo tuy nhiều, mà chưa được toàn "chơn, thiện, mỹ", nên đức Phật mới ứng thân thị hiện, dạy cho chúng sanh đạo Vô thượng chánh đẳng chánh giác, ngõ hầu giải thoát khỏi khổ sanh tử luân hồi, được tự tại vô ngại như Phật. Kinh Pháp Hoa chép, <em>"Vì một nhân duyên lớn, Phật mới xuất hiện ra đời"</em>.</p>
+<p>Người đời thường nói một cách hời hợt cho qua chuyện: - "Đạo nào cũng tốt!". Lời nói ấy, hoặc vì xã giao để cho vui lòng khách, hoặc vì chưa rõ bề mặt trong của các Đạo khác nhau thế nào, nên mới ra như thế. Thật ra về mục đích thì đạo nào cũng có giá trị của nó, chẳng qua chỉ hơn nhau về từng bậc cao thấp mà thôi. Nhưng mục đích tốt dù sao, cũng chưa đủ. Điều quan trọng là làm sao thực hiện được mục đích ấy, và đem lợi ích rộng lớn cho đời. Thử hỏi nếu đạo nào cũng có giá trị như nhau, thì sao trước đây 2500 năm, trong lúc xứ Ấn Độ đã có 94 thứ đạo rồi, mà đức Phật Thích Ca còn giáng sinh làm chi nữa?</p>
+<p>Chẳng qua các Đạo tuy nhiều, mà chưa được toàn "chơn, thiện, mỹ", nên đức Phật mới ứng thân thị hiện, dạy cho chúng sanh đạo Vô thượng chánh đẳng chánh giác, ngõ hầu giải thoát khỏi khổ sanh tử luân hồi, được tự tại vô ngại như Phật. Kinh Pháp Hoa chép, <em>"Vì một nhân duyên lớn, Phật mới xuất hiện ra đời"</em>.</p>
 <p>Nhân duyên lớn ấy là gì? - Chính là: <strong>"Khai thị chúng sanh ngộ nhập Phật tri kiến"</strong>, để cho chúng sanh được nhờ đó mà đổi mê ra ngộ thấy tánh tỏ tâm, vượt sống khỏi chết, lìa khổ được vui.</p>
 </section>
 
@@ -13,27 +13,27 @@ const readingContent = `
 <h2>B. CHÁNH ĐỀ</h2>
 
 <section id="dinh-nghia">
-<h3>I. ÐỊNH NGHĨA</h3>
+<h3>I. ĐỊNH NGHĨA</h3>
 
-<h4>1. Chữ Ðạo nghĩa là gì?</h4>
-<p>Chữ đạo có ba nghĩa: Ðạo là con đường; Ðạo là bổn phận; Ðạo là lý tánh tuyệt đối, là bản thể.</p>
-<p><strong>a) Ðạo là con đường,</strong> như người ta thường dùng trong những chữ: nhân đạo, thiên đạo, địa ngục đạo, ngạ quỷ đạo, súc sanh đạo. Phàm là con đường thì có tốt, xấu, có thiện, ác v.v... Theo đạo Phật, hễ còn trong vòng đối đãi, thì không thể gọi hoàn toàn rốt ráo.</p>
-<p><strong>b) Ðạo là bổn phận,</strong> như người ta thường dùng những chữ: đạo vua tôi, đạo cha con, đạo thầy trò, đạo vợ chồng v.v... Phàm là bổn phận thì thường chịu ảnh hưởng của phong tục hay tập quán. Phong tục và tập quán của nước này không giống nước kia. Vì vậy, chữ Ðạo là bổn phận cũng chưa đúng với nghĩa chữ Ðạo mà nhà Phật muốn nói.</p>
-<p><strong>c) Ðạo là lý tánh tuyệt đối, là bản thể,</strong> nó lìa nói năng, không thể nghĩ bàn. Ðức Lão tử nói: <em>"Ðạo mà nói ra được, không phải là đạo"</em>. Xưa có người hỏi một vị Tổ Sư: "Ðạo là gì?". Tổ sư đáp: "Trước Phật Oai Âm Vương, không có tên Phật và chúng sanh, lúc ấy chính là Ðạo".</p>
-<p>Chữ Ðạo của nhà Phật chính là đồng nghĩa với bản thể vậy.</p>
+<h4>1. Chữ Đạo nghĩa là gì?</h4>
+<p>Chữ đạo có ba nghĩa: Đạo là con đường; Đạo là bổn phận; Đạo là lý tánh tuyệt đối, là bản thể.</p>
+<p><strong>a) Đạo là con đường,</strong> như người ta thường dùng trong những chữ: nhân đạo, thiên đạo, địa ngục đạo, ngạ quỷ đạo, súc sanh đạo. Phàm là con đường thì có tốt, xấu, có thiện, ác v.v... Theo đạo Phật, hễ còn trong vòng đối đãi, thì không thể gọi hoàn toàn rốt ráo.</p>
+<p><strong>b) Đạo là bổn phận,</strong> như người ta thường dùng những chữ: đạo vua tôi, đạo cha con, đạo thầy trò, đạo vợ chồng v.v... Phàm là bổn phận thì thường chịu ảnh hưởng của phong tục hay tập quán. Phong tục và tập quán của nước này không giống nước kia. Vì vậy, chữ Đạo là bổn phận cũng chưa đúng với nghĩa chữ Đạo mà nhà Phật muốn nói.</p>
+<p><strong>c) Đạo là lý tánh tuyệt đối, là bản thể,</strong> nó lìa nói năng, không thể nghĩ bàn. Đức Lão tử nói: <em>"Đạo mà nói ra được, không phải là đạo"</em>. Xưa có người hỏi một vị Tổ Sư: "Đạo là gì?". Tổ sư đáp: "Trước Phật Oai Âm Vương, không có tên Phật và chúng sanh, lúc ấy chính là Đạo".</p>
+<p>Chữ Đạo của nhà Phật chính là đồng nghĩa với bản thể vậy.</p>
 
 <h4>2. Chữ Phật nghĩa là gì?</h4>
 <p>Chữ Phật, nói cho đúng tiếng Phạn là Buddha (Phật-đà). Người Trung Hoa dịch nghĩa là <strong>Giác Giả</strong>, (bực đã giác ngộ, sáng suốt hoàn toàn). Giác có ba bực:</p>
 <p><strong>a) Tự giác:</strong> Nghĩa là tự giác ngộ hoàn toàn do phước huệ và công phu tu hành, khác với phàm phu là những người còn mê muội, bị luân hồi trong cõi trần lao, khổ hải.</p>
-<p><strong>b) Giác tha:</strong> Nghĩa là mình đã giác ngộ, lại đem phương pháp giác ngộ ấy dạy cho những người tu hành được giác ngộ như mình. Người tu theo Tiểu Thừa không thể có được giác tha, vì chỉ lo giải thoát cho mình. Chỉ người tu theo Ðại thừa mới có được giác tha, nghĩa là giác ngộ cho hết thảy chúng sanh đang chìm đắm.</p>
+<p><strong>b) Giác tha:</strong> Nghĩa là mình đã giác ngộ, lại đem phương pháp giác ngộ ấy dạy cho những người tu hành được giác ngộ như mình. Người tu theo Tiểu Thừa không thể có được giác tha, vì chỉ lo giải thoát cho mình. Chỉ người tu theo Đại thừa mới có được giác tha, nghĩa là giác ngộ cho hết thảy chúng sanh đang chìm đắm.</p>
 <p><strong>c) Giác hạnh viên mãn:</strong> Nghĩa là giác ngộ hoàn toàn đầy đủ cho mình và cho người. Những bậc Bồ Tát, tuy đã giác ngộ cho mình và cho người, nhưng công hạnh chưa viên mãn, nên chưa gọi được là "Giác Giác Hạnh Viên Mãn". Chỉ có Phật mới có được gọi là Giác hạnh viên mãn.</p>
 <p>Chữ Phật là một danh từ chung để gọi những bậc đã tự giác, giác tha và giác hạnh viên mãn, chứ không phải là một danh từ riêng để gọi một người nào nhất định. Ai tu hành được chứng quả như đã nói trên đều được gọi là Phật cả.</p>
 
-<h4>3. Ðạo Phật nghĩa là gì?</h4>
-<p>Theo những định nghĩa về chữ Ðạo và chữ Phật đã nói trên, chúng ta có thể giải thích chữ Ðạo Phật như sau:</p>
+<h4>3. Đạo Phật nghĩa là gì?</h4>
+<p>Theo những định nghĩa về chữ Đạo và chữ Phật đã nói trên, chúng ta có thể giải thích chữ Đạo Phật như sau:</p>
 <ul>
-<li>Ðạo Phật là con đường chơn chánh, hoàn toàn sáng suốt đưa đến bản thể của sự vật, là lý tánh tuyệt đối, lìa tất cả hư vọng phân biệt, mà các đấng giác ngộ hoàn toàn đã phát minh ra.</li>
-<li>Ðạo Phật gồm tất cả tự lợi và lợi tha, tự giác, giác tha và có công hạnh độ mình, độ người được hoàn toàn thành tựu, rốt ráo viên mãn.</li>
+<li>Đạo Phật là con đường chơn chánh, hoàn toàn sáng suốt đưa đến bản thể của sự vật, là lý tánh tuyệt đối, lìa tất cả hư vọng phân biệt, mà các đấng giác ngộ hoàn toàn đã phát minh ra.</li>
+<li>Đạo Phật gồm tất cả tự lợi và lợi tha, tự giác, giác tha và có công hạnh độ mình, độ người được hoàn toàn thành tựu, rốt ráo viên mãn.</li>
 </ul>
 </section>
 
@@ -41,20 +41,20 @@ const readingContent = `
 <h3>II. ĐẠO PHẬT CÓ TỪ HỒI NÀO</h3>
 <p>Có hai nghĩa:</p>
 <ul>
-<li><strong>Ðứng về phương diện bản thể</strong> mà xét thì Ðạo Phật có từ vô thỉ (nghĩa là không có đầu mối, không có giới hạn ở trong thời gian). Vì Ðạo Phật là bản tánh sáng suốt của chúng sanh, nên có chúng sanh là có Ðạo Phật; mà chúng sanh đã có từ vô thỉ thì Ðạo Phật cũng có từ vô thỉ.</li>
-<li><strong>Ðứng về phương diện lịch sử</strong> và hạn cuộc trong thế giới này mà nói, thì Ðạo Phật đã có từ 2546 năm nay (tính đến năm 2002), trước Thiên Chúa Giáo 544 năm.</li>
+<li><strong>Đứng về phương diện bản thể</strong> mà xét thì Đạo Phật có từ vô thỉ (nghĩa là không có đầu mối, không có giới hạn ở trong thời gian). Vì Đạo Phật là bản tánh sáng suốt của chúng sanh, nên có chúng sanh là có Đạo Phật; mà chúng sanh đã có từ vô thỉ thì Đạo Phật cũng có từ vô thỉ.</li>
+<li><strong>Đứng về phương diện lịch sử</strong> và hạn cuộc trong thế giới này mà nói, thì Đạo Phật đã có từ 2546 năm nay (tính đến năm 2002), trước Thiên Chúa Giáo 544 năm.</li>
 </ul>
 <blockquote><p>Nếu tính theo năm Phật nhập Niết-bàn (2546) thì trước Chúa Giáng sinh 544 năm. Nếu tính theo năm Phật Đản sinh thì trước Chúa Giáng sinh 624 năm.</p></blockquote>
 </section>
 
 <section id="ai-khai-sang-ra-dao-phat">
 <h3>III. AI KHAI SÁNG RA ĐẠO PHẬT</h3>
-<p>Tín đồ Ðạo Phật cần phải biết lịch sử đức Giáo Chủ của mình. Dưới đây, xin kể sơ lược những điểm chính của đời đức Giáo Chủ, người đã khai sáng ra Ðạo Phật, tức là đức Phật Thích Ca Mâu Ni.</p>
-<p>Ðức Phật Thích Ca Mâu Ni, nguyên là <strong>Thái Tử nước Ca Tỳ La Vệ</strong> (Kapilavastu) xứ Trung Ấn Ðộ. Phụ hoàng tên <strong>Tịnh Phạn Vương Ðầu Ðà Nà</strong> (Sudhodana); Mẫu hoàng tên là <strong>Ma Da</strong> (Maya). Họ Ngài là <strong>Kiều Ðáp Ma</strong>, xưa dịch là Cù Ðàm, tên Ngài là <strong>Tất Ðạt Ða</strong> (Shidartha). Còn chữ <strong>Thích Ca</strong> (Sakya), Hán dịch là Năng Nhơn: Năng là năng lực, Nhơn là từ bi. <strong>Mâu Ni</strong> (Muni) nghĩa là Tịch Mặc: Tịch là yên lặng, không bị khổ vui làm động tâm; Mặc là lặng lẽ, không bị phiền não khuấy rối, độ mình độ người, công đức đầy đủ.</p>
+<p>Tín đồ Đạo Phật cần phải biết lịch sử đức Giáo Chủ của mình. Dưới đây, xin kể sơ lược những điểm chính của đời đức Giáo Chủ, người đã khai sáng ra Đạo Phật, tức là đức Phật Thích Ca Mâu Ni.</p>
+<p>Đức Phật Thích Ca Mâu Ni, nguyên là <strong>Thái Tử nước Ca Tỳ La Vệ</strong> (Kapilavastu) xứ Trung Ấn Độ. Phụ hoàng tên <strong>Tịnh Phạn Vương Đầu Đà Nà</strong> (Sudhodana); Mẫu hoàng tên là <strong>Ma Da</strong> (Maya). Họ Ngài là <strong>Kiều Đáp Ma</strong>, xưa dịch là Cù Đàm, tên Ngài là <strong>Tất Đạt Đa</strong> (Shidartha). Còn chữ <strong>Thích Ca</strong> (Sakya), Hán dịch là Năng Nhơn: Năng là năng lực, Nhơn là từ bi. <strong>Mâu Ni</strong> (Muni) nghĩa là Tịch Mặc: Tịch là yên lặng, không bị khổ vui làm động tâm; Mặc là lặng lẽ, không bị phiền não khuấy rối, độ mình độ người, công đức đầy đủ.</p>
 <p>Lúc nhỏ Ngài có trí tuệ sáng suốt và tài năng phi thường. Lớn lên nhìn thấy nhân sinh thống khổ, thế cuộc vô thường, nên Ngài cương quyết xuất gia tu hành, tìm đường giải thoát cho mình và cho người, ngõ hầu đưa tất cả chúng sanh lên bờ giác ngộ.</p>
-<p>Sau sáu năm tu khổ hạnh trong núi Tuyết (Hymalaya), Ngài thấy tu khổ hạnh ép xác như thế, không thể đạt được chân lý, nên Ngài đi qua núi Koda, ngồi dưới gốc cây Bồ Ðề (Tất Bát La) và thề rằng: <em>"Nếu ta không thành đạo, thì dù thịt nát xương tan, ta cũng quyết không đứng dậy khỏi chỗ này"</em>. Với chí hùng dũng cương quyết ấy, sau <strong>49 ngày tư duy</strong>, Ngài thấy rõ chân tướng của vũ trụ nhân sanh và chứng đạo Bồ Ðề.</p>
+<p>Sau sáu năm tu khổ hạnh trong núi Tuyết (Hymalaya), Ngài thấy tu khổ hạnh ép xác như thế, không thể đạt được chân lý, nên Ngài đi qua núi Koda, ngồi dưới gốc cây Bồ Đề (Tất Bát La) và thề rằng: <em>"Nếu ta không thành đạo, thì dù thịt nát xương tan, ta cũng quyết không đứng dậy khỏi chỗ này"</em>. Với chí hùng dũng cương quyết ấy, sau <strong>49 ngày tư duy</strong>, Ngài thấy rõ chân tướng của vũ trụ nhân sanh và chứng đạo Bồ Đề.</p>
 <p>Sau khi thành đạo, Ngài chu du khắp xứ, thuyết pháp độ sinh, để chúng sanh chuyển mê thành ngộ, lìa khổ được vui. Suốt thời gian <strong>49 năm</strong>, như một vị lương y đại tài, xem bịnh cho thuốc, Ngài đã dắt dẫn chúng sanh lên đường hạnh phúc và vạch cho mọi người con đường giác ngộ giải thoát.</p>
-<p>Ðến <strong>80 tuổi</strong>, Ngài nhập Niết Bàn ở thành Câu Thi Na, trong rừng Ta La (Song Thọ). Lúc bấy giờ, nhằm ngày Rằm tháng 2 âm lịch.</p>
+<p>Đến <strong>80 tuổi</strong>, Ngài nhập Niết Bàn ở thành Câu Thi Na, trong rừng Ta La (Song Thọ). Lúc bấy giờ, nhằm ngày Rằm tháng 2 âm lịch.</p>
 </section>
 
 <section id="giao-ly-dao-phat">
@@ -65,30 +65,30 @@ const readingContent = `
 <p><strong>3. Luận:</strong> Luận là những sách phần nhiều do các đệ tử Phật làm ra để bàn giải rõ ràng nghĩa lý mầu nhiệm trong kinh, luật hoặc quyết đoán tánh, tướng của các Pháp, phân biệt những lẽ phải chẳng của chánh đạo và tà đạo, khiến cho người đời khỏi nhận lầm phải trái, chánh tà.</p>
 
 <h4>Tiểu thừa và Đại thừa</h4>
-<p>Tam tạng kinh điển lại chia làm hai loại là <strong>Ðại Thừa</strong> và <strong>Tiểu Thừa</strong>.</p>
+<p>Tam tạng kinh điển lại chia làm hai loại là <strong>Đại Thừa</strong> và <strong>Tiểu Thừa</strong>.</p>
 <p>Chữ Thừa nghĩa là chở, có chỗ cũng gọi là Thặng, nghĩa là cổ xe. Thừa hay Thặng đều có hàm ý nghĩa là: Giáo lý của Phật có công năng như một chiếc xe, đưa chúng sanh từ nơi cõi trần lao phiền não đến cảnh giới an vui thanh tịnh, từ biển khổ luân hồi đến Niết Bàn, giải thoát.</p>
-<p><strong>Ðại thừa</strong> như là cỗ xe lớn, có thể chở nhiều người trong một lúc; trái lại <strong>Tiểu Thừa</strong> như là một cỗ xe nhỏ, chỉ chở mỗi lúc một vài người mà thôi.</p>
-<p>Sở dĩ giáo lý Ðạo Phật chia ra làm Ðại Thừa và Tiểu Thừa như thế, vì căn cơ và nguyện vọng chúng sanh không đồng nhau. Những hạng người nào nhận thấy mình chỉ đủ sức để giải thoát cho riêng phần mình mà thôi, như chiếc xe nhỏ chở được một vài người, thì theo giáo lý Tiểu Thừa.</p>
-<p>Những hạng người nào tự nhận thấy mình có thể vừa giải thoát cho mình và cho người ra khỏi sanh tử luân hồi, tự nguyện độ mình và người cùng đi đến Niết Bàn, như một cỗ xe lớn, cùng chở trong một lúc được nhiều người, thì theo Ðại Thừa. Hạng người này rõ biết phiền não, sanh tử như huyển hóa, nên không chịu sớm an vui ở quả vị cuối cùng của mình, mà thường độ sanh không bao giờ biết mỏi mệt.</p>
+<p><strong>Đại thừa</strong> như là cỗ xe lớn, có thể chở nhiều người trong một lúc; trái lại <strong>Tiểu Thừa</strong> như là một cỗ xe nhỏ, chỉ chở mỗi lúc một vài người mà thôi.</p>
+<p>Sở dĩ giáo lý Đạo Phật chia ra làm Đại Thừa và Tiểu Thừa như thế, vì căn cơ và nguyện vọng chúng sanh không đồng nhau. Những hạng người nào nhận thấy mình chỉ đủ sức để giải thoát cho riêng phần mình mà thôi, như chiếc xe nhỏ chở được một vài người, thì theo giáo lý Tiểu Thừa.</p>
+<p>Những hạng người nào tự nhận thấy mình có thể vừa giải thoát cho mình và cho người ra khỏi sanh tử luân hồi, tự nguyện độ mình và người cùng đi đến Niết Bàn, như một cỗ xe lớn, cùng chở trong một lúc được nhiều người, thì theo Đại Thừa. Hạng người này rõ biết phiền não, sanh tử như huyển hóa, nên không chịu sớm an vui ở quả vị cuối cùng của mình, mà thường độ sanh không bao giờ biết mỏi mệt.</p>
 </section>
 
 <section id="su-truyen-ba">
 <h3>V. SỰ TRUYỀN BÁ CỦA ĐẠO PHẬT</h3>
-<p>Sau khi Phật Thích Ca nhập diệt, hai vị đại đệ tử của Phật là Ngài <strong>Ca Diếp</strong> và Ngài <strong>A Nan</strong> thay Phật hoằng truyền Phật pháp ở Ấn độ. Ðó là thời kỳ thứ nhứt. Thời kỳ thứ hai do các vị Tổ sư Long Thọ, Mã Minh và Vô Trước lãnh đạo. Thời kỳ thứ ba do các vị Tổ sư Long Trì, Thiện Vô Úy và Liên Hoa Sanh đảm nhiệm.</p>
-<p>Từ Ấn Ðộ, Phật Giáo lan truyền vào các nước lân cận, rồi toàn cõi Á Ðông, và cuối cùng toàn cả thế giới. Sự truyền bá này đi theo hai hướng: một hướng về phương Bắc và một hướng về phương Nam.</p>
-<p><strong>Về phương Bắc</strong> (Bắc tôn Phật Giáo / Ðại thừa Phật giáo): Tây Tạng, Trung Hoa, Mông Cổ, Mãn Châu, Cao Ly, Nhật Bản, Việt Nam v.v..</p>
-<p><strong>Về phương Nam</strong> (Nam tôn Phật giáo / Tiểu thừa Phật giáo / Nguyên Thủy Phật Giáo): Tích Lan, Miến Ðiện, Thái Lan, Ai Lao, Cao Miên, Nam Dương v.v...</p>
-<p>Nhưng hiện nhờ sự giao thông tiện lợi và kinh điển được trao đồi khắp các nước, nên sự chia rẽ giữa Bắc tôn và Nam tôn không còn được rõ ràng như trước: trong Ðại thừa vẫn còn có Tiểu thừa và trong Tiểu Thừa vẫn còn có Ðại thừa.</p>
+<p>Sau khi Phật Thích Ca nhập diệt, hai vị đại đệ tử của Phật là Ngài <strong>Ca Diếp</strong> và Ngài <strong>A Nan</strong> thay Phật hoằng truyền Phật pháp ở Ấn độ. Đó là thời kỳ thứ nhứt. Thời kỳ thứ hai do các vị Tổ sư Long Thọ, Mã Minh và Vô Trước lãnh đạo. Thời kỳ thứ ba do các vị Tổ sư Long Trì, Thiện Vô Úy và Liên Hoa Sanh đảm nhiệm.</p>
+<p>Từ Ấn Độ, Phật Giáo lan truyền vào các nước lân cận, rồi toàn cõi Á Đông, và cuối cùng toàn cả thế giới. Sự truyền bá này đi theo hai hướng: một hướng về phương Bắc và một hướng về phương Nam.</p>
+<p><strong>Về phương Bắc</strong> (Bắc tôn Phật Giáo / Đại thừa Phật giáo): Tây Tạng, Trung Hoa, Mông Cổ, Mãn Châu, Cao Ly, Nhật Bản, Việt Nam v.v..</p>
+<p><strong>Về phương Nam</strong> (Nam tôn Phật giáo / Tiểu thừa Phật giáo / Nguyên Thủy Phật Giáo): Tích Lan, Miến Điện, Thái Lan, Ai Lao, Cao Miên, Nam Dương v.v...</p>
+<p>Nhưng hiện nhờ sự giao thông tiện lợi và kinh điển được trao đồi khắp các nước, nên sự chia rẽ giữa Bắc tôn và Nam tôn không còn được rõ ràng như trước: trong Đại thừa vẫn còn có Tiểu thừa và trong Tiểu Thừa vẫn còn có Đại thừa.</p>
 </section>
 
 <section id="su-loi-ich">
 <h3>VI. SỰ LỢI ÍCH CỦA ĐẠO PHẬT</h3>
-<p>Mục đích của Ðạo Phật là đem lại những kết quả đẹp đẽ sau này cho chúng sanh:</p>
-<p><strong>1. Chơn thường:</strong> Chúng sanh trôi lăn, lặn hụp trong biển sanh tử luân hồi; sống trong cảnh vô thường, khi trẻ khi già, khi lành khi ốm, khi sống khi chết... Ðạo Phật đem lại cho người tu hành một quả vị là không bao giờ bị luật vô thường nói trên chi phối.</p>
-<p><strong>2. Chơn lạc:</strong> Chúng sanh đang sống trong cảnh giới tối tăm, buồn tủi, khổ đau; nếu có vui cũng chỉ vui được trong chốc lát. Ðạo Phật có mục đích đem lại cho kẻ tu hành một sự an vui toàn vẹn và bất tận.</p>
-<p><strong>3. Chơn ngã:</strong> Chúng sanh bị không biết bao nhiêu nghịch cảnh ở chung quanh chi phối, ràng buộc, như kẻ tù tội bị giam hãm trong ngục thất. Ðạo Phật có mục đích làm cho những người tu hành được giải thoát hoàn toàn ra ngoài những trói buộc, làm cho con người đầy đủ năng lực để thực hiện ý nguyện tốt đẹp của mình, và sống một cuộc đời an nhiên tự tại.</p>
-<p><strong>4. Chơn tịnh:</strong> Chúng sanh đang sống trong cảnh giới ô trọc, lấm láp trong bùn nhơ của cõi tục. Ðạo Phật có mục đích làm cho người tu hành gạn lọc được bao nhiêu ô trọc của cõi đời, được sống một cuộc sống trong trắng, tinh khiết.</p>
-<p>Không phải chỉ trong vị lai, Ðạo Phật mới đem lại lợi ích cho đời, ngay trong xã hội hiện tại, Ðạo Phật cũng đem lại nhiều lợi ích quý báu:</p>
+<p>Mục đích của Đạo Phật là đem lại những kết quả đẹp đẽ sau này cho chúng sanh:</p>
+<p><strong>1. Chơn thường:</strong> Chúng sanh trôi lăn, lặn hụp trong biển sanh tử luân hồi; sống trong cảnh vô thường, khi trẻ khi già, khi lành khi ốm, khi sống khi chết... Đạo Phật đem lại cho người tu hành một quả vị là không bao giờ bị luật vô thường nói trên chi phối.</p>
+<p><strong>2. Chơn lạc:</strong> Chúng sanh đang sống trong cảnh giới tối tăm, buồn tủi, khổ đau; nếu có vui cũng chỉ vui được trong chốc lát. Đạo Phật có mục đích đem lại cho kẻ tu hành một sự an vui toàn vẹn và bất tận.</p>
+<p><strong>3. Chơn ngã:</strong> Chúng sanh bị không biết bao nhiêu nghịch cảnh ở chung quanh chi phối, ràng buộc, như kẻ tù tội bị giam hãm trong ngục thất. Đạo Phật có mục đích làm cho những người tu hành được giải thoát hoàn toàn ra ngoài những trói buộc, làm cho con người đầy đủ năng lực để thực hiện ý nguyện tốt đẹp của mình, và sống một cuộc đời an nhiên tự tại.</p>
+<p><strong>4. Chơn tịnh:</strong> Chúng sanh đang sống trong cảnh giới ô trọc, lấm láp trong bùn nhơ của cõi tục. Đạo Phật có mục đích làm cho người tu hành gạn lọc được bao nhiêu ô trọc của cõi đời, được sống một cuộc sống trong trắng, tinh khiết.</p>
+<p>Không phải chỉ trong vị lai, Đạo Phật mới đem lại lợi ích cho đời, ngay trong xã hội hiện tại, Đạo Phật cũng đem lại nhiều lợi ích quý báu:</p>
 <ul>
 <li><strong>Từ bi</strong> — làm cho xã hội, nhân loại thương yêu nhau hơn.</li>
 <li><strong>Trí tuệ</strong> — làm cho xã hội, nhân loại bớt si mê lầm lạc, thấy được đâu là giá trị thật, đâu là phỉnh phờ, giả dối.</li>
@@ -100,7 +100,7 @@ const readingContent = `
 <section id="ket-luan">
 <h2>C. KẾT LUẬN</h2>
 <p>Những lợi ích nói trên quý báu như thế, nhưng sẽ không bao giờ đến với chúng ta, nếu không học và hành theo Phật.</p>
-<p><strong>1. Học Phật:</strong> Ðức Phật mặc dù là một đấng xuất phàm, thông minh xuất thế, nhưng khi xuất gia Ngài cũng phải học hỏi đêm ngày, hao tốn sức biết bao nhiêu, mới phát huy ra được cái giáo lý nhiệm mầu để lại cho chúng ta. Vậy chúng ta muốn trở thành một Phật tử chân chính thì trước tiên là phải học hỏi như Phật. Chúng ta không chỉ học trong giáo lý của Ngài mà còn học qua đời sống, đức hạnh, hành vi của đời Ngài nữa.</p>
+<p><strong>1. Học Phật:</strong> Đức Phật mặc dù là một đấng xuất phàm, thông minh xuất thế, nhưng khi xuất gia Ngài cũng phải học hỏi đêm ngày, hao tốn sức biết bao nhiêu, mới phát huy ra được cái giáo lý nhiệm mầu để lại cho chúng ta. Vậy chúng ta muốn trở thành một Phật tử chân chính thì trước tiên là phải học hỏi như Phật. Chúng ta không chỉ học trong giáo lý của Ngài mà còn học qua đời sống, đức hạnh, hành vi của đời Ngài nữa.</p>
 <p><strong>2. Hành theo Phật:</strong> Nhưng học mà không tập, không hành, thì chẳng khác gì cái đãy đựng sách, chữ nghĩa kinh sách chất chứa thật nhiều, mà chẳng có ích lợi gì cả. Vậy nên học phải đi đôi với hành. Chúng ta phải cố gắng thực hành cho được những điều đã học, làm cho được những điều mình thấy là hay là phải. Phật đã làm gì, chúng ta phải tập làm lại; Phật đã có những đức tánh Từ, Bi, Hỷ, Xả, Hoan hỷ, Tinh tấn, Thanh tịnh... chúng ta cũng cố gắng thực hiện cho được những đức tánh ấy.</p>
 <p>Có như thế, mới khỏi hổ với hai tiếng Phật tử và mới gọi là đền đáp trong muôn một, ân đức sâu dày của đức Từ Phụ Thích Ca.</p>
 </section>

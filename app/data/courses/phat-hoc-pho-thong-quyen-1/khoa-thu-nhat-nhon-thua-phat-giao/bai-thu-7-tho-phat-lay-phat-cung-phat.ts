@@ -48,7 +48,7 @@ const lesson: Lesson = {
     <p>Xưa nay, những bậc có công ơn lớn đối với Quốc gia, xã hội đều được tôn sùng, ngưỡng mộ. Sự tôn sùng ngưỡng mộ này do nhiều nguyên nhân, nhưng nguyên nhân chính là lòng tri ân và sự mong muốn được noi theo gương sáng.</p>
     <p>Tục ngữ có câu: <em>"Ăn trái nhớ kẻ trồng cây, uống nước phải nhớ người đào giếng"</em>. Lòng tri ân là một đức tánh quý báu, mà những người có chút công bằng không thể thiếu được. Một xã hội gồm những phần tử phi ân bội nghĩa, ăn cháo đá bát, không có thể tồn tại được lâu dài, vì nó làm chán nản những kẻ có lòng, và làm khô cạn nguồn hy sinh. Vả lại, nếu con người thấy điều tốt, người hiền mà chẳng hâm mộ, thấy điều xấu, người ác mà không tránh xa, thì con người ấy là người thiếu căn bản đạo đức, thiếu mầm thiện, khó có thể tiến bộ.</p>
     <p>Vì những lý do trên, ta thấy trên thế giới, bất luận ở phương trời nào, dân tộc nào, thời đại nào, hễ kẻ có công với làng xóm, thì được làng xóm tôn thờ, kẻ có công với quốc gia, dân tộc, thì được quốc gia, dân tộc tôn thờ, kẻ có công đức với nhân loại, thì được nhân loại sùng thượng.</p>
-    <p>Sự thờ cúng trong các tôn giáo cũng không ra ngoài những lý do đã kể trên. Nhưng ở các tôn giáo, sự thờ cúng có tính cách thường trực và thiết tha hơn, vì các vị Giáo chủ là những bậc có công ơn lớn đối với nhân loại và là những gương sáng mà tín đồ cần đặt luôn luôn ở trước mắt để soi sáng đời mình. Trong các vị Giáo chủ, thì Ðức Phật là vị được nhiều tín đồ sùng mộ nhất. Sự sùng mộ ở đây biểu hiện trong sự thờ, lạy và cúng Phật.</p>
+    <p>Sự thờ cúng trong các tôn giáo cũng không ra ngoài những lý do đã kể trên. Nhưng ở các tôn giáo, sự thờ cúng có tính cách thường trực và thiết tha hơn, vì các vị Giáo chủ là những bậc có công ơn lớn đối với nhân loại và là những gương sáng mà tín đồ cần đặt luôn luôn ở trước mắt để soi sáng đời mình. Trong các vị Giáo chủ, thì Đức Phật là vị được nhiều tín đồ sùng mộ nhất. Sự sùng mộ ở đây biểu hiện trong sự thờ, lạy và cúng Phật.</p>
   </section>
 
   <!-- B. CHÁNH ĐỀ -->
@@ -70,16 +70,16 @@ const lesson: Lesson = {
         <p>Như trên đã nói, chúng ta thờ Phật là để tỏ lòng tri ân của chúng ta đối với một Vị đã có ân đức lớn với nhân loại. Chúng ta thờ Phật là để có luôn luôn ở trước mặt một gương mẫu sáng suốt trọn lành để khuôn rập tư tưởng, lời nói và hành động của chúng ta được chân, thiện, mỹ như Phật vậy.</p>
         <p>Người ta thường nói: <em>"Gần mực thì đen, gần đèn thì sáng"</em>. Chúng ta thờ Phật là muốn luôn luôn được có bên mình ngọn đèn trí tuệ của Ngài, cái hương từ bi của Ngài, để được sáng lây, thơm lây, chứ không phải chúng ta có mục đích cầu cạnh Ngài để Ngài ban phước, trừ họa, để Ngài che chở cho chúng ta mua may bán đắt một cách bất lương, hay để chúng ta dựa vào thế lực của Ngài, tha hồ làm những điều bất chính.</p>
         <div class="my-6 rounded-lg border-l-4 border-red-400 bg-red-50/60 p-5 dark:border-red-600 dark:bg-red-900/20">
-          <p class="mb-0 font-semibold text-red-800 dark:text-red-300">Nếu chúng ta thờ Ngài với mục đích sai lạc như vừa nói ở trên, thì không những chúng ta đã phỉ báng Ðức Phật, mà chúng ta còn tự tạo tư tưởng không tốt cho chúng ta nữa.</p>
+          <p class="mb-0 font-semibold text-red-800 dark:text-red-300">Nếu chúng ta thờ Ngài với mục đích sai lạc như vừa nói ở trên, thì không những chúng ta đã phỉ báng Đức Phật, mà chúng ta còn tự tạo tư tưởng không tốt cho chúng ta nữa.</p>
         </div>
       </section>
 
       <section id="tho-duc-phat-nao">
-        <h4 class="text-lg font-semibold">3. Phải thờ Ðức Phật nào?</h4>
-        <p>Ðức Phật nào cũng có nghĩa vô lượng quang, vô lượng thọ bao la cùng khắp và công đức tu hành phước trí vô lượng vô biên cả; nên hễ thờ một Ðức Phật là thờ tất cả các Ðức Phật.</p>
-        <p>Nhưng chúng ta cũng nên tùy theo thời kỳ giáo hóa của mỗi Ðức Phật và pháp môn tu hành mà thờ cho xứng lý, hợp cơ. Thí dụ như hiện nay, chúng ta ở vào thời kỳ giáo hóa của Ðức Phật Thích Ca Mâu Ni, thì lẽ cố nhiên, chúng ta phải thờ Ngài trước hết.</p>
-        <p>Nếu tín đồ nào tu về <em>"Tịnh độ tông"</em>, chuyên về pháp môn <em>"Trì danh niệm Phật"</em> để cầu vãng sanh, thì tín đồ ấy phải thờ Ðức Phật A Di Ðà.</p>
-        <p>Hoặc giả, nếu Phật tử muốn thờ tất cả Phật trong ba đời, thì nên thờ Ðức Phật Thích Ca, Ðức A Di Ðà, và Ðức Di Lặc, gọi là thờ <strong>"Tam thế Phật"</strong>.</p>
+        <h4 class="text-lg font-semibold">3. Phải thờ Đức Phật nào?</h4>
+        <p>Đức Phật nào cũng có nghĩa vô lượng quang, vô lượng thọ bao la cùng khắp và công đức tu hành phước trí vô lượng vô biên cả; nên hễ thờ một Đức Phật là thờ tất cả các Đức Phật.</p>
+        <p>Nhưng chúng ta cũng nên tùy theo thời kỳ giáo hóa của mỗi Đức Phật và pháp môn tu hành mà thờ cho xứng lý, hợp cơ. Thí dụ như hiện nay, chúng ta ở vào thời kỳ giáo hóa của Đức Phật Thích Ca Mâu Ni, thì lẽ cố nhiên, chúng ta phải thờ Ngài trước hết.</p>
+        <p>Nếu tín đồ nào tu về <em>"Tịnh độ tông"</em>, chuyên về pháp môn <em>"Trì danh niệm Phật"</em> để cầu vãng sanh, thì tín đồ ấy phải thờ Đức Phật A Di Đà.</p>
+        <p>Hoặc giả, nếu Phật tử muốn thờ tất cả Phật trong ba đời, thì nên thờ Đức Phật Thích Ca, Đức A Di Đà, và Đức Di Lặc, gọi là thờ <strong>"Tam thế Phật"</strong>.</p>
       </section>
 
       <section id="cach-thuc-tho-phat">
@@ -100,13 +100,13 @@ const lesson: Lesson = {
 
       <section id="y-nghia-lay-phat">
         <h4 class="text-lg font-semibold">1. Ý nghĩa lạy Phật</h4>
-        <p>Ngày xưa, khi Ðức Phật còn tại thế, các đệ tử từ vua quan cho đến dân chúng, mỗi lần được may mắn gặp Ðức Phật Thích Ca, đều cúi xuống ôm chân Phật và đặt trán mình lên chân Ngài để tỏ lòng ngưỡng mộ, tôn thờ một bậc tối thượng: Bi, Trí siêu phàm. Cử chỉ ấy là một cử chỉ vô cùng khiêm tốn, nhu thuận và hoàn toàn tin cậy đối với Ðức Phật.</p>
-        <p>Sau khi Phật nhập diệt, toàn thể tín đồ vẫn xem Ngài như còn tại thế, và cái cử chỉ cúi xuống ôm chân Phật vẫn còn tiếp nối tồn tại cho đến ngày nay và muôn ngàn năm sau. Cái cử chỉ ấy chỉ có cái công dụng làm cho tín đồ bao giờ cũng hình dung như Ðức Phật còn ngồi trước mặt mình để chứng giám cho tấm lòng thành kính thiết tha của mình.</p>
+        <p>Ngày xưa, khi Đức Phật còn tại thế, các đệ tử từ vua quan cho đến dân chúng, mỗi lần được may mắn gặp Đức Phật Thích Ca, đều cúi xuống ôm chân Phật và đặt trán mình lên chân Ngài để tỏ lòng ngưỡng mộ, tôn thờ một bậc tối thượng: Bi, Trí siêu phàm. Cử chỉ ấy là một cử chỉ vô cùng khiêm tốn, nhu thuận và hoàn toàn tin cậy đối với Đức Phật.</p>
+        <p>Sau khi Phật nhập diệt, toàn thể tín đồ vẫn xem Ngài như còn tại thế, và cái cử chỉ cúi xuống ôm chân Phật vẫn còn tiếp nối tồn tại cho đến ngày nay và muôn ngàn năm sau. Cái cử chỉ ấy chỉ có cái công dụng làm cho tín đồ bao giờ cũng hình dung như Đức Phật còn ngồi trước mặt mình để chứng giám cho tấm lòng thành kính thiết tha của mình.</p>
       </section>
 
       <section id="lay-phat-dung-y-nghia">
         <h4 class="text-lg font-semibold">2. Phải lạy Phật như thế nào mới đúng ý nghĩa</h4>
-        <p>Ðể cho đúng với ý nghĩa trên, khi lạy Phật phải quỳ xuống, ngửa hai bàn tay ra như đang nâng hai chân Phật và cúi lưng xuống đặt trán mình trên hai lòng bàn tay.</p>
+        <p>Để cho đúng với ý nghĩa trên, khi lạy Phật phải quỳ xuống, ngửa hai bàn tay ra như đang nâng hai chân Phật và cúi lưng xuống đặt trán mình trên hai lòng bàn tay.</p>
         <p>Trước khi lạy Phật, phải dọn mình cho sạch sẽ: rửa mặt, súc miệng, lau tay chân, thay y phục và mặc áo tràng. Xong xuôi, mới đốt hương ra trước bàn Phật, đứng ngay thẳng, tay chắp để trước ngực, mắt nhìn tượng Phật, tâm tưởng đến các tướng tốt và những đức hạnh cao cả của Ngài, và tỏ bày nguyện vọng chân chánh của mình, xá rồi cắm hương vào lư, đánh tiếng chuông và lạy Phật 3 lạy.</p>
         <div class="my-6 rounded-lg border-l-4 border-green-400 bg-green-50/30 p-5 dark:border-green-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
           <h5 class="mt-0 mb-2 font-bold">Lễ đúng — Thân tâm cung kính lễ</h5>
@@ -129,7 +129,7 @@ const lesson: Lesson = {
 
         <div class="my-6 rounded-lg border-l-4 border-blue-400 bg-blue-50/30 p-5 dark:border-blue-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
           <h5 class="mt-0 mb-2 font-bold">a) Phát trí thanh tịnh lễ</h5>
-          <p class="mb-0">Trong phép này, người hành lễ phải thấu suốt rằng cảnh giới của chư Phật đều tùy tâm hiện bày, nên lạy một Ðức Phật, tức là lạy tất cả Chư Phật, lạy một lạy, tức là lạy tất cả Pháp giới, vì Pháp thân của Phật dung thông.</p>
+          <p class="mb-0">Trong phép này, người hành lễ phải thấu suốt rằng cảnh giới của chư Phật đều tùy tâm hiện bày, nên lạy một Đức Phật, tức là lạy tất cả Chư Phật, lạy một lạy, tức là lạy tất cả Pháp giới, vì Pháp thân của Phật dung thông.</p>
         </div>
 
         <div class="my-6 rounded-lg border-l-4 border-green-400 bg-green-50/30 p-5 dark:border-green-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
@@ -139,7 +139,7 @@ const lesson: Lesson = {
 
         <div class="my-6 rounded-lg border-l-4 border-purple-400 bg-purple-50/30 p-5 dark:border-purple-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
           <h5 class="mt-0 mb-2 font-bold">c) Chánh quán lễ</h5>
-          <p class="mb-0">Trong phép này, người hành lễ lạy Ðức Phật ngay nơi tự tâm của mình, chứ không duyên với Ðức Phật nào khác, vì tất cả chúng sanh từ xưa đến nay, đều sẵn có Phật tánh viên mãn, bình đẳng và chân giác.</p>
+          <p class="mb-0">Trong phép này, người hành lễ lạy Đức Phật ngay nơi tự tâm của mình, chứ không duyên với Đức Phật nào khác, vì tất cả chúng sanh từ xưa đến nay, đều sẵn có Phật tánh viên mãn, bình đẳng và chân giác.</p>
         </div>
 
         <div class="my-6 rounded-lg border-l-4 border-amber-400 bg-amber-50/60 p-5 dark:border-amber-600 dark:bg-amber-900/20">
@@ -157,8 +157,8 @@ const lesson: Lesson = {
 
       <section id="y-nghia-cung-phat">
         <h4 class="text-lg font-semibold">1. Ý nghĩa về cúng Phật</h4>
-        <p>Có người sẽ hỏi: Tại sao Ðức Phật đã là bất sanh, bất diệt mà lại còn phải cúng dường?</p>
-        <p>Thật ra, Ðức Phật đã thoát ra ngoài vòng sanh tử, thì đâu còn hạn cuộc trong sự ăn uống. Nhưng đây chỉ là một hình thức để ngụ ý rằng, mặc dầu Phật đã nhập diệt lâu rồi, nhưng đối với chúng ta, bao giờ cũng xem như Ngài còn tại thế. Xưa, các đệ tử, các đàn-na thí chủ đã cúng dường Ngài như thế nào, nay chúng ta vẫn tiếp tục cái cử chỉ ấy. Sự cúng dường này làm cho chúng ta gần với Phật, có cảm tưởng như bao giờ cũng ở bên cạnh Phật. Cũng nhơn sự thờ phụng, lễ bái cúng dường này mà chúng ta được kết duyên lành với Phật, hình dung rõ rệt cuộc đời của Ngài để quyết noi theo bước chân của Ngài.</p>
+        <p>Có người sẽ hỏi: Tại sao Đức Phật đã là bất sanh, bất diệt mà lại còn phải cúng dường?</p>
+        <p>Thật ra, Đức Phật đã thoát ra ngoài vòng sanh tử, thì đâu còn hạn cuộc trong sự ăn uống. Nhưng đây chỉ là một hình thức để ngụ ý rằng, mặc dầu Phật đã nhập diệt lâu rồi, nhưng đối với chúng ta, bao giờ cũng xem như Ngài còn tại thế. Xưa, các đệ tử, các đàn-na thí chủ đã cúng dường Ngài như thế nào, nay chúng ta vẫn tiếp tục cái cử chỉ ấy. Sự cúng dường này làm cho chúng ta gần với Phật, có cảm tưởng như bao giờ cũng ở bên cạnh Phật. Cũng nhơn sự thờ phụng, lễ bái cúng dường này mà chúng ta được kết duyên lành với Phật, hình dung rõ rệt cuộc đời của Ngài để quyết noi theo bước chân của Ngài.</p>
       </section>
 
       <section id="cung-phat-voi-gi">
@@ -171,7 +171,7 @@ const lesson: Lesson = {
 
       <section id="nam-mon-dieu-huong">
         <h4 class="text-lg font-semibold">3. Năm món diệu hương để cúng Phật (về lý)</h4>
-        <p>Ðoạn trên là nói về sự, về hình tướng bên ngoài khi cúng Phật. Còn về phương diện Lý, thì phải dùng năm món diệu hương để cúng Phật như sau:</p>
+        <p>Đoạn trên là nói về sự, về hình tướng bên ngoài khi cúng Phật. Còn về phương diện Lý, thì phải dùng năm món diệu hương để cúng Phật như sau:</p>
 
         <div class="my-6 rounded-lg border-l-4 border-blue-400 bg-blue-50/30 p-5 dark:border-blue-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
           <h5 class="mt-0 mb-2 font-bold">a) Giới hương</h5>
@@ -179,8 +179,8 @@ const lesson: Lesson = {
         </div>
 
         <div class="my-6 rounded-lg border-l-4 border-green-400 bg-green-50/30 p-5 dark:border-green-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
-          <h5 class="mt-0 mb-2 font-bold">b) Ðịnh hương</h5>
-          <p class="mb-0">Thân tâm chúng ta bị mê nhiễm và thường loạn động trong mọi hoàn cảnh. Nếu để buông trôi mãi trong tình trạng ấy, thì chúng ta chẳng tu hành gì được. Vậy hằng ngày, hằng giờ, hằng phút, hằng giây, hằng sát-na chúng ta phải cố gắng tập định tĩnh tâm hồn, đừng để cho những ý nghĩ, hành động xấu xa xâm chiếm tâm hồn và làm cho chúng ta phải loạn động. Làm cho tâm tư lắng xuống, như thế gọi là dùng Ðịnh hương cúng Phật.</p>
+          <h5 class="mt-0 mb-2 font-bold">b) Định hương</h5>
+          <p class="mb-0">Thân tâm chúng ta bị mê nhiễm và thường loạn động trong mọi hoàn cảnh. Nếu để buông trôi mãi trong tình trạng ấy, thì chúng ta chẳng tu hành gì được. Vậy hằng ngày, hằng giờ, hằng phút, hằng giây, hằng sát-na chúng ta phải cố gắng tập định tĩnh tâm hồn, đừng để cho những ý nghĩ, hành động xấu xa xâm chiếm tâm hồn và làm cho chúng ta phải loạn động. Làm cho tâm tư lắng xuống, như thế gọi là dùng Định hương cúng Phật.</p>
         </div>
 
         <div class="my-6 rounded-lg border-l-4 border-purple-400 bg-purple-50/30 p-5 dark:border-purple-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
@@ -189,7 +189,7 @@ const lesson: Lesson = {
           <ul>
             <li><strong>Văn huệ</strong> là lắng nghe lời giáo hóa quý báu của chư Phật và Thánh Hiền Tăng.</li>
             <li><strong>Tư huệ</strong> là đem những lời quý báu nói trên ra suy xét, nghiền ngẫm, biết thế nào là phải, thế nào là quấy, cái nào là chân thật, cái nào là luống dối để khỏi lầm lạc vào đường tà.</li>
-            <li><strong>Tu huệ</strong> là quyết tâm thực hành những điều mình cho là phải, trừ bỏ những điều mình cho là trái, thực hiện đúng đắn giáo lý sáng suốt của Ðức Phật.</li>
+            <li><strong>Tu huệ</strong> là quyết tâm thực hành những điều mình cho là phải, trừ bỏ những điều mình cho là trái, thực hiện đúng đắn giáo lý sáng suốt của Đức Phật.</li>
           </ul>
         </div>
 
@@ -231,8 +231,8 @@ const lesson: Lesson = {
 
       <div class="my-6 rounded-lg border-l-4 border-green-400 bg-green-50/30 p-5 dark:border-green-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
         <h5 class="mt-0 mb-2 font-bold">a) Trong hiện tại</h5>
-        <p>Mỗi chúng ta và gia đình chúng ta, bao giờ cũng như sống trong bầu không khí xán lạn, trong ảnh hưởng tốt lành, đạo vị của Chư Phật. Chúng ta luôn luôn sống trong nghiêm chỉnh, trong lễ nghi, trên thuận dưới hòa, vì mỗi ý nghĩ, mỗi cử chỉ, mỗi lời nói của chúng ta đều được đôi mắt sáng suốt của Ðức Phật soi xuống.</p>
-        <p class="mb-0">Chúng ta không dám sống bừa bãi, làm xằng, nghĩ quấy khi Ðức Phật đang ngự trị trong gia đình và trong lòng mỗi chúng ta. Chỉ những tâm hồn trống rỗng, không tin tưởng, không tôn thờ một vị thiêng liêng cao cả nào, mới dễ sa ngã, trụy lạc. Cho nên trong gia đình, nếu muốn có hạnh phúc trong hiện tại, muốn sống một đời sống có ý nghĩa, muốn con em đừng bê tha, trụy lạc, thì người gia chủ nên thiết bàn Phật, để ngày ngày lễ bái và cúng dường Ngài và tập cho con em sống một đời sống hiền lương và có đạo vị.</p>
+        <p>Mỗi chúng ta và gia đình chúng ta, bao giờ cũng như sống trong bầu không khí xán lạn, trong ảnh hưởng tốt lành, đạo vị của Chư Phật. Chúng ta luôn luôn sống trong nghiêm chỉnh, trong lễ nghi, trên thuận dưới hòa, vì mỗi ý nghĩ, mỗi cử chỉ, mỗi lời nói của chúng ta đều được đôi mắt sáng suốt của Đức Phật soi xuống.</p>
+        <p class="mb-0">Chúng ta không dám sống bừa bãi, làm xằng, nghĩ quấy khi Đức Phật đang ngự trị trong gia đình và trong lòng mỗi chúng ta. Chỉ những tâm hồn trống rỗng, không tin tưởng, không tôn thờ một vị thiêng liêng cao cả nào, mới dễ sa ngã, trụy lạc. Cho nên trong gia đình, nếu muốn có hạnh phúc trong hiện tại, muốn sống một đời sống có ý nghĩa, muốn con em đừng bê tha, trụy lạc, thì người gia chủ nên thiết bàn Phật, để ngày ngày lễ bái và cúng dường Ngài và tập cho con em sống một đời sống hiền lương và có đạo vị.</p>
       </div>
 
       <div class="my-6 rounded-lg border-l-4 border-purple-400 bg-purple-50/30 p-5 dark:border-purple-600 dark:bg-gray-800/60 text-gray-800 dark:text-gray-300">
@@ -245,7 +245,7 @@ const lesson: Lesson = {
       <h3 class="text-xl font-semibold text-secondary-700 dark:text-secondary-300">2. Khuyên phát tâm chánh tín trong sự thờ, lạy và cúng Phật, Pháp, Tăng</h3>
       <p>Muốn có được kết quả tốt đẹp như trên, chúng ta phải phát tâm chánh tín. Nếu thờ, lạy và cúng dường Tam bảo một cách sai lạc thì không những không ích lợi gì cho ta mà lại còn mang thêm tội, và trôi lăn mãi trong cảnh sanh tử luân hồi. Chúng ta phải tin tưởng một cách mạnh mẽ rằng:</p>
       <ol type="a">
-        <li><strong>Ðức Phật</strong> là bậc hoàn toàn giác ngộ, siêu sanh, thoát tử, có năng lực độ thoát chúng sanh khỏi nẻo luân hồi, và xứng đáng làm thầy chúng sanh trong ba cõi. Vì thế nên chúng ta thờ Ngài.</li>
+        <li><strong>Đức Phật</strong> là bậc hoàn toàn giác ngộ, siêu sanh, thoát tử, có năng lực độ thoát chúng sanh khỏi nẻo luân hồi, và xứng đáng làm thầy chúng sanh trong ba cõi. Vì thế nên chúng ta thờ Ngài.</li>
         <li><strong>Phật pháp</strong> là phương thuốc thần diệu, trừ được tất cả nguyên nhân đau khổ của chúng sanh; vì thế cho nên chúng ta thờ Phật pháp.</li>
         <li><strong>Chư Tăng</strong>, nếu có đủ giới hạnh thanh tịnh, là những Thầy sáng, bạn lành của chúng ta. Vì thế, chúng ta kính thờ, thân cận các Ngài để học hỏi đường lối tu hành.</li>
         <li>Tất cả chúng sanh đều có <strong>Phật tánh</strong> sáng suốt, nếu chí tâm tu tập theo Phật pháp, thì chắc chắn sẽ thành Phật.</li>

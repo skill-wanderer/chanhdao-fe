@@ -3,9 +3,9 @@ import type { Lesson } from '~/types/course'
 const readingContent = `
 <section id="mo-de">
 <h2>A. MỞ ĐỀ</h2>
-<p>Sau khi quy y Tam bảo rồi, người Phật tử tại gia phải sống đúng theo quy luật mà Ðức Phật đã chế ra, để tiến bước trên đường Ðạo. Quy luật ấy là Ngũ giới. Người theo đạo Nho phải sống đúng theo Tam cương, Ngũ thường, thì người theo Ðạo Phật cũng không thể chỉ thọ Tam quy mà không trì Ngũ giới.</p>
+<p>Sau khi quy y Tam bảo rồi, người Phật tử tại gia phải sống đúng theo quy luật mà Đức Phật đã chế ra, để tiến bước trên đường Đạo. Quy luật ấy là Ngũ giới. Người theo đạo Nho phải sống đúng theo Tam cương, Ngũ thường, thì người theo Đạo Phật cũng không thể chỉ thọ Tam quy mà không trì Ngũ giới.</p>
 <p>Người đã phát tâm quy y Tam bảo là đã bước chân lên nấc thang giải thoát, nhưng nếu không giữ Năm giới là chỉ mới bước một nấc đầu rồi dừng lại, không thể tiến đến giải thoát thật sự được.</p>
-<p>Năm giới này không những đưa người mạnh tiến trên đường giải thoát, mà còn đem lại trật tự, an vui, hòa bình cho gia đình, Quốc gia, xã hội nữa. Ngũ giới chính là giềng mối chắc thật tạo hạnh phúc cho cá nhân và đoàn thể, chính là ông thầy ngăn ngừa chúng ta làm điều xằng bậy trong thời mạt pháp. Vì thế, Ðức Phật Thích Ca đã có lời di chúc khẩn thiết sau đây trước khi Ngài nhập Niết-bàn:</p>
+<p>Năm giới này không những đưa người mạnh tiến trên đường giải thoát, mà còn đem lại trật tự, an vui, hòa bình cho gia đình, Quốc gia, xã hội nữa. Ngũ giới chính là giềng mối chắc thật tạo hạnh phúc cho cá nhân và đoàn thể, chính là ông thầy ngăn ngừa chúng ta làm điều xằng bậy trong thời mạt pháp. Vì thế, Đức Phật Thích Ca đã có lời di chúc khẩn thiết sau đây trước khi Ngài nhập Niết-bàn:</p>
 <blockquote><p><em>"Sau khi Ta diệt độ, các người tu hành phải tôn kính giới luật làm thầy; dầu cho Ta còn tại thế để dạy dỗ cho các người mấy ngàn đời đi nữa, Ta cũng không thêm điều nào ngoài giới luật."</em></p></blockquote>
 <p>Giới luật Phật chế ra rất nhiều, vì cần phải áp dụng cho nhiều hạng người tu hành: Tỳ-kheo, Tỳ-kheo-ni, Sa-di, Sa-di-ni. Riêng đối với hàng Phật tử tại gia, thì chỉ có Năm giới mà thôi. Nhưng nếu giữ được Năm giới ấy thì lợi ích cho mình, cho người không xiết kể.</p>
 </section>
@@ -14,10 +14,10 @@ const readingContent = `
 <h2>B. CHÁNH ĐỀ</h2>
 
 <section id="dinh-nghia">
-<h3>I. ÐỊNH NGHĨA</h3>
+<h3>I. ĐỊNH NGHĨA</h3>
 <p>Ngũ giới là năm điều ngăn cấm mà Phật đã chế ra, để ngăn những tưởng niệm ác, nói năng chẳng lành, hành động bất chính. Năm điều răn ấy là: Không được giết hại, Không được trộm cướp, Không được tà dâm, Không được nói dối, Không được uống rượu.</p>
-<p>Năm điều này y cứ trên tâm từ bi, bình đẳng trên phương diện dứt trừ tội lỗi cá nhân và đem lại trật tự, an vui cho xã hội mà thành lập. Ðức Phật không bắt buộc chúng ta phải triệt để tuân theo và cũng không hăm dọa nếu chúng ta không tuân theo thì phải bị Ngài trừng phạt. Sự giữ hay không giữ giới là do chúng ta hoàn toàn tự liệu lấy.</p>
-<p>Ðạo Phật khác với các Tôn giáo khác chính là ở điểm Ðức Phật không phải là một quan tòa tối cao giữ quyền thưởng phạt. Một ý nghĩ, một lời nói, một hành động tốt hay xấu chính đã mang theo nó một mầm thưởng phạt rồi. Ðức Phật chỉ là một vị dẫn đường rất từ bi và rất sáng suốt. Ngài chỉ cho chúng ta con đường nào là con đường sáng và con đường nào là con đường nguy hiểm không nên đi.</p>
+<p>Năm điều này y cứ trên tâm từ bi, bình đẳng trên phương diện dứt trừ tội lỗi cá nhân và đem lại trật tự, an vui cho xã hội mà thành lập. Đức Phật không bắt buộc chúng ta phải triệt để tuân theo và cũng không hăm dọa nếu chúng ta không tuân theo thì phải bị Ngài trừng phạt. Sự giữ hay không giữ giới là do chúng ta hoàn toàn tự liệu lấy.</p>
+<p>Đạo Phật khác với các Tôn giáo khác chính là ở điểm Đức Phật không phải là một quan tòa tối cao giữ quyền thưởng phạt. Một ý nghĩ, một lời nói, một hành động tốt hay xấu chính đã mang theo nó một mầm thưởng phạt rồi. Đức Phật chỉ là một vị dẫn đường rất từ bi và rất sáng suốt. Ngài chỉ cho chúng ta con đường nào là con đường sáng và con đường nào là con đường nguy hiểm không nên đi.</p>
 <p>Nhưng nếu chúng ta không theo con đường sáng mà lại muốn đi vào con đường nguy hiểm, thì tất nhiên chúng ta sẽ gặp tai họa tự nhiên, chứ Phật không tạo ra tai họa để trừng phạt chúng ta. Tòa án chính là luật nhân quả. Ta làm ác thì ta chịu quả xấu; ta làm thiện thì ta được quả tốt. Năm giới chính là năm thành trì ngăn chận cho ta đừng đi lạc vào đường ác, là năm hàng rào ngăn chận cho ta khỏi rơi xuống vực sâu, trong khi ta đi trên con đường giải thoát.</p>
 </section>
 
@@ -26,16 +26,16 @@ const readingContent = `
 
 <section id="khong-giet-hai">
 <h4>1. Không được giết hại</h4>
-<p>Ðiều ngăn cấm thứ nhứt mà Phật khuyên chúng ta là không được giết sanh mạng, từ loài người cho đến loài vật. Sanh mạng là một giá trị quý báu, nhất là sanh mạng người; giết hại sanh mạng kia để tô bồi cho sanh mạng này là một điều ác, không hợp lý đạo.</p>
+<p>Điều ngăn cấm thứ nhứt mà Phật khuyên chúng ta là không được giết sanh mạng, từ loài người cho đến loài vật. Sanh mạng là một giá trị quý báu, nhất là sanh mạng người; giết hại sanh mạng kia để tô bồi cho sanh mạng này là một điều ác, không hợp lý đạo.</p>
 <p>Phật giáo cấm sát sanh bởi nhiều lý do:</p>
 <p><strong>a) Tôn trọng sự công bằng.</strong> Chúng ta coi sanh mạng mình là quý, là một của báu tuyệt đối. Nếu ai mưu hại, là mình chống trả triệt để bảo vệ sanh mạng. Mình đã biết quý trọng thân mạng mình, tại sao lại muốn chà đạp sanh mạng người? Suy rộng ra, các loài vật cũng biết quý trọng mạng chúng. Như khi một con bò hay một con heo sắp bị đập đầu, thọc huyết, ta thấy sự phản kháng mãnh liệt, sự đau thương cùng cực của chúng, bằng những tiếng kêu gào, những cái dãy dụa thoát chết! Theo lẽ công bình, điều ta không muốn ai làm cho ta, thì ta cũng đừng làm cho người khác, hay loài khác. Phật dạy: <em>"Ai ai cũng sợ gươm dao, ai ai cũng sợ sự chết. Vậy nên lấy lòng mình suy lòng người, chớ giết! Chớ bảo giết!"</em>.</p>
 <p><strong>b) Tôn trọng Phật tánh bình đẳng.</strong> Chúng ta mỗi loài tuy thân hình khác nhau, mà vẫn đồng một Phật tánh. Phật tánh đã bình đẳng thì không thể viện lý do gì để nói rằng Phật tánh ở người giá trị hơn ở vật, ở giai cấp này màu da này giá trị hơn giai cấp kia màu da kia. Sát hại một sanh vật là sát hại Phật tánh.</p>
-<p><strong>c) Nuôi dưỡng lòng từ bi.</strong> Lòng từ bi của Ðức Phật xem mọi loài như con, nên Ngài không đồng ý cho đệ tử Ngài sát hại sanh vật, bất cứ trong trường hợp nào. Bởi vì đem tâm giết hại sanh mạng là lòng độc ác đã cực thịnh, tâm từ bi bị bóp chết. Nhẫn tâm vô cớ giết một con vật, tính bạo ác không kém giết một con người. Nhẫn tâm làm cho kẻ khác hay vật khác phải dãy dụa, rên siết, quằn quại trong máu đào, trong lệ nóng trước khi trút hơi thở cuối cùng, là tự giết lòng từ bi của mình, là bóp chết cái mầm thương yêu rất quý báu trong tâm hồn chúng ta. Như thế, khó mà tu hành để thành chánh quả được.</p>
-<p>Ðức Khổng Tử có dạy: <em>"Văn kỳ thanh bất nhẫn kiến kỳ thực, kiến kỳ sanh bất nhẫn kiến kỳ tử"</em>. (Nghe tiếng kêu la của con vật, không nỡ ăn thịt nó; thấy nó sống không đành thấy nó chết). Như vậy người có tâm từ bi hay lòng nhân đều không nỡ giết hại người hay loài vật.</p>
+<p><strong>c) Nuôi dưỡng lòng từ bi.</strong> Lòng từ bi của Đức Phật xem mọi loài như con, nên Ngài không đồng ý cho đệ tử Ngài sát hại sanh vật, bất cứ trong trường hợp nào. Bởi vì đem tâm giết hại sanh mạng là lòng độc ác đã cực thịnh, tâm từ bi bị bóp chết. Nhẫn tâm vô cớ giết một con vật, tính bạo ác không kém giết một con người. Nhẫn tâm làm cho kẻ khác hay vật khác phải dãy dụa, rên siết, quằn quại trong máu đào, trong lệ nóng trước khi trút hơi thở cuối cùng, là tự giết lòng từ bi của mình, là bóp chết cái mầm thương yêu rất quý báu trong tâm hồn chúng ta. Như thế, khó mà tu hành để thành chánh quả được.</p>
+<p>Đức Khổng Tử có dạy: <em>"Văn kỳ thanh bất nhẫn kiến kỳ thực, kiến kỳ sanh bất nhẫn kiến kỳ tử"</em>. (Nghe tiếng kêu la của con vật, không nỡ ăn thịt nó; thấy nó sống không đành thấy nó chết). Như vậy người có tâm từ bi hay lòng nhân đều không nỡ giết hại người hay loài vật.</p>
 <p><strong>d) Tránh nhân quả báo ứng oán thù.</strong> Khi ta giết một người hay một con vật thì sự oán hận của họ tràn trề khó dập tắt được. Họ vì cô thế, vì yếu sức nên bị ta giết hại. Trong khi ấy, họ ôm lòng căm hận, chờ gặp dịp báo thù, hay con cái thân nhân họ sẽ báo thù lại. Cứ thế mỗi ngày ta đều gieo căm hờn cho người và vật, tích lũy lâu ngày, khối oan gia ấy to hơn sức ta, chừng ấy ta sẽ bị nó sát hại lại. Càng tạo nghiệp sát, càng lao mình vào vòng đau khổ. Phật dạy: <em>"Người thường sanh tâm sát hại, càng tăng trưởng nghiệp khổ, mãi xoay vần trong sanh tử, không có ngày ra khỏi"</em> (Kinh Lăng Già).</p>
 
 <p><strong>Lợi ích của sự không giết hại:</strong></p>
-<p>Vì những lý do trên, Ðức Phật cấm Phật tử giết hại. Không giết hại, sẽ có những điều lợi sau đây:</p>
+<p>Vì những lý do trên, Đức Phật cấm Phật tử giết hại. Không giết hại, sẽ có những điều lợi sau đây:</p>
 <p><strong>a) Về phương diện cá nhân.</strong> Một người không tàn nhẫn sát nhân, hại vật, không độc ác làm đổ máu, không lóc da, xẻ thịt, chặt đầu, thắt cổ, thì trong lòng không bức rứt, hối hận, thân tâm được nhẹ nhàng, thơ thới, giấc ngủ được an lành, nét mặt được hiền hòa, trong sáng.</p>
 <p><strong>b) Về phương diện xã hội.</strong> Nếu tất cả nhân loại trên thế giới này đều giữ đúng giới thứ nhất của Phật dạy đây, thì chiến tranh sẽ không có, mà các nghiệp sanh tử luân hồi cũng được giải thoát. Cho nên Tổ xưa có dạy:</p>
 <blockquote>
@@ -76,9 +76,9 @@ Bất giác chung thiên thọ mã ngưu.</em></p>
 <em>Khoét vách xoi tường chí những đâu,<br/>
 Ngàn mưu trăm kế luống tham cầu;<br/>
 Của người dầu có đời nay được,<br/>
-Ðời khác luôn luôn kiếp ngựa trâu.</em></p>
+Đời khác luôn luôn kiếp ngựa trâu.</em></p>
 </blockquote>
-<p>Vì những lý do trên, nên Ðức Phật cấm các đệ tử trộm cướp.</p>
+<p>Vì những lý do trên, nên Đức Phật cấm các đệ tử trộm cướp.</p>
 
 <p><strong>Lợi ích của sự không trộm cướp:</strong></p>
 <p><strong>a) Về phương diện cá nhân.</strong> Người không gian tham thì đời sống hiện tại được an ổn, không bị đòi hỏi, giam cầm, tù tội, đi đâu cũng được người khác tin cậy, giao phó cho mình những địa vị quan trọng. Người không gian tham thì đời sau được hưởng phước báu giàu sang, an vui, và con cháu nhiều đời cũng nhờ thừa hưởng âm chất của ông bà, cha mẹ để lại mà được hiển vinh.</p>
@@ -88,11 +88,11 @@ Của người dầu có đời nay được,<br/>
 
 <section id="khong-ta-dam">
 <h4>3. Không được tà dâm</h4>
-<p>Tà dâm tức là muốn nói về sự dâm dục phi lễ, phi pháp. Luật dạy người xuất gia ly tục phải dứt hẳn dâm dục. Khi vợ chồng có cưới hỏi đủ lễ gọi là chánh; ngoài ra, lén lút lang chạ làm việc phi pháp với người khác phái gọi là tà. Nhưng nếu vợ chồng chính thức đi nữa, mà nằm không phải chỗ, gần gũi nhau không chừng mực thì cũng thuộc về tà dâm cả. Ðó là nói về mặt thô thiển. Nói một cách vi tế hơn, thì phàm những sự phóng tâm đắm sắc, nghĩ ngợi bất chánh, chơi bời lả lơi, cũng đều thuộc về loại tà dâm cả.</p>
+<p>Tà dâm tức là muốn nói về sự dâm dục phi lễ, phi pháp. Luật dạy người xuất gia ly tục phải dứt hẳn dâm dục. Khi vợ chồng có cưới hỏi đủ lễ gọi là chánh; ngoài ra, lén lút lang chạ làm việc phi pháp với người khác phái gọi là tà. Nhưng nếu vợ chồng chính thức đi nữa, mà nằm không phải chỗ, gần gũi nhau không chừng mực thì cũng thuộc về tà dâm cả. Đó là nói về mặt thô thiển. Nói một cách vi tế hơn, thì phàm những sự phóng tâm đắm sắc, nghĩ ngợi bất chánh, chơi bời lả lơi, cũng đều thuộc về loại tà dâm cả.</p>
 <p><strong>Phật cấm tà dâm vì những lý do sau đây:</strong></p>
 <p><strong>a) Tôn trọng sự công bình.</strong> Mỗi người ai cũng muốn gia đình mình êm ấm, yên vui, vợ con mình đoan chánh, thì sao lại đi phá hại gia cang, làm nhục nhã tông môn người, đưa vợ con người vào con đường dâm loạn.</p>
 <p><strong>b) Bảo vệ hạnh phúc gia đình.</strong> Không gì đau khổ, đen tối hơn, khi một gia đình mà chồng hoặc vợ có dạ riêng tư, tà vạy. Hạnh phúc đâu còn, khi chồng vợ không tin nhau! Một khi gia đình lâm vào cảnh ấy, thì con cái sẽ xấu hổ, bê tha, côi cút, bà con không đoái hoài đến, sự nghiệp tan tành, làng xóm chê bai, danh giá hoen ố.</p>
-<p>Ðiều kiện thiết yếu để giữ gìn hạnh phúc gia đình chính là lòng chung thủy của hai vợ chồng. Người ta bảo: <em>"Thuận vợ thuận chồng, tát bể Ðông cũng cạn"</em>. Vì sự tà dâm của một trong hai người bạn đường mà trong gia đình thường xảy ra những vụ ghen tương, cãi vã, đánh đập có khi đến gây án mạng. Có khi, để trả thù, người ta thường thấy xảy ra cái cảnh <em>"Ông ăn chả, bà ăn nem"</em>. Một người chồng để tâm dòm ngó vợ người, thì chính vợ con họ cũng lăm le vạch rào sang nhà kẻ khác rồi. Họ phá hạnh phúc gia đình người, thì chính hạnh phúc gia đình họ cũng đã tan rã trước.</p>
+<p>Điều kiện thiết yếu để giữ gìn hạnh phúc gia đình chính là lòng chung thủy của hai vợ chồng. Người ta bảo: <em>"Thuận vợ thuận chồng, tát bể Đông cũng cạn"</em>. Vì sự tà dâm của một trong hai người bạn đường mà trong gia đình thường xảy ra những vụ ghen tương, cãi vã, đánh đập có khi đến gây án mạng. Có khi, để trả thù, người ta thường thấy xảy ra cái cảnh <em>"Ông ăn chả, bà ăn nem"</em>. Một người chồng để tâm dòm ngó vợ người, thì chính vợ con họ cũng lăm le vạch rào sang nhà kẻ khác rồi. Họ phá hạnh phúc gia đình người, thì chính hạnh phúc gia đình họ cũng đã tan rã trước.</p>
 <p>Cho nên cấm tà dâm là một điều kiện cần thiết để xây dựng hạnh phúc cho gia đình mình và gia đình người.</p>
 <p><strong>c) Tránh oán thù và quả báo xấu xa.</strong> Phật dạy: <em>"Người ôm lòng ái dục cũng như kẻ cầm đuốc đi ngược gió, quyết bị nạn cháy tay"</em> (Kinh Tứ Thập Nhị Chương). Thật vậy, người ta có tâm xấu xa đắm mê sắc dục, không sớm thì chầy quyết bị hại: nếu không tan nhà mất nước, thì cũng gãy chân mất mạng bởi mũi súng, ngọn gươm. Xưa nay những kết quả thảm khốc đen tối do sự đắm mê sắc dục gây ra không thiếu gì; chúng ta chỉ cần dỡ những chồng sách lịch sử hay chồng báo hằng ngày, sẽ thấy nhan nhản trong mỗi trang, mỗi đoạn.</p>
 <p>Trong các sự oán thù, không có sự oán thù nào mãnh liệt bằng sự oán thù do sự lừa dối phụ rẫy về tình ái gây ra. Các cuộc án mạng xảy ra hằng ngày, phần lớn là kết quả của tà dâm.</p>
@@ -102,7 +102,7 @@ Của người dầu có đời nay được,<br/>
 <ul>
 <li>Sáu căn (tai, mắt, mũi, lưỡi, thân, ý) đều được vẹn toàn.</li>
 <li>Trọn đời được người kính trọng.</li>
-<li>Ðoạn trừ được hết cả phiền lụy khuấy nhiễu.</li>
+<li>Đoạn trừ được hết cả phiền lụy khuấy nhiễu.</li>
 <li>Cuộc tình duyên trọn đời không ai dám xâm phạm."</li>
 </ul>
 <p><strong>b) Về phương diện đoàn thể.</strong> Trong một xã hội mà ai cũng không tà hạnh, thì gia đình được yên vui hạnh phúc, những sự thương luân bại lý sẽ tiêu tan, những cảnh thù hiềm, chém giết sẽ không xảy ra nữa; con cái được mạnh khỏe, nâng niu, xã hội sẽ cường thịnh.</p>
@@ -118,16 +118,16 @@ Của người dầu có đời nay được,<br/>
 <p><strong>d) Nói lời hung ác,</strong> là nói những tiếng thô tục cộc cằn chửi rủa, làm cho người nghe phải đau khổ, buồn rầu, sợ hãi.</p>
 
 <p><strong>Vì sao Phật cấm nói sai sự thật?</strong> Phật cấm nói sai sự thật vì những lý do sau đây:</p>
-<p><strong>a) Tôn trọng sự thật.</strong> Ðạo Phật là Ðạo như thật; người tu theo Ðạo Phật phải tôn trọng sự thật. Người quen với dối trá, không thiết tìm sự thật thì khó có thể chứng quả được. Chúng ta đang sống trong vọng tưởng, công việc chính của người tu hành là cố gắng phá tan vọng tưởng ấy để thấy được bản nguyện; nếu không làm được như thế mà trái lại còn chồng chất thêm cái vọng tưởng ấy với những sự dối trá lừa phỉnh nữa, thì thật là vô cùng trái đạo.</p>
+<p><strong>a) Tôn trọng sự thật.</strong> Đạo Phật là Đạo như thật; người tu theo Đạo Phật phải tôn trọng sự thật. Người quen với dối trá, không thiết tìm sự thật thì khó có thể chứng quả được. Chúng ta đang sống trong vọng tưởng, công việc chính của người tu hành là cố gắng phá tan vọng tưởng ấy để thấy được bản nguyện; nếu không làm được như thế mà trái lại còn chồng chất thêm cái vọng tưởng ấy với những sự dối trá lừa phỉnh nữa, thì thật là vô cùng trái đạo.</p>
 <p><strong>b) Nuôi dưỡng lòng từ bi.</strong> Cái động lực chính của sự dối trá là lòng ích kỷ, ác độc, muốn hại người để thỏa lòng dục vọng đen tối của mình. Người bị lừa dối, phỉnh gạt phải đau khổ vì mình, có khi phải mắc thù vương oán, có khi phải tan gia bại sản. Người tu hành mà làm như thế là đã tán tận lương tâm, đã bóp chết tình thương trong lòng họ rồi. Một khi lòng từ bi không có nữa, nghĩa là cái động lực chính đã mất, thì sự tu hành chỉ còn là giả dối, lừa bịp người, và tất nhiên không bao giờ có kết quả tốt.</p>
 <p><strong>c) Bảo tồn sự trung tín trong xã hội.</strong> Trong một gia đình, một đoàn thể, một xã hội mà không ai tin ai, thì mọi công cuộc từ nhỏ đến lớn đều thất bại. Trong đạo Nho, một trong 5 đức tánh căn bản là lòng tin. <em>"Nhơn vô tín bất lập"</em>, đó là lời dạy của Khổng Tử. Hạnh phúc gia đình và xã hội không thể có được trong sự dối trá, nghi ngờ, đố kỵ.</p>
-<p><strong>d) Tránh nghiệp báo khổ đau.</strong> Lời nói tuy không phải là lưỡi kiếm, nhưng nó nguy hiểm hơn lưỡi kiếm, vì nó có hai mũi ngọn, một mũi đâm vào người khác, một mũi đâm vào chính người sử dụng nó. Ai ai cũng chắc chưa quên câu chuyện thằng bé chăn cừu muốn đánh lừa hàng xóm, bằng cách la <em>"Lửa! Lửa!"</em>, nhưng nó chỉ phỉnh người được một lần, lần sau nhà nó cháy thật, mặc dù nó kêu la thảm thiết cũng không ai thèm đến chữa nữa. Ðấy, người dối trá chỉ gây họa cho mình.</p>
-<p>Do đó, Phật dạy: <em>"Phù sĩ xử thế phủ tại khẩu trung, sở dĩ trảm thân do kỳ ác ngôn"</em>, nghĩa là: <em>"Phàm kẻ ở đời, lưỡi búa bén nằm sẵn trong miệng, sở dĩ chém mình là do lời nói ác"</em>. Ðã đành nói ly gián, nói xuyên tạc là để hại người, nhưng khi đã làm hại người thì thế nào người cũng hại lại mình. <em>"Ác lai ác báo"</em> là thế. Ðể tránh sự thù hằn, tránh nghiệp dữ, chúng ta không nên dối trá, điêu ngoa.</p>
+<p><strong>d) Tránh nghiệp báo khổ đau.</strong> Lời nói tuy không phải là lưỡi kiếm, nhưng nó nguy hiểm hơn lưỡi kiếm, vì nó có hai mũi ngọn, một mũi đâm vào người khác, một mũi đâm vào chính người sử dụng nó. Ai ai cũng chắc chưa quên câu chuyện thằng bé chăn cừu muốn đánh lừa hàng xóm, bằng cách la <em>"Lửa! Lửa!"</em>, nhưng nó chỉ phỉnh người được một lần, lần sau nhà nó cháy thật, mặc dù nó kêu la thảm thiết cũng không ai thèm đến chữa nữa. Đấy, người dối trá chỉ gây họa cho mình.</p>
+<p>Do đó, Phật dạy: <em>"Phù sĩ xử thế phủ tại khẩu trung, sở dĩ trảm thân do kỳ ác ngôn"</em>, nghĩa là: <em>"Phàm kẻ ở đời, lưỡi búa bén nằm sẵn trong miệng, sở dĩ chém mình là do lời nói ác"</em>. Đã đành nói ly gián, nói xuyên tạc là để hại người, nhưng khi đã làm hại người thì thế nào người cũng hại lại mình. <em>"Ác lai ác báo"</em> là thế. Để tránh sự thù hằn, tránh nghiệp dữ, chúng ta không nên dối trá, điêu ngoa.</p>
 
 <p><strong>Lợi ích của sự không dối trá:</strong></p>
-<p><strong>a) Về phương diện cá nhân.</strong> Ðược người trọng nể, tin cậy, không ai oán hận thù hiềm; đi đâu cũng được người chung quanh dành cho một địa vị thân tín, niềm nở tiếp đón. Trong nghề nghiệp làm ăn, người chân thật được nhiều thân chủ, và được giao phó cho nhiều trọng trách quý báu.</p>
-<p><strong>b) Về phương diện đoàn thể.</strong> Gia đình và xã hội được đoàn kết trong sự tin cậy. Mọi công cuộc chung, được xúc tiến có kết quả tốt. Ðồng bào thương yêu, thông cảm nhau hơn.</p>
-<p><strong>Hạn chế:</strong> Nói dối là một tai họa lớn lao, cho mình và xã hội. Tuy nhiên, cũng có vài trường hợp nên nói dối. Ðó là khi nào vì lòng từ bi mà phải nói dối để cứu người hay vật. Nói dối phạm tội là trong trường hợp do lòng tham, sân làm động cơ thúc đẩy. Ngược lại, nếu do lòng từ bi thúc đẩy mà phải nói dối, thì không phạm tội.</p>
+<p><strong>a) Về phương diện cá nhân.</strong> Được người trọng nể, tin cậy, không ai oán hận thù hiềm; đi đâu cũng được người chung quanh dành cho một địa vị thân tín, niềm nở tiếp đón. Trong nghề nghiệp làm ăn, người chân thật được nhiều thân chủ, và được giao phó cho nhiều trọng trách quý báu.</p>
+<p><strong>b) Về phương diện đoàn thể.</strong> Gia đình và xã hội được đoàn kết trong sự tin cậy. Mọi công cuộc chung, được xúc tiến có kết quả tốt. Đồng bào thương yêu, thông cảm nhau hơn.</p>
+<p><strong>Hạn chế:</strong> Nói dối là một tai họa lớn lao, cho mình và xã hội. Tuy nhiên, cũng có vài trường hợp nên nói dối. Đó là khi nào vì lòng từ bi mà phải nói dối để cứu người hay vật. Nói dối phạm tội là trong trường hợp do lòng tham, sân làm động cơ thúc đẩy. Ngược lại, nếu do lòng từ bi thúc đẩy mà phải nói dối, thì không phạm tội.</p>
 </section>
 
 <section id="khong-uong-ruou">
@@ -171,13 +171,13 @@ Của người dầu có đời nay được,<br/>
 <h3>1. Phật tử không giữ giới không phải là Phật tử</h3>
 <p>Chúng ta đã thấy công dụng thiết thực và lợi ích của năm giới về phương diện cá nhân và đoàn thể. Nếu Tam quy là nền tảng, thì Ngũ giới là 5 nấc thang của người Phật tử tại gia để bước dần lên Thánh quả. Trong bước đầu, người Phật tử nếu có thể phát nguyện giữ cả năm giới thì càng tốt; nếu vì nhiều sự ràng buộc chưa thể giữ được cả năm giới thì có giữ vài giới mà mình thấy có thể thực hành được, như: Không uống rượu, không nói dối. Rồi với sự tinh tấn và Bồ đề tâm dũng mãnh, ta tiếp tục phát nguyện giữ thêm những giới khác như không trộm cắp, không tà dâm...</p>
 <p>Nhưng đã phát nguyện giữ giới nào thì giữ cho trung kiên, đừng có một bước tiến tới, hai bước thoái lui, dùng dằng như thế mãi thì không bao giờ đi đến đâu cả.</p>
-<p>Nếu người Phật tử mà không giữ giới nào thì sao gọi là Phật tử? Người thường, không theo Phật mà còn giữ đúng tư cách như không uống rượu, không nói dối, không trộm cắp thay, huống hồ là Phật tử? Ta đến với đạo Phật là muốn vượt lên trên đời tầm thường của thế nhân. Nếu chúng ta vào Ðạo rồi mà vẫn tiếp tục cuộc đời trôi nổi cũ, hay còn tệ hơn cuộc đời thường của thế nhân, thì đó là chúng ta muốn làm hoen ố đạo.</p>
+<p>Nếu người Phật tử mà không giữ giới nào thì sao gọi là Phật tử? Người thường, không theo Phật mà còn giữ đúng tư cách như không uống rượu, không nói dối, không trộm cắp thay, huống hồ là Phật tử? Ta đến với đạo Phật là muốn vượt lên trên đời tầm thường của thế nhân. Nếu chúng ta vào Đạo rồi mà vẫn tiếp tục cuộc đời trôi nổi cũ, hay còn tệ hơn cuộc đời thường của thế nhân, thì đó là chúng ta muốn làm hoen ố đạo.</p>
 <p>Cho nên người Phật tử phải cố gắng giữ giới để cho xứng đáng với danh nghĩa của mình, để đem hạnh phúc đến cho mình và chúng sanh.</p>
 </section>
 
 <section id="nguoi-khong-theo-dao-phat-cung-nen-giu-gioi">
-<h3>2. Người không theo Ðạo Phật cũng nên giữ giới</h3>
-<p>Năm giới nói trên không có gì là cao siêu, huyền bí. Ðó là một bài học công dân thông thường mà bất cứ một xã hội nào, một quốc gia nào muốn phồn thịnh, hùng cường cũng không thể bỏ sót được. Cho nên 5 điều luật ấy không phải chỉ để áp dụng riêng cho giới Phật tử, mà còn chung cho tất cả những ai muốn sống một cuộc sống lành mạnh, an vui, có lễ nghĩa và tiến bộ.</p>
+<h3>2. Người không theo Đạo Phật cũng nên giữ giới</h3>
+<p>Năm giới nói trên không có gì là cao siêu, huyền bí. Đó là một bài học công dân thông thường mà bất cứ một xã hội nào, một quốc gia nào muốn phồn thịnh, hùng cường cũng không thể bỏ sót được. Cho nên 5 điều luật ấy không phải chỉ để áp dụng riêng cho giới Phật tử, mà còn chung cho tất cả những ai muốn sống một cuộc sống lành mạnh, an vui, có lễ nghĩa và tiến bộ.</p>
 <p>Một xã hội mà mọi phần tử đều thực hiện được 5 giới cấm ấy, thì đó là một xã hội gương mẫu, văn minh nhứt thế giới.</p>
 </section>
 </section>

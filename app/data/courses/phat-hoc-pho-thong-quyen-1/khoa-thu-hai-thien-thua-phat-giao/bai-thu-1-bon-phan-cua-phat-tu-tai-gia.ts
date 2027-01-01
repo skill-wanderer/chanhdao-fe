@@ -9,7 +9,7 @@ const readingContent = `
 <p>Danh càng lớn, thì phận càng nhiều; phận càng nhiều thì bổn phận càng nặng. Hễ có thêm một cái danh là có thêm bổn phận. Càng nhiều danh lại càng nhiều bổn phận... Người có bổn phận của người; nhưng khi người + làm quan, tất nhiên ngoài bổn phận người, có thêm bổn phận làm quan, (bổn phận người + bổn phận quan). Và nếu người làm quan ấy lại làm quan đầu tỉnh, (người + quan + đầu tỉnh) thì tất nhiên ngoài hai bổn phận trên, còn thêm bổn phận cai trị cả tỉnh nữa (bổn phận người + bổn phận quan + bổn phận cai trị cả tỉnh). Nếu muốn có nhiều danh, mà lại muốn trút bớt bổn phận, thì là gian lận, lừa bịp. Và khi ấy, cái danh ấy chỉ là hư danh. Và khi danh đã hư, thì mọi việc đều hư cả. Cho nên người xưa đức Khổng Tử nêu lên thuyết "Chính danh" để chỉnh đốn xã hội là vì thế.</p>
 
 <h3>2. Người Phật tử tại gia lại có nhiều bổn phận hơn ai cả</h3>
-<p>Dựa vào lý luận trên mà suy diễn, chúng ta thấy bổn phận của người Phật tử tại gia thật là nặng nề. Cái danh của chúng ta gồm có đến năm chữ: Người + Phật tử + tại gia. Như thế, tất nhiên chúng ta có những bổn phận của người + bổn phận của Phật tử + bổn phận tại gia. Ðó là chưa kể người Phật tử tại gia ấy còn có những cái danh khác như: Công chức, Giáo sư, Tỉnh trưởng v.v... Nhưng để cho vấn đề này khỏi đi vào chi tiết quá; dưới đây chúng ta chỉ nói đến bổn phận người Phật tử tại gia mà thôi. Nhưng nếu muốn vấn đề được đặt một cách sáng sủa, giản dị, và sát đề hơn nữa, chúng tôi đề nghị nên bỏ bớt chữ người nữa. Nghĩa là chúng ta sẽ không nói đến bổn phận của người ở đây; bổn phận ấy mọi người, vì đã là người đều biết cả rồi (trong mọi sách luân lý, công dân đều có nói đến).</p>
+<p>Dựa vào lý luận trên mà suy diễn, chúng ta thấy bổn phận của người Phật tử tại gia thật là nặng nề. Cái danh của chúng ta gồm có đến năm chữ: Người + Phật tử + tại gia. Như thế, tất nhiên chúng ta có những bổn phận của người + bổn phận của Phật tử + bổn phận tại gia. Đó là chưa kể người Phật tử tại gia ấy còn có những cái danh khác như: Công chức, Giáo sư, Tỉnh trưởng v.v... Nhưng để cho vấn đề này khỏi đi vào chi tiết quá; dưới đây chúng ta chỉ nói đến bổn phận người Phật tử tại gia mà thôi. Nhưng nếu muốn vấn đề được đặt một cách sáng sủa, giản dị, và sát đề hơn nữa, chúng tôi đề nghị nên bỏ bớt chữ người nữa. Nghĩa là chúng ta sẽ không nói đến bổn phận của người ở đây; bổn phận ấy mọi người, vì đã là người đều biết cả rồi (trong mọi sách luân lý, công dân đều có nói đến).</p>
 <p>Như thế dưới đây, chúng tôi chỉ xin đề cập đến "bổn phận của Phật tử tại gia" mà thôi.</p>
 </section>
 
@@ -35,7 +35,7 @@ const readingContent = `
 
 <section id="bon-phan-doi-voi-gia-dinh">
 <h3>II. BỔN PHẬN ĐỐI VỚI GIA ĐÌNH QUYẾN THUỘC</h3>
-<p>Phật tử tại gia còn có gia đình quyến thuộc, nên còn nhiều bổn phận không thể làm ngơ được. Phật tử có cha mẹ, vợ hay chồng, con cái, bà con thân thích, người giúp công hay kẻ mướn việc... Ðối với mỗi hạng người ấy, Phật tử đều có mỗi cách đối xử, mỗi bổn phận.</p>
+<p>Phật tử tại gia còn có gia đình quyến thuộc, nên còn nhiều bổn phận không thể làm ngơ được. Phật tử có cha mẹ, vợ hay chồng, con cái, bà con thân thích, người giúp công hay kẻ mướn việc... Đối với mỗi hạng người ấy, Phật tử đều có mỗi cách đối xử, mỗi bổn phận.</p>
 <p>Theo kinh Thiện Sanh, thì Phật tử tại gia có những bổn phận như sau đối với những người trong nhà:</p>
 
 <h4>1. Bổn phận con đối với cha mẹ, phải đủ 5 điều:</h4>
@@ -79,7 +79,7 @@ const readingContent = `
 <li>Khi thấy bà con có người làm việc chẳng lành, thì phải thương xót khuyên can, răn nhắc.</li>
 <li>Trong bà con thân thích, có người nào bị đau ốm, tai nạn, tật nguyền, thì phải hết lòng giúp đỡ, hoặc cơm cháo thuốc men, hoặc áo quần, tiền bạc v.v..</li>
 <li>Những việc kín đáo, riêng tư của người này, mình có biết cũng không nên tiết lộ cho người khác biết.</li>
-<li>Bà con thân thích, phải năng tới lui thăm viếng, nhắc nhở nhau tránh dữ làm lành. Ðôi khi có ý kiến chẳng đồng, cũng nên hoan hỷ, đừng cố chấp giận hờn nhau.</li>
+<li>Bà con thân thích, phải năng tới lui thăm viếng, nhắc nhở nhau tránh dữ làm lành. Đôi khi có ý kiến chẳng đồng, cũng nên hoan hỷ, đừng cố chấp giận hờn nhau.</li>
 <li>Trong thân bằng quyến thuộc, có kẻ giàu người nghèo, lẽ cố nhiên người dư ăn dư để, phải giúp đỡ cho kẻ thiếu hụt.</li>
 </ol>
 
@@ -105,7 +105,7 @@ const readingContent = `
 <section id="bon-phan-doi-voi-nguoi-ngoai">
 <h3>III. BỔN PHẬN ĐỐI VỚI NGƯỜI NGOÀI GIA ĐÌNH</h3>
 <p>Những người ngoài gia đình, chúng tôi muốn nói ở đây, không phải những người xa lạ, hay hàng xóm láng giềng, mà chính là những người có sự liên quan mật thiết với chúng ta, nhưng không cùng quyến thuộc, không ở chung dưới một mái nhà, nên tạm gọi là những người ngoài gia đình.</p>
-<p>Những người nầy giữ vai trò quan trọng trong đời sống của chúng ta, lái chúng ta đi trên con đường hiểu biết đạo đức, góp một phần lớn lao trong việc xây dựng hạnh phúc cho chúng ta. Ðó là những vị thầy dạy dỗ và những vị Tăng già và thiện hữu tri thức.</p>
+<p>Những người nầy giữ vai trò quan trọng trong đời sống của chúng ta, lái chúng ta đi trên con đường hiểu biết đạo đức, góp một phần lớn lao trong việc xây dựng hạnh phúc cho chúng ta. Đó là những vị thầy dạy dỗ và những vị Tăng già và thiện hữu tri thức.</p>
 
 <h4>1. Bổn phận học trò đối với thầy, phải đủ 5 điều:</h4>
 <ol type="a">
@@ -137,18 +137,18 @@ const readingContent = `
 
 <section id="cach-xung-ho-nghi-thuc">
 <h3>IV. CÁCH XƯNG HÔ VÀ MỘT SỐ NGHI THỨC CẦN THIẾT CỦA PHẬT TỬ TẠI GIA</h3>
-<p>Ngoài những bổn phận nói trên, Phật tử tại gia còn cần phải biết cách xưng hô khi tiếp xúc với quý vị Tăng già, và những nghi thức cần thiết khi đến chùa, khi lễ Phật, cầm kinh v.v... Ðã là Phật tử, thì những điều này, mặc dù là hình thức, cũng không thể không biết đến.</p>
+<p>Ngoài những bổn phận nói trên, Phật tử tại gia còn cần phải biết cách xưng hô khi tiếp xúc với quý vị Tăng già, và những nghi thức cần thiết khi đến chùa, khi lễ Phật, cầm kinh v.v... Đã là Phật tử, thì những điều này, mặc dù là hình thức, cũng không thể không biết đến.</p>
 
 <h4>1. Cách chào hỏi và xưng hô với Tăng già:</h4>
 <p>Phật tử phải biết cách đối xử, xưng hô với chư Tăng cho phải phép:</p>
 <ol type="a">
-<li>Khi gặp một vị hay nhiều vị Tăng tại chùa hay ngoài đường, nên chắp tay kính cẩn chào, bằng cách niệm: <em>"Nam mô A Di Ðà Phật"</em>, với vẻ mặt hoan hỷ. Lối chào ấy biểu lộ một tình cảm đậm đà, còn hơn lối chào bắt tay của người Âu Tây. Sở dĩ chào nhau bằng một câu bảo-hiệu Phật, là để nhắc rằng ai cũng có Phật tánh (bản tánh A Di Ðà), nếu quyết chí tu, rồi cũng đến được cảnh giới Tịnh độ và cuối cùng sẽ thành Phật.</li>
-<li>Về cách xưng hô, Phật tử tại gia không nên kêu chư Tăng bằng Huynh hay Sư huynh hay Ðạo hữu mà nên kêu bằng <strong>thầy</strong>, mặc dù vị ấy là đồng sư. Những tiếng Thượng Tọa, Ðại Ðức không nên quá lạm dụng, không phải đối với vị sư nào cũng gọi là Thượng Tọa hay Ðại Ðức được cả. Chỉ đối với những vị sư có đạo hạnh, nhiều niên lạp (tuổi Ðạo), và đối với mình chưa quen thân lắm, mới nên dùng chữ Thượng Tọa hay Ðại Ðức. Ðối với các vị Bổn sư, các vị Tăng già mình thường quen biết, dùng chữ <strong>"Thầy"</strong> là phải cách và đầy đủ ý nghĩa nhất. Thầy là có ý tôn kính như cha (quân, sư, phụ) và là người thường dạy bảo mình trên đường tu tập. Thầy có vẻ vừa tôn kính, vừa thân mật, vừa chân thật, chứ không như chữ Thượng Tọa hay Ðại Ðức có vẻ xã giao kiểu cách, đãi bôi, bề ngoài.</li>
+<li>Khi gặp một vị hay nhiều vị Tăng tại chùa hay ngoài đường, nên chắp tay kính cẩn chào, bằng cách niệm: <em>"Nam mô A Di Đà Phật"</em>, với vẻ mặt hoan hỷ. Lối chào ấy biểu lộ một tình cảm đậm đà, còn hơn lối chào bắt tay của người Âu Tây. Sở dĩ chào nhau bằng một câu bảo-hiệu Phật, là để nhắc rằng ai cũng có Phật tánh (bản tánh A Di Đà), nếu quyết chí tu, rồi cũng đến được cảnh giới Tịnh độ và cuối cùng sẽ thành Phật.</li>
+<li>Về cách xưng hô, Phật tử tại gia không nên kêu chư Tăng bằng Huynh hay Sư huynh hay Đạo hữu mà nên kêu bằng <strong>thầy</strong>, mặc dù vị ấy là đồng sư. Những tiếng Thượng Tọa, Đại Đức không nên quá lạm dụng, không phải đối với vị sư nào cũng gọi là Thượng Tọa hay Đại Đức được cả. Chỉ đối với những vị sư có đạo hạnh, nhiều niên lạp (tuổi Đạo), và đối với mình chưa quen thân lắm, mới nên dùng chữ Thượng Tọa hay Đại Đức. Đối với các vị Bổn sư, các vị Tăng già mình thường quen biết, dùng chữ <strong>"Thầy"</strong> là phải cách và đầy đủ ý nghĩa nhất. Thầy là có ý tôn kính như cha (quân, sư, phụ) và là người thường dạy bảo mình trên đường tu tập. Thầy có vẻ vừa tôn kính, vừa thân mật, vừa chân thật, chứ không như chữ Thượng Tọa hay Đại Đức có vẻ xã giao kiểu cách, đãi bôi, bề ngoài.</li>
 </ol>
 
 <h4>2. Nghi thức khi đến chùa, lúc hành lễ:</h4>
 <ol type="a">
-<li>Trước khi vào Chánh điện lễ Phật, phải rửa mặt, súc miệng, rửa tay cho sạch sẽ, để giày guốc ngoài thềm cửa, đừng mang vào Ðiện mà tổn phước. Khi tiến tới Ðiện thì đi ở phía trái, khi ra thì đi về phía hữu, theo cách "hữu nhiễu" của nhà Phật (đi quanh theo chiều hữu, ba hay bảy vòng, để tỏ lòng kính mến Phật).</li>
+<li>Trước khi vào Chánh điện lễ Phật, phải rửa mặt, súc miệng, rửa tay cho sạch sẽ, để giày guốc ngoài thềm cửa, đừng mang vào Điện mà tổn phước. Khi tiến tới Điện thì đi ở phía trái, khi ra thì đi về phía hữu, theo cách "hữu nhiễu" của nhà Phật (đi quanh theo chiều hữu, ba hay bảy vòng, để tỏ lòng kính mến Phật).</li>
 <li>Khi đi ra, phải chú ý coi chừng dưới chân, để tránh khỏi sự dẫm đạp trùng kiến. Giữ được như thế, được phước đức hơn là phóng sanh mà không biết giữ.</li>
 <li>Khi lễ Phật, năm vóc phải sát đất, nghĩa là đầu, hai tay, hai gối, phải sát chiếu, hết lòng thành kính mà lễ. Khi lạy phải xích qua một bên, vì phía sau còn có chùa thờ Hộ pháp hay tượng Phật và nhường chỗ cho ngôi Trụ trì. Khi lễ Phật xong, đi ra phải bước lui, mắt ngó tượng Phật, đừng quay lưng lại.</li>
 </ol>
@@ -156,7 +156,7 @@ const readingContent = `
 <h4>3. Nghi thức lúc cầm kinh, lúc đi đứng:</h4>
 <ol type="a">
 <li>Khi tụng kinh, phải chắp hai tay ngang ngực, mười ngón tay từng cặp bằng nhau, không so le, hai lòng bàn tay khít lại, đừng để trống giữa. Chân đứng ngang bằng, hình chữ "bát", mắt ngó xuống, chăm chỉ tụng cho các câu rành mạch, không nên ỷ giọng hay, tụng to tiếng động chúng. Phải tụng cho ăn nhịp, theo tiếng mõ và tiếng tụng của ông Duy na (dẫn đầu).</li>
-<li>Trước khi cầm kinh hay tụng phải rửa tay. Cầm kinh sách đem đi đâu, nên ôm trên ngực, đừng cặp bên nách như quyển sách thường, vì kính kinh như kính Phật. Nếu cầm kinh mà muốn chào người, thì phải để kinh trên bàn trước khi chào. Gặp trường hợp không có chỗ để kinh, thì ôm vào ngực mà chào: <em>"A Di Ðà Phật"</em> là được. Kiêng nhất là cầm quyển kinh mà xá chào người.</li>
+<li>Trước khi cầm kinh hay tụng phải rửa tay. Cầm kinh sách đem đi đâu, nên ôm trên ngực, đừng cặp bên nách như quyển sách thường, vì kính kinh như kính Phật. Nếu cầm kinh mà muốn chào người, thì phải để kinh trên bàn trước khi chào. Gặp trường hợp không có chỗ để kinh, thì ôm vào ngực mà chào: <em>"A Di Đà Phật"</em> là được. Kiêng nhất là cầm quyển kinh mà xá chào người.</li>
 </ol>
 </section>
 </section>
