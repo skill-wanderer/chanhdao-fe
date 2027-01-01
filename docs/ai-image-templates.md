@@ -14,10 +14,10 @@ listed above each prompt. The prompts are kept here for future editions.
 | Pháp Môn Tịnh Độ, Tập 1–3 (Thích Giác Khang) | distinct art for all three volumes |
 | Kinh Vô Lượng Thọ Giảng Giải, Quyển 1–19 (Tịnh Không) | one shared cover for all nineteen volumes |
 | Bát Nhã Tâm Kinh Lược Giảng, Chứng Đạo Ca Thiển Thích, Kinh Địa Tạng Thiển Thích, Quê Hương Cực Lạc (Tuyên Hóa) | art added |
-| Tịnh Độ Đại Kinh Giải Diễn Nghĩa (both translations), A Di Đà Kinh Sớ Sao Diễn Nghĩa, Cảm Ứng Thiên, Thập Thiện (80 tập), Khai Thị Kinh Kim Cang, Vấn Đáp Học Phật, Tuyển Chọn Vấn Đáp, Kinh Vô Lượng Thọ (Singapore and Tinh Hoa), Địa Tạng Huyền Nghĩa, Bát Nhã Tâm Kinh, Tịnh Tông Nhập Môn, Bài Văn Sám Hối (Tịnh Không) | plain stand-ins, to be replaced |
-| Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | plain stand-ins, to be replaced |
-| Kinh Trường Bộ, Kinh Tương Ưng Bộ, Kinh Tăng Chi Bộ, Kinh Tiểu Bộ (Pāli Nikāya) | plain stand-ins, one per series, to be replaced |
-| Kinh Ma Ha Bát Nhã, Đại Bửu Tích, Đại Bát Niết Bàn, and the other books translated or written by Thích Trí Tịnh added with them | plain stand-ins, one per series or book, to be replaced |
+| Tịnh Độ Đại Kinh Giải Diễn Nghĩa (both translations), A Di Đà Kinh Sớ Sao Diễn Nghĩa, Cảm Ứng Thiên, Thập Thiện (80 tập), Khai Thị Kinh Kim Cang, Vấn Đáp Học Phật, Tuyển Chọn Vấn Đáp, Kinh Vô Lượng Thọ (Singapore and Tinh Hoa), Địa Tạng Huyền Nghĩa, Bát Nhã Tâm Kinh, Tịnh Tông Nhập Môn, Bài Văn Sám Hối (Tịnh Không) | 14 illustrated covers added |
+| Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | 5 illustrated covers added |
+| Kinh Trường Bộ, Kinh Tương Ưng Bộ, Kinh Tăng Chi Bộ, Kinh Tiểu Bộ (Pāli Nikāya) | 4 illustrated covers, one per series |
+| Kinh Ma Ha Bát Nhã, Đại Bửu Tích, Đại Bát Niết Bàn, and the other books translated or written by Thích Trí Tịnh added with them | 18 illustrated covers, one per series or book |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -622,7 +622,7 @@ No people, no watermark, no logo, no other text.
 
 ## Tịnh Độ Đại Kinh Giải Diễn Nghĩa – Quyển 1 to 20 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/tinh-do-dai-kinh-giai-dien-nghia.jpg`
 
@@ -640,7 +640,7 @@ No other people, no watermark, no logo, no other text.
 
 ## Tịnh Độ Đại Kinh Giải Diễn Nghĩa (Pháp Âm Tuyên Lưu) – Quyển 1 to 5 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/tinh-do-dai-kinh-giai-dien-nghia-phap-am.jpg`
 
@@ -659,7 +659,7 @@ No other people, no watermark, no logo, no other text.
 
 ## A Di Đà Kinh Sớ Sao Diễn Nghĩa – Quyển 1 to 10 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/a-di-da-kinh-so-sao-dien-nghia.jpg`
 
@@ -677,7 +677,7 @@ No people, no watermark, no logo, no other text.
 
 ## Thái Thượng Cảm Ứng Thiên Giảng Giải – Quyển 1 to 2 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/thai-thuong-cam-ung-thien.jpg`
 
@@ -695,7 +695,7 @@ No people, no watermark, no logo, no other text. The scroll carries no writing.
 
 ## Thập Thiện Nghiệp Đạo Kinh Giảng Giải (80 Tập) – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/thap-thien-nghiep-dao-kinh-giang-giai-80-tap.jpg`
 
@@ -712,7 +712,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Những Lời Khai Thị Trí Huệ Trong Kinh Kim Cang – Quyển 1 to 6 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/khai-thi-tri-hue-trong-kinh-kim-cang.jpg`
 
@@ -730,7 +730,7 @@ No people, no watermark, no logo, no other text.
 
 ## Vấn Đáp Học Phật – Quyển 1 to 4 – Tịnh Không
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/van-dap-hoc-phat-tinh-khong.jpg`
 
@@ -748,7 +748,7 @@ No people, no watermark, no logo, no other text.
 
 ## Tuyển Chọn Học Phật Vấn Đáp – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tuyen-chon-hoc-phat-van-dap.jpg`
 
@@ -764,7 +764,7 @@ No people, no watermark, no logo, no other text. The letters carry no writing.
 
 ## Kinh Vô Lượng Thọ Giảng Tại Singapore (1994) – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-vo-luong-tho-giang-tai-singapore.jpg`
 
@@ -780,7 +780,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Địa Tạng Kinh Huyền Nghĩa – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/dia-tang-kinh-huyen-nghia.jpg`
 
@@ -796,7 +796,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Bát Nhã Ba La Mật Đa Tâm Kinh Giảng Giải – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/bat-nha-tam-kinh-giang-giai-tinh-khong.jpg`
 
@@ -813,7 +813,7 @@ No people, no watermark, no logo, no other text.
 
 ## Kinh Vô Lượng Thọ Tinh Hoa – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-vo-luong-tho-tinh-hoa.jpg`
 
@@ -829,7 +829,7 @@ No people, no watermark, no logo, no other text.
 
 ## Tịnh Tông Nhập Môn – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tinh-tong-nhap-mon.jpg`
 
@@ -845,7 +845,7 @@ No people, no watermark, no logo, no other text.
 
 ## Bài Văn Phát Nguyện Sám Hối Với Tất Cả Oan Gia Trái Chủ – Tịnh Không
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/bai-van-phat-nguyen-sam-hoi.jpg`
 
@@ -862,7 +862,7 @@ No people, no watermark, no logo, no other text.
 
 ## Ấn Quang Pháp Sư Văn Sao Tăng Quảng Chánh Biên – Quyển 1 to 4 – Ấn Quang Đại Sư
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/an-quang-van-sao-tang-quang-chanh-bien.jpg`
 
@@ -880,7 +880,7 @@ No people, no watermark, no logo, no other text. The letters carry no writing.
 
 ## Ấn Quang Pháp Sư Văn Sao Tục Biên – Quyển 1 to 3 – Ấn Quang Đại Sư
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/an-quang-van-sao-tuc-bien.jpg`
 
@@ -898,7 +898,7 @@ No people, no watermark, no logo, no other text.
 
 ## Ấn Quang Pháp Sư Văn Sao Tam Biên – Quyển 1 to 5 – Ấn Quang Đại Sư
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/an-quang-van-sao-tam-bien.jpg`
 
@@ -916,7 +916,7 @@ No people, no watermark, no logo, no other text. The paper carries no writing.
 
 ## Ấn Quang Pháp Sư Văn Sao Tam Biên Bổ – Ấn Quang Đại Sư
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/an-quang-van-sao-tam-bien-bo.jpg`
 
@@ -932,7 +932,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Dạy Tốt Con Cái – Ấn Quang Đại Sư
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/day-tot-con-cai.jpg`
 
@@ -948,7 +948,7 @@ No people, no watermark, no logo, no other text.
 
 ## Kinh Trường Bộ – Tập 1 and 2
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-truong-bo.jpg`
 
@@ -967,7 +967,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Tương Ưng Bộ – Tập 1 to 5
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-tuong-ung-bo.jpg`
 
@@ -986,7 +986,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Tăng Chi Bộ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-tang-chi-bo.jpg`
 
@@ -1005,7 +1005,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Tiểu Bộ – Tập 1 to 10
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-tieu-bo.jpg`
 
@@ -1024,7 +1024,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Ma Ha Bát Nhã Ba La Mật – Quyển 1 to 3
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-ma-ha-bat-nha-ba-la-mat.jpg`
 
@@ -1044,7 +1044,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Đại Bửu Tích – Quyển 1 to 9
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-dai-buu-tich.jpg`
 
@@ -1064,7 +1064,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Đại Bát Niết Bàn – Quyển 1 to 2
 
-The cover is a plain stand-in for now. One cover shared by every volume; the volume label covers the bottom of it.
+One illustrated cover is shared by all volumes. The site adds the volume label.
 
 `public/images/courses/kinh-dai-bat-niet-ban.jpg`
 
@@ -1084,7 +1084,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh A Di Đà – Thích Trí Tịnh
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-a-di-da-tri-tinh.jpg`
 
@@ -1102,7 +1102,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Địa Tạng Bồ Tát Bổn Nguyện – Thích Trí Tịnh
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-dia-tang-bo-tat-bon-nguyen-tri-tinh.jpg`
 
@@ -1120,7 +1120,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tam Kinh Tịnh Độ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tam-kinh-tinh-do.jpg`
 
@@ -1138,7 +1138,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Đường Về Cực Lạc
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/duong-ve-cuc-lac.jpg`
 
@@ -1156,7 +1156,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Tam Bảo
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-tam-bao-tri-tinh.jpg`
 
@@ -1174,7 +1174,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Phạm Võng Bồ Tát Giới
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-pham-vong-bo-tat-gioi-tri-tinh.jpg`
 
@@ -1191,7 +1191,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Phạm Võng Bồ Tát Giới Giảng Giải
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-pham-vong-bo-tat-gioi-giang-giai.jpg`
 
@@ -1208,7 +1208,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Pháp Hoa Cương Yếu
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/phap-hoa-cuong-yeu.jpg`
 
@@ -1224,7 +1224,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Pháp Hoa Trì Nghiệm
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/phap-hoa-tri-nghiem.jpg`
 
@@ -1240,7 +1240,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tứ Hoằng Thệ Nguyện
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tu-hoang-the-nguyen.jpg`
 
@@ -1256,7 +1256,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Lược Luận Phổ Hiền Hạnh Nguyện
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/luoc-luan-pho-hien-hanh-nguyen.jpg`
 
@@ -1272,7 +1272,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Thiền Tịnh Quyết Nghi
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/thien-tinh-quyet-nghi.jpg`
 
@@ -1288,7 +1288,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Ngộ Tánh Luận
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/ngo-tanh-luan.jpg`
 
@@ -1304,7 +1304,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Hương Sen Vạn Đức
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/huong-sen-van-duc.jpg`
 
@@ -1321,7 +1321,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Vạn Đức Pháp Ngữ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/van-duc-phap-ngu.jpg`
 
