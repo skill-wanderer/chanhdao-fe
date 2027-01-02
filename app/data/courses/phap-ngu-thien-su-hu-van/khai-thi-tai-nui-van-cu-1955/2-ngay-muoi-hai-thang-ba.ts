@@ -1,0 +1,7 @@
+export default {
+  slug: '2-ngay-muoi-hai-thang-ba',
+  title: '2. Ngày mười hai tháng ba',
+  content: `
+<p>Người xưa xem sanh tử là việc lớn, nên không quản khổ nhọc, bôn ba trèo non lội suối, vượt núi băng sông, để tầm sư học đạo. Chúng ta từ đời vô thủy đến nay, bị bao vọng tưởng che lấp, trần lao trói buộc, quên mất bản lai diện mục của mình. Ví như tấm kiếng, vốn tự chiếu soi khắp cả trời đất, nhưng vì bị bụi bặm trần cấu bám vào, khiến nó không thể chiếu sáng. Chúng ta chỉ việc dùng công phu lau chùi, thì tự tánh chiếu soi xưa kia, tự nhiên hiển hiện. Tâm tánh của chúng ta cũng như thế. Trên đồng với chư Phật không hai không khác, không thiếu không thừa. Song, tại sao chư Phật đã thành Phật rồi, mà chúng ta vẫn còn làm phàm phu, nằm trong biển khổ sanh tử? Chỉ vì tâm tánh của chúng ta, bị bao tập khí vô minh phiền não che lấp, nên tâm tánh này tuy cùng Phật không khác, nhưng không thể dùng được. Ngày nay, chúng ta đã xuất gia, đồng là con Phật, thì phải cố gắng minh tâm kiến tánh, xoay về cội nguồn, chẳng ngại khổ nhọc, vận dụng công phu. Người xưa chịu muôn ngàn khổ nhọc, tham tầm thiện tri thức, chỉ vì muốn hiểu rõ chính mình. Hiện tại là đời mạt pháp, thời thánh giáo đã qua, Phật pháp ngày càng suy vi, người nhiều biếng nhác, nên chẳng có thể cắt đứt dòng sanh tử. Ngày nay đã biết tự tâm tương đồng với chư Phật, phải nên phát tâm tu hành dài lâu, tâm kiên cố, tâm dũng mãnh, tâm hổ thẹn. Từ sáng đến tối, trong mười hai thời, như mài như giũa, như cạo như chùi, nỗ lực tinh tấn, dụng công tu đạo, chớ để thời gian trôi qua vô ích.</p>
+`,
+}

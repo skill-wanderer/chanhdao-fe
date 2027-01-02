@@ -1,0 +1,11 @@
+export default {
+  slug: 'chuong-2-xuat-gia',
+  title: 'Chương 2: Xuất Gia',
+  content: `
+<p>Năm 1920, Hòa thượng Hải Hiền 20 tuổi, Ngài xuất gia với lão Hòa thượng Truyền Giới tại Thiền tự Vân Đài trên đỉnh Thái Bạch, núi Đồng Bách – nơi giao nhau giữa Hà Nam và Hồ Bắc. Lão Hòa thượng Truyền Giới thế độ cho Ngài, ban cho pháp danh là Hải Hiền, tự Tánh Thành. Năm 23 tuổi, Ngài đến chùa Vinh Bảo ở Hồ Bắc thọ giới Cụ túc (giới Tỳ kheo).</p>
+<p>Thiền tự Vân Đài là Tổ đình hệ Bạch Vân tông Lâm Tế của Thiền tông Trung Quốc, được gọi là “Cung Potala của Trung Nguyên”. Tông Lâm Tế là một trong năm Thiền tông của Phật giáo Trung Quốc. Tông phong của tông này là đơn đao trực nhập (nói thẳng không vòng vo), lời nói sắc bén mãnh liệt khiến người bỗng nhiên tỉnh ngộ là nét đặc sắc của tông phong, nên rất được quân nhân, dân thường ưa chuộng. Tướng sĩ, chính khách v.v… phần lớn cũng hành trì pháp Thiền của tông này. Đến triều nhà Thanh, chính vì phong cách thiền tự do nên tông Lâm Tế đã trở thành dòng chính của Thiền tông Trung Quốc.</p>
+<p>Thầy thế độ cho Hòa thượng Hải Hiền là Hòa thượng Truyền Giới, người Bạch Khưu huyện Hà Nam Đường (tên huyện cũ của Hà Nam), Ngài từng y chỉ Thiền sư Trực Tánh (tự Chân Không) là bậc Thạc đức Thiền môn đương thời. Về sau, Ngài theo Thiền sư Trực Tánh đến viện Di Lặc ở Bắc Kinh để hầu hạ bên cạnh, đồng thời giữ chức đường chủ. Sau khi thành lập nước Trung Quốc mới, Ngài trở về núi Đồng Bách, hướng dẫn đồ đệ kết am tranh khai hoang, trồng cây dược liệu, đích thân làm công việc chữa bệnh.</p>
+<p>Là một vị Đại đức của hệ Bạch Vân tông Lâm Tế, nhưng Hòa thượng Truyền Giới lại không truyền trao cho Ngài Hải Hiền tĩnh tọa tham thiền, cũng không dạy Ngài giảng kinh thuyết pháp, mà chỉ truyền sáu chữ hồng danh “Nam mô A Di Đà Phật”, dặn Ngài niệm liên tục. Cả đời Hòa thượng Hải Hiền đều thực hành lời khuyên dạy của thầy.</p>
+<p>Sau khi xuất gia, Hòa thượng Hải Hiền lần lượt thường trú ở chùa Phổ Hóa, chùa Vân Đài, chùa Tháp Viện trên núi Đồng Bách. Năm 1976, nhiều vị cư sĩ nghênh thỉnh Ngài đến chùa Lai Phật dưới chân núi ở huyện Xã Kỳ để chủ trì chánh pháp. Khoảng năm 1981, Hòa thượng Hải Hiền thường trú ở chùa Lai Phật, đến tận năm 2013 thì vãng sanh.</p>
+`,
+}

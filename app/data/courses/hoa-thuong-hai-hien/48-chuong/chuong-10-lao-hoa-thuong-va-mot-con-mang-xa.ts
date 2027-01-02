@@ -1,0 +1,16 @@
+export default {
+  slug: 'chuong-10-lao-hoa-thuong-va-mot-con-mang-xa',
+  title: 'Chương 10: Lão Hòa Thượng Và Một Con Mãng Xà',
+  content: `
+<p>Cả đời Hòa thượng Hải Hiền tùy duyên giữ tròn bổn phận, không bao giờ làm cho đại chúng khởi chút phiền não. Ngài từ bi thương vật, đối đãi chân thành với tất cả chúng sanh. Ngài thường dùng tiền do các cư sĩ cúng dường vào việc ấn tống kinh sách và phóng sanh. Cả đời lão Hòa thượng ăn chay, phóng sanh – hai việc này đều là đoạn ác tu thiện.</p>
+<p>Năm xưa, khi ở trên núi Đồng Bách, mỗi lần trước lúc làm việc, Ngài đều đi vòng quanh thông báo nhiều lần cho các loài côn trùng nhỏ dưới đất: “Cuốc xẻng xuống đất, côn trùng tránh xa. Nếu tổn tánh mạng, liền sanh cõi Phật”. Sau đó, Ngài lại niệm Phật hiệu một hồi rồi mới bắt đầu trồng trọt.</p>
+<p>Thường ngày, bất luận ở trong hay ngoài chùa, chỉ cần nhìn thấy những động vật nhỏ như chó mèo, Hòa thượng Hải Hiền cũng sẽ chia những trái cây hoặc thức ăn cúng Phật cho chúng ăn, đồng thời dặn dò mọi người đừng đánh chúng, đừng làm tổn thương chúng. Ngài nói: “Đó cũng là chúng sanh, giống như con người chúng ta vậy, đều có tánh linh”.</p>
+<p>Hòa thượng Hải Hiền từ bi, đối với động vật nhỏ cũng yêu thương đến thế, huống chi là đối với mọi người!</p>
+<p>Lúc thường trú ở chùa Tháp Viện trên núi Đồng Bách, có một hôm đi bộ trên núi, lão Hòa thượng nhìn thấy bên đường có một con rắn bị một hòn đá to đè chặt, không bò được. Con rắn nhỏ này dài khoảng một mét. Lúc khối núi bị sạt lở, một hòn đá từ trên núi lăn xuống đè trúng nó. Lão Hòa thượng lấy hòn đá ra, chỉ thấy con rắn đó đã bị đè đến gần chết. Lão Hòa thượng sợ nó lại bị người đi đường làm tổn thương, nên kéo nó vào bên đường – nơi người ta không giẫm đạp lên. Lão Hòa thượng niệm Phật, quy y cho nó xong mới rời khỏi.</p>
+<p>Về sau, con rắn này đến chùa Tháp Viện thăm Hòa thượng Hải Hiền theo định kỳ. Một năm nó đến mấy lần, còn ở chùa một thời gian rồi mới rời khỏi.</p>
+<p>Con rắn này càng lớn thì càng to, to đến mức nào? To đến mức giống như miệng chén hay ly trà lớn vậy. Thanh xà ngang trong phòng dài khoảng bốn mét, nó bò lên trên đó, thân hình bắc từ đầu này đến đầu kia của thanh xà ngang, đầu nó còn có thể rũ xuống. Nó luôn đến thăm lão Hòa thượng, bởi vì từ nhỏ nó đã đến thường xuyên rồi, cho nên lão Hòa thượng nhận ra nó, biết đây là con rắn mình đã từng cứu nên cũng không sợ. Con rắn này cũng không sợ lão Hòa thượng. Mỗi khi đến chùa chơi, nó đều ở chơi một thời gian, không biết đi lúc nào. Những người thường đến chùa Tháp Viện cũng đã nhìn thấy con rắn này nhiều lần.</p>
+<p>Một lần, có một người phụ nữ mang thai lẩn tránh sự kiểm tra của ban kế hoạch hóa gia đình nên cô đến chùa Tháp Viện ở mấy ngày. Một hôm ra ngoài, lúc trở về, cô vừa đẩy cửa ra thì nhìn thấy con rắn to đó, khiếp sợ đến ngất ngay tại chỗ. Không biết là cô ngất bao lâu mới tỉnh lại. Cô không dám ở lại chùa nữa, bèn vội vàng rời khỏi.</p>
+<p>Lão Hòa thượng nghiêm khắc phê bình con rắn một trận, bảo nó không được phép ra ngoài dọa người khác nữa. Nó rất nghe lời. Về sau, khi trở lại chùa, nó ngoan ngoãn cuộn tròn trên xà nhà, không đi lung tung bên ngoài nữa.</p>
+<p>Mãi cho đến sau khi lão Hòa thượng đến chùa Lai Phật, con rắn này không còn đến chùa Tháp Viện nữa.</p>
+`,
+}

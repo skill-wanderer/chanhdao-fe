@@ -1,0 +1,17 @@
+export default {
+  slug: 'chuong-42-loi-dan-do-cuoi-cung',
+  title: 'Chương 42: Lời Dặn Dò Cuối Cùng',
+  content: `
+<p>Ngày 13 tháng 1 năm 2013, bốn ngày trước khi vãng sanh, một nhóm năm người cư sĩ Vinh và cư sĩ Lưu ở niệm Phật đường Nghĩa Ô, từ Nam Dương đến chùa Lai Phật thăm hỏi lão Hòa thượng Hải Hiền 112 tuổi. Chính vào ngày hôm đó, lão Hòa thượng nhìn thấy quyển sách “Nếu Muốn Phật Pháp Hưng, Chỉ Tăng Tán Thán Tăng”.</p>
+<p>Khi mọi người chuẩn bị ra về, lão Hòa thượng và mọi người từ biệt trong sự lưu luyến. Họ đi đến trước xe, lão Hòa thượng cũng tiễn đến trước xe. Lúc này, họ đảnh lễ từ biệt lão Hòa thượng thêm lần nữa.</p>
+<p>Lão Hòa thượng lớn tiếng nói với họ:</p>
+<p>- Phải niệm Phật đó, những việc khác đều là giả!</p>
+<p>Sau đó lão Hòa thượng lại không ngại phiền phức mà nói tường tận việc bản thân niệm Phật như thế nào thêm lần nữa:</p>
+<p>- Mỗi ngày, ba giờ sáng tôi thức lạy Phật, có lúc thì một giờ đã thức niệm Phật, niệm 20 phút trước tượng Phật, sau đó kinh hành, tiếp theo lại ngồi xuống niệm, có khi niệm ra tiếng, có khi không ra tiếng, phần nhiều thời gian là niệm thầm, lúc nào Phật cũng ở trong tâm.</p>
+<p>Lão Hòa thượng tiếp tục dặn dò họ:</p>
+<p>- Bất cứ lúc nào cũng không được thêm phiền phức cho người khác! Bình thường họ bới cơm cho tôi, nhiều cũng được, ít cũng được, tôi không nói lời nào, có bao nhiêu ăn bấy nhiêu, nếu không thì người khác phải chạy tới chạy lui. Tôi không muốn làm phiền người khác.</p>
+<p>Lão Hòa thượng dặn dò mọi người “phải niệm Phật đó, những việc khác đều là giả”. Câu nói này chính là miêu tả bản thân lão Hòa thượng Hải Hiền, trong tâm chỉ có một vị A Di Đà Phật, ngoài A Di Đà Phật ra thì việc gì Ngài cũng không để trong tâm. Đây là người niệm Phật chân chánh.</p>
+<p>Lão Hòa thượng luôn dạy mọi người: “Chăm chỉ niệm Phật, thành Phật là thật, còn lại đều là giả”. Đây là câu nói hay nhất của lão Hòa thượng Hải Hiền để lại cho chúng ta, là một câu nói đáng để chúng ta nghiêm túc học tập. Chỉ có niệm Phật là thật, chỉ có vãng sanh thế giới Cực Lạc làm Phật là thật, còn lại toàn là giả, không có gì là thật cả. Trong Kinh Kim Cang nói: “Phàm sở hữu tướng, giai thị hư vọng” (Những gì có tướng đều là hư vọng), “nhất thiết hữu vi pháp, như mộng huyễn bào ảnh” (tất cả pháp hữu vi như mộng ảo bọt bóng), trong Kinh Bát Nhã nói: “Nhất thiết pháp, vô sở hữu, tất cánh không, bất khả đắc”.</p>
+<p>Pháp sư Tịnh Không đã từng nói: “Nhất định phải biết rõ, cái giả không thể [đạt] được, cái thật cũng không thể [đạt] được. Vì sao vậy? Trong cái thật không có tướng, không có hiện tượng vật chất. Đây là nói tự tánh, tự tánh thanh tịnh, không có tướng. Tự tánh không sanh không diệt, trong đó không có hiện tượng vật chất, không có hiện tượng tinh thần (tức là không có ý niệm), cũng không có hiện tượng tự nhiên, cho nên không thể [đạt] được. Tự tánh có thể hiện ra vạn pháp. Đại sư Huệ Năng nói rõ ràng nhất: ‘Hà kỳ tự tánh, năng sanh vạn pháp’ (Nào ngờ tự tánh có thể sanh ra vạn pháp). Quý vị thật sự hiểu rõ thì sẽ niệm Phật thôi, chỉ để danh hiệu A Di Đà Phật trong tâm, không có tạp niệm, không có vọng tưởng. Tại sao? Vọng tưởng, tạp niệm đều là lục đạo luân hồi, phải biết rõ điều này. Không đoạn vọng tưởng, tạp niệm thì luân hồi trong lục đạo không dứt, quý vị không thể ra khỏi [lục đạo luân hồi]. Vọng tưởng, tạp niệm không còn nữa, quý vị có thể ra đi bất kỳ lúc nào quý vị muốn, thật sự tự tại, lúc ra đi rất ung dung”.</p>
+`,
+}

@@ -1,0 +1,11 @@
+export default {
+  slug: '16-hoai-cam-dai-su',
+  title: '16. Hoài Cảm Đại Sư',
+  content: `
+<p>(Về lai lịch, chưa rõ Đại sư xuất thân từ đâu. Chỉ biết ban sơ, sư cùng với Ngài Huyền Trang, Từ Ân, đồng là người trong tông Pháp Tướng. Sư tánh tình cang nghị, tinh khổ siêng học, nghi rằng: "Niệm Phật trong thời gian ngắn, làm sao được sanh về Tây phương, nên đem nghĩa này hỏi tổ Thiện Đạo. Tổ bảo: "Đó là lời thành thật của Phật, đâu có giả dối ư?" Lại bảo Ngài vào đạo tràng niệm Phật cầu chứng nghiệm. Đại sư y lời, tu hành 21 ngày không thấy điềm lành, hận mình chướng sâu, muốn tuyệt thực. Tổ không cho, khuyên tiếp tục tu hành. Sư tinh tu ba năm, cảm hóa Phật phóng kim quang, thấy được tướng bạch hào, liền chứng Niệm Phật Tam muội. Nhân đó, Ngài viết ra bảy quyển "Tịnh độ Thích Quần Nghi Luận". Khi lâm chung, Đại sư thấy hóa Phật đến rước, bèn hướng về Tây mà tịch).</p>
+<p>Đại sư dạy: "Chí tâm niệm Phật tức là ý nghiệp làm lành, xưng danh hiệu Phật là khẩu nghiệp làm lành, chấp tay lễ bái là thân nghiệp làm lành. Do ba nghiệp ấy làm lành, nên có thể diệt tội nặng sanh tử trong tám mươi ức kiếp, nhờ hạnh nguyện nương nhau, quyết định được vãng sanh.</p>
+<p>Cần phải niệm Phật ra tiếng thì Tam muội dễ thành, niệm thầm nhỏ phần nhiều tâm tán loạn. Điều này riêng học giả tự biết, người ngoài không rõ thấu được.</p>
+<p>Phương pháp niệm Phật ở trong nhà tối, trong Thánh giáo không thấy nói. Nhưng người sơ học nếu ở trong nhà tối, tuyệt các việc thấy nghe, buông bỏ các duyên, chuyên nhất niệm Phật, hành trì như thế thì Tam muội dễ thành. Ví như người đời khi nghĩ đến việc khó khăn mà không giải quyết được, là do vì loạn tưởng. Nếu kẻ ấy đóng chặt cửa lại một mình, nhắm mắt ngồi yên, do tâm điềm tịnh nên lần lần nghĩ ra manh mối. Điều này, người chưa thật hành đến, hay sanh nghi, nhưng với kẻ đã từng tu tập thì đó là một điểm cần yếu.”</p>
+<p>Lời Phụ: Tổ thứ ba, thứ tư, thứ năm trong Liên Tông là các Ngài Thừa Viễn, Pháp Chiếu, Thiếu Khang sự hành hóa rất thạnh, song giáo pháp bị thất lạc, chỉ còn có sự tích thôi. Riêng về Tứ Tổ là Ngài Pháp Chiếu, tục truyền có "Ngũ Hội Niệm Pháp" nhưng Ấn Quang Đại sư không công nhận, cho là sự ngoa truyền của đời sau. Vì muốn chọn phần tinh yếu, bớt sự rườm rà, nên trong đây không biên dịch ra).</p>
+`,
+}

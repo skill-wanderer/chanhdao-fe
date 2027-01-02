@@ -32,6 +32,37 @@ export interface LibraryPerson {
 }
 
 export const libraryPeople: Record<string, LibraryPerson> = {
+  'thich-thien-tam': {
+    years: '1925 – 1992',
+    about: [
+      'Hòa thượng Thích Thiền Tâm, pháp hiệu Liên Du, thế danh Nguyễn Nhựt Thăng, sinh tại xã Bình Xuân, Gò Công Đông, Tiền Giang. Ngài xuất gia năm 1945 tại chùa Sắc Tứ Linh Thứu, rồi học tại Phật học đường Liên Hải và Phật học đường Nam Việt.',
+      'Học xong chương trình Cao đẳng năm 1954, Ngài nhập thất tịnh tu mười năm và phiên dịch nhiều kinh sách xiển dương pháp môn Tịnh độ. Năm 1964, Ngài được mời dạy Tăng sinh tại chùa Huệ Nghiêm, và biên soạn Phật Học Tinh Yếu trong thời gian này.',
+      'Từ năm 1968, Ngài về ở hẳn tại Đại Ninh, Lâm Đồng, lập Hương Nghiêm Tịnh Viện chuyên tu Tịnh độ, và viên tịch tại đây năm 1992.',
+    ],
+    sources: [
+      { label: 'Tiểu sử Hòa thượng Thích Thiền Tâm (TT. Thích Đồng Bổn), Phật Học Tinh Yếu', href: '/thu-vien/phat-hoc-tinh-yeu-quyen-1/tieu-su-hoa-thuong-thich-thien-tam' },
+    ],
+  },
+  'hu-van': {
+    about: [
+      'Hòa thượng Hư Vân là thiền sư Trung Hoa thời cận đại, tiếp nối cả năm tông phái Thiền: Lâm Tế, Tào Động, Vân Môn, Pháp Nhãn và Quy Ngưỡng. Ngài giảng kinh thuyết pháp, khơi lại mạch nguồn Thiền tông và độ rất đông Tăng Ni, cư sĩ.',
+      'Ngài không tự tay viết sách khai thị. Những bài giảng và pháp ngữ rải rác trong nhiều thập niên được đệ tử thu thập lại thành sách. Ngài viên tịch năm 1959.',
+    ],
+    sources: [
+      { label: 'Lời giới thiệu, Pháp Ngữ của Thiền sư Hư Vân', href: '/thu-vien/phap-ngu-thien-su-hu-van/loi-gioi-thieu' },
+      { label: 'Tưởng nhớ đến Thiền sư Hư Vân, Những Bài Giảng', href: '/thu-vien/hu-van-hoa-thuong-nhung-bai-giang/loi-tua-tuong-nho-den-thien-su-hu-van' },
+    ],
+  },
+  'quang-kham': {
+    years: '1892 – 1986',
+    about: [
+      'Hòa thượng Quảng Khâm, pháp danh Chiếu Kính, họ Hoàng, sinh tại Phúc Kiến, Trung Hoa. Mồ côi từ nhỏ, sau nhiều năm lao động ở Nam Dương, Ngài trở về xuất gia tại chùa Thừa Thiên, chuyên tu khổ hạnh, ngồi thiền và niệm Phật.',
+      'Thọ giới Tỳ kheo năm 1933, Ngài vào núi ẩn tu mười ba năm. Từ năm 1947, Ngài sang Đài Loan dựng chùa, hoằng pháp, nổi tiếng với nếp sống chỉ ăn trái cây và ngủ ngồi.',
+    ],
+    sources: [
+      { label: 'Tiểu sử Hòa thượng Quảng Khâm, Cẩm Nang Tu Đạo', href: '/thu-vien/cam-nang-tu-dao/tieu-su-hoa-thuong-quang-kham' },
+    ],
+  },
   'thich-thien-hoa': {
     years: '1918 – 1973',
     photo: '/images/authors/thich-thien-hoa.jpg',

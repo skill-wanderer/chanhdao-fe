@@ -1,0 +1,51 @@
+export default {
+  slug: '2-con-duong-sieu-thoat-cua-nguoi-tu',
+  title: '2. Con Đường Siêu Thoát Của Người Tu',
+  content: `
+<p>Chưa hiểu thông Phật Pháp mà đã thọ Giới, thì rất dễ sanh tâm cống cao, ngã mạn.</p>
+<p>Bạn chớ mù mù mờ mờ xuất gia, rồi mù mù mờ mờ thọ Giới. Thọ Giới là vì cầu sám hối, không phải là lết cái thây đi, lết cái thây về.</p>
+<p>Khi ở Giới-đàn, bạn hãy ít nói, ít cùng người khác trao đổi (hay phan duyên). Hễ có thì giờ thì hãy lạy Phật, niệm Phật.</p>
+<p>Ở Giới-đàn, người cầu thọ Giới tới từ mọi nơi, nên luôn luôn đông nghẹt. Phải nhớ rằng, mình đến đây không phải để thi đua với họ xem ai mặc đẹp hơn, ở tốt hơn, hay ăn ngon hơn!</p>
+<p>Khi đi thọ Giới, nếu bạn chịu khó, nhẫn nại, thì sẽ nhập Đạo được.</p>
+<p>Phàm chuyện gì (ở Giới-đàn) cũng rất đơn giản; bạn chớ cùng kẻ khác so sánh xem ai ăn ngon, ngủ tốt, hoặc chuyện này ra sao, chuyện nọ thế nào... Thọ Giới là lúc học oai nghi, quy củ; chứ không phải là lúc bàn luận, nói chuyện thị phi, tạo khẩu nghiệp.</p>
+<p>Sau khi đã thọ Giới, bạn phải hoàn toàn khác biệt so với lúc chưa thọ Giới--lấy Giới làm Thầy, làm thêm nhiều khổ-hạnh, quét sạch, sửa đổi hết mọi thói hư tật xấu, dứt tuyệt mọi ý nghĩ xấu ác.</p>
+<p>Bạn phải luôn thường tụng Giới; như vậy mới không có những thứ ái tình yêu đương lăng nhăng.</p>
+<p>Có Giới Luật câu thúc, kềm giữ, thì bạn mới không dễ làm điều sai, chuyện quấy.</p>
+<p>Thọ Giới là thọ sự nhẫn nhục. Khi tai bạn nghe người ta chưởi rủa hay khiêu khích, chọc tức mình, mà bạn chẳng để tâm vào, thì đó chính là Giới.</p>
+<p>"Giới" là giới nội (tự răn chế mình), chứ không phải là giới ngoại (kềm chế kẻ khác).</p>
+<p>Ngay lúc lòng bạn vừa dấy lên một ý niệm xấu ác, bạn hãy dùng Giới Luật để ngăn chận nó lại. Đó gọi là lấy Giới làm Thầy.</p>
+<p>Cần phải học thuộc Tỳ-Ni Nhật Dụng và ứng dụng hằng ngày.</p>
+<p class="text-center">*</p>
+<h3>B. Vất Bỏ Danh Lợi</h3>
+<p>Khi chưa thọ Giới, vì không biết quy củ, Giới Luật, nên bạn có phạm Giới; đó là không cố ý. Nay đã thọ Giới; hiểu Giới mà phạm Giới, thì đó là cố ý. Tội này nặng lắm. Thọ Giới rồi thì phải giữ Giới, hãy y theo Giới Luật mà tu hành.</p>
+<p>Thọ Giới không phải là thọ mấy cái giới-ba (cái dấu đốt trên đầu). Giới là ở tâm. Do đó, khi biết mình làm điều gì sai quấy, hãy lập tức sám hối. Khi bạn trì Giới đàng hoàng, thì sẽ không còn tướng (hay quan niệm về) nam nữ nữa.</p>
+<p>Thọ Giới rồi thì phải đem Giới ra thực hành. Không phải thọ Giới xong là lên chức Đại Đức, Đại Pháp-sư. Giữa người tu với nhau không hề có sự phân chia cao thấp.</p>
+<p>Có nhiều kẻ đi thọ Giới lại học được thêm lòng tham lam. Đến khi về chùa thì trở nên ham hưởng thụ, thích ăn ngon, mặc đẹp, ở chỗ tốt; không còn biết gì về dũng mãnh, tinh tấn nữa.</p>
+<p>Trong Giới Luật có dạy rõ quy củ của mọi việc, đến cả việc của Thầy Chấp-sự. Bạn phải học, đọc cho thấu đáo, thì mới không dễ phạm sai lầm; và sau này nếu có ra làm chấp-sự, bạn mới làm việc tốt đặng.</p>
+<p>Giới là để răn chính mình; do đó, cầu sám hối cũng là Giới.</p>
+<p>Giữ Giới, nhưng đừng đi tới chỗ cực đoan, chấp trước. Nếu không, tuy mình có ý giữ Giới mà kết quả lại là bị Giới đẩy văng đi. Bởi vì, giữ Giới thì không sanh phiền não (làm cho mình hoặc người khác phiền não, đau khổ) và không xung đột với kẻ khác.</p>
+<p>Khi bạn có tướng mình, tướng người (phân biệt ranh giới giữa tôi và anh, của tôi và của anh), chắc chắn bạn sẽ dễ gặp tranh chấp. Tới chùa xuất gia, không phải là để đấu tranh, cãi vã. Xuất gia thì phải "thống lý đại chúng", hòa hợp với mọi người; được vậy thì ai cũng tốt.</p>
+<p>Tới chùa xuất gia, không phải là để tranh chấp coi ai đúng ai sai. Thái độ đó rặt là thứ thế tục, lúc nào cũng chia ra mình và người.</p>
+<p>Đã xuất gia tu hành thì không cạnh tranh, ganh đua, cũng không cãi vã hơn thua, ít nhiều, đúng sai...; mấy thứ đó toàn là "mùi" danh lợi.</p>
+<p>Khi Hòa-Thượng nói: "Người xuất gia không được tham danh hám lợi. Vì hễ có lợi tất sẽ có hại, do đó, không được nuôi dưỡng lòng ham muốn danh lợi"; thì có người hỏi: "Vậy như hiện nay, danh tiếng của Sư-Phụ vang lừng bốn biển thì sao?"</p>
+<p>Hòa-Thượng trả lời: "Ta cũng không hề hay biết gì tới nó, vì chúng đều là huyễn hóa. Không ai biết gì về mình là hay nhất!"</p>
+<p>Người hỏi gật gù: "Đó mới chính là công phu chân thật!"</p>
+<p class="text-center">*</p>
+<h3>C. Điều Cái Tâm Này!</h3>
+<p>Bây giờ các bạn tuy đã xuất gia, song các bạn giống như ở tại biển cả mênh mông, tìm không ra lối thoát vậy.</p>
+<p>Người xuất gia cần phải vô sở cầu (không có mong cầu gì cả) và vô sở trụ (không để cho tâm vướng vào bất kỳ chuyện gì, việc gì, hay quan niệm, tâm trạng, tình cảm gì).</p>
+<p>Bạn phải tu tánh; tức là sửa đổi tánh nết, thói quen xấu; cũng tức là tu Phật-tánh. Mỗi người, ai cũng có Phật-tánh thanh tịnh; Phật-tánh này chính là Đạo.</p>
+<p>Bạn nên tùy thuận tánh tình của kẻ khác (chớ sinh xung đột), hòa hợp với mọi người.</p>
+<p>Xuất gia là để trị cái tâm lăng xăng như khỉ, sửa cái ý chạy rông như ngựa.</p>
+<p>Xuất gia thì phải dụng công làm việc trong mọi thời mọi lúc, phải niệm Phật để điều phục cái tâm.</p>
+<p>Người xuất gia nên niệm Phật cho nhiều, không nhất định là cứ phải ngồi Thiền; bởi vì khi công phu Thiền chưa chín muồi, bạn dễ bị dính vào ma sự.</p>
+<p>Người xuất gia cần phải xả thân--ai chưởi rủa, hạ nhục, chê bai, dằn vặt, xử tệ..., bạn phải dửng dưng như không. Phải quét sạch sành sanh mọi quan niệm về tự ngã (cái "tôi", của "tôi") thì mới tu hành nổi.</p>
+<p>Đã xuất gia rồi, bạn phải dẹp sạch lòng tham lam ăn uống, ngủ nghỉ, ở sướng; như vậy thì bạn mới tu đặng phước, huệ. Đừng như kẻ tại gia; đầy thứ tham luyến. Tăng là một trong ba viên ngọc (Tam Bảo--Phật, Pháp, Tăng). Do vậy, là Tăng (Ni), bạn phải tu cho giỏi cho tốt; mà duy chỉ có đạm bạc, đơn sơ thì mới có thể tu hành Giới, Định và Huệ.</p>
+<p>Chùa là đạo tràng công cộng. Những Tăng, Ni từ các chùa khác lại, nếu họ giữ được quy luật thì đều có thể ở lại chùa để tu.</p>
+<p>Công hạnh của người xuất gia là tu ở sắc, thọ, tưởng, hành, thức--năm Ấm; tu để khiến chúng đều "không." Do đó, hãy mặc áo vải thô, ăn cơm đạm bạc. Điều này không có nghĩa là bạn tuyệt thực, mà nghĩa là ăn đủ no, mặc đủ ấm là tốt rồi; không được tham lam, đua đòi.</p>
+<p>Về chuyện ăn uống; đối với người xuất gia thì ai cho gì, nấu gì, thì ăn nấy. Không được chấp trước, kén chọn; không được ham ăn, thích ngon. Đồ ăn ít một tí, hư thiu một chút cũng vẫn ăn. Nếu cứ ham ăn, thích ngon, thì nghiệp của bạn không dễ tiêu trừ đâu. Nếu bạn còn khởi lòng tham ăn, thì luân hồi thoát không lọt! Kỳ thật, thức ăn gì nếu đem thử nghiệm thì cũng có thể tìm ra độc tố. Khi đại-chúng ăn thức gì thì bạn ăn thức nấy là đủ rồi; đừng sinh bực dọc, khó chịu quái ngại đủ chuyện.</p>
+<p>Người xuất gia đừng bao giờ sợ chết. Chết thì về Tây phương, càng tốt chớ sao!</p>
+<p>Người tu cần phải có sức mạnh "biến vạn sự thành vô sự" mới được!</p>
+<p>Khoác trên mình tấm cà-sa rồi, bạn phải tu đến chỗ không còn bị việc gì làm quái ngại, bận tâm. Không quái ngại, bận tâm về chuyện thế sự; không vướng lòng vào việc nhân tình... Hết thảy mọi sự, hễ quái ngại là thừa.</p>
+`,
+}

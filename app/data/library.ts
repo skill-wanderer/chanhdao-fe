@@ -147,6 +147,15 @@ export const libraryAuthors: Record<string, LibraryAuthorConfig> = {
   'chuc-bao': { name: 'Chúc Bảo' },
   'lien-huong': { name: 'Liên Hương' },
   'thien-tuong-khuyen': { name: 'Thiện Tương Khuyến' },
+  'thich-thien-tam': { name: 'Hòa thượng Thích Thiền Tâm' },
+  'thich-nhu-sam': { name: 'Thích Như Sầm' },
+  'tri-gia-dai-su': { name: 'Trí Giả Đại Sư' },
+  'thien-nhu-duy-tac': { name: 'Thiền sư Thiên Như Duy Tắc' },
+  'thich-phi-truoc': { name: 'Thích Phi Trược' },
+  'thien-than': { name: 'Bồ Tát Thiên Thân' },
+  'quang-kham': { name: 'Hòa thượng Quảng Khâm' },
+  'dieu-am': { name: 'Diệu Âm' },
+  'hu-van': { name: 'Hòa thượng Hư Vân' },
 }
 
 /**
@@ -791,6 +800,108 @@ export const libraryBooks: LibraryBookConfig[] = [
     course: 'ngo-tanh-luan',
     categories: ['luan'],
     authors: ['bo-de-dat-ma', { author: 'thich-tri-tinh', role: 'Dịch và chú giải' }],
+  },
+  {
+    course: 'niem-phat-thap-yeu',
+    categories: ['tinh-do', 'khai-thi'],
+    authors: ['thich-thien-tam'],
+  },
+  ...Array.from({ length: 3 }, (_, i): LibraryBookConfig => ({
+    course: `phat-hoc-tinh-yeu-quyen-${i + 1}`,
+    series: 'Phật Học Tinh Yếu',
+    volume: `Thiên ${i + 1}`,
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-tam'],
+  })),
+  {
+    course: 'niem-phat-sam-phap',
+    categories: ['tinh-do', 'khai-thi'],
+    authors: ['thich-thien-tam'],
+  },
+  {
+    course: 'kinh-niem-phat-ba-la-mat',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-quan-vo-luong-tho-phat-so',
+    categories: ['kinh-dien', 'tinh-do'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-dai-bi-tam-da-ra-ni',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-phat-danh-ton-thang-da-ra-ni',
+    categories: ['kinh-dien'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'kinh-nhan-qua-ba-doi',
+    categories: ['kinh-dien', 'phat-hoc-can-ban'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'huong-que-cuc-lac',
+    categories: ['tinh-do'],
+    authors: ['thich-nhu-sam', { author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'lien-tong-thap-tam-to',
+    categories: ['tinh-do'],
+    authors: [{ author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'la-thu-tinh-do',
+    categories: ['khai-thi', 'tinh-do'],
+    authors: ['an-quang-dai-su', { author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'tinh-do-thap-nghi-luan',
+    categories: ['luan', 'tinh-do'],
+    authors: ['tri-gia-dai-su', { author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'tinh-do-hoac-van',
+    categories: ['luan', 'tinh-do'],
+    authors: ['thien-nhu-duy-tac', { author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'tam-bao-cam-ung-yeu-luoc-luc',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-phi-truoc', { author: 'thich-thien-tam', role: 'Việt dịch' }],
+  },
+  {
+    course: 'tam-quyen-sach-quy',
+    categories: ['phat-hoc-can-ban'],
+    authors: ['thich-thien-hoa'],
+  },
+  {
+    course: 'duy-thuc-hoc-nhap-mon',
+    categories: ['luan', 'phat-hoc-can-ban'],
+    authors: ['thien-than', { author: 'thich-thien-hoa', role: 'Việt dịch' }],
+  },
+  {
+    course: 'cam-nang-tu-dao',
+    categories: ['khai-thi', 'tinh-do'],
+    authors: ['quang-kham'],
+  },
+  {
+    course: 'hoa-thuong-hai-hien',
+    categories: ['tinh-do'],
+    authors: [{ author: 'dieu-am', role: 'Bút ký' }, { author: 'nhom-dieu-am', role: 'Việt dịch' }],
+  },
+  {
+    course: 'phap-ngu-thien-su-hu-van',
+    categories: ['khai-thi'],
+    authors: ['hu-van', { author: 'thich-hang-dat', role: 'Việt dịch' }],
+  },
+  {
+    course: 'hu-van-hoa-thuong-nhung-bai-giang',
+    categories: ['khai-thi'],
+    authors: ['hu-van'],
   },
   ...Array.from({ length: 25 }, (_, i): LibraryBookConfig => ({
     course: `kinh-hoa-nghiem-giang-giai-tuyen-hoa-tap-${i + 1}`,

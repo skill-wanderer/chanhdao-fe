@@ -1,0 +1,17 @@
+export default {
+  slug: 'chuong-47-bieu-phap-cuoi-cung',
+  title: 'Chương 47: Biểu Pháp Cuối Cùng',
+  content: `
+<p>Lão Hòa thượng Hải Hiền làm tấm gương cho chúng ta xem. Ngài 20 tuổi xuất gia, 112 tuổi vãng sanh. Sư phụ dạy Ngài một câu Phật hiệu, Ngài đã niệm 92 năm. Ngài đã nhớ nghĩ thế giới Tây Phương Cực Lạc 92 năm rồi. Trên thực tế, Ngài nghĩ ba đến năm năm thì thành công. Những năm tháng còn lại về sau dài như vậy là do A Di Đà Phật bảo Ngài ở lại thế giới này làm tấm gương tốt của một người tu hành cho mọi người xem. Đây gọi là biểu pháp. Ngài làm tấm gương cho người học Phật, làm tấm gương cho người tu Tịnh Độ, làm đến khi nào? Đến khi Ngài thấy được quyển sách “Nếu Muốn Phật Pháp Hưng, Chỉ Tăng Tán Thán Tăng”. Khi ấy, Ngài đã biểu pháp viên mãn rồi.</p>
+<p>Ngày 13 tháng 1 năm 2013, một nhóm năm người cư sĩ Lưu ở niệm Phật đường Nghĩa Ô đến chùa Lai Phật thăm hỏi lão Hòa thượng Hải Hiền 112 tuổi.</p>
+<p>Hôm đó, trời quang mây tạnh, mặc dù là mùa đông tháng chạp âm lịch, nhưng lại khiến người ta cảm thấy ấm áp vô cùng.</p>
+<p>Cư sĩ Lưu và cư sĩ Vinh đến phòng của lão Hòa thượng, nhìn thấy lão Hòa thượng đang cầm một quyển sổ nhỏ đã ố vàng. Mọi người đến gần mở ra xem, thì ra đây là giới điệp (chứng điệp thọ giới) của lão Hòa thượng. Nhìn thấy mọi người, lão Hòa thượng tỏ ra vô cùng hoan hỷ. Ngài lại lấy vài tấm hình chụp vào tháng trước ra tặng cho mỗi người một tấm. Cư sĩ Vinh vô cùng quý trọng tất cả những gì liên quan đến lão Hòa thượng! Bà nhìn lão Hòa thượng từ bi, cẩn thận cất tấm hình vào một cái túi đặc biệt mang theo bên mình.</p>
+<p>Nhóm cư sĩ Lưu còn mang theo một số sách tặng cho chùa, đây chính là quyển sách “Nếu Muốn Phật Pháp Hưng, Chỉ Tăng Tán Thán Tăng”. Khi họ cầm những quyển sách này từ trên xe bước xuống, cư sĩ Lưu lấy một quyển đưa cho lão Hòa thượng. Lão Hòa thượng không biết chữ, hỏi bà đây là sách gì? Cư sĩ Lưu liền đọc tựa sách cho lão Hòa thượng nghe.</p>
+<p>Lão Hòa thượng vừa nghe thấy những chữ “Nếu Muốn Phật Pháp Hưng, Chỉ Tăng Tán Thán Tăng” thì vô cùng hoan hỷ. Ngài rất vui mừng, giống như bảo bối hằng ngày nghĩ đến bỗng chốc nằm trong tay vậy. Ngài liền đắp áo cà sa mới mà Ngài rất trân quý, vẻ mặt trang nghiêm, rồi kiểm tra chỉnh trang rất tỉ mỉ từng chi tiết nhỏ một lần nữa, sau đó nói với các cư sĩ rằng: “Tôi cầm quyển sách này, quý vị hãy chụp giúp tôi tấm hình”.</p>
+<p>Cư sĩ Lưu – người hiểu rõ lão Hòa thượng – nói: “Đây là lần duy nhất trong đời Ngài chủ động yêu cầu chụp hình cho Ngài. Hành động này của Ngài đã biểu hiện nguyện vọng tha thiết sâu sắc ở trong tâm Ngài là mong muốn Phật giáo đoàn kết, Phật pháp hưng vượng”.</p>
+<p>Sau khi chụp hình xong, mọi người lần lượt thỉnh giáo lão Hòa thượng. Bỗng nhiên, gương mặt của Ngài từ vui sướng bắt đầu trở nên vô cùng trang nghiêm. Nét mặt vừa trang nghiêm lại từ bi của lão Hòa thượng, thật sự làm cho cư sĩ Vinh rất cảm động. Bà không cầm lòng được mà quỳ xuống trước lão Hòa thượng Hải Hiền, buột miệng nói rằng:</p>
+<p>- Lão Hòa thượng ơi! Ngài vãng sanh thế giới Tây Phương Cực Lạc đừng quên đến rước chúng con đó!</p>
+<p>- Rước! Rước!</p>
+<p>Lão Hòa thượng trả lời liên tục. Ngữ khí của Ngài đặc biệt kiên định có lực. Nói xong câu này, nụ cười của lão Hòa thượng giống như một đóa hoa sen đẹp đẽ nở rộ! Hai tay lão Hòa thượng nâng quyển sách “Nếu Muốn Phật Pháp Hưng, Chỉ Tăng Tán Thán Tăng”, rồi chụp lại tấm hình cuối cùng trong cuộc đời của Ngài. Đây là biểu pháp cuối cùng của Ngài. Bốn ngày sau, Ngài toại nguyện mà đến thế giới Cực Lạc rồi.</p>
+`,
+}

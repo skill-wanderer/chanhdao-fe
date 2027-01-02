@@ -1,0 +1,19 @@
+export default {
+  slug: 'chuong-40-tro-niem-khong-dang-tin-cay',
+  title: 'Chương 40: Trợ Niệm Không Đáng Tin Cậy',
+  content: `
+<p>Lão Hòa thượng Hải Hiền rất chắc chắn về việc bản thân vãng sanh thế giới Cực Lạc, Ngài nói:</p>
+<p>- Khi tôi vãng sanh không cần trợ niệm, bản thân tự niệm Phật; để người khác trợ niệm thì không chắc chắn, không đáng tin cậy.</p>
+<p>Lão cư sĩ Yên ở Phật đường Lục Phương tỉnh Nam Dương – nơi mà lão Hòa thượng thường đến, ông nói với lão Hòa thượng:</p>
+<p>- Khi nào Ngài vãng sanh, Ngài nói với con một tiếng, con tìm người đến trợ niệm cho Ngài.</p>
+<p>Lão Hòa thượng Hải Hiền trả lời:</p>
+<p>- Kêu người khác trợ niệm thì không tin chắc người đó có thể vãng sanh. Tôi đây không cần trợ niệm, tôi tự đi được rồi.</p>
+<p>Học Phật, học Tịnh Độ tông, lão Hòa thượng Hải Hiền là tấm gương tốt nhất. Ngài có thể niệm Phật tự tại vãng sanh thành Phật, không cần người khác trợ niệm.</p>
+<p>Ngài biết trước ngày giờ, biết ngày nào ra đi, A Di Đà Phật đã giao ước với Ngài rồi, đến khi đó Phật sẽ xuất hiện tiếp dẫn Ngài vãng sanh. Những câu nói đó của Ngài vô cùng quan trọng: Không nên nhờ vào trợ niệm, trợ niệm không đáng tin cậy.</p>
+<p>Bản thân nhất định phải nắm chắc, nhờ người trợ niệm thật sự không chắc chắn. Nếu vào thời khắc then chốt khi quý vị vãng sanh, người trợ niệm muốn thăm dò thử xem quý vị đã vãng sanh hay chưa, quý vị đi đến cõi nào rồi, thế là sờ lên đầu của quý vị một cái! Như vậy sẽ quấy nhiễu quý vị, quý vị sẽ không vui. Quý vị có chắc rằng khi người khác quấy nhiễu quý vị như vậy, trong tâm quý vị vẫn không sao, không bị họ ảnh hưởng không? Phải có công phu này mới được. Nếu không có công phu như vậy thì tốt nhất đừng để người khác làm phiền, nếu không thì không đến Tây Phương được đâu. Không để cho người khác quấy nhiễu, vậy thì phải tự mình vãng sanh. Thời gian Phật giao hẹn đến rồi thì Phật hiện tiền đến tiếp dẫn quý vị. Điều này thật sự chắc chắn, có thể tin tưởng được. Phật không đến tiếp dẫn thì quý vị sẽ không biết thế giới Cực Lạc ở đâu, cho nên nhất định phải có Phật tiếp dẫn.</p>
+<p>Một niệm cuối cùng khi lâm chung là A Di Đà Phật thì nhất định vãng sanh Tây Phương. Làm sao chúng ta đảm bảo được niệm cuối cùng khi lâm chung là A Di Đà Phật, không có tạp niệm khác? Nhất định phải tu dưỡng công phu trong lúc bình thường. Lão Hòa thượng Hải Hiền tu dưỡng thành tựu rồi, niệm một câu Phật hiệu suốt 92 năm, Ngài đã thấu triệt câu Phật hiệu này rồi. Trong sinh hoạt hằng ngày, Ngài không có tạp niệm, mặc áo ăn cơm, trong tâm luôn niệm Phật; không nghĩ đến quần áo đã cũ kỹ, phải may vá lại, ăn cơm cũng không để ý mùi vị của món ăn, cũng không có món này ngon, món kia không ngon, những việc này Ngài đều không để trong tâm. Sinh hoạt như vậy, làm việc, đối nhân tiếp vật cũng đều như vậy. Công phu thành thục rồi, Ngài có thể tự tại vãng sanh, không cần người khác trợ giúp. Công phu này vô cùng vô cùng quan trọng! Một niệm cuối cùng quan trọng hơn tất cả, liên quan đến đời sau.</p>
+<p>Ra đi cũng sẽ không có chút đau bệnh nào. Buổi chiều hôm trước khi ra đi, lão Hòa thượng Hải Hiền vẫn cùng các đệ tử xới đất ở vườn rau trước cổng chùa, làm mãi đến khi trời tối. Mọi người nói: Lão Hòa thượng đã làm cả ngày, đến giờ nghỉ ngơi rồi, đừng làm nữa. Ngài trả lời: “Ta làm việc này xong rồi, sau này ta không làm nữa”. Buổi tối, lão Hòa thượng làm xong công việc, đến nửa đêm Ngài niệm Phật vãng sanh rồi.</p>
+<p>Lão Hòa thượng làm biểu pháp cho chúng ta: Sống một ngày thì làm việc một ngày, sống một giờ thì làm việc một giờ. Nói buông xả liền đi, được đại tự tại! Mẹ của Ngài cũng ra đi như vậy, Pháp sư Hải Khánh – sư đệ của Ngài – cũng ra đi như thế, đều không cần người khác trợ niệm. Sự chắc chắn này từ đâu mà có? Từ buông xả. Căn bệnh chung của mọi người chính là không buông xả, dục vọng rất nhiều, rất vất vả, suy nghĩ quá nhiều.</p>
+<p>Vì vậy, thật sự vãng sanh là do bản thân quyết định, nói đi liền đi, nói ở thì ở, sanh tử tự tại.</p>
+`,
+}

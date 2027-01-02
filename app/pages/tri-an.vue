@@ -80,6 +80,10 @@ const textSources = [
   { label: 'BuddhaSasana – Bình Anson', href: 'https://budsas.net/' },
   { label: 'Thư Viện Hoa Sen', href: 'https://thuvienhoasen.org/' },
   { label: 'Quỹ Giáo dục Phật Đà (Buddha Educational Foundation)', href: 'https://www.budaedu.org/' },
+  { label: 'Trang Nhà Quảng Đức', href: 'https://quangduc.com/' },
+  { label: 'Hoa Vô Ưu', href: 'https://hoavouu.com/' },
+  { label: 'Tịnh Độ', href: 'https://tinhdo.net/' },
+  { label: 'BuddhaNet', href: 'https://www.buddhanet.net/' },
 ]
 
 /** Only what the site really uses. */
@@ -175,6 +179,14 @@ const waysToHelp: WayToHelp[] = [
             Đăng) cùng chư Tăng, Phật tử thực hiện, Ban Văn hóa chùa Hoằng Pháp trình bày, các Nhà xuất bản Hồng Đức,
             Tôn Giáo, Thời Đại ấn hành, liên kết với chùa Hoằng Pháp và chùa Vạn Đức. Riêng bản Tam Kinh Tịnh Độ được
             chép lại từ ấn bản kính tặng của Quỹ Giáo dục Phật Đà (Đài Loan). Xin thành kính tri ân.
+          </p>
+          <p class="mt-3 leading-relaxed text-text-secondary">
+            Các sách của Hòa thượng Thích Thiền Tâm và những sách thêm cùng đợt phần lớn do đạo hữu Nam Thiên chuyển
+            thành sách điện tử, một số có các đạo hữu Nguyễn Ngọc Thảo, Đinh Diệu Hương Thủy và Huỳnh Văn Đông; đạo hữu
+            Huệ Toàn đánh máy Tịnh Độ Thập Nghi Luận và Niệm Phật Thập Yếu. Bản văn còn nhờ các ấn bản của Phật Học Viện
+            Quốc Tế, Tịnh Liên Đồ Thư Quán, Cực Lạc Liên Hữu, Nhóm Hoa Lư và các Nhà xuất bản Tôn Giáo, Tổng hợp Thành
+            phố Hồ Chí Minh; một số tệp ghi nguồn từ hai trang Hoa Khai Kiến Phật và Tàng Thư Phật Học. Xin thành kính
+            tri ân.
           </p>
           <ul class="mt-2 flex flex-wrap gap-x-6 gap-y-1">
             <li v-for="source in textSources" :key="source.href">

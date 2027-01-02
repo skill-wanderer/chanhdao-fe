@@ -1,0 +1,16 @@
+export default {
+  slug: 'chuong-11-cau-chuyen-ve-lao-hoa-thuong-va-cho-soi',
+  title: 'Chương 11: Câu Chuyện Về Lão Hòa Thượng Và Chó Sói',
+  content: `
+<p>Lão Hòa thượng Hải Hiền xuất gia 92 năm, gặp phải việc gì cũng chỉ niệm một câu Phật hiệu, không có ý niệm thứ hai. Ngài đã gặp phải không ít chướng ngại và tai nạn, lần nguy hiểm nhất chính là lần gặp sói trên núi. Câu chuyện này là Pháp sư Ấn Sanh kể lại trong Pháp Hội lập bia kỷ niệm một trăm ngày lão Hòa thượng Hải Hiền quy Tây.</p>
+<p>Hơn 20 năm trước, có một hôm Hòa thượng Hải Hiền đến lều nấm hương thăm Pháp sư Ấn Sanh, trên tay Ngài cầm một mảng mật ong núi. Pháp sư Ấn Sanh hỏi: “Mật ong của sư phụ từ đâu có vậy ạ?”. Lão Hòa thượng bèn kể cho Pháp sư nghe về cuộc gặp gỡ kỳ lạ của mình.</p>
+<p>Hôm đó, lão Hòa thượng Hải Hiền đến Giải Gia Hà làm việc. Lúc đi ngang qua Thái Đàm Câu, trên con đường nhỏ hẹp quanh co ở vách núi cao dựng đứng, Ngài gặp một con sói lớn đang đứng ở phía trước. Thật là oan gia ngõ hẹp! Lão Hòa thượng tin sâu nhân quả nên Ngài chẳng hề tránh né, đương nhiên cũng không có chỗ để tránh, Ngài thầm nghĩ: Nếu là nợ mạng thì phải đền mạng, chỉ cần ăn thịt tôi thì trả hết nợ rồi. Miệng Ngài chỉ niệm Phật.</p>
+<p>Ai dè, con sói đi đến trước mặt lão Hòa thượng, cắn chặt ống quần rồi kéo Ngài đến một ổ sói ở trong sơn động. Lão Hòa thượng nhìn thấy một con sói mẹ sinh khó. Lão Hòa thượng đã hiểu con sói đực này không phải muốn ăn thịt Ngài, mà muốn được Ngài giúp đỡ. Ngài nhắm mắt, định tâm lại, bắt đầu niệm Phật hồi hướng. Hơn mười phút sau, sói mẹ sinh ra một đàn sói con. Sói đực khấu đầu lạy tạ lão Hòa thượng bày tỏ sự cảm ơn.</p>
+<p>Nhân đó, lão Hòa thượng khai thị cho sói đực: “Con phải bớt làm việc ác, làm nhiều việc thiện, sau này đừng đi vào đường súc sanh nữa, thành tựu Phật đạo thì tốt biết mấy!”.</p>
+<p>Lão Hòa thượng không phân biệt, Ngài đối với tất cả chúng sanh cũng như đối với Phật vậy. Ngài có thể buông xả vạn duyên, dùng tâm thanh tịnh, bình đẳng để hành Bồ tát đạo, giúp tất cả chúng sanh lìa khổ được vui. Ngày hôm sau, lão Hòa thượng làm xong việc, từ Giải Gia Hà trở về. Khi đi đến vách núi, Ngài phát hiện sói đực đang đứng đợi mình trên con đường nhỏ. Sói đực chặn lão Hòa thượng lại, sau đó ngậm một mảng mật ong núi từ trong đám cỏ đặt trước mặt Ngài, rồi cúi đầu nghiêng mình bày tỏ lòng cảm ân một lần nữa.</p>
+<p>Nói đến đây, lão Hòa thượng bảo Pháp sư Ấn Sanh: “Ấn Sanh à! Con xem đấy, động vật hoang dã cũng biết báo ân đó!”.</p>
+<p>Lúc này Pháp sư Ấn Sanh vừa xúc động, vừa cảm thấy chấn động. Pháp sư nói đùa với lão Hòa thượng rằng: “Sư phụ à! Sư phụ là thân nam nhi, không ngờ lần này còn làm bà đỡ đẻ!”. Lão Hòa thượng cũng cười ha ha.</p>
+<p>Pháp sư Ấn Sanh quen biết lão Hòa thượng Hải Hiền thời gian dài, đương nhiên Pháp sư biết những việc lão Hòa thượng đã từng trải nhiều hơn một chút. Pháp sư nói: Năm xưa, lúc lão Hòa thượng sống ở chùa Tháp Viện, mọi người thấy lão Hòa thượng không biết giảng kinh thuyết pháp, cả ngày chỉ lo làm việc, nên chẳng hề quan tâm, chẳng chú ý đến những việc xảy ra đối với lão Hòa thượng.</p>
+<p>Khi Hòa thượng Hải Hiền còn tại thế, không ai tôn trọng Ngài, không ai nghiêm túc phát tâm học tập theo Ngài. Rõ ràng Ngài là Thánh Hiền ứng hóa, nhưng mọi người đều đối đãi với Ngài như người bình thường, mãi đến bây giờ cũng như vậy.</p>
+`,
+}

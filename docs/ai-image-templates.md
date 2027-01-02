@@ -18,6 +18,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | 5 illustrated covers added |
 | Kinh Trường Bộ, Kinh Tương Ưng Bộ, Kinh Tăng Chi Bộ, Kinh Tiểu Bộ (Pāli Nikāya) | 4 illustrated covers, one per series |
 | Kinh Ma Ha Bát Nhã, Đại Bửu Tích, Đại Bát Niết Bàn, and the other books translated or written by Thích Trí Tịnh added with them | 18 illustrated covers, one per series or book |
+| The 22 books of 2.1.2027, most translated or written by Thích Thiền Tâm | plain stand-ins, to be replaced |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -1332,5 +1333,331 @@ soft light, calm, generous empty space.
 Subject: a string of wooden prayer beads on a lotus leaf beside a small oil lamp.
 Text, exactly, elegant serif, dark brown: at the top "VẠN ĐỨC PHÁP NGỮ";
 below the picture "Hòa thượng Thích Trí Tịnh".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Cẩm Nang Tu Đạo
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/cam-nang-tu-dao.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a mountain path to a small hermitage, a bamboo staff and straw sandals beside a stone lamp.
+Text, exactly, elegant serif, dark brown: at the top "CẨM NANG TU ĐẠO";
+below the picture "Hòa thượng Quảng Khâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Duy Thức Học Nhập Môn
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/duy-thuc-hoc-nhap-mon.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: eight rings of light spreading on still water around a single lotus bud.
+Text, exactly, elegant serif, dark brown: at the top "DUY THỨC HỌC NHẬP MÔN",
+under it "Bồ Tát Thiên Thân tạo luận" in gold brown;
+below the picture "Việt dịch: HT Thích Thiện Hoa".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Niệm Phật Ba La Mật
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-niem-phat-ba-la-mat.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a strand of prayer beads circling a glowing white lotus.
+Text, exactly, elegant serif, dark brown: at the top "KINH NIỆM PHẬT BA LA MẬT";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Phật Đảnh Tôn Thắng Đà Ra Ni
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-phat-danh-ton-thang-da-ra-ni.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a stone dharani pillar under a golden canopy of light.
+Text, exactly, elegant serif, dark brown: at the top "KINH PHẬT ĐẢNH TÔN THẮNG ĐÀ RA NI";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Quán Vô Lượng Thọ Phật Sớ
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-quan-vo-luong-tho-phat-so.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a red setting sun over a calm western sea with lotus flowers.
+Text, exactly, elegant serif, dark brown: at the top "KINH QUÁN VÔ LƯỢNG THỌ PHẬT SỚ";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Niệm Phật Sám Pháp
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/niem-phat-sam-phap.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a bronze incense burner with a thin thread of smoke before a lotus altar.
+Text, exactly, elegant serif, dark brown: at the top "NIỆM PHẬT SÁM PHÁP";
+below the picture "Hòa thượng Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Tám Quyển Sách Quý
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tam-quyen-sach-quy.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: eight bound books fanned out on a low wooden table beneath a bodhi leaf.
+Text, exactly, elegant serif, dark brown: at the top "TÁM QUYỂN SÁCH QUÝ";
+below the picture "Hòa thượng Thích Thiện Hoa".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Tịnh Độ Thập Nghi Luận
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tinh-do-thap-nghi-luan.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: ten small lamps leading across an arched bridge to a lotus pond.
+Text, exactly, elegant serif, dark brown: at the top "TỊNH ĐỘ THẬP NGHI LUẬN",
+under it "Trí Giả Đại Sư" in gold brown;
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Hòa Thượng Hải Hiền
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/hoa-thuong-hai-hien.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a hoe and a straw hat resting beside a vegetable garden at dawn.
+Text, exactly, elegant serif, dark brown: at the top "HÒA THƯỢNG HẢI HIỀN";
+below the picture "Diệu Âm bút ký".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Hư Vân Hòa Thượng: Những Bài Giảng
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/hu-van-hoa-thuong-nhung-bai-giang.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: clouds drifting past a temple roof among old pine trees.
+Text, exactly, elegant serif, dark brown: at the top "HƯ VÂN HÒA THƯỢNG NHỮNG BÀI GIẢNG";
+below the picture "Hòa thượng Hư Vân".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Hương Quê Cực Lạc
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/huong-que-cuc-lac.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a golden pavilion among lotus pools and jewelled trees.
+Text, exactly, elegant serif, dark brown: at the top "HƯƠNG QUÊ CỰC LẠC";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Đại Bi Tâm Đà Ra Ni
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-dai-bi-tam-da-ra-ni.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a willow branch in a porcelain vase on a lotus above the sea, under a full moon.
+Text, exactly, elegant serif, dark brown: at the top "KINH ĐẠI BI TÂM ĐÀ RA NI";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Kinh Nhân Quả Ba Đời
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/kinh-nhan-qua-ba-doi.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a seed, a young plant and a fruiting tree in a row beside a river.
+Text, exactly, elegant serif, dark brown: at the top "KINH NHÂN QUẢ BA ĐỜI";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Lá Thư Tịnh Độ
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/la-thu-tinh-do.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a folded letter sealed with a lotus, beside an ink stone and a brush.
+Text, exactly, elegant serif, dark brown: at the top "LÁ THƯ TỊNH ĐỘ",
+under it "Ấn Quang Đại Sư" in gold brown;
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Liên Tông Thập Tam Tổ
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/lien-tong-thap-tam-to.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: thirteen lotus lamps floating in a gentle arc across a night pond.
+Text, exactly, elegant serif, dark brown: at the top "LIÊN TÔNG THẬP TAM TỔ";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Niệm Phật Thập Yếu
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/niem-phat-thap-yeu.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: ten white lotus petals making a circle of light around a small bronze bell.
+Text, exactly, elegant serif, dark brown: at the top "NIỆM PHẬT THẬP YẾU";
+below the picture "Hòa thượng Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Pháp Ngữ Thiền Sư Hư Vân
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/phap-ngu-thien-su-hu-van.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: an empty meditation cushion by a window facing misty mountains.
+Text, exactly, elegant serif, dark brown: at the top "PHÁP NGỮ THIỀN SƯ HƯ VÂN";
+below the picture "Việt dịch: Thích Hằng Đạt".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Phật Học Tinh Yếu – Thiên 1 to 3
+
+The cover is a plain stand-in for now. One cover shared by the three volumes.
+
+`public/images/courses/phat-hoc-tinh-yeu.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: a golden Dharma wheel above three palm-leaf manuscripts.
+Text, exactly, elegant serif, dark brown: at the top "PHẬT HỌC TINH YẾU";
+below the picture "Hòa thượng Thích Thiền Tâm".
+Keep the bottom 280 px free of text and detail: the site prints the volume
+number there.
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Tam Bảo Cảm Ứng Yếu Lược Lục
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tam-bao-cam-ung-yeu-luoc-luc.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: three radiant jewels above a lotus, their light falling on a quiet monastery.
+Text, exactly, elegant serif, dark brown: at the top "TAM BẢO CẢM ỨNG YẾU LƯỢC LỤC";
+below the picture "Việt dịch: HT Thích Thiền Tâm".
+No people, no watermark, no logo, no other text. The pages carry no writing.
+```
+
+## Tịnh Độ Hoặc Vấn
+
+The cover is a plain stand-in for now.
+
+`public/images/courses/tinh-do-hoac-van.jpg`
+
+```text
+Book cover, portrait 2:3, 800x1200 px. Vietnamese Buddhist art: warm cream
+paper, a dark brown ornamental frame with lotus corners, fine gold line work,
+soft light, calm, generous empty space.
+Subject: two cushions facing each other in a bamboo hut at dusk, a thread of incense between them.
+Text, exactly, elegant serif, dark brown: at the top "TỊNH ĐỘ HOẶC VẤN",
+under it "Thiền sư Thiên Như Duy Tắc" in gold brown;
+below the picture "Việt dịch: HT Thích Thiền Tâm".
 No people, no watermark, no logo, no other text. The pages carry no writing.
 ```

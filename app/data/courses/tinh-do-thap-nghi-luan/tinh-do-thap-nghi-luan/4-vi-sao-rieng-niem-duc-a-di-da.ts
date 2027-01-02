@@ -1,0 +1,11 @@
+export default {
+  slug: '4-vi-sao-rieng-niem-duc-a-di-da',
+  title: '4. Vì sao riêng niệm Đức A Di Đà?',
+  content: `
+<p><strong>Hỏi:- Mười phương đều có chư Phật và Tịnh Độ. Nếu vì lẽ chúng sanh ở cõi nầy tâm tánh trược loạn, niệm nhiều vị Phật e Tam Muội khó thành, tại sao người tu không tùy ý niệm một đức Phật, tùy nguyện cầu sanh về một Tịnh Độ nào khác, hà tất phải riêng niệm Đức A Di Đà cầu sanh về Cực Lạc?</strong></p>
+<p>Đáp:- Phàm phu vô trí phải theo lời Phật dạy, chẳng nên tự chuyên, vì thế xưa nay những người tu Tịnh Độ đều chuyên niệm Phật A Di Đà. Theo lời Phật dạy là thế nào? Đức Thích Ca Thế Tôn một đời thuyết pháp, hằng khuyên chúng sanh niệm Phật A Di Đà cầu sanh về thế giới Cực Lạc. Như trong các kinh Vô Lượng Thọ, Quán Vô Lượng Thọ, Phật Thuyết A Di Đà, Pháp Hoa, Hoa Nghiêm... có đến mấy mươi bộ, Phật đều ân cần khuyên sanh về Tây Phương. Chẳng những riêng các kinh, mà trong các luận, chư Bồ Tát, Tổ Sư đều bảo nên cầu sanh về Cực Lạc.</p>
+<p>Lại nữa, đức Phật A Di Đà có bốn mươi tám điều đại bi nguyện lực để tiếp độ chúng sanh. Kinh Quán Vô Lượng Thọ nói: 'Phật A Di Đà có tám mươi bốn ngàn tướng, mỗi tướng có tám mươi bốn ngàn vẻ đẹp tùy hình, mỗi vẻ đẹp phóng ra tám mươi bốn ngàn tia sáng soi khắp pháp giới nhiếp lấy chúng sanh niệm Phật không rời bỏ. Nếu có chúng sanh nào niệm danh hiệu ngài, thì cơ cảm tương ưng, quyết định sẽ được vãng sanh.' Các kinh Phật Thuyết A Di Đà, Vô Lượng Thọ, Cổ Âm Vương Đà La Ni đều nói: 'Khi Đức Thích Ca thuyết kinh, hằng hà sa chư Phật ở mười phương đều hiện tướng lưỡi rộng dài che khắp cõi đại thiên để chứng thật rằng nếu chúng sanh nào niệm Phật A Di Đà, tất sẽ nương nhờ đại bi nguyện lực của ngài, quyết định được sanh về thế giới Cực Lạc.'</p>
+<p>Nên biết Phật A Di Đà đối với cõi nầy có nhân duyên lớn. Như kinh Vô Lượng Thọ nói: 'Trong thời mạt, khi các kinh khác đã diệt hết, chỉ còn kinh nầy lưu trú ở đời một trăm năm để tiếp độ loài hữu tình vãng sanh về cõi kia.' Đây là điểm chứng minh Phật A Di Đà đối với chúng sanh ở cõi trược nầy có đại nhân duyên.</p>
+<p>Về các Tịnh Độ khác, tuy một, hai bộ kinh có lược khuyên vãng sanh, song chẳng bằng cõi Cực Lạc là tiêu điểm mà các kinh, luận đều ân cần khuyến hướng.</p>
+`,
+}

@@ -1,0 +1,25 @@
+export default {
+  slug: 'xi-bai-dien-thuyet-tai-xa-lien-nghia-o-quang-chau-vao-ngay-hai-muoi-bay-thang-ch',
+  title: 'XI. Bài diễn thuyết tại xã Liên Nghĩa ở Quảng Châu vào ngày hai mươi bảy tháng chín năm 1947',
+  content: `
+<p>Quý vị thiện tri thức ! Hư Vân tôi lần này trên lộ trình từ Hồng Kông trở về núi Vân Cư, ghé ngang qua đây. Hôm nay do lời mời của quý vị, nên tôi mới ở lại đàm luận, chứ chẳng vì lụy duyên trần thế.</p>
+<p>Quý vị thiện tri thức ! Hai chữ "Phật Pháp" thật cùng tất cả thiện pháp nơi thế gian đều đồng không khác. Chư hào kiệt do tu dưỡng học vấn mà tiên tri tiên giác, thành tựu kiến thức siêu việt thường tình, vượt hơn sở học kẻ khác, khiến an định thế gian.</p>
+<p>Chư Phật tổ do bao kiếp tu hành mà thành tựu, chánh tri chánh giác, phát tâm từ bi rộng lớn, độ khắp ba cõi. Chư thánh hiền tại thế gian hay xuất thế gian, do tu hành mà chứng được thánh vị và an lạc nơi đạo.</p>
+<p>Quý vị thiện tri thức ! Phật pháp tức là pháp thứ và bổn phận của mọi người. Điều quan trọng là phải đi từng bước vững chắc, xa rời vọng tưởng chấp trước thì mới đạt đến đạo Bồ Đề vô thượng.</p>
+<p>Cổ đức nói:<br>- Tâm bình thường là đạo.</p>
+<p>Đạo của ông Khổng Tử không ngoài "Trung Dung". Bàn về lý thuyết thì không thiên chấp tức là "Trung". Không biến đổi tức là "Dung". Bàn về sự thì "Trung" tức là trung đạo. Việc gì cũng không thái quá hay không thiếu thốn. Dung tức là dung thường, xa rời tất cả quái lực loạn thần, thuận theo bổn phận làm người, chẳng làm điều kỳ lạ. Phật pháp cũng như thế. Chúng ta phải vận dụng tâm bình thường chân thật mà xem xét thì mới thấy chân tâm thân thiết. Nhờ làm việc bình thường chân thật mà thấy được chân tâm thân thiết, nên mới có ít phần tương ưng, khiến không phạm tội nói khoác.</p>
+<p>Pháp của tâm bình thường chân thật, không khác mười điều thiện, tức trì giới không tham lam, sân hận, si mê, giết hại, ăn cắp, tà dâm, Ỷ ngữ, vọng ngữ, lưỡng thiệt, ác khẩu. Mười việc thiện này, lão tăng đã từng đàm luận rồi. Nếu có thể hành trì thật tiễn thì đó là nền tảng căn bản của việc tu hành thành Phật Tổ, cũng khiến cho thế giới thái bình, tạo nên nhân gian Tịnh Độ. Lục Tổ bảo:</p>
+<p>- Tâm bình thì nhọc gì trì giới.</p>
+<p>Đó là nói về bậc thượng căn lợi trí; các ngài nghe một lời đạo pháp thì hạnh giải đều tương ưng, như voi vượt sông theo dòng mà qua đến bờ kia. Tướng thiện lành còn không có, hà huống có tướng ác !</p>
+<p>Đối với người trung căn và hạ căn, họ thường bị gió chuyển. Hai chữ "Tâm Bình", đàm luận thì dễ. Gió có tám loại: Lợi ích, suy đồi, hủy hoại, khen ngợi, tán thán, chửi mắng, khổ nhọc, an lạc. Phàm phu gặp gió lợi lạc thì sanh tâm tham trước. Gặp gió sầu thảm thì sanh tâm bi lụy khổ sở. Gặp gió hủy báng thì sanh tâm sân hận. Gặp gió khen ngợi thì sanh tâm vui thích. Gặp gió tán thán thì tâm trụ không nghi. Gặp gió quở trách thì sanh tâm xấu hổ, khiến trở thành hờn oán. Gặp gió khổ đau thì tâm đầy bi thương. Gặp gió an lạc thì liên tục chạy theo vọng tưởng. Tám gió khởi lên, tâm liền theo đó mà chuyển. Lúc sanh lúc chết, làm sao đối kháng được ? Phải đi từng bước, tức từ sự tướng mà nhận thức thể tánh; khi khởi tâm động niệm, luôn tu hành mười điều lành. Sự tướng tuy là cành lá, nhưng phải nhiếp thọ cành lá trở về cội gốc, thì mới mau đạt đạo Bồ Đề.</p>
+<p>Lại nữa, Phật giáo lược khai có mười tông và hơn bốn mươi phái mà bốn tông như Thiền, Tịnh, Luật, Mật nhiếp căn cơ chúng sanh rất rộng rãi.</p>
+<p>Quý vị thiện tri thức ! Cảnh giới của chư Phật như vương đô, mà các tông phái như những đại lộ. Dẫu đại lộ nào cũng dẫn về vương đô. Chúng sanh phân tán khắp bốn phương, do điểm xuất phát không đồng, nhưng khi đến nơi vua trú thì đồng một dạng giao cảm. Kinh Kim Cang nói: "Pháp này bình đẳng, không có cao thấp !"</p>
+<p>Tuy nhiên, nếu hôm nay đi đại lộ này, rồi ngày mai lại chạy qua đại lộ khác, cứ chạy qua đường này lộ nọ, nên cuối cùng chẳng đi đến đâu.</p>
+<p>Lục Tổ bảo:</p>
+<p>- Rời đạo mà tìm đạo, thì cả đời chẳng thấy đạo. Lang thang suốt cuộc đời, chẳng đạt được gì, phải nên tự trách.</p>
+<p>Thật là lời răn nhắc thâm sâu ! Vì vậy, chúng ta phải thâm nhập vào một pháp môn mà không để phân tâm, hay thối chuyển. Như chuột gặm quan tài, phải từ một nơi mà dụng công thì hồi lâu sẽ đục thủng. Nếu muốn thông đạt hết các tông, phải nên nhận ra chủ bạn. Người hành Thiền tông, phải nên lấy pháp môn của Thiền tông làm chủ (chính), còn giáo lý của những tông khác, phải xem là bạn (phụ). Người hành tông Tịnh Độ, phải lấy pháp môn Tịnh Độ làm chủ, và xem giáo lý của các tông khác là bạn. Luật tông và Mật tông cũng như thế, thì mới tránh việc Hàn Lô tranh khoảnh đất bùn.</p>
+<p>Đối với giới luật trong nhà Phật, các tông phái đều phải nghiêm trì. Biết chủ bạn như đi trên đường biết phương hướng. Trì giới luật như đi trên đường có lương thực. Yếu chỉ của các tông phái tuy không đồng, nhưng lên đến đảnh thì cùng một dạng. Thế nên bảo:</p>
+<p>- Trở về nguồn tánh không hai, nhưng phương tiện thì lại có nhiều môn.</p>
+<p>Hôm nay, trong chúng hội đều là những bậc thượng thiện nhân, cùng Phật có phần. Hư Vân tôi nói nhiều lời, bất quá chỉ như vạch hư không mà thôi. Trân trọng !</p>
+`,
+}

@@ -1,0 +1,21 @@
+export default {
+  slug: 'vuon-tho-tinh-do',
+  title: 'Vườn Thơ Tịnh Độ',
+  content: `
+<p>Ta bà cõi nghiệp sự tung hoành,<br>Nói đến Liên bang mộng cũng thanh,<br>Hơi thở chẳng vào nghìn kiếp hận,<br>Tấc lòng dám bỏ sáu thời danh?<br>Như gà ấp trứng liền hơi ấm,<br>Tợ lửa nung vàng luyện mới tinh<br>Một niệm gốc tình trừ sạch hết,<br>Tánh chơn lồ lộ khối viên minh.<br><strong><em>(Châu Quang Cư Sĩ)</em></strong></p>
+<p>Cảnh yên, người vắng, giữa thanh tiêu,<br>Siêng giữ thân tâm dám trễ kiêu?<br>Chém đứt niệm trần dây nghiệp rậm,<br>Phá tan ý vọng núi mê cao.<br>Giọt châu nhớ Phật, châu chưa dứt,<br>Mối tưởng quy Tây, tưởng lại nhiều!<br>Những mến đài sen hoa cánh ngọc,<br>Nghĩ cho tên họ đã đề nêu.<br>Tháng hạ ngày tàn tiết nóng sao!<br>Trong bầu hỏa trạch chịu hừng thiêu.<br>Một vùng cây biếc che lầu các,<br>Mươi dặm sen tươi chói họa kiều.<br>Mắt ngắm trời Tây lòng ngớ ngẩn<br>Lệ theo tiếng Phật dạ tiêu điều.<br>Bao giờ về được ao trong mát?<br>Trần lụy bao nhiêu sạch bấy nhiêu!</p>
+<p><strong><em>(Thốn Hương Trai Chủ)</em></strong></p>
+<p>Lúc đi dễ thuận niệm Di Đà,<br>Một Phật tùy theo một bước qua.<br>Dưới gót hằng thời chơi Tịnh độ,<br>Trong tâm mỗi niệm cách Ta bà.<br>Dạo quanh hoa liễu nhưng thường nhớ,<br>Lên xuống non sông vẫn chẳng xa.<br>Đợi lúc vãng sanh về Cực lạc,<br>Mười phương du ngoạn tự như mà!<br>Khi nằm niệm Phật lặng âm thinh,<br>Hơi thở nương theo giữ hiệu danh.<br>Một gối gió thanh trong vạn dặm.<br>Nửa giường trăng sáng khoảng ba canh.<br>Đã không trần lụy tâm yên tịnh.<br>Duy có liên hoa mộng dễ thành.<br>Giấc điệp mơ màng chư Phật hiện,<br>Tỉnh ra còn vẫn nhớ phân minh.<br><strong><em>(Tĩnh Am Pháp Sư)</em></strong></p>
+<p>Đời người trăm tuổi, ai trăm tuổi?<br>Chuyện cũ quay nhìn, chuyện mộng mê!<br>Nghĩ khóc đồng lưu đi lạc mất,<br>Lãng quên cõi Tịnh chẳng lo về!</p>
+<p><strong><em>(Phạm Kỳ Thiền Sư)</em></strong></p>
+<p>Đêm dài dễ mộng về thôn cũ,<br>Năm hết không quên phận lữ hành.<br>Mười vạn ức đường quê Cực lạc,<br>Tấc lòng mang mểnh những thâu canh!<br><strong><em>(Tư Tề Lão Nhơn)</em></strong></p>
+<p>Nói đến vô thường mọi việc khinh,<br>Đói ăn khát uống biếng kinh dinh.<br>Một lòng chuyên hướng trời An dưỡng.<br><em>“Vạn thiện đồng qui”</em> nhớ Vĩnh Minh!<br>Mãng tưởng ngày về chửa đến ngày,<br>Bên trời du tử mộng hồn bay!<br>Tỉnh mơ, tiếng nhạn rơi đêm vắng,<br>Tin tức miền Tây chậm vãng lai?<br><strong><em>(Sở Thạch Lão Nhơn)</em></strong></p>
+<p>Tóc sương thay mái đầu xanh,<br>Một đời sự nghiệp nghĩ thành không hoa!<br>Soi bổn phận<br>Lánh đường tà.<br>Âm thầm thời tiết đổi.<br>Lặng lẽ tháng ngày qua.<br>Kíp mau tìm đến chơn thường lộ,<br>Dám chậm chờ xem bịnh tử mà!<br>Cõi Phật đâu xa cách?<br>Về chăng chỉ tại ta!<br>Mỗi niệm chỉ cần không thối chuyển.<br>Áo vàng đã sẵn có Liên Hoa.<br>Thân tàn về cõi báu,<br>Sen nở thấy Di Đà!<br><strong><em>(Liên Ẩn Thiền Sư)</em></strong></p>
+<p>Lầu quỳnh cách biệt những năm xưa,<br>Lối cũ đường xa bước trở về,<br>Tháng ngày hờ hững,<br>Tóc điểm hoa lê!<br>Lòng theo bóng nguyệt trời Tây xế,<br>Tai lắng nghe chim tiếng nhớ quê<br>Lá thu rơi rụng...<br>Tấc dạ não nề!<br>Đỉnh trầm xông đốt ngân hơi khánh,</p>
+<p>Hướng cõi Liên bang phát nguyện thề:</p>
+<p>Ta bà đã chán chê...!</p>
+<p><strong><em>(Tra Am Thiền Sư)</em></strong></p>
+<p>Ngày tháng chim lồng quanh quẩn,<br>Thân người bèo nước linh đinh<br>Trăm năm tạm gởi kiếp phù sanh,<br>Há lại mơ màng chẳng tỉnh?<br>Đem mối trần duyên giũ sạch,<br>Đừng cho mộng cảnh lưu đình.<br>Di Đà sáu chữ ấy chơn kinh,<br>Đường lối tu hành tiệp kỉnh!<br>Chẳng luận sang, hèn, ngu, trí.<br>Không phân già, trẻ, gái, trai.<br>Có tâm làm được đấng Như Lai,<br>Lời thật lưu truyền vẫn tại!<br>Sáu chữ Di Đà rất dễ,<br>Một lòng tưởng niệm đừng sai.<br>Thân này thề chiếm tử kim đài,<br>Gắng giữ niệm tâm chớ trái!<br><strong><em>(Linh Thoại Thiền Sư)</em></strong></p>
+<p>Hơn sáu mươi năm,<br>Thoáng dường xuân mộng.<br>Tỉnh ra thôi một giấc hoàng lương!<br>Phù hoa bóng huyễn,<br>Có mấy phong quang?<br>Nhìn xem đã rõ...<br>Cắt mối tơ vương,<br>Mặc kẻ lao nhao chốn hí trường!<br>Lều tranh núi biếc,<br>Bổn phận lo lường<br>Tùy duyên thong thả.<br>Rửa bát đốt hương.<br>Đem tâm quy hướng cõi thanh lương!<br>Mênh mang biển nghiệp,<br>Đau khổ bao dường!<br>Quay đầu trông lại thấy thêm thương!<br><strong><em>(Trang Nghiêm Cư Sĩ)</em></strong></p>
+`,
+}

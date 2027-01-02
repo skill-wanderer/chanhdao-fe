@@ -1,0 +1,21 @@
+export default {
+  slug: '21-ngay-hai-muoi-bay-thang-tu',
+  title: '21. Ngày hai mươi bảy tháng tư',
+  content: `
+<p>Hôm nay, tôi có việc muốn phó chúc cho quý vị. Mấy ngày gần đây, tín chúng các nơi đến hỏi rằng chùa mình có truyền giới không. Mọi người nên biết, chỗ tôi ở chỉ là am tranh. Vì quý vị có duyên, nên cùng trú một nơi. Hiện tại, phải hưởng ứng lời hiệu triệu của chánh phủ, tức tự làm tự ăn. Nếu quá nhiều người, việc cung ứng thức ăn không đủ, vì mua lương thực không được. Quý vị chớ đưa tin ra ngoài, bảo rằng nơi đây có truyền giới, vì chùa này không thể chứa nhiều người. Tân giới tử của bổn tự, yêu cầu tôi ra thuyết giới. Nhận thấy thời tiết nhân duyên, có thể thuyết giới phương tiện, nhưng không thể hội tập các tân giới tử ở những nơi khác đến. Nếu quá nhiều người, nơi ăn chốn ở sẽ thành vấn đề lớn. Hiện tại, chúng ta rất bận rộn vì công việc đồng áng, như phải gieo lúa, cùng bao việc khác. Vì ngày ngày phải ăn uống, nếu không dự bị thì không có đủ lương thực để dùng. Loài chuột còn biết dự trữ lương thực. Chúng ta cũng phải tính toán, tồn trữ lương khô. Thời giờ trôi mau, bỗng chốc đã qua mùa hè. Cuối hè, ban ngày từ từ ngắn dần. Ban đêm lại từ từ dài thêm. Khí dương giảm bớt.</p>
+<p>Thân người cùng trời đất hòa hợp với nhau. Thân tâm động tĩnh, đi đứng nằm ngồi, phải tùy thời mà điều phục. Trong động có tĩnh. Trong tĩnh có động. Trong động chớ để động chuyển. Trong tĩnh chớ để tĩnh chuyển. Định là thể. Huệ là dụng. Chân đế là tĩnh. Tục đế là động. Hai đế đều viên dung vô ngại, và đồng với khí chất trời đất. Tu hành học đạo, không ngoài việc điều phục động tĩnh. Động tĩnh nếu như pháp thì tâm tùy cảnh sẽ được an lạc. Nếu động tĩnh chẳng như pháp thì sẽ bị cảnh chuyển. Ngày vui rất ngắn, mà ngày buồn lại rất dài. Thời gian dài ngắn, đều do tâm tạo. Tất cả khổ vui, đều tùy theo cảnh chuyển.</p>
+<p>Xưa kia, trên núi Cổ Sơn, có một vị tăng bị bịnh ghẻ lở, khiến ai ai cũng ghê tởm lánh xa. Thấy vậy, một thiền sư trẻ, tuổi chỉ ngoài hai mươi, khởi tâm thương hại, thường ân cần giúp đỡ chăm sóc vị tăng bị bịnh kia. Khỏe mạnh trở lại, vị bịnh tăng bèn cáo từ thiền sư trẻ:</p>
+<p>- Thật đa tạ tấm lòng từ bi tử tế của Thầy. Nhờ Thầy ân cần giúp đỡ, bịnh đã lành lặn, nếu không thì tôi đã chết lâu rồi. Xin thỉnh Thầy đến ngôi chùa nhỏ của tôi.</p>
+<p>Thiền sư trẻ đáp:</p>
+<p>- Tôi đi tham bái núi Ngũ Đài, rồi trở về sẽ ghé thăm Thầy.</p>
+<p>Tham bái núi Ngũ Đài xong, thiền sư trẻ trở lại, tìm kiếm ngôi chùa của vị tăng bịnh thuở xưa. Vừa đến chùa, thiền sư trẻ đã thấy vị bịnh tăng kia đang đứng trước cửa nghinh đón, bảo:</p>
+<p>- Tôi đợi đã lâu, mà nay Thầy mới trở về!<br>Nói xong, liền mời thiền sư trẻ vào chùa uống trà. Thiền sư trẻ bảo:</p>
+<p>- Hôm nay, trên đường đi, tôi chưa ăn uống gì cả.</p>
+<p>Vị bịnh tăng bảo:</p>
+<p>- Xin Thầy chờ một chút. Lát nữa tôi sẽ mang thức ăn ra.</p>
+<p>Nói xong, vị bịnh tăng dẫn trâu ra đồng cày ruộng, nhổ mạ, rồi đem về chùa bầm nhuyễn, hòa cùng với bột gạo, nấu thành cháo. Trong khoảnh khắc, thức ăn được dọn lên. Ăn xong, thiền sư trẻ liền cáo từ, nhưng vị bịnh tăng nài nỉ, lưu giữ Thầy ở lại ngủ qua đêm. Hôm sau, trời hừng sáng, thiền sư trẻ liền rời khỏi chùa, rồi xuống núi, để trở về chùa mình. Tuy thiền sư trẻ chỉ ngủ một đêm tại am tranh của vị bịnh tăng, mà thời thế ở nhân gian đã đổi thay; triều đại mới đã được dựng lập, trải qua nhiều năm tháng.</p>
+<p>Ngày ngày gặp những cảnh khổ não, chúng ta khó lòng vượt qua. Thiền sư trẻ kia lên núi trú qua một đêm, dùng một buổi cơm rồi xuống núi, thì đã thay đổi thời đại, qua bao năm tháng.</p>
+<p>Sa Môn Huệ Thường ở núi La Phù, nhân đi hái trà mà vào hang núi, chợt thấy một tấm bảng bằng vàng kim, đề chữ 'La Hán Thánh Tự', rồi ở lại trong đó ba ngày mới trở ra. Lúc trở về chùa, ở cõi nhân gian đã trải qua năm năm.</p>
+<p>Quý vị có thấy thời gian dài ngắn đều do tâm tạo không? Chỉ cần quý vị tu hành, định huệ viên dung, thông đạt hai đế, thâm nhập tam muội, chẳng sanh một niệm, thì sẽ thấy vô biên cảnh giới, không bị hạn cuộc chút nào. Xưa nay, người người đều không rời tâm này. Đi đứng nằm ngồi, chớ phóng tâm ra ngoài cầu pháp. Ngày ngày chớ để cảnh chuyển. Dầu cho kẻ khác nắng đi lạnh đến, vẫn không can hệ gì với mình. Như như bất động, niệm niệm vô sanh, không để cảnh chuyển, tức không lãng phí thời gian tu hành.</p>
+`,
+}

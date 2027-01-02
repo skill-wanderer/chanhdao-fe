@@ -1,0 +1,9 @@
+export default {
+  slug: '22-nguoi-ban-viec-doi-tu-tap-the-nao',
+  title: '22. Người bận việc đời tu tập thế nào?',
+  content: `
+<p>22. Hỏi:- <strong><em>Về môn niệm Phật, nhờ ơn nhiều phen chỉ dạy, nên các mối nghi đã tiêu tan, và lòng chánh tín cũng đã khai phát. Nhưng trước đã nói: 'Gác qua thế sự, rủ sạch thân tâm,' mà người đời hoàn cảnh đều khác nhau; kẻ được rảnh rỗi thuận duyên thì có thể tuân hành, người bị trăm việc buộc ràng phải làm sao để tu tập?</em></strong></p>
+<p>Đáp:- Nếu người tu biết thống cảm cảnh vô thường và thiết tha vì sự giải thoát, thì dù gặp duyên thuận nghịch khổ vui, động tịnh gấp huởn, hoặc khi tiếp tân đãi khách, lo việc công tư, đối xử muôn duyên, ứng thù tám mặt, cũng không ngại gì đến sự niệm Phật. Cổ nhơn đã bảo: 'Non cao khó đón đường mây bạc. Trúc rậm khôn ngăn ngọn suốt trong!' Lại nói: 'Mai lại A Di Đà. Chiều cũng A Di Đà. Dù gấp như tên bắn. Không rời A Di Đà.' Cho nên muôn cảnh vẫn nhàn, tự mình náo động, nếu người thiết thật cầu về Cực Lạc và biết cách dụng tâm, thì không có duyên nào làm trở ngại được sự tu niệm cả.</p>
+<p>Tuy nhiên, những kẻ năng lực kém yếu, việc đời bận nhiều, phải nên trong gấp cố tìm chút thời giờ rảnh, trong động gắng giữ niệm lắng yên, rồi tùy sức niệm Phật hoặc nhiều hoặc ít. Mỗi ngày nên định khóa hoặc ba muôn hay một muôn câu, ba ngàn hay một ngàn câu, và giữ mực thường hằng, đừng cho gián đoạn. Nếu vị nào duyên sự quá nhiều, ít có giây phút rỗi rảnh, thì mỗi buổi sớm mai tu theo pháp Thập Niệm Hồi Hướng, cứ giữ như thế suốt đời, cũng được nhờ ơn tiếp dẫn. Người có thì giờ hay phương tiện, ngoài thời niệm Phật, hoặc trì chú tụng kinh, hoặc sám hối bố thí, tùy phần tùy lực mà tu các phước lành, dù có mảy may công đức, cũng đem hồi hướng Tây Phương. Dụng công như thế, chẳng những quyết định được vãng sanh mà cũng sẽ tăng cao thêm phẩm vị.</p>
+`,
+}
