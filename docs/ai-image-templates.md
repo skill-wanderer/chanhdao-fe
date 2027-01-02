@@ -18,7 +18,7 @@ listed above each prompt. The prompts are kept here for future editions.
 | Ấn Quang Pháp Sư Văn Sao (Tăng Quảng Chánh Biên, Tục Biên, Tam Biên, Tam Biên Bổ) and Dạy Tốt Con Cái (Ấn Quang) | 5 illustrated covers added |
 | Kinh Trường Bộ, Kinh Tương Ưng Bộ, Kinh Tăng Chi Bộ, Kinh Tiểu Bộ (Pāli Nikāya) | 4 illustrated covers, one per series |
 | Kinh Ma Ha Bát Nhã, Đại Bửu Tích, Đại Bát Niết Bàn, and the other books translated or written by Thích Trí Tịnh added with them | 18 illustrated covers, one per series or book |
-| The 22 books of 2.1.2027, most translated or written by Thích Thiền Tâm | plain stand-ins, to be replaced |
+| The 22 books of 2.1.2027, most translated or written by Thích Thiền Tâm | 20 illustrated covers, including one shared by the three volumes of Ph?t H?c Tinh Y?u |
 
 - Format: JPG, **800 × 1200 px** (2:3). Other shapes are cropped to 2:3.
 - The shelf shows the image alone, so the title has to be part of the picture.
@@ -1338,7 +1338,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Cẩm Nang Tu Đạo
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/cam-nang-tu-dao.jpg`
 
@@ -1354,7 +1354,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Duy Thức Học Nhập Môn
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/duy-thuc-hoc-nhap-mon.jpg`
 
@@ -1371,7 +1371,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Niệm Phật Ba La Mật
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-niem-phat-ba-la-mat.jpg`
 
@@ -1387,7 +1387,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Phật Đảnh Tôn Thắng Đà Ra Ni
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-phat-danh-ton-thang-da-ra-ni.jpg`
 
@@ -1403,7 +1403,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Quán Vô Lượng Thọ Phật Sớ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-quan-vo-luong-tho-phat-so.jpg`
 
@@ -1419,7 +1419,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Niệm Phật Sám Pháp
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/niem-phat-sam-phap.jpg`
 
@@ -1435,7 +1435,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tám Quyển Sách Quý
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tam-quyen-sach-quy.jpg`
 
@@ -1451,7 +1451,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tịnh Độ Thập Nghi Luận
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tinh-do-thap-nghi-luan.jpg`
 
@@ -1468,7 +1468,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Hòa Thượng Hải Hiền
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/hoa-thuong-hai-hien.jpg`
 
@@ -1484,7 +1484,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Hư Vân Hòa Thượng: Những Bài Giảng
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/hu-van-hoa-thuong-nhung-bai-giang.jpg`
 
@@ -1500,7 +1500,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Hương Quê Cực Lạc
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/huong-que-cuc-lac.jpg`
 
@@ -1516,7 +1516,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Đại Bi Tâm Đà Ra Ni
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-dai-bi-tam-da-ra-ni.jpg`
 
@@ -1532,7 +1532,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Kinh Nhân Quả Ba Đời
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/kinh-nhan-qua-ba-doi.jpg`
 
@@ -1548,7 +1548,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Lá Thư Tịnh Độ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/la-thu-tinh-do.jpg`
 
@@ -1565,7 +1565,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Liên Tông Thập Tam Tổ
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/lien-tong-thap-tam-to.jpg`
 
@@ -1581,7 +1581,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Niệm Phật Thập Yếu
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/niem-phat-thap-yeu.jpg`
 
@@ -1597,7 +1597,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Pháp Ngữ Thiền Sư Hư Vân
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/phap-ngu-thien-su-hu-van.jpg`
 
@@ -1613,7 +1613,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Phật Học Tinh Yếu – Thiên 1 to 3
 
-The cover is a plain stand-in for now. One cover shared by the three volumes.
+One illustrated cover is shared by all three volumes. The site adds the volume label.
 
 `public/images/courses/phat-hoc-tinh-yeu.jpg`
 
@@ -1631,7 +1631,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tam Bảo Cảm Ứng Yếu Lược Lục
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tam-bao-cam-ung-yeu-luoc-luc.jpg`
 
@@ -1647,7 +1647,7 @@ No people, no watermark, no logo, no other text. The pages carry no writing.
 
 ## Tịnh Độ Hoặc Vấn
 
-The cover is a plain stand-in for now.
+The illustrated cover includes the title and credit shown below.
 
 `public/images/courses/tinh-do-hoac-van.jpg`
 
